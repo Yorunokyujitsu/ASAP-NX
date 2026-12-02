@@ -1,0 +1,357 @@
+name: ASAP Catalog
+
+on:
+  schedule:
+    - cron: "17,37,57 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout catalog branch
+        uses: actions/checkout@v4
+        with:
+          ref: catalog
+
+      - name: Update SphereDock catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from pathlib import Path
+          from urllib.parse import urlparse, unquote
+          from urllib.request import Request, urlopen
+
+          path = Path('spheredock_catalog.json')
+          catalog = json.loads(path.read_text(encoding='utf-8'))
+          if not isinstance(catalog, dict) or not catalog:
+              raise ValueError('Component catalog must be a non-empty object')
+
+
+          def fetch_release_json(repo, suffix):
+              request = Request(
+                  f'https://api.github.com/repos/{repo}/releases{suffix}',
+                  headers={
+                      'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                      'Accept': 'application/vnd.github+json',
+                      'X-GitHub-Api-Version': '2022-11-28',
+                      'User-Agent': 'ASAP-NX-Catalog',
+                  },
+              )
+              with urlopen(request, timeout=30) as response:
+                  return json.load(response)
+
+
+          def select_firmware_versions(entries):
+              newest = {}
+              for entry in entries:
+                  if entry['prerelease']:
+                      continue
+                  version = entry['version']
+                  previous = newest.get(version)
+                  key = lambda e: (
+                      e['rebootless'],
+                      e['rebootless_revision'],
+                      e['updated'],
+                      e['download'],
+                  )
+                  if previous is None or key(entry) > key(previous):
+                      newest[version] = entry
+              return sorted(
+                  newest.values(),
+                  key=lambda e: (
+                      tuple(map(int, e['version'].split('.'))),
+                      e['rebootless_revision'],
+                      e['updated'],
+                      e['download'],
+                  ),
+                  reverse=True,
+              )
+
+
+          def firmware_catalog(repo, pattern, releases):
+              entries = {}
+              for release in releases:
+                  if release['draft'] or release['prerelease']:
+                      continue
+                  tag = release['tag_name']
+                  for asset in release['assets']:
+                      name = asset['name']
+                      if asset.get('state') != 'uploaded' or not pattern.fullmatch(name):
+                          continue
+                      match = re.fullmatch(
+                          r'Firmware[. _]+(\d+\.\d+\.\d+)(.*)\.zip',
+                          name,
+                          re.I,
+                      )
+                      if not match:
+                          raise ValueError(f'Unrecognized firmware filename: {name}')
+                      version, suffix = match.groups()
+                      suffix = suffix.casefold()
+                      rebootless = re.fullmatch(
+                          r'(?:r|[. _-]+rebootless(?:[. _-]+update)?)(?:[. _-]*(\d+))?',
+                          suffix,
+                      )
+                      pre = re.fullmatch(
+                          r'(?:-\d+(?:\.pr)?|[. _-]+(?:pr|pre[. _-]?release))',
+                          suffix,
+                      )
+                      if pre:
+                          continue
+                      if suffix and not rebootless:
+                          raise ValueError(f'Unrecognized firmware suffix: {name}')
+
+                      url = asset['browser_download_url']
+                      parsed = urlparse(url)
+                      expected = f'/{repo}/releases/download/{tag}/{name}'
+                      if (
+                          parsed.scheme != 'https'
+                          or parsed.netloc != 'github.com'
+                          or parsed.query
+                          or parsed.fragment
+                          or unquote(parsed.path).casefold() != expected.casefold()
+                      ):
+                          raise ValueError(f'Invalid firmware asset URL: {url}')
+
+                      size = asset['size']
+                      if type(size) is not int or size <= 0:
+                          raise ValueError(f'Invalid firmware asset size: {name}')
+                      updated = asset.get('updated_at') or asset.get('created_at') or release['published_at']
+                      if not updated:
+                          raise ValueError(f'Missing firmware date: {name}')
+
+                      entry = dict(
+                          version=version,
+                          tag=tag,
+                          asset=name,
+                          download=url,
+                          size=size,
+                          updated=updated,
+                          prerelease=bool(release['prerelease'] or pre),
+                          rebootless=bool(rebootless),
+                          rebootless_revision=int(rebootless.group(1) or 1) if rebootless else 0,
+                      )
+                      digest = asset.get('digest')
+                      if digest and re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest):
+                          entry['sha256'] = digest[7:].lower()
+                      if url in entries and entries[url] != entry:
+                          raise ValueError(f'Conflicting firmware asset: {url}')
+                      entries[url] = entry
+
+              versions = select_firmware_versions(entries.values())
+              if not versions:
+                  raise ValueError('No firmware releases found')
+              latest = versions[0]
+              return dict(
+                  version=latest['version'],
+                  download=latest['download'],
+                  size=latest['size'],
+                  updated=latest['updated'],
+                  versions=versions,
+              )
+
+
+          def fetch_firmware_catalog(repo, pattern):
+              releases = []
+              seen = set()
+              for page in range(1, 101):
+                  batch = fetch_release_json(repo, f'?per_page=100&page={page}')
+                  if not isinstance(batch, list) or len(batch) > 100:
+                      raise ValueError('Invalid firmware release page')
+                  for release in batch:
+                      identity = release['id']
+                      if identity in seen:
+                          raise ValueError('Duplicate firmware release across pages; retry later')
+                      seen.add(identity)
+                      releases.append(release)
+                  if len(batch) < 100:
+                      return firmware_catalog(repo, pattern, releases)
+              raise ValueError('Firmware pagination limit reached; refusing incomplete catalog')
+
+          if set(catalog) != {'ASAP', 'L4T', 'Firmware'}:
+              raise ValueError('Expected ASAP, L4T and Firmware groups')
+          components = []
+          for group, entries in catalog.items():
+              if not isinstance(entries, dict):
+                  raise ValueError(f'{group}: expected a component object')
+              for key, component in entries.items():
+                  components.append((key, component))
+
+          def cumulative_download_count(repo, matches):
+              total = 0
+              seen_releases = set()
+              seen_assets = set()
+              for page in range(1, 101):
+                  batch = fetch_release_json(repo, f'?per_page=100&page={page}')
+                  if not isinstance(batch, list) or len(batch) > 100:
+                      raise ValueError(f'{repo}: invalid release page')
+                  for release in batch:
+                      identity = release['id']
+                      if identity in seen_releases:
+                          raise ValueError(f'{repo}: duplicate release across pages')
+                      seen_releases.add(identity)
+                      if release['draft']:
+                          continue
+                      for asset in release['assets']:
+                          if asset.get('state') != 'uploaded' or not matches(asset['name']):
+                              continue
+                          identity = asset['id']
+                          if identity in seen_assets:
+                              raise ValueError(f'{repo}: duplicate asset')
+                          seen_assets.add(identity)
+                          count = asset['download_count']
+                          if type(count) is not int or count < 0:
+                              raise ValueError(f'{repo}: invalid asset download count')
+                          total += count
+                  if len(batch) < 100:
+                      return total
+              raise ValueError(f'{repo}: pagination limit reached; refusing incomplete count')
+
+
+          def update_component(key, component):
+              repo = component['repository']
+              if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
+                  raise ValueError(f'{key}: invalid repository')
+
+              scope = component.get('release_scope', 'latest')
+              if scope == 'all':
+                  pattern = re.compile(component['asset_pattern'])
+                  fields = fetch_firmware_catalog(repo, pattern)
+                  print(f'{key}: {fields["version"]} ({len(fields["versions"])} firmware assets)')
+                  return fields
+              if scope != 'latest':
+                  raise ValueError(f'{key}: invalid release scope')
+
+              fixed_url = None
+              if 'asset_pattern' in component:
+                  pattern = re.compile(component['asset_pattern'])
+                  matches = pattern.fullmatch
+              else:
+                  fixed_url = component['download']
+                  prefix = f'https://github.com/{repo}/releases/latest/download/'
+                  if not fixed_url.startswith(prefix):
+                      raise ValueError(f'{key}: expected a fixed latest/download URL')
+                  filename = fixed_url[len(prefix):]
+                  if not re.fullmatch(r'[A-Za-z0-9_.-]+\.zip', filename):
+                      raise ValueError(f'{key}: invalid fixed asset filename')
+                  matches = lambda name: name == filename
+
+              release = fetch_release_json(repo, '/latest')
+              if release['draft'] or release['prerelease']:
+                  raise ValueError(f'{key}: expected a stable release')
+
+              tag = release['tag_name']
+              version = re.sub(r'^[vV](?=\d)', '', tag)
+              if not version or not release['published_at']:
+                  raise ValueError(f'{key}: missing release metadata')
+
+              assets = [
+                  asset for asset in release['assets']
+                  if asset.get('state') == 'uploaded' and matches(asset['name'])
+              ]
+              if len(assets) != 1:
+                  raise ValueError(f'{key}: expected one matching asset, found {len(assets)}')
+
+              asset = assets[0]
+              url = asset['browser_download_url']
+              parsed = urlparse(url)
+              expected_path = f'/{repo}/releases/download/{tag}/{asset["name"]}'
+              if (
+                  parsed.scheme != 'https'
+                  or parsed.netloc != 'github.com'
+                  or parsed.query
+                  or parsed.fragment
+                  or unquote(parsed.path).casefold() != expected_path.casefold()
+              ):
+                  raise ValueError(f'{key}: invalid asset URL')
+              if type(asset['size']) is not int or asset['size'] <= 0:
+                  raise ValueError(f'{key}: invalid asset size')
+
+              download_count = cumulative_download_count(repo, matches)
+
+              print(f'{key}: {version} ({asset["name"]}, {download_count} cumulative downloads)')
+              return dict(
+                  version=version,
+                  download=fixed_url or url,
+                  size=asset['size'],
+                  updated=release['published_at'],
+                  download_count=download_count,
+              )
+
+
+          changed = False
+          succeeded = 0
+          failures = []
+          for key, component in components:
+              if not isinstance(component, dict) or type(component.get('auto_update')) is not bool:
+                  raise ValueError(f'{key}: auto_update must be true or false')
+              if not component['auto_update']:
+                  print(f'{key}: manual entry, skipped')
+                  continue
+
+              try:
+                  fields = update_component(key, component)
+              except Exception as error:
+                  message = f'{key}: {type(error).__name__}: {error}'
+                  failures.append(message)
+                  print(f'::warning::{message}')
+                  continue
+
+              succeeded += 1
+              if any(component.get(k) != v for k, v in fields.items()):
+                  component.update(fields)
+                  changed = True
+
+          if failures:
+              print(f'{len(failures)} component(s) failed; existing entries preserved.')
+              if not succeeded:
+                  raise RuntimeError('All automatic component updates failed')
+
+
+          def format_catalog(catalog):
+              sections = []
+              for group, components in catalog.items():
+                  entries = []
+                  for name, component in components.items():
+                      body = json.dumps(component, ensure_ascii=False, indent=2)
+                      body = body.replace('\n', '\n    ')
+                      entries.append('    ' + json.dumps(name, ensure_ascii=False) + ': ' + body)
+                  sections.append(
+                      '  ' + json.dumps(group, ensure_ascii=False)
+                      + ': {\n' + ',\n\n'.join(entries) + '\n  }'
+                  )
+              return '{\n' + ',\n\n'.join(sections) + '\n}\n'
+
+
+          data = format_catalog(catalog)
+          if changed:
+              temp = path.with_suffix('.json.tmp')
+              temp.write_text(data, encoding='utf-8')
+              temp.replace(path)
+          PY
+
+      - name: Commit catalog changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- spheredock_catalog.json
+          if git diff --cached --quiet -- spheredock_catalog.json; then
+            echo 'No catalog changes to commit. Check update logs for any warnings.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update SphereDock catalog'
+          git fetch origin catalog
+          git rebase origin/catalog
+          git push origin HEAD:refs/heads/catalog
