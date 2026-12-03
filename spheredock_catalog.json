@@ -9,7 +9,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 781376
+      "download_count": 781904
     },
 
     "sys-con": {
@@ -21,7 +21,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.2/sys-con-2.1.2.zip",
       "size": 301959,
       "updated": "2026-11-26T06:35:13Z",
-      "download_count": 32719
+      "download_count": 32941
     },
 
     "SaltyNX": {
@@ -32,7 +32,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 119605
+      "download_count": 120059
     },
 
     "nx-ovlloader": {
@@ -43,7 +43,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 74043
+      "download_count": 74278
     },
 
     "emuiibo": {
@@ -52,9 +52,9 @@
       "repository": "Yorunokyujitsu/emuiibo",
       "version": "1.2.1",
       "download": "https://github.com/Yorunokyujitsu/emuiibo/releases/latest/download/emuiibo.zip",
-      "size": 808167,
-      "updated": "2026-12-02T00:00:33Z",
-      "download_count": 280
+      "size": 762428,
+      "updated": "2026-12-03T04:27:39Z",
+      "download_count": 277
     }
   },
 
