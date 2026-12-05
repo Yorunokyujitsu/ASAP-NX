@@ -98,7 +98,7 @@
 
   "Firmware": {
     "Horizon OS": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Nintendo",
       "repository": "THZoria/NX_Firmware",
       "asset_pattern": "^Firmware[. _]+.*\\.zip$",
