@@ -8,7 +8,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/latest/download/dbi_ko.zip",
       "size": 7865269,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 671
+      "download_count": 9127
     },
 
     "EdiZon-Overlay": {
@@ -64,7 +64,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 784736
+      "download_count": 800824
     },
 
     "NX-FanControl": {
@@ -86,7 +86,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 75406
+      "download_count": 131446
     },
 
     "ovl-sysmodules": {
@@ -119,7 +119,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 122220
+      "download_count": 308670
     },
 
     "Status-Monitor-Overlay": {
@@ -142,7 +142,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 33836
+      "download_count": 33837
     },
 
     "Ultrahand-Overlay": {
