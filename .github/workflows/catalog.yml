@@ -217,6 +217,10 @@ jobs:
           if seed_hekate:
               cfw['hekate'] = dict(auto_update=True, author='CTCaer', repository='CTCaer/hekate',
                                    asset_pattern=r'^hekate_ctcaer_\d+\.\d+\.\d+_Nyx_\d+\.\d+\.\d+\.zip$')
+          seed_atmosphere = 'Atmosphere' not in cfw and 'atmosphere' not in cfw
+          if seed_atmosphere:
+              cfw['Atmosphere'] = dict(auto_update=True, author='Atmosphere-NX', repository='Atmosphere-NX/Atmosphere',
+                                       asset_pattern=r'^atmosphere-.*\.zip$')
           components = []
           for group, entries in catalog.items():
               if not isinstance(entries, dict):
@@ -311,6 +315,11 @@ jobs:
               if type(asset['size']) is not int or asset['size'] <= 0:
                   raise ValueError(f'{key}: invalid asset size')
 
+              if repo.casefold() == 'atmosphere-nx/atmosphere':
+                  prefix = 'atmosphere-' + version
+                  if not (asset['name'] == prefix + '.zip' or asset['name'].startswith(prefix + '-')):
+                      raise ValueError(f'{key}: Atmosphere tag and asset mismatch')
+
               if repo.casefold() == 'ctcaer/hekate' and key == 'hekate':
                   pair = re.fullmatch(r'hekate_ctcaer_(\d+\.\d+\.\d+)_Nyx_(\d+\.\d+\.\d+)\.zip', asset['name'])
                   if not pair or pair[1] != version:
@@ -356,8 +365,10 @@ jobs:
 
           if seed_hekate and 'version' not in cfw['hekate']:
               del cfw['hekate']
-              if not cfw:
-                  del catalog['CFW']
+          if seed_atmosphere and 'version' not in cfw['Atmosphere']:
+              del cfw['Atmosphere']
+          if not cfw:
+              del catalog['CFW']
 
           # This is branch content, not an additional ASAP app or a release.
           # Update it independently of the FPSLocker release lookup.
