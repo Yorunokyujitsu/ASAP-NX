@@ -1,8 +1,16 @@
 {
   "ASAP": {
+    "DBI": {
+      "auto_update": true,
+      "author": "duckbill, ASAP-NX",
+      "repository": "Yorunokyujitsu/DBIPatcher",
+      "version": "912",
+      "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/latest/download/dbi_ko.zip"
+    },
+    
     "EdiZon-Overlay": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "proferabg, ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/EdiZon-Overlay",
       "version": "1.0.16+r1",
       "download": "https://github.com/Yorunokyujitsu/EdiZon-Overlay/releases/latest/download/EdiZon-Overlay.zip",
@@ -13,7 +21,7 @@
 
     "emuiibo": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "XorTroll, ASAP-NX",
       "repository": "Yorunokyujitsu/emuiibo",
       "version": "1.2.1+r1",
       "download": "https://github.com/Yorunokyujitsu/emuiibo/releases/latest/download/emuiibo.zip",
@@ -24,7 +32,7 @@
 
     "FPSLocker": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "masagrator, ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/FPSLocker",
       "version": "3.5.1+r1",
       "download": "https://github.com/Yorunokyujitsu/FPSLocker/releases/latest/download/FPSLocker.zip",
@@ -35,7 +43,7 @@
 
     "Horizon-OC": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "Horizon-OC, ASAP-NX",
       "repository": "Yorunokyujitsu/Horizon-OC",
       "version": "2.6.1",
       "download": "https://github.com/Yorunokyujitsu/Horizon-OC/releases/latest/download/horizon-oc.zip",
@@ -58,7 +66,7 @@
 
     "NX-FanControl": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "Zathawo, ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/NX-FanControl",
       "version": "1.0.3+r4",
       "download": "https://github.com/Yorunokyujitsu/NX-FanControl/releases/latest/download/NX-FanControl.zip",
@@ -69,7 +77,7 @@
 
     "nx-ovlloader": {
       "auto_update": true,
-      "author": "ppkantorski",
+      "author": "WerWolv, ppkantorski",
       "repository": "ppkantorski/nx-ovlloader",
       "version": "2.0.4",
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
@@ -80,7 +88,7 @@
 
     "ovl-sysmodules": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "WerWolv, ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/ovl-sysmodules",
       "version": "1.5.3+r1",
       "download": "https://github.com/Yorunokyujitsu/ovl-sysmodules/releases/latest/download/ovl-sysmodules.zip",
@@ -91,7 +99,7 @@
 
     "ReverseNX-RT": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "masagrator, ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/ReverseNX-RT",
       "version": "2.2.1+r1",
       "download": "https://github.com/Yorunokyujitsu/ReverseNX-RT/releases/latest/download/ReverseNX-RT.zip",
@@ -102,7 +110,7 @@
 
     "SaltyNX": {
       "auto_update": true,
-      "author": "masagrator",
+      "author": "shinyquagsire23, masagrator",
       "repository": "masagrator/SaltyNX",
       "version": "2.1.4",
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
@@ -113,7 +121,7 @@
 
     "Status-Monitor-Overlay": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "masagrator, ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/Status-Monitor-Overlay",
       "version": "1.4.1+r6",
       "download": "https://github.com/Yorunokyujitsu/Status-Monitor-Overlay/releases/latest/download/Status-Monitor-Overlay.zip",
@@ -124,7 +132,7 @@
 
     "sys-con": {
       "auto_update": true,
-      "author": "o0Zz",
+      "author": "cathery, o0Zz",
       "repository": "o0Zz/sys-con",
       "asset_pattern": "^sys-con-.*\\.zip$",
       "version": "2.1.3",
@@ -136,7 +144,7 @@
 
     "Ultrahand-Overlay": {
       "auto_update": true,
-      "author": "Yorunokyujitsu",
+      "author": "ppkantorski, ASAP-NX",
       "repository": "Yorunokyujitsu/Ultrahand-Overlay",
       "version": "2.6.5",
       "download": "https://github.com/Yorunokyujitsu/Ultrahand-Overlay/releases/latest/download/personal.zip",
