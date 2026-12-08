@@ -2,19 +2,24 @@ name: ASAP Catalog
 
 on:
   schedule:
-    - cron: "17,37,57 * * * *"
+    - cron: '7,27,47 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: asap-spheredock-catalog
+  cancel-in-progress: false
+
 jobs:
-  update:
+  Update-Catalog:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
       - name: Checkout catalog branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: catalog
 
@@ -185,37 +190,34 @@ jobs:
               if not isinstance(entries, dict):
                   raise ValueError(f'{group}: expected a component object')
               for key, component in entries.items():
-                  components.append((key, component))
+                  components.append((group, key, component))
 
-          def cumulative_download_count(repo, matches):
+          def fetch_total_download_count(repo):
               total = 0
               seen_releases = set()
               seen_assets = set()
               for page in range(1, 101):
-                  batch = fetch_release_json(repo, f'?per_page=100&page={page}')
-                  if not isinstance(batch, list) or len(batch) > 100:
-                      raise ValueError(f'{repo}: invalid release page')
-                  for release in batch:
+                  releases = fetch_release_json(repo, f'?per_page=100&page={page}')
+                  if not isinstance(releases, list) or len(releases) > 100:
+                      raise ValueError('Invalid release page')
+                  for release in releases:
                       identity = release['id']
                       if identity in seen_releases:
-                          raise ValueError(f'{repo}: duplicate release across pages')
+                          raise ValueError('Duplicate release across pages; retry later')
                       seen_releases.add(identity)
                       if release['draft']:
                           continue
                       for asset in release['assets']:
-                          if asset.get('state') != 'uploaded' or not matches(asset['name']):
+                          if asset.get('state') != 'uploaded' or asset['id'] in seen_assets:
                               continue
-                          identity = asset['id']
-                          if identity in seen_assets:
-                              raise ValueError(f'{repo}: duplicate asset')
-                          seen_assets.add(identity)
                           count = asset['download_count']
                           if type(count) is not int or count < 0:
-                              raise ValueError(f'{repo}: invalid asset download count')
+                              raise ValueError('Invalid asset download count')
+                          seen_assets.add(asset['id'])
                           total += count
-                  if len(batch) < 100:
+                  if len(releases) < 100:
                       return total
-              raise ValueError(f'{repo}: pagination limit reached; refusing incomplete count')
+              raise ValueError('Release pagination limit reached; refusing incomplete count')
 
 
           def update_component(key, component):
@@ -277,22 +279,19 @@ jobs:
               if type(asset['size']) is not int or asset['size'] <= 0:
                   raise ValueError(f'{key}: invalid asset size')
 
-              download_count = cumulative_download_count(repo, matches)
-
-              print(f'{key}: {version} ({asset["name"]}, {download_count} cumulative downloads)')
+              print(f'{key}: {version} ({asset["name"]})')
               return dict(
                   version=version,
                   download=fixed_url or url,
                   size=asset['size'],
                   updated=release['published_at'],
-                  download_count=download_count,
               )
 
 
           changed = False
           succeeded = 0
           failures = []
-          for key, component in components:
+          for group, key, component in components:
               if not isinstance(component, dict) or type(component.get('auto_update')) is not bool:
                   raise ValueError(f'{key}: auto_update must be true or false')
               if not component['auto_update']:
@@ -301,6 +300,11 @@ jobs:
 
               try:
                   fields = update_component(key, component)
+                  if group == 'ASAP':
+                      try:
+                          fields['download_count'] = fetch_total_download_count(component['repository'])
+                      except Exception as error:
+                          print(f'::warning::{key}: download count unchanged: {type(error).__name__}: {error}')
               except Exception as error:
                   message = f'{key}: {type(error).__name__}: {error}'
                   failures.append(message)
@@ -352,6 +356,4 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update SphereDock catalog'
-          git fetch origin catalog
-          git rebase origin/catalog
           git push origin HEAD:refs/heads/catalog
