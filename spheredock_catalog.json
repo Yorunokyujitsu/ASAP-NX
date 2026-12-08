@@ -41,7 +41,7 @@
       "download": "https://github.com/Yorunokyujitsu/FPSLocker/releases/latest/download/FPSLocker.zip",
       "size": 936269,
       "updated": "2026-12-07T04:39:54Z",
-      "download_count": 6,
+      "download_count": 7,
       "warehouse": {
         "branch": "v4",
         "commit": "a5f70a8ea9e6a0d9bce5721ce25d430543699a88",
@@ -70,7 +70,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 800843
+      "download_count": 800858
     },
 
     "NX-FanControl": {
@@ -92,7 +92,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131458
+      "download_count": 131464
     },
 
     "ovl-sysmodules": {
@@ -125,7 +125,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 308697
+      "download_count": 308707
     },
 
     "Status-Monitor-Overlay": {
@@ -148,7 +148,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 33847
+      "download_count": 33850
     },
 
     "Ultrahand-Overlay": {
@@ -159,7 +159,7 @@
       "download": "https://github.com/Yorunokyujitsu/Ultrahand-Overlay/releases/latest/download/personal.zip",
       "size": 1019097,
       "updated": "2026-12-07T02:41:28Z",
-      "download_count": 10
+      "download_count": 11
     }
   },
 
@@ -1154,6 +1154,20 @@
           "rebootless_revision": 0
         }
       ]
+    }
+  },
+
+  "CFW": {
+    "hekate": {
+      "auto_update": true,
+      "author": "CTCaer",
+      "repository": "CTCaer/hekate",
+      "asset_pattern": "^hekate_ctcaer_\\d+\\.\\d+\\.\\d+_Nyx_\\d+\\.\\d+\\.\\d+\\.zip$",
+      "version": "6.5.5 & 1.9.5",
+      "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
+      "size": 895989,
+      "updated": "2026-11-11T17:43:29Z",
+      "download_count": 8264365
     }
   }
 }
