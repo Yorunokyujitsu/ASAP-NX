@@ -8,7 +8,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/latest/download/dbi_ko.zip",
       "size": 7865269,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9127
+      "download_count": 9129
     },
 
     "EdiZon-Overlay": {
@@ -41,7 +41,13 @@
       "download": "https://github.com/Yorunokyujitsu/FPSLocker/releases/latest/download/FPSLocker.zip",
       "size": 936269,
       "updated": "2026-12-07T04:39:54Z",
-      "download_count": 6
+      "download_count": 6,
+      "warehouse": {
+        "branch": "v4",
+        "commit": "a5f70a8ea9e6a0d9bce5721ce25d430543699a88",
+        "updated": "2026-12-05T21:29:49Z",
+        "download": "https://api.github.com/repos/masagrator/FPSLocker-Warehouse/zipball/a5f70a8ea9e6a0d9bce5721ce25d430543699a88"
+      }
     },
 
     "Horizon-OC": {
@@ -64,7 +70,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 800824
+      "download_count": 800843
     },
 
     "NX-FanControl": {
@@ -86,7 +92,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131446
+      "download_count": 131458
     },
 
     "ovl-sysmodules": {
@@ -107,8 +113,8 @@
       "version": "2.2.1+r1",
       "download": "https://github.com/Yorunokyujitsu/ReverseNX-RT/releases/latest/download/ReverseNX-RT.zip",
       "size": 537216,
-      "updated": "2026-12-07T05:20:34Z",
-      "download_count": 7
+      "updated": "2026-12-08T08:13:05Z",
+      "download_count": 1
     },
 
     "SaltyNX": {
@@ -119,7 +125,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 308670
+      "download_count": 308697
     },
 
     "Status-Monitor-Overlay": {
@@ -128,9 +134,9 @@
       "repository": "Yorunokyujitsu/Status-Monitor-Overlay",
       "version": "1.4.1+r6",
       "download": "https://github.com/Yorunokyujitsu/Status-Monitor-Overlay/releases/latest/download/Status-Monitor-Overlay.zip",
-      "size": 998336,
+      "size": 998334,
       "updated": "2026-12-07T14:59:19Z",
-      "download_count": 4
+      "download_count": 1
     },
 
     "sys-con": {
@@ -142,7 +148,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 33837
+      "download_count": 33847
     },
 
     "Ultrahand-Overlay": {
