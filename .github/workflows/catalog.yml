@@ -34,7 +34,7 @@ jobs:
           import os
           import re
           from pathlib import Path
-          from urllib.parse import urlparse, unquote
+          from urllib.parse import urlparse, unquote, quote
           from urllib.request import Request, urlopen
 
           path = Path('spheredock_catalog.json')
@@ -43,9 +43,9 @@ jobs:
               raise ValueError('Component catalog must be a non-empty object')
 
 
-          def fetch_release_json(repo, suffix):
+          def fetch_github_json(repo, suffix=''):
               request = Request(
-                  f'https://api.github.com/repos/{repo}/releases{suffix}',
+                  f'https://api.github.com/repos/{repo}{suffix}',
                   headers={
                       'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
                       'Accept': 'application/vnd.github+json',
@@ -55,6 +55,31 @@ jobs:
               )
               with urlopen(request, timeout=30) as response:
                   return json.load(response)
+
+
+          def fetch_release_json(repo, suffix):
+              return fetch_github_json(repo, '/releases' + suffix)
+
+
+          def fetch_warehouse_metadata():
+              repo = 'masagrator/FPSLocker-Warehouse'
+              metadata = fetch_github_json(repo)
+              branch = metadata['default_branch']
+              if not isinstance(branch, str) or not branch or len(branch) > 255:
+                  raise ValueError('Invalid Warehouse default branch')
+              commit = fetch_github_json(repo, '/commits/' + quote(branch, safe=''))
+              sha = commit['sha']
+              updated = commit['commit']['committer']['date']
+              if not isinstance(sha, str) or not re.fullmatch(r'[0-9a-f]{40}', sha):
+                  raise ValueError('Invalid Warehouse commit SHA')
+              if not isinstance(updated, str) or not updated:
+                  raise ValueError('Missing Warehouse commit date')
+              return dict(
+                  branch=branch,
+                  commit=sha,
+                  updated=updated,
+                  download=f'https://api.github.com/repos/{repo}/zipball/{sha}',
+              )
 
 
           def select_firmware_versions(entries):
@@ -315,6 +340,20 @@ jobs:
               if any(component.get(k) != v for k, v in fields.items()):
                   component.update(fields)
                   changed = True
+
+          # This is branch content, not an additional ASAP app or a release.
+          # Update it independently of the FPSLocker release lookup.
+          fpslocker = catalog['ASAP'].get('FPSLocker')
+          if isinstance(fpslocker, dict) and fpslocker.get('auto_update') is True:
+              try:
+                  warehouse = fetch_warehouse_metadata()
+                  if fpslocker.get('warehouse') != warehouse:
+                      fpslocker['warehouse'] = warehouse
+                      changed = True
+                  succeeded += 1
+                  print(f'FPSLocker-Warehouse: {warehouse["branch"]} @ {warehouse["commit"]}')
+              except Exception as error:
+                  print(f'::warning::FPSLocker-Warehouse metadata unchanged: {type(error).__name__}: {error}')
 
           if failures:
               print(f'{len(failures)} component(s) failed; existing entries preserved.')
