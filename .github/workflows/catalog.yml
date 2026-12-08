@@ -208,8 +208,15 @@ jobs:
                       return firmware_catalog(repo, pattern, releases)
               raise ValueError('Firmware pagination limit reached; refusing incomplete catalog')
 
-          if set(catalog) != {'ASAP', 'L4T', 'Firmware'}:
-              raise ValueError('Expected ASAP, L4T and Firmware groups')
+          if not {'ASAP', 'L4T', 'Firmware'} <= set(catalog) or set(catalog) - {'ASAP', 'L4T', 'Firmware', 'CFW'}:
+              raise ValueError('Expected ASAP, L4T and Firmware groups, optional CFW')
+          cfw = catalog.setdefault('CFW', {})
+          if not isinstance(cfw, dict):
+              raise ValueError('CFW must be an object')
+          seed_hekate = 'hekate' not in cfw
+          if seed_hekate:
+              cfw['hekate'] = dict(auto_update=True, author='CTCaer', repository='CTCaer/hekate',
+                                   asset_pattern=r'^hekate_ctcaer_\d+\.\d+\.\d+_Nyx_\d+\.\d+\.\d+\.zip$')
           components = []
           for group, entries in catalog.items():
               if not isinstance(entries, dict):
@@ -304,6 +311,12 @@ jobs:
               if type(asset['size']) is not int or asset['size'] <= 0:
                   raise ValueError(f'{key}: invalid asset size')
 
+              if repo.casefold() == 'ctcaer/hekate' and key == 'hekate':
+                  pair = re.fullmatch(r'hekate_ctcaer_(\d+\.\d+\.\d+)_Nyx_(\d+\.\d+\.\d+)\.zip', asset['name'])
+                  if not pair or pair[1] != version:
+                      raise ValueError(f'{key}: Hekate tag and asset mismatch')
+                  version = f'{pair[1]} & {pair[2]}'
+
               print(f'{key}: {version} ({asset["name"]})')
               return dict(
                   version=version,
@@ -325,7 +338,7 @@ jobs:
 
               try:
                   fields = update_component(key, component)
-                  if group == 'ASAP':
+                  if group in ('ASAP', 'CFW'):
                       try:
                           fields['download_count'] = fetch_total_download_count(component['repository'])
                       except Exception as error:
@@ -340,6 +353,11 @@ jobs:
               if any(component.get(k) != v for k, v in fields.items()):
                   component.update(fields)
                   changed = True
+
+          if seed_hekate and 'version' not in cfw['hekate']:
+              del cfw['hekate']
+              if not cfw:
+                  del catalog['CFW']
 
           # This is branch content, not an additional ASAP app or a release.
           # Update it independently of the FPSLocker release lookup.
