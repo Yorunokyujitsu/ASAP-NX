@@ -414,12 +414,78 @@ jobs:
               temp.replace(path)
           PY
 
+      - name: Generate Atmosphere catalog icon
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/catalog-icon-venv"
+          "$RUNNER_TEMP/catalog-icon-venv/bin/python" -m pip install --disable-pip-version-check Pillow
+          "$RUNNER_TEMP/catalog-icon-venv/bin/python" - <<'PY'
+          import io
+          import json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          from PIL import Image
+
+          path = Path('spheredock_catalog.json')
+          catalog = json.loads(path.read_text(encoding='utf-8'))
+          cfw = catalog.get('CFW', {})
+          entry = cfw.get('Atmosphere', cfw.get('atmosphere'))
+          if not isinstance(entry, dict):
+              raise SystemExit(0)
+
+          source = 'https://raw.githubusercontent.com/Atmosphere-NX/Atmosphere/master/img/banner_inline.png'
+          target = Path('icons/atmosphere.png')
+          icon_url = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/atmosphere.png'
+
+          def make_icon(data):
+              with Image.open(io.BytesIO(data)) as original:
+                  if original.format != 'PNG' or original.width * original.height > 16000000:
+                      raise ValueError('Invalid banner format or size')
+                  image = original.convert('RGBA')
+              image.thumbnail((256, 256), Image.Resampling.LANCZOS)
+              canvas = Image.new('RGBA', (256, 256), (0, 0, 0, 0))
+              canvas.paste(image, ((256-image.width)//2, (256-image.height)//2))
+              output = io.BytesIO()
+              canvas.save(output, format='PNG', optimize=True)
+              return output.getvalue()
+
+          try:
+              with urlopen(Request(source, headers={'User-Agent': 'ASAP-NX-Catalog'}), timeout=30) as response:
+                  data = response.read(8 * 1024 * 1024 + 1)
+              if len(data) > 8 * 1024 * 1024:
+                  raise ValueError('Banner too large')
+              png = make_icon(data)
+              if not target.exists() or target.read_bytes() != png:
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  temp = target.with_suffix('.png.tmp')
+                  temp.write_bytes(png)
+                  temp.replace(target)
+          except Exception as error:
+              print(f'::warning::Atmosphere icon unchanged: {type(error).__name__}: {error}')
+
+          if target.is_file() and entry.get('icon_url') != icon_url:
+              entry['icon_url'] = icon_url
+              sections = []
+              for group, components in catalog.items():
+                  entries = []
+                  for name, component in components.items():
+                      body = json.dumps(component, ensure_ascii=False, indent=2).replace('\n', '\n    ')
+                      entries.append('    ' + json.dumps(name, ensure_ascii=False) + ': ' + body)
+                  sections.append('  ' + json.dumps(group, ensure_ascii=False) + ': {\n' + ',\n\n'.join(entries) + '\n  }')
+              temp = path.with_suffix('.json.tmp')
+              temp.write_text('{\n' + ',\n\n'.join(sections) + '\n}\n', encoding='utf-8')
+              temp.replace(path)
+          PY
+
       - name: Commit catalog changes
         shell: bash
         run: |
           set -euo pipefail
           git add -- spheredock_catalog.json
-          if git diff --cached --quiet -- spheredock_catalog.json; then
+          if [ -f icons/atmosphere.png ]; then git add -- icons/atmosphere.png; fi
+          if git diff --cached --quiet; then
             echo 'No catalog changes to commit. Check update logs for any warnings.'
             exit 0
           fi
