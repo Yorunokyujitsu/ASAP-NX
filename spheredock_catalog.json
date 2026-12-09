@@ -9,15 +9,18 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8267744,
+      "download_count": 8268263,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/hekate.png",
+      "release_notes": "![hekate-nyx-banner](https://user-images.githubusercontent.com/3665130/60391760-bc1e8c00-9afe-11e9-8b7a-b065873081b2.png)\r\n\r\n**Supports booting ALL current CFWs, Android, Linux and payload tools.**\r\n**No more SD card removals**\r\n\r\n### Latest HOS supported: 23.5.0\r\n\r\n**Updated** to fix fat32 NOGC at 2026/11/11 UTC 20:50\r\n\r\nhekate v6.5.5 changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\n\r\n\r\nemuMMC Changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\nAs always based on https://github.com/m4xw/emuMMC\r\n\r\n\r\n\r\nNyx v1.9.5 changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\n\r\nFAQ\r\n-------------\r\n\r\n<details>\r\n    <summary>Click to expand FAQ notes</summary>\r\n\r\n- **Which Linux/Android distributions are supported in Partition Manager?**\r\n For L4T Linux you can use the official Ubuntu Bionic 3.4.0 and newer or any other supported distro.\r\n For android you can get Android 11 (legacy) or 13/14 (dynamic) or newer.\r\n\r\n- **I don't care about emuMMC/Linux/Android. Can the Part manager be used for something else?**\r\n Yes. You can still reformat your SD card to a single FAT32 partition.\r\n You can even use it when you have exFAT and you want to format to FAT32.\r\n It is also suggested to format your sd card via hekate. That's because it prepares it for **performance**. something that many partitioning tools neglect.\r\n</details>\r\n\r\n\r\n\r\nNotes\r\n-------------\r\n\r\nCheck [readme.md](./README.md) for more.\r\n\r\n**NOTE:**\r\nFor maximum performance of UMS in Windows, you need to run `nyx_usb_max_rate__run_only_once_per_windows_pc.reg`, only once per PC you have.\r\nIt only affects hekate's usb device. You can also view that file with text editor and see what it does. Linux/Mac OS users do not need that.\r\n\r\n# How to update:\r\n- Drag n drop `bootloader` folder into sd card root and hit merge/replace.\r\n **No need to delete that folder first**, especially if you want your configs and payloads.\r\n- You can choose to update your RCM injection device or PC with the new `hekate_ctcaer_x.x.x.bin` or not.\r\n  In any case, `bootloader/update.bin`, will be checked and if newer it will get loaded.\r\n  `update.bin` is hekate and it is already copied with the `bootloader` folder drag n drop update process.\r\n\r\n\r\n# Download:",
       "payloads": {
         "ram4": {
           "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5.bin",
+          "size": 110208,
           "sha256": "09752abd207803708add6e22151e94b71ffbaaff769d1bad759584b76ef6f05e"
         },
         "ram8": {
           "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5__ram8GB.bin",
+          "size": 110208,
           "sha256": "c8f24f32dac35d99b0777215a95cc387883b1617f9e02668cfa173e147818658"
         }
       },
@@ -40,6 +43,7 @@
         "hekate_ipl": "[config]\nautoboot=0\nautoboot_list=0\nbootwait=1\nnoticker=0\nautohosoff=2\nautonogc=0\nbootprotect=0\nupdater2p=0\nbacklight=100\n\n[CFW (emuMMC)]\npkg3=atmosphere/package3\nemummcforce=1\n\n[CFW (eMMC)]\npkg3=atmosphere/package3\nemummc_force_disable=1\n\n[CFW (fusee.bin)]\npayload=bootloader/payloads/fusee.bin\n\n[Warmboot Error Fix (eMMC)]\npkg3=atmosphere/package3\nstock=1\nemummc_force_disable=1\n"
       }
     },
+
     "Atmosphere": {
       "auto_update": true,
       "author": "Atmosphere-NX",
@@ -49,11 +53,13 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12434723,
+      "download_count": 12435311,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/atmosphere.png",
+      "release_notes": "**1.12.2** is Atmosphère's ninety-fifth official release.\r\n\r\n**Please be sure to update fusee when upgrading to 1.12.2**. fusee-primary no longer exists, and will not work any more.\r\n\r\n**Note**: `fusee.bin` was updated on 2026/11/13 at 12:08 PM PDT to fix a failure to apply a nogc patch on 23.5.0. The updated fusee has a sha256 hash prefix of `E8B8D926D5...`\r\n\r\nWith thanks to the @switchbrew team, Atmosphère 1.12.2 is bundled with [hbl](https://github.com/switchbrew/nx-hbloader) 2.4.5, and [hbmenu](https://github.com/switchbrew/nx-hbmenu) 3.6.1.\r\n\r\nThe following was changed since the last release:\r\n* Basic support was added for 23.5.0.\r\n* General system stability improvements to enhance the user's experience.\r\n\r\nAnd the following was changed in 1.12.0:\r\n* Support was added for 23.0.0.\r\n* Special thanks to @alula for handling the implementation of several kernel changes.\r\n    * The console should boot and atmosphère should be fully functional.\r\n    * **Please note**: As a result of changes made to nintendo's software in 23.0.0, there is even less memory available for custom system modules.\r\n        * The amount of memory we can steal from the applet pool has been reduced beyond 7MB and we can no longer launch browser applets (e.g.: eshop) without crashing.\r\n        * To compensate for this, a set of patches for the browser applets has been introduced.\r\n            * Thanks to the redesign of the browser applets in 22.0.0 there are only 3 applets we need to worry about: systemWeb, openWeb and LibAppletOff.\r\n            * With the added burden of maintaining patches for these applets, we can reclaim around 9MB of reserved memory by patching out their allocations.\r\n            * This memory is provably unused and stealing it should not affect the browser applets in any way as the applets themselves tag it as reserved and never access it.\r\n            * As a result, the memory available for custom system modules has been experimentally increased to 16MB.\r\n            * Preliminary testing has seemingly shown no downsides to the overall functioning of the OS and the browser applets in particular.\r\n            * Nonetheless, please report any issues you may face to ensure no edge cases have been missed and to determine if the memory amount needs to be adjusted. \r\n            * These patches may be deprecated at any point in the future if a better solution is devised.     \r\n    * `exosphère` was updated to reflect the latest official secure monitor behavior.\r\n        * A new ConfigItem was added to the secure monitor for the first time since firmware 5.0.0.\r\n    * `mesosphère` was updated to reflect the latest official kernel behavior.\r\n        * The kernel now supports a 42bit wide address space.\r\n        * A new memory region dubbed ShadowStack has been introduced.\r\n        * Kernel RNG was changed to CTR-DRBG.\r\n    * `boot` was updated to reflect the latest official behavior and to implement a previously missing change.\r\n        * The way battery i2c shutdown was being enabled changed in firmware 18.0.0 and we missed it.\r\n        * It is possible this might have been related to a known battery draining issue reported to have started around firmware 18.0.0. Further testing will be needed to confirm.\r\n    * `loader` was updated to reflect the latest official behavior.\r\n    * `erpt` was updated to reflect the latest official behavior.\r\n    * `pgl` was updated to reflect the latest official behavior.\r\n    * `ro` was updated to reflect the latest official behavior.\r\n        * NROs can now be lz4 frame compressed.\r\n* ZBIC compresison/decompression has been properly implemented. Applications using it should now launch and work properly.\r\n* A dockerfile has been added to atmosphère (thanks @alula).\r\n* R_DISCARD macro has been adopted across the entire codebase where applicable. This finishes the work started in version 1.10.0 and eliminates the nodiscard warnings during compilation.\r\n* General system stability improvements to enhance the user's experience.\r\n\r\nFor information on the featureset supported by 1.12, please see [the official release notes](https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.0).",
       "payloads": {
         "fusee": {
           "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/fusee.bin",
+          "size": 112160,
           "sha256": "e8b8d926d5b9d68719a60c2ed40de7c0d9564417b366bdabe9975c2af9956d65"
         }
       },
@@ -139,6 +145,7 @@
       }
     }
   },
+
   "ASAP": {
     "DBI": {
       "auto_update": true,
@@ -147,8 +154,9 @@
       "asset_pattern": "^dbi_[a-z0-9]+\\.zip$",
       "version": "921",
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
+      "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9192,
+      "download_count": 9295,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -189,6 +197,7 @@
       "localized_assets": {
         "en": {
           "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
+          "size": 7837557,
           "sha256": "a2b9100cfc19a3adbb994a1200e6c765136778bbffd6c95d74022542d39c12bb"
         },
         "ko": {
@@ -198,6 +207,7 @@
         },
         "ptbr": {
           "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_ptbr.zip",
+          "size": 7861530,
           "sha256": "7f655919674ecf9d9a75227d224cabc1904631621d862797340ce4a22ed7c03e"
         }
       },
@@ -207,6 +217,7 @@
         "binary": "switch/DBI/DBI.nro"
       }
     },
+
     "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, ppkantorski, ASAP-NX",
@@ -258,6 +269,7 @@
         "uninstall_allowed": true
       }
     },
+
     "emuiibo": {
       "auto_update": true,
       "author": "XorTroll, ASAP-NX",
@@ -311,6 +323,7 @@
         "uninstall_allowed": true
       }
     },
+
     "FPSLocker": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -369,6 +382,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Horizon-OC": {
       "auto_update": true,
       "author": "Horizon-OC, ASAP-NX",
@@ -421,6 +435,7 @@
         "uninstall_allowed": true
       }
     },
+
     "MissionControl": {
       "auto_update": true,
       "author": "ndeadly",
@@ -430,7 +445,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801072,
+      "download_count": 801370,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -486,6 +501,7 @@
         "uninstall_allowed": true
       }
     },
+
     "NX-FanControl": {
       "auto_update": true,
       "author": "Zathawo, ppkantorski, ASAP-NX",
@@ -494,7 +510,7 @@
       "download": "https://github.com/Yorunokyujitsu/NX-FanControl/releases/latest/download/NX-FanControl.zip",
       "size": 625812,
       "updated": "2026-12-07T05:02:57Z",
-      "download_count": 7,
+      "download_count": 8,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/NX-FanControl.png",
       "description": {
         "en-US": "Custom fan speed and cooling control",
@@ -538,6 +554,7 @@
         "uninstall_allowed": true
       }
     },
+
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
@@ -546,7 +563,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131613,
+      "download_count": 131718,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -590,6 +607,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ovl-sysmodules": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski, ASAP-NX",
@@ -598,7 +616,7 @@
       "download": "https://github.com/Yorunokyujitsu/ovl-sysmodules/releases/latest/download/ovl-sysmodules.zip",
       "size": 536177,
       "updated": "2026-12-07T04:54:28Z",
-      "download_count": 9,
+      "download_count": 10,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ovl-sysmodules.png",
       "description": {
         "en-US": "Real-time system module management and memory monitoring",
@@ -641,6 +659,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ReverseNX-RT": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -693,6 +712,7 @@
         "uninstall_allowed": true
       }
     },
+
     "SaltyNX": {
       "auto_update": true,
       "author": "shinyquagsire23, masagrator",
@@ -701,7 +721,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 308937,
+      "download_count": 309164,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -745,6 +765,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Status-Monitor-Overlay": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -797,6 +818,7 @@
         "uninstall_allowed": true
       }
     },
+
     "sys-con": {
       "auto_update": true,
       "author": "cathery, o0Zz",
@@ -806,7 +828,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 33921,
+      "download_count": 34023,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -871,6 +893,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Ultrahand-Overlay": {
       "auto_update": true,
       "author": "ppkantorski, ASAP-NX",
@@ -922,6 +945,7 @@
       }
     }
   },
+
   "L4T": {
     "Android TV": {
       "auto_update": false,
@@ -965,6 +989,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android TV 環境。  \n以控制器操作為主的電視介面支援媒體播放及相容應用程式。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Android Tablet": {
       "auto_update": false,
       "version": "22.2-261108",
@@ -1007,6 +1032,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android 平板環境。  \n以觸控操作為主的介面支援相容的 Android 應用程式及多媒體功能。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Noble": {
       "auto_update": false,
       "version": "24.04-NOBLE",
@@ -1049,6 +1075,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 24.04 Noble Numbat LTS。  \n提供桌面環境、Linux 應用程式及開發工具。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Jammy": {
       "auto_update": false,
       "version": "22.04-JAMMY",
@@ -1091,6 +1118,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 22.04 Jammy Jellyfish LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n較早的 LTS 版本；如需更新的 Ubuntu 環境，請考慮 Noble。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Bionic": {
       "auto_update": false,
       "version": "18.04-BIONIC",
@@ -1133,6 +1161,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 18.04 Bionic Beaver LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n舊版 LTS。請確認軟體相容性及安全性更新的可用性。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Lakka": {
       "auto_update": false,
       "version": "AARCH64-6.1",
@@ -1176,6 +1205,7 @@
       }
     }
   },
+
   "Firmware": {
     "Horizon OS": {
       "auto_update": true,
