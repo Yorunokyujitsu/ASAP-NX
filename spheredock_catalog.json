@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8268263,
+      "download_count": 8269203,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -49,36 +49,39 @@
       },
       "payloads": {
         "ram4": {
-          "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5.bin",
-          "size": 110208,
-          "sha256": "09752abd207803708add6e22151e94b71ffbaaff769d1bad759584b76ef6f05e",
           "exosphere": [
             {
               "section": "exosphere",
               "key": "enable_mem_mode",
               "value": "0"
             }
-          ]
+          ],
+          "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5.bin",
+          "size": 110208,
+          "sha256": "09752abd207803708add6e22151e94b71ffbaaff769d1bad759584b76ef6f05e"
         },
         "ram8": {
-          "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5__ram8GB.bin",
-          "size": 110208,
-          "sha256": "c8f24f32dac35d99b0777215a95cc387883b1617f9e02668cfa173e147818658",
           "exosphere": [
             {
               "section": "exosphere",
               "key": "enable_mem_mode",
               "value": "1"
             }
-          ]
+          ],
+          "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5__ram8GB.bin",
+          "size": 110208,
+          "sha256": "c8f24f32dac35d99b0777215a95cc387883b1617f9e02668cfa173e147818658"
         },
         "tegraexplorer": {
           "version": "4.2.0",
-          "download": "https://github.com/suchmememanyskill/TegraExplorer/releases/download/4.2.0/TegraExplorer.bin"
+          "download": "https://github.com/suchmememanyskill/TegraExplorer/releases/download/4.2.0/TegraExplorer.bin",
+          "size": 124954
         },
         "lockpick_rcm": {
           "version": "2.0.1",
-          "download": "https://github.com/THZoria/Lockpick_RCMaster/releases/download/2.0.1/Lockpick_RCM.bin"
+          "download": "https://github.com/THZoria/Lockpick_RCMaster/releases/download/2.0.1/Lockpick_RCM.bin",
+          "size": 113828,
+          "sha256": "2902699c532087ecfcb6493458831856186ddba0502c449f25ff3b4a8872c9bb"
         }
       },
       "install": {
@@ -101,6 +104,7 @@
         "exosphere_content": "[exosphere]\ndebugmode=1\ndebugmode_user=0\ndisable_user_exception_handlers=0\nenable_user_pmu_access=0\nenable_mem_mode=0\nblank_prodinfo_sysmmc=0\nblank_prodinfo_emummc=1\nallow_writing_to_cal_sysmmc=0\nlog_port=0\nlog_baud_rate=115200\nlog_inverted=0\n"
       }
     },
+
     "Atmosphere": {
       "auto_update": true,
       "author": "Atmosphere-NX",
@@ -110,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12435311,
+      "download_count": 12436375,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -243,6 +247,7 @@
       }
     }
   },
+
   "ASAP": {
     "DBI": {
       "auto_update": true,
@@ -253,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9295,
+      "download_count": 9313,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -314,6 +319,7 @@
         "binary": "switch/DBI/DBI.nro"
       }
     },
+
     "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, ppkantorski, ASAP-NX",
@@ -365,6 +371,7 @@
         "uninstall_allowed": true
       }
     },
+
     "emuiibo": {
       "auto_update": true,
       "author": "XorTroll, ASAP-NX",
@@ -418,6 +425,7 @@
         "uninstall_allowed": true
       }
     },
+
     "FPSLocker": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -476,6 +484,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Horizon-OC": {
       "auto_update": true,
       "author": "Horizon-OC, ASAP-NX",
@@ -528,6 +537,7 @@
         "uninstall_allowed": true
       }
     },
+
     "MissionControl": {
       "auto_update": true,
       "author": "ndeadly",
@@ -537,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801370,
+      "download_count": 801473,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -593,6 +603,7 @@
         "uninstall_allowed": true
       }
     },
+
     "NX-FanControl": {
       "auto_update": true,
       "author": "Zathawo, ppkantorski, ASAP-NX",
@@ -645,6 +656,7 @@
         "uninstall_allowed": true
       }
     },
+
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
@@ -653,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131718,
+      "download_count": 131771,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -697,6 +709,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ovl-sysmodules": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski, ASAP-NX",
@@ -748,6 +761,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ReverseNX-RT": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -800,6 +814,7 @@
         "uninstall_allowed": true
       }
     },
+
     "SaltyNX": {
       "auto_update": true,
       "author": "shinyquagsire23, masagrator",
@@ -808,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309164,
+      "download_count": 309266,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -852,6 +867,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Status-Monitor-Overlay": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -860,7 +876,7 @@
       "download": "https://github.com/Yorunokyujitsu/Status-Monitor-Overlay/releases/latest/download/Status-Monitor-Overlay.zip",
       "size": 998334,
       "updated": "2026-12-07T14:59:19Z",
-      "download_count": 1,
+      "download_count": 0,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Status-Monitor-Overlay.png",
       "description": {
         "en-US": "Real-time system status and game performance monitoring",
@@ -904,6 +920,7 @@
         "uninstall_allowed": true
       }
     },
+
     "sys-con": {
       "auto_update": true,
       "author": "cathery, o0Zz",
@@ -913,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34023,
+      "download_count": 34056,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -978,6 +995,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Ultrahand-Overlay": {
       "auto_update": true,
       "author": "ppkantorski, ASAP-NX",
@@ -1029,6 +1047,7 @@
       }
     }
   },
+
   "L4T": {
     "Android TV": {
       "auto_update": false,
@@ -1072,6 +1091,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android TV 環境。  \n以控制器操作為主的電視介面支援媒體播放及相容應用程式。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Android Tablet": {
       "auto_update": false,
       "version": "22.2-261108",
@@ -1114,6 +1134,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android 平板環境。  \n以觸控操作為主的介面支援相容的 Android 應用程式及多媒體功能。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Noble": {
       "auto_update": false,
       "version": "24.04-NOBLE",
@@ -1156,6 +1177,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 24.04 Noble Numbat LTS。  \n提供桌面環境、Linux 應用程式及開發工具。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Jammy": {
       "auto_update": false,
       "version": "22.04-JAMMY",
@@ -1198,6 +1220,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 22.04 Jammy Jellyfish LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n較早的 LTS 版本；如需更新的 Ubuntu 環境，請考慮 Noble。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Bionic": {
       "auto_update": false,
       "version": "18.04-BIONIC",
@@ -1240,6 +1263,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 18.04 Bionic Beaver LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n舊版 LTS。請確認軟體相容性及安全性更新的可用性。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Lakka": {
       "auto_update": false,
       "version": "AARCH64-6.1",
@@ -1283,6 +1307,7 @@
       }
     }
   },
+
   "Firmware": {
     "Horizon OS": {
       "auto_update": true,
