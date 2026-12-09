@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8269464,
+      "download_count": 8269494,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12436644,
+      "download_count": 12436682,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -258,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9319,
+      "download_count": 9320,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -547,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801509,
+      "download_count": 801512,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -823,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309291,
+      "download_count": 309293,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -930,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34063,
+      "download_count": 34065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
