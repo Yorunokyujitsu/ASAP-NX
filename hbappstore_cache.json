@@ -937,7 +937,1022 @@
           }
         ]
       }
+    },
+    "chatelp/acnh-power-pockets": {
+      "checked": 1796830732,
+      "etag": "\"f1e95d5021204d35963405dcdd5cf1531ff29e0c3e6eaf078cf4f4d898644b22\"",
+      "release": {
+        "tag_name": "v1.4.0",
+        "published_at": "2026-11-27T15:06:42Z",
+        "body": "> [!CAUTION]\r\n> **This app writes directly to your Animal Crossing: New Horizons save, and a corrupted island may be impossible to recover.**\r\n> Back up your save with [JKSV](https://github.com/J-D-K/JKSV) or [Checkpoint](https://github.com/BernardoGiordano/Checkpoint) before every editing session, and copy that backup to a computer.\r\n> Tested on **one console and one save only** (game 3.0.3). Use it offline. No warranty of any kind.\r\n\r\n**New: your [catalogue.ac](https://catalogue.ac) lists on the console, sent from your phone over Wi-Fi.** And from now on, the app can update itself when you ask it to.\r\n\r\n![Your lists in the Catalog, above the collections](https://raw.githubusercontent.com/chatelp/ACNH-Power-Pockets/v1.4.0/docs/screenshots/lists.png)\r\n\r\n![The Receive screen on the console: an address and a 4-digit code](https://raw.githubusercontent.com/chatelp/ACNH-Power-Pockets/v1.4.0/docs/screenshots/list-receive.png)\r\n\r\n<p align=\"center\"><img src=\"https://raw.githubusercontent.com/chatelp/ACNH-Power-Pockets/v1.4.0/docs/screenshots/receive-page.png\" width=\"300\" alt=\"The page served by the console, on a phone: the code, the export file or share link, Send\"><br><em>The page served by the console, on a phone</em></p>\r\n\r\n## What's new\r\n\r\n- **Lists from [The ULTIMATE Catalogue](https://catalogue.ac).** Your lists show up in *Catalog › Browse collections › Your lists*. Open one and take its items with **Y**, or use **A › Fill pockets with this list**: what the list still needs goes into your empty slots, with the quantities. What your pockets already hold is skipped, so a second Fill after a trip home brings the rest.\r\n- **Receive a list without taking the SD card out.** *Receive a list from catalogue.ac* shows an address and a 4-digit code. Open the address on your phone or computer (same Wi-Fi), drop the export file or paste a list's share link, type the code and send. The page comes from the console itself, only while that screen is open; nothing goes through the internet. Five wrong codes close it.\r\n- **Sending the same lists again updates them** instead of adding copies.\r\n- **About and updates**, in *System*: the author, the credits, and **Check for updates**. The app connects only when you press it, checks the package's SHA-256 against the one GitHub publishes, and installs it when the app closes, after the save is closed. A failed installation is undone. Details in the [README](https://github.com/chatelp/ACNH-Power-Pockets#updating-from-the-app).\r\n\r\n## What comes across from catalogue.ac\r\n\r\nFurniture, items and clothing in the right color. Furniture comes in its base color or pattern. Recipes and villagers are skipped, and the app says how many. Clothing colors come from catalogue.ac's own data (`catalogue_ac.txt`). Not affiliated with catalogue.ac.\r\n\r\n## Checked on the console\r\n\r\nReceiving lists from a phone, sending them again, Fill pockets and Apply, and Check for updates over Wi-Fi were checked on the console (ACNH 3.0.3).\r\n\r\nThe save engine is unchanged; a script checks it on every build. Lists only add items to your pockets the usual way: nothing is written until you apply.\r\n\r\n## Install or update\r\n\r\n1. Extract `ACNH-Power-Pockets-v1.4.0.zip` to the root of your SD card and overwrite the old files. Your favorites, loadouts and backups stay.\r\n2. Fully close Animal Crossing (HOME › X › Close).\r\n3. Hold **R** while starting Animal Crossing to open the Homebrew Menu, then launch **ACNH Power Pockets**.\r\n\r\nFrom now on, new versions can also be installed from *System › About and updates*. **That part has not been tried on a console yet**: it is covered by tests on a computer (interrupted downloads, power cuts during the installation), and the first real in-app update will be from 1.4.0 to the next version. If an installation fails, the app undoes it, and copying the zip by hand always works.\r\n\r\nQuestions and feedback: [GBAtemp thread](https://gbatemp.net/threads/release-acnh-power-pockets-pocket-bells-editor-for-acnh-on-the-console-fork-of-acnh-save-editor-pre-release.686451/) · Bugs and test results: [GitHub issues](https://github.com/chatelp/ACNH-Power-Pockets/issues/new/choose)\r\n\r\nSHA-256 of the zip: `aa9168854318ad58f9754632852b17920e30de6a1360b76c8861168db5ef0de6`\r\n\r\nBuilt by GitHub Actions from commit 7d3880f.\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4420715,
+            "name": "ACNH-Power-Pockets-v1.4.0.zip",
+            "digest": "sha256:aa9168854318ad58f9754632852b17920e30de6a1360b76c8861168db5ef0de6",
+            "browser_download_url": "https://github.com/chatelp/ACNH-Power-Pockets/releases/download/v1.4.0/ACNH-Power-Pockets-v1.4.0.zip"
+          }
+        ]
+      }
+    },
+    "cheasan/switch-retro-offline": {
+      "checked": 1796830732,
+      "etag": "\"db0d9a953093a51537212899763b9a1f568571af00099efc43b2cfbfc3eb30bd\"",
+      "release": {
+        "tag_name": "v0.4.5",
+        "published_at": "2026-10-22T02:51:37Z",
+        "body": "Games now cache themselves when you play online. A new app caches all your games in one run.\n\n## Changes\n\n- **Games cache themselves online.** Start a game while the Switch has Wi-Fi. The module then saves its achievement data, so the game also has achievements offline. Before, the only way was `fetch-cache.py` on a computer.\n- **New: ra-offline cacher app.** Start it from the Homebrew Menu and press **A**. It finds every game in `/roms`, `/tico/roms` and `/retroarch/roms`, and caches them in one run. You do not need to start each game or restart anything. Press **Y** to also check again the games that had no achievement set last time.\n- **Clear offline message.** An uncached game now shows *\"Not cached offline. Play this game once online to cache it.\"*\n\n## Before you go offline\n\nOffline, only cached games have achievements. We recommend that you start each game once while the Switch is online. That caches the game and shows that RetroArch loads its achievements. For a large library, run the cacher app before you go offline.\n\n## Install or update\n\nCopy the zip's `atmosphere` and `switch` folders to the root of your SD card. Then reboot the console once. The zip now also holds the cacher app (`switch/ra-offline-cacher/ra-offline-cacher.nro`).\n\nThe cacher app needs `sd:/switch/raoffline/account.json`. Run `tools/fetch-cache.py --user NAME --password PASS` once on a computer to make it.\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 391428,
+            "name": "ra-offline-cacher.nro",
+            "digest": "sha256:809443ff48e461a71ff08f9a58a897bc1eb5fcb30c0c5aa6986fc936302b779b",
+            "browser_download_url": "https://github.com/cheasan/switch-retro-offline/releases/download/v0.4.5/ra-offline-cacher.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 296852,
+            "name": "ra-offline-v0.4.5.zip",
+            "digest": "sha256:8248fd4d6cc1f90bb8e3884dba97380885c94cea42e0527590f11b9150d3ca02",
+            "browser_download_url": "https://github.com/cheasan/switch-retro-offline/releases/download/v0.4.5/ra-offline-v0.4.5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 154528,
+            "name": "ra-offline.nsp",
+            "digest": "sha256:ed1bf515214a372d2190485500e44965a20ce2a3d0752568f8832c04f4e5d422",
+            "browser_download_url": "https://github.com/cheasan/switch-retro-offline/releases/download/v0.4.5/ra-offline.nsp"
+          }
+        ]
+      }
+    },
+    "chrs2324/smm2courseinjector": {
+      "checked": 1796830732,
+      "etag": "\"6747c9b09d33d9bffd7f000563a3295134f03e9af111fb2ad84776eab6ed5a3b\"",
+      "release": {
+        "tag_name": "1.0.1",
+        "published_at": "2019-09-15T17:11:25Z",
+        "body": "Rebuilt to work on new 9.0.0 firmware.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 760005,
+            "name": "CourseInjector.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/Chrs2324/SMM2CourseInjector/releases/download/1.0.1/CourseInjector.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 640728,
+            "name": "CourseInjector.nsp",
+            "digest": null,
+            "browser_download_url": "https://github.com/Chrs2324/SMM2CourseInjector/releases/download/1.0.1/CourseInjector.nsp"
+          }
+        ]
+      }
+    },
+    "chrscool8/brick-game-9999-in-1-for-switch": {
+      "checked": 1796830732,
+      "etag": "\"51b166bcdf17fb4bc77387f2f733af4387ef97950b492e5579c7522957e00013\"",
+      "release": {
+        "tag_name": "v0.012",
+        "published_at": "2021-07-30T19:09:52Z",
+        "body": "What's new?\r\n- Show next tetris piece\r\n- Menu animation preview for tetris",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 11380480,
+            "name": "Brick-Game-9999-in-1.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/Chrscool8/Brick-Game-9999-in-1-for-Switch/releases/download/v0.012/Brick-Game-9999-in-1.nro"
+          }
+        ]
+      }
+    },
+    "chrscool8/homebrew-details": {
+      "checked": 1796830732,
+      "etag": "\"699e17d4cb6f697f7d2c6981a54809338234b3da12c77af8c2ca541f44dc4c44\"",
+      "release": {
+        "tag_name": "v1.05",
+        "published_at": "2021-08-17T06:08:58Z",
+        "body": "Feature:\r\n- New setting to toggle going to or returning straight from to HB-D from menus or apps!",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 18261373,
+            "name": "homebrew_details.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/Chrscool8/Homebrew-Details/releases/download/v1.05/homebrew_details.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 12424985,
+            "name": "homebrew_details_v1.05.nro.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Chrscool8/Homebrew-Details/releases/download/v1.05/homebrew_details_v1.05.nro.zip"
+          }
+        ]
+      }
+    },
+    "cid2mizard/100_boxes_nx": {
+      "checked": 1796830732,
+      "etag": "\"fac28afa420b8b2b6a76aa9ff555fbcc93db58e9cd2e9d912266a5ba49178cff\"",
+      "release": {
+        "tag_name": "1.1",
+        "published_at": "2018-10-26T07:45:18Z",
+        "body": "- Add music by Eric Matyas (www.soundimage.org).\r\n- Update with last sdl2.\r\n- Clean code.\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 3987411,
+            "name": "100_Boxes_NX.rar",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cid2mizard/100_Boxes_NX/releases/download/1.1/100_Boxes_NX.rar"
+          }
+        ]
+      }
+    },
+    "cid2mizard/minesweeper_nx": {
+      "checked": 1796830732,
+      "etag": "\"3a49e8987e65755e59981e403d22206e8beeda372745b8cdd7f67708f14807fd\"",
+      "release": {
+        "tag_name": "1.0",
+        "published_at": "2018-09-19T13:12:11Z",
+        "body": "Initiale release.\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 613989,
+            "name": "minesweeper_nx.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cid2mizard/Minesweeper_NX/releases/download/1.0/minesweeper_nx.zip"
+          }
+        ]
+      }
+    },
+    "cid2mizard/pixel_shuffle_nx": {
+      "checked": 1796830732,
+      "etag": "\"73922340766bcd1cb8a4587f04cfa4ca5670fc9a0388d5028ffdd4c95b75e28a\"",
+      "release": {
+        "tag_name": "1.0",
+        "published_at": "2018-10-01T13:14:28Z",
+        "body": "",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 7205200,
+            "name": "Pixel_Shuffle_NX.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cid2mizard/Pixel_Shuffle_NX/releases/download/1.0/Pixel_Shuffle_NX.zip"
+          }
+        ]
+      }
+    },
+    "clamintus/onscripter-nx": {
+      "checked": 1796830732,
+      "etag": "\"e0c3a76d3ec83caff7349fd2e2418f4ecc95804680e37c7ec42cfd7d79013fa1\"",
+      "release": {
+        "tag_name": "v0.3.1",
+        "published_at": "2026-01-15T23:20:46Z",
+        "body": ">Follow the instructions on README.md to know how to install ONScripter-NX.\r\n>\r\n>Game-specific zips are just convenience builds.\r\n>They already come with some of the necessary files included, so you just need to copy the arc*.nsa/arc*.sar files from an original copy of the game.\r\n\r\n\r\n**Changelog**:\r\n\r\n- **Compatibility with v21.0.0** - Recompiled with latest libnx to allow compatibility with the latest ABI changes.\r\n- **Debug to PC with nxlink.**\r\n    - Now ONScripter-NX uses `nxlinkStdio` to stream both stdout and stderr to the nxlink server on debug builds. This allows for easier debugging, but most importantly it's a much better thought approach than the previous one.\r\n    - ONScripter-NX used to log output to _stdout.txt_ and _stderr.txt_ on the SD card, consistently with ONScripter's standard behavior on Windows.\r\nONScripter-NX logs **a lot** in debug builds; that would mean continuous writes to the SD card for the entire process lifetime (and also heavy write amplification). This is indeed problematic for SD flash storage health and, potentially, performance (even though it didn't seem to cause noticeable slowdowns under casual circumstances yet).\r\n    \r\n- **Fixed crash on program exit.**\r\n    - Undefined behavior inside the input handling thread caused the program to crash upon exiting. This is fixed now.\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 7686900,
+            "name": "kagetsu_tohya-hd.zip",
+            "digest": "sha256:988d21adba9e3b9048afd0b00c7304196168ef93a47dfc0f7ee477fc483f3343",
+            "browser_download_url": "https://github.com/clamintus/ONScripter-NX/releases/download/v0.3.1/kagetsu_tohya-hd.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 7683585,
+            "name": "kagetsu_tohya.zip",
+            "digest": "sha256:3487b010b6b580b9ed1e9c6799eebfb2a657a5cb83ad073f5181f59e8e09bc81",
+            "browser_download_url": "https://github.com/clamintus/ONScripter-NX/releases/download/v0.3.1/kagetsu_tohya.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 4637594,
+            "name": "onscripter-nx-hd.zip",
+            "digest": "sha256:ffe3b32c423704c5eec9e630133a8c0efaff61befd08c625f2d8af4d21c9fdb9",
+            "browser_download_url": "https://github.com/clamintus/ONScripter-NX/releases/download/v0.3.1/onscripter-nx-hd.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 4637370,
+            "name": "onscripter-nx.zip",
+            "digest": "sha256:36a6fd4e69b1ce7e76a8fb703eefa36b7598a771b30bcf2b3c51bb22d0c8f400",
+            "browser_download_url": "https://github.com/clamintus/ONScripter-NX/releases/download/v0.3.1/onscripter-nx.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 6079243,
+            "name": "tsukihime-hd.zip",
+            "digest": "sha256:ffe6b0ac9affaa1459e0013379808e179ba5a303e1e8f2c0bcff58830f3ca4a5",
+            "browser_download_url": "https://github.com/clamintus/ONScripter-NX/releases/download/v0.3.1/tsukihime-hd.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 6076415,
+            "name": "tsukihime.zip",
+            "digest": "sha256:2b24e5aeb1dc860458dd7223c06f2e90e5d9559d6fb3f1852b8823b15f1cab80",
+            "browser_download_url": "https://github.com/clamintus/ONScripter-NX/releases/download/v0.3.1/tsukihime.zip"
+          }
+        ]
+      }
+    },
+    "compsciorbust/amiigo": {
+      "checked": 1796830732,
+      "etag": "\"5b75ca0e05152c83c2a59ff5246f5b275bda47e772950f4c8b6fee32121c3199\"",
+      "release": {
+        "tag_name": "2.5.0",
+        "published_at": "2026-11-06T02:48:38Z",
+        "body": "---\r\nChanges to Amiigo:\r\n---\r\nFeatures\r\n\r\n- Amiibo image saving toggle — Option added to control whether downloaded amiibo images are saved to disk.\r\n- Amiibo image previews — When selecting an Amiibo in the My Amiibo list an image preview is shown if an image is available.\r\n- Generate all amiibos at once — New buttons in both the Settings UI and the Amiigo Store context menu to generate every amiibo in bulk.\r\n- Full settings UI overhaul — Settings reorganised into submenus with a dedicated theming menu, a reinstall Emuiibo button, a dropdown for category options, and a checkbox for the random UUID setting.\r\n- Multi-language support — UI text is now fully localised; English (en-GB), Spanish (es), Simplified Chinese (zh-Hans/zh-CN), and Traditional Chinese (zh-Hant/zh-TW) are included.\r\n- Automatic image resizing — Downloaded images are resized for compatibility with Tesla / Ultrahand.\r\n- Amiibo name from JSON — Amiibo display names are now read directly from the amiibo JSON data.\r\n- Re-introduced the ability to update the local amiibo API cachie from the internet.\r\n- O(1) series data extraction — Amiibo series lookup replaced with a constant-time function.\r\n---\r\nBug Fixes\r\n\r\n- Emuiibo install now reboots the console — After installing, the app prompts to reboot so the sysmodule loads correctly.\r\n- Emuiibo path buffer size — Passed the correct buffer size to SetActiveVirtualAmiibo.\r\n- Misc networking and utility fixes — Corrected edge cases in download logic and amiibo path handling.\r\n---\r\nChanges to Arriba:\r\n---\r\nFeatures\r\n\r\n- Wrapped text element — New WrapText element that automatically breaks text onto multiple lines when it exceeds a configurable pixel width.\r\n- Improved Chinese font support — Extended the font rasteriser to better handle CJK glyphs, with fallback glyph resolution for characters not covered by the primary face.\r\n- O(1) tag lookups — findObjectsByTag is now backed by a hash structure.\r\n- Shader uniform location cache — Uniform locations looked up once and cached per shader.\r\n- Faster mat4 multiplication — Matrix multiply logic reverted to old version, ~11% faster at -O0.\r\n- Steam Deck / SteamOS support (Not used for Amiigo) — Added an SDL-based input backend so Arriba can run on Linux.\r\n\r\n---\r\nBug Fixes\r\n\r\n- UI object lifecycle — UIObject construction/destruction made fully explicit.\r\n- InertialList stability — Suppressed a lag spike during list load, and corrected several edge-case scrolling behaviours.\r\n- Vsync frame cap — Vsync enabled on the swap buffer call.\r\n---",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 9148497,
+            "name": "Amiigo.nro",
+            "digest": "sha256:489461a4bbba2847dfa3e10c2d7839894537da3d13707d10d859b956312594e2",
+            "browser_download_url": "https://github.com/CompSciOrBust/Amiigo/releases/download/2.5.0/Amiigo.nro"
+          }
+        ]
+      }
+    },
+    "compsciorbust/calculatenx": {
+      "checked": 1796830732,
+      "etag": "\"8a853cda485089f2b7e59550fe2ba6ce10b4fdab1889bde7d7b76ba2e15ac9f1\"",
+      "release": {
+        "tag_name": "1.0.1",
+        "published_at": "2019-09-16T19:58:09Z",
+        "body": "This release makes it possible to input negative numbers.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 8370893,
+            "name": "CalculateNX.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/CompSciOrBust/CalculateNX/releases/download/1.0.1/CalculateNX.nro"
+          }
+        ]
+      }
+    },
+    "compsciorbust/cpp-snake-nx": {
+      "checked": 1796830732,
+      "etag": "\"15ba2b4965153b04cabc6f1a82644ef5b24bc13ee72e0d1d5d9202bd6294cd2b\"",
+      "release": {
+        "tag_name": "1.1.0",
+        "published_at": "2019-08-15T22:31:04Z",
+        "body": "Enabled video capture when overriding a supporting title",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 751813,
+            "name": "Cpp-Snake-NX.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/CompSciOrBust/Cpp-Snake-NX/releases/download/1.1.0/Cpp-Snake-NX.nro"
+          }
+        ]
+      }
+    },
+    "compsciorbust/flashcardsnx": {
+      "checked": 1796830732,
+      "etag": "\"55f9bae0f90b7ff00f5b59ca1f9497174775ad6fb42f85dc0b750249bb836bd9\"",
+      "release": {
+        "tag_name": "2.1.2",
+        "published_at": "2019-10-21T13:39:07Z",
+        "body": "Unicode was already supported in the card select UI but I forgot to add it to the card UI. Also fixed a mistake in the prime numbers example where one question asked for primes between 97 and 100 instead of 90 and 100.\r\nA exponents example set of cards was included.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 3518739,
+            "name": "App.with.examples.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/CompSciOrBust/FlashCardsNX/releases/download/2.1.2/App.with.examples.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 8816848,
+            "name": "FlashCardsNX.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/CompSciOrBust/FlashCardsNX/releases/download/2.1.2/FlashCardsNX.nro"
+          }
+        ]
+      }
+    },
+    "compsciorbust/jctoolbox": {
+      "checked": 1796830732,
+      "etag": "",
+      "release": {}
+    },
+    "compsciorbust/n-xplorer": {
+      "checked": 1796830732,
+      "etag": "",
+      "release": {}
+    },
+    "cpasjuste/manaplus": {
+      "checked": 1796830732,
+      "etag": "\"596495460403f39d455700a3a37ffba12fe3db6e4a75d79e38bf8c609942ee26\"",
+      "release": {
+        "tag_name": "v1.9.3.23-1-switch",
+        "published_at": "2020-04-29T11:12:34Z",
+        "body": "",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 92140524,
+            "name": "manaplus-1.9.3.23-1.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cpasjuste/ManaPlus/releases/download/v1.9.3.23-1-switch/manaplus-1.9.3.23-1.zip"
+          }
+        ]
+      }
+    },
+    "cpasjuste/openbor": {
+      "checked": 1796830732,
+      "etag": "\"63fe260e454c88efa6f0b741ef9a7d942188131375624c3d305c55aa9d7a1525\"",
+      "release": {
+        "tag_name": "v3.0.7087-2",
+        "published_at": "2020-05-07T08:37:20Z",
+        "body": "- add rumble support (activate/deactivate from gamepads menu settings)",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 3896293,
+            "name": "OpenBOR-3.0.7087-2_switch.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cpasjuste/openbor/releases/download/v3.0.7087-2/OpenBOR-3.0.7087-2_switch.zip"
+          }
+        ]
+      }
+    },
+    "cpasjuste/pemu": {
+      "checked": 1796830732,
+      "etag": "\"a75e180dd46ecdbbd206ff37354568649010c43d41984014c78b47c217539f35\"",
+      "release": {
+        "tag_name": "v7.2",
+        "published_at": "2026-08-18T20:06:55Z",
+        "body": "## What's Changed\r\n* enable filter system for PGBA by @geonux in https://github.com/Cpasjuste/pemu/pull/319\r\n* add ps5 support by @john-tornblom in https://github.com/Cpasjuste/pemu/pull/322\r\n* fix PS4 startup black screen and pgen 4-player input routing by @AgentRandy in https://github.com/Cpasjuste/pemu/pull/351\r\n* pgen: fix .cue, .chd and .iso support in https://github.com/Cpasjuste/pemu/commit/3604cfab91ea665f763efbdec4c65241f54b188a\r\n* config: fix main emulation settings not saved in https://github.com/Cpasjuste/pemu/commit/f03def3ad04bddd137db4db23869e963c918e484\r\n\r\n## New Contributors\r\n* @john-tornblom made their first contribution in https://github.com/Cpasjuste/pemu/pull/322\r\n* @AgentRandy made their first contribution in https://github.com/Cpasjuste/pemu/pull/351\r\n\r\n**Full Changelog**: https://github.com/Cpasjuste/pemu/compare/v7.1...v7.2",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 108986368,
+            "name": "IV0001-PFBN00001_00-PFBN000017020000.pkg",
+            "digest": "sha256:94a2c8db68d8e3688a0b89ec901096481701aaea67b74802728dccb98dc13e1c",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PFBN00001_00-PFBN000017020000.pkg"
+          },
+          {
+            "state": "uploaded",
+            "size": 35979264,
+            "name": "IV0001-PGBA00001_00-PGBA000017020000.pkg",
+            "digest": "sha256:df3d9055765a1dffb99e7fa249da38ed72d9c951280123bc508b23d0a33aa2ec",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PGBA00001_00-PGBA000017020000.pkg"
+          },
+          {
+            "state": "uploaded",
+            "size": 43581440,
+            "name": "IV0001-PGEN00001_00-PGEN000017020000.pkg",
+            "digest": "sha256:037d458c83a0a69ca5abecc3455df29a807039291181c48c5d9bba5d3fedb0a7",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PGEN00001_00-PGEN000017020000.pkg"
+          },
+          {
+            "state": "uploaded",
+            "size": 37748736,
+            "name": "IV0001-PNES00001_00-PNES000017020000.pkg",
+            "digest": "sha256:b09074bb154b91ffc9c01f64dc20899286829bb880c27ae6ee0b009804b4fd56",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PNES00001_00-PNES000017020000.pkg"
+          },
+          {
+            "state": "uploaded",
+            "size": 37814272,
+            "name": "IV0001-PSNE00001_00-PSNE000017020000.pkg",
+            "digest": "sha256:55e3544a4f30f1cb49b8514771b6a173f0a3c852fb7155cda4751c60e228210b",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/IV0001-PSNE00001_00-PSNE000017020000.pkg"
+          },
+          {
+            "state": "uploaded",
+            "size": 13510257,
+            "name": "pfbneo-7.2_linux.zip",
+            "digest": "sha256:4d20c3836efde9dc4594c240a9b3fb4add3f48cf8b29d223bb8d44e28b5fd08e",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo-7.2_linux.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 54118098,
+            "name": "pfbneo-7.2_ps5.zip",
+            "digest": "sha256:8c4215d03e4502efb3ac13cc3d1dba1c6fe86474197b142dec045d2c040bbcac",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo-7.2_ps5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 89298487,
+            "name": "pfbneo-7.2_windows.zip",
+            "digest": "sha256:acfddd209d870af78182c6d20d118f2e53549f769b1dc9afae667dfa7a63ded9",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo-7.2_windows.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 72115697,
+            "name": "pfbneo.nro",
+            "digest": "sha256:3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 15451845,
+            "name": "pfbneo.vpk",
+            "digest": "sha256:435b5178d9d733581571f4da8fa441377eee94d2dc1a79f6c5e65ff8e48adfb2",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.vpk"
+          },
+          {
+            "state": "uploaded",
+            "size": 1213803,
+            "name": "pgba-7.2_linux.zip",
+            "digest": "sha256:322cfdcb0b78a63451d7f67bf0e6b39643174d73ea40003ce50f4eafe27673cf",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgba-7.2_linux.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 42553337,
+            "name": "pgba-7.2_ps5.zip",
+            "digest": "sha256:54237b76081a374f6472f0fecee98acb7cad997a8bf54a3f196a0e8ba5afe9cc",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgba-7.2_ps5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 31144928,
+            "name": "pgba.nro",
+            "digest": "sha256:1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgba.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 3654153,
+            "name": "pgba.vpk",
+            "digest": "sha256:0c86d16547ecd61fe56e659473c3f37818705c06c69bef3adb98b36f58251182",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgba.vpk"
+          },
+          {
+            "state": "uploaded",
+            "size": 1687576,
+            "name": "pgen-7.2_linux.zip",
+            "digest": "sha256:5541e67d7d71f5e8f4b918bff23b3b4d21b87f27e571f34441ead294f1c3798b",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen-7.2_linux.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 42943506,
+            "name": "pgen-7.2_ps5.zip",
+            "digest": "sha256:e67d6566bcc0acb3198f27a6d3bab89821399fb4c447624b7ac445d5f3be758b",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen-7.2_ps5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 79618413,
+            "name": "pgen-7.2_windows.zip",
+            "digest": "sha256:fb6852b37c6aa30550d46cd46c22ac2897b26478eb1be669492196307f80e3ea",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen-7.2_windows.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 32539784,
+            "name": "pgen.nro",
+            "digest": "sha256:a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 3871356,
+            "name": "pgen.vpk",
+            "digest": "sha256:c5513b8039f085acd69b2b74563ef51e3d6ee6a7d5d2bb6ebe21d95314f42237",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pgen.vpk"
+          },
+          {
+            "state": "uploaded",
+            "size": 1454962,
+            "name": "pnes-7.2_linux.zip",
+            "digest": "sha256:bf8eb1dfcaddd309e513af907716b66d5db6389c15f19560ced45c5c5dd077ef",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes-7.2_linux.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 43119929,
+            "name": "pnes-7.2_ps5.zip",
+            "digest": "sha256:b5f0c743c894f177fc17095f34f7e0f3713f007c883dfcfc560741090c731c69",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes-7.2_ps5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 79619723,
+            "name": "pnes-7.2_windows.zip",
+            "digest": "sha256:5b6702b26ba301de8e105bc7d2370f10ec961b482d7ee489d3740ba4ba8b0bb4",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes-7.2_windows.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 32694687,
+            "name": "pnes.nro",
+            "digest": "sha256:6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 4535618,
+            "name": "pnes.vpk",
+            "digest": "sha256:ac4db6985cabffc95f2dfa49c878a58b29b92da826b1ff6c8610fc2065f6b93f",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.vpk"
+          },
+          {
+            "state": "uploaded",
+            "size": 1725463,
+            "name": "psnes-7.2_linux.zip",
+            "digest": "sha256:2555c8ca3375352705119f3515f2933b279c132e97b06a962b78ad1f72608b39",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes-7.2_linux.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 43123166,
+            "name": "psnes-7.2_ps5.zip",
+            "digest": "sha256:08295d47f87593d2b449c040c0e008b6a2decda1732620706836c03770dc5853",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes-7.2_ps5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 79796658,
+            "name": "psnes-7.2_windows.zip",
+            "digest": "sha256:6de0459349a32f3cb24d8c7e57a41ae9fb5e672009e535553bc1bcc911b0e873",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes-7.2_windows.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 32052730,
+            "name": "psnes.nro",
+            "digest": "sha256:3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 4414449,
+            "name": "psnes.vpk",
+            "digest": "sha256:b87897f2c0442b42dcd58a3c9b414ee62a646b85ed9ad82f51c290b96befa917",
+            "browser_download_url": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.vpk"
+          }
+        ]
+      }
+    },
+    "cpasjuste/pplay": {
+      "checked": 1796830732,
+      "etag": "\"b1a3be39ee124944c569d651429b6c4933fa4cc7b3e63891b392029ec2e1d21b\"",
+      "release": {
+        "tag_name": "v3.8",
+        "published_at": "2022-02-09T23:03:22Z",
+        "body": "- ps4: correctly fix some clock/sync problems (previous fix was running all videos at 60 fps, they now correctly sync at video fps as on other platforms)",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 36132906,
+            "name": "pplay-3.8_ps4.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cpasjuste/pplay/releases/download/v3.8/pplay-3.8_ps4.zip"
+          }
+        ]
+      }
+    },
+    "cpasjuste/reminiscence": {
+      "checked": 1796830732,
+      "etag": "\"86831392e90e06890ad2ea93d19322e548697c6aa6651f701727e9a8e2ac093a\"",
+      "release": {
+        "tag_name": "v1.0",
+        "published_at": "2018-03-28T09:03:44Z",
+        "body": "REminiscence (flashback) engine ported to the switch.\r\n\r\nInstallation (switch)\r\n-------------------------\r\n- copy \"REminiscence.nro\" from \"REminiscence-1.0_switch.zip\" to \"/switch/REminiscence/\" folder\r\n- copy \"DATA\" folder from \"flashback_data.zip\" to \"/switch/REminiscence/\" folder\r\n\r\nControls (switch)\r\n-------------------------\r\n- A = ENTER\r\n- B = SPACE\r\n- X = SHIFT\r\n- Y = BACK\r\n- PLUS = ESCAPE (menu)",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 12344702,
+            "name": "flashback_data.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cpasjuste/REminiscence/releases/download/v1.0/flashback_data.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 814456,
+            "name": "REminiscence-1.0_switch.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Cpasjuste/REminiscence/releases/download/v1.0/REminiscence-1.0_switch.zip"
+          }
+        ]
+      }
+    },
+    "craftyawesome/kart-public": {
+      "checked": 1796830732,
+      "etag": "\"805e559496117a068f43be9428743e0df6ccc3a65ba8f22740004c369353bc1b\"",
+      "release": {
+        "tag_name": "v1.6-r8",
+        "published_at": "2025-11-16T00:34:17Z",
+        "body": "Recompile for Atmosphere 1.10\r\n\r\nOnly NRO download is required if you installed a previous 1.6 version.\r\n\r\nFor the full notes on 1.6 read here: https://github.com/STJr/Kart-Public/releases/tag/v1.6",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 12366760,
+            "name": "kartswitch.nro",
+            "digest": "sha256:fc9407a38143115f43a1579a8d3041aba5b7f27262a26692fc060786272248a7",
+            "browser_download_url": "https://github.com/Craftyawesome/Kart-Public/releases/download/v1.6-r8/kartswitch.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 224455459,
+            "name": "kartswitch_1.6_r8.zip",
+            "digest": "sha256:0db25a9f06dd4d5a88ed4aea59095ffbd91c546177ed3ca8d0458d9242b46df6",
+            "browser_download_url": "https://github.com/Craftyawesome/Kart-Public/releases/download/v1.6-r8/kartswitch_1.6_r8.zip"
+          }
+        ]
+      }
+    },
+    "craftyawesome/ringracers-switch": {
+      "checked": 1796830732,
+      "etag": "\"c55b7c5d6f6e9a12e965118850e376f5534d24ad42e7dee19d8da5eb896fb140\"",
+      "release": {
+        "tag_name": "v2.4-r2-switch",
+        "published_at": "2025-11-15T22:58:21Z",
+        "body": "Recompile for Atmosphere 1.10\r\nMerged upstream 2.4-maintenence\r\n\r\nOnly NRO download is required if you installed a previous release of 2.4.\r\n\r\nPlease see the official site for release notes: https://www.kartkrew.org/news/2025-11-02_dr-robotniks-ring-racers-version-24.html",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 759629007,
+            "name": "Ring.Racers.2.4.r2.zip",
+            "digest": "sha256:53008f6a05ed83f77b087cfe9e9810d5a6d58e802d1e6767eb6d9b25403ab9b2",
+            "browser_download_url": "https://github.com/Craftyawesome/RingRacers-Switch/releases/download/v2.4-r2-switch/Ring.Racers.2.4.r2.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 19120822,
+            "name": "RingRacers.nro",
+            "digest": "sha256:3760f02a1cb05eda053e7ba16e2c4b24e4b0edc2069658fdbd8dd11951736716",
+            "browser_download_url": "https://github.com/Craftyawesome/RingRacers-Switch/releases/download/v2.4-r2-switch/RingRacers.nro"
+          }
+        ]
+      }
+    },
+    "craftyawesome/srb2": {
+      "checked": 1796830732,
+      "etag": "\"0a38e1f7704a22c5029dee6963ec6903a55d1d4b18c2569dd06c946bf8fc9742\"",
+      "release": {
+        "tag_name": "v2.2.15-r4-switch",
+        "published_at": "2026-08-22T23:12:47Z",
+        "body": "Fix missing servers in server browser\r\nFix large stutter in server browser and servers showing 0 ping\r\n\r\nOnly NRO download is required if you installed 2.2.15\r\n\r\nFor the full notes on 2.2.15 read here: https://git.do.srb2.org/STJr/SRB2/-/wikis/Changelogs/2.2.15",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 14137418,
+            "name": "srb2switch22.nro",
+            "digest": "sha256:9f36439b0ce7995310a955b4d4bb4d61255f23502f4b6c90a92beeb58045bd71",
+            "browser_download_url": "https://github.com/Craftyawesome/SRB2/releases/download/v2.2.15-r4-switch/srb2switch22.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 178285896,
+            "name": "srb2switch22_2.2.15_r4.zip",
+            "digest": "sha256:b896638adb7bf4563b40042e22db875bb84a1589741332612e7b7961af2c9e31",
+            "browser_download_url": "https://github.com/Craftyawesome/SRB2/releases/download/v2.2.15-r4-switch/srb2switch22_2.2.15_r4.zip"
+          }
+        ]
+      }
+    },
+    "crc-32/browsenx": {
+      "checked": 1796830732,
+      "etag": "",
+      "release": {}
+    },
+    "ctcaer/hekate": {
+      "checked": 1796830732,
+      "etag": "\"8fed17d736dbd34c57a863ef1f11e167d8ee38b8b943f206a9fc3f7d69fbddb7\"",
+      "release": {
+        "tag_name": "v6.5.5",
+        "published_at": "2026-11-11T17:43:29Z",
+        "body": "![hekate-nyx-banner](https://user-images.githubusercontent.com/3665130/60391760-bc1e8c00-9afe-11e9-8b7a-b065873081b2.png)\r\n\r\n**Supports booting ALL current CFWs, Android, Linux and payload tools.**\r\n**No more SD card removals**\r\n\r\n### Latest HOS supported: 23.5.0\r\n\r\n**Updated** to fix fat32 NOGC at 2026/11/11 UTC 20:50\r\n\r\nhekate v6.5.5 changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\n\r\n\r\nemuMMC Changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\nAs always based on https://github.com/m4xw/emuMMC\r\n\r\n\r\n\r\nNyx v1.9.5 changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\n\r\nFAQ\r\n-------------\r\n\r\n<details>\r\n    <summary>Click to expand FAQ notes</summary>\r\n\r\n- **Which Linux/Android distributions are supported in Partition Manager?**\r\n For L4T Linux you can use the official Ubuntu Bionic 3.4.0 and newer or any other supported distro.\r\n For android you can get Android 11 (legacy) or 13/14 (dynamic) or newer.\r\n\r\n- **I don't care about emuMMC/Linux/Android. Can the Part manager be used for something else?**\r\n Yes. You can still reformat your SD card to a single FAT32 partition.\r\n You can even use it when you have exFAT and you want to format to FAT32.\r\n It is also suggested to format your sd card via hekate. That's because it prepares it for **performance**. something that many partitioning tools neglect.\r\n</details>\r\n\r\n\r\n\r\nNotes\r\n-------------\r\n\r\nCheck [readme.md](./README.md) for more.\r\n\r\n**NOTE:**\r\nFor maximum performance of UMS in Windows, you need to run `nyx_usb_max_rate__run_only_once_per_windows_pc.reg`, only once per PC you have.\r\nIt only affects hekate's usb device. You can also view that file with text editor and see what it does. Linux/Mac OS users do not need that.\r\n\r\n# How to update:\r\n- Drag n drop `bootloader` folder into sd card root and hit merge/replace.\r\n **No need to delete that folder first**, especially if you want your configs and payloads.\r\n- You can choose to update your RCM injection device or PC with the new `hekate_ctcaer_x.x.x.bin` or not.\r\n  In any case, `bootloader/update.bin`, will be checked and if newer it will get loaded.\r\n  `update.bin` is hekate and it is already copied with the `bootloader` folder drag n drop update process.\r\n\r\n\r\n# Download:",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 110208,
+            "name": "hekate_ctcaer_6.5.5.bin",
+            "digest": "sha256:09752abd207803708add6e22151e94b71ffbaaff769d1bad759584b76ef6f05e",
+            "browser_download_url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5.bin"
+          },
+          {
+            "state": "uploaded",
+            "size": 895989,
+            "name": "hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
+            "digest": "sha256:e3c6613fc9e099d00683063855812a6059247da6e9d75f2caa203f9e78e5df56",
+            "browser_download_url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 110208,
+            "name": "hekate_ctcaer_6.5.5__ram8GB.bin",
+            "digest": "sha256:c8f24f32dac35d99b0777215a95cc387883b1617f9e02668cfa173e147818658",
+            "browser_download_url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5__ram8GB.bin"
+          },
+          {
+            "state": "uploaded",
+            "size": 2604,
+            "name": "joiner_scripts_for_windows_linux_macos.zip",
+            "digest": "sha256:77eaefed4553616038074572f38aea4af7888221c503f79adc70b72ae4b2fd0f",
+            "browser_download_url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/joiner_scripts_for_windows_linux_macos.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 310,
+            "name": "nyx_usb_max_rate__run_only_once_per_windows_pc.reg",
+            "digest": "sha256:7b4e7f479dc740b31b71e1edca9565134cb260b0320d63c716a99a285c0df225",
+            "browser_download_url": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/nyx_usb_max_rate__run_only_once_per_windows_pc.reg"
+          }
+        ]
+      }
+    },
+    "cvfiredragon/powertoolsnx": {
+      "checked": 1796830732,
+      "etag": "\"6c0e99784232b1b8521bb0974fd3446a067175b5ec777278ac8123d0dea225f3\"",
+      "release": {
+        "tag_name": "v1.0",
+        "published_at": "2019-01-07T12:55:06Z",
+        "body": "Added a Warning label.\r\nFixed a typo (thanks MODDED WARFARE on youtube for telling me)",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 108643,
+            "name": "PowerToolsNX.7z",
+            "digest": null,
+            "browser_download_url": "https://github.com/CVFireDragon/PowerToolsNX/releases/download/v1.0/PowerToolsNX.7z"
+          }
+        ]
+      }
+    },
+    "cy33hc/switch-ezremote-client": {
+      "checked": 1796830732,
+      "etag": "\"65a54fd636bb77a6770041c70fb16f09c5b76fa8a0eae9107accff42cc62a65e\"",
+      "release": {
+        "tag_name": "1.15",
+        "published_at": "2026-12-04T20:46:31Z",
+        "body": "### Changes\r\n[Created a dockerfile and github build workflow](https://github.com/cy33hc/switch-ezremote-client/commit/8b17ea6a2efbaecba391a130d9464f63492cb9b0) by @Dracrius \r\n[Updated README.md with the build instructions.](https://github.com/cy33hc/switch-ezremote-client/commit/c78ded1f14d8c2ef3692654b60c72ab2c21cb5da) by @Dracrius\r\n[Connection Button QOL Fixes](https://github.com/cy33hc/switch-ezremote-client/commit/56c8ea82ed018733487db17c17e9958e8bf51973) by @Dracrius\r\n[Right Stick Navigation (Accessibility)](https://github.com/cy33hc/switch-ezremote-client/commit/d59d2ea50b30f7699a34326805f2253961ffcd4f) by @Dracrius\r\n[Auto Select Remote on Successful Connection](https://github.com/cy33hc/switch-ezremote-client/commit/8de2849274b1555ee564f1824822fb5429fc88b2)  by @Dracrius\r\n[apply memory optimization from ps4/ps5 port](https://github.com/cy33hc/switch-ezremote-client/commit/3775733f4f05f3bf7aac696a6d983e56161f1222)\r\n[parse the files.xml in archiveorg repo instead of the html](https://github.com/cy33hc/switch-ezremote-client/commit/2f10559b3c048b57cf76b9441078a22669ebf2f9)\r\n[add all missing translation copied form ps4 port](https://github.com/cy33hc/switch-ezremote-client/commit/7eee108ca7c1546364a061847bc303c8af720636)\r\n[apply language/font changes immediately](https://github.com/cy33hc/switch-ezremote-client/commit/60c9c5b07b6389fc04492f99be61f6be3020641f)\r\n[sync overwrite options from ps4/ps5 port](https://github.com/cy33hc/switch-ezremote-client/commit/a23cf914ae62a16e6e409ad6d90333f975fc37d3)\r\n[encrypt passwords like the ps4/ps5](https://github.com/cy33hc/switch-ezremote-client/commit/dbab87919d8e6b3aa2b0b305b7084173e4b17e72)\r\n[copy/paste into same directory creates new file like windows](https://github.com/cy33hc/switch-ezremote-client/commit/b3cf2793c9e59a7fe0ad8a3a839292be10fd7d33)\r\n[re-implement analog stick for navigation](https://github.com/cy33hc/switch-ezremote-client/commit/c8f1d94d22d5cecfe540d726aff0566c63ba7b46)\r\n[set focus on connect button if leaving the file browser](https://github.com/cy33hc/switch-ezremote-client/commit/5ef9e0f18862ce4d7b1442c238f8427d3ce6e83c)\r\n\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 35360071,
+            "name": "ezremote-client.nro",
+            "digest": "sha256:e200511d122c07f3d3a847b87e6700fc021d8772fdb22ea1a53dbcdb0cf0f198",
+            "browser_download_url": "https://github.com/cy33hc/switch-ezremote-client/releases/download/1.15/ezremote-client.nro"
+          }
+        ]
+      }
+    },
+    "cy33hc/switch-ftp-client": {
+      "checked": 1796830732,
+      "etag": "\"f9576f43114f3cc4841437fc6dabc7c63a8b0a5ca250385609a28a212017d5d4\"",
+      "release": {
+        "tag_name": "1.0.7",
+        "published_at": "2023-01-28T09:04:43Z",
+        "body": "- Add Thai, Greek and Arabic language",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 29654050,
+            "name": "switch-ftp-client.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/cy33hc/switch-ftp-client/releases/download/1.0.7/switch-ftp-client.nro"
+          }
+        ]
+      }
+    },
+    "cy33hc/switch-smb-client": {
+      "checked": 1796830732,
+      "etag": "\"7e739d93a3ed4281ec44b023edf3478aee30475f2950ab4ecc0184f10cfdd4da\"",
+      "release": {
+        "tag_name": "1.0.1",
+        "published_at": "2023-01-28T08:42:38Z",
+        "body": "- Add Turkish and Arabic language",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 29762527,
+            "name": "switch-smb-client.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/cy33hc/switch-smb-client/releases/download/1.0.1/switch-smb-client.nro"
+          }
+        ]
+      }
+    },
+    "cyuubi/nx-midi": {
+      "checked": 1796830732,
+      "etag": "\"97d0d33165ceb715e52f54c229ec0c13b4e361d4b1da0488d7125a7efcd0c87f\"",
+      "release": {
+        "tag_name": "v1.1",
+        "published_at": "2020-12-24T17:41:47Z",
+        "body": "This release changes some code to support libnx changes, as well as updating TML/TSF.\r\n\r\nWith the TML/TSF update, I have enforced a hardcoded max voices of 416, to prevent black MIDIs from stuttering.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 7059653,
+            "name": "nx-midi.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/whatdahopper-archive/nx-midi/releases/download/v1.1/nx-midi.nro"
+          }
+        ]
+      }
+    },
+    "d3st1nyh4x/snek": {
+      "checked": 1796830732,
+      "etag": "",
+      "release": {}
+    },
+    "danifunker/ioq3": {
+      "checked": 1796830732,
+      "etag": "\"052a83442bfe825aaa0a70d870be633c9d2bbb30a03a3936fcb703a07daad122\"",
+      "release": {
+        "tag_name": "0.0.1",
+        "published_at": "2021-08-24T21:40:42Z",
+        "body": "Tested working on firmware 12.1\r\n\r\nInstallation Instructions:\r\nUnzip contents into \r\n/switch\r\n\r\na folder named ioquake3 will be created.\r\n\r\nDrop in your legally obtained quake 3 arena assets from the baseq3 folder into the baseq3 folder in /switch/ioquake3/baseq3.\r\n\r\nIssues: CD key must be in lowercase\r\nAn input window appears when opening the game initially, just press + to close it. ",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4329489,
+            "name": "ioquake3nx_danifunker_0.0.1.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/danifunker/ioq3/releases/download/0.0.1/ioquake3nx_danifunker_0.0.1.zip"
+          }
+        ]
+      }
+    },
+    "dannyboyjaros/switchclassof09": {
+      "checked": 1796830732,
+      "etag": "\"d25b7f459f04d5b85d0cadb00beb7f51b3709ac54a2bc226f332189e8b33179e\"",
+      "release": {
+        "tag_name": "v1.0.0",
+        "published_at": "2026-11-08T05:12:14Z",
+        "body": "*Release does NOT include any retail game assets - users must supply `game` folder\r\n\r\nCopy `game` folder from retail copy of Class of '09 to `sdmc:/switch/class09/assets/` on the switch\r\n\r\nFinal folder layout should appear as `sdmc:/switch/class09/assets/game/`",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4579939,
+            "name": "class.of.09.zip",
+            "digest": "sha256:433859b993250069ae00abdf00d9855aab63aa9d35a90b2ea3739b51e4d33a26",
+            "browser_download_url": "https://github.com/dannyboyjaros/switchclassof09/releases/download/v1.0.0/class.of.09.zip"
+          }
+        ]
+      }
+    },
+    "darkmattercore/nxdumptool": {
+      "checked": 1796830732,
+      "etag": "\"07ecc3fda750c8e6b809e20e78519d4029393b664bd7e8e8a766ec58a33ccc8b\"",
+      "release": {
+        "tag_name": "v1.1.15",
+        "published_at": "2022-02-26T00:40:09Z",
+        "body": "# If you're running HOS 17.0.0+ on your Switch, use the [latest rewrite branch build](https://github.com/DarkMatterCore/nxdumptool/releases/tag/rewrite-prerelease) instead\r\n\r\n* Built with latest devkitA64 and libnx.\r\n* Removed AuthoringTool XML generation code to make it possible to dump NSPs from games that use NCAs with sparse / compressed FS sections. Bear in mind ExeFS / RomFS dumping won't still be possible -- using PC tools such as `hactoolnet` to retrieve data from these dumps is encouraged in the meantime.\r\n* The NPDM ACID signature/private key patch option is now disabled by default.\r\n* Updated `removeConsoleDataFromTicket()` to make it wipe other fields that weren't not being cleared.\r\n\r\nThis is only a bugfix release. I don't expect to release any new versions until the rewrite is finished - the only exception being fixing some kind of feature-breaking bug. Please understand.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 2818645,
+            "name": "nxdumptool.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/DarkMatterCore/nxdumptool/releases/download/v1.1.15/nxdumptool.nro"
+          }
+        ]
+      }
+    },
+    "darkxex/axchip8": {
+      "checked": 1796830732,
+      "etag": "\"572bd3d55bceabf36cbc5d8280277b114b2d46cbd8af052840e2560b44fefe64\"",
+      "release": {
+        "tag_name": "1.0",
+        "published_at": "2020-03-05T02:27:21Z",
+        "body": "Simple Chip 8 emulator for Nintendo Switch\r\n![image](https://user-images.githubusercontent.com/17991404/75942790-1c29b700-5e72-11ea-8393-2d7d2de40a79.png)\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 9443749,
+            "name": "AXChip8.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/darkxex/AXChip8/releases/download/1.0/AXChip8.nro"
+          }
+        ]
+      }
+    },
+    "darkxex/cutemanga": {
+      "checked": 1796830732,
+      "etag": "\"53dbe3f7f155aa094a3f5aee8cbb2714f3b3bcb1874eccf0e0f6291026359a40\"",
+      "release": {
+        "tag_name": "1.0.4",
+        "published_at": "2021-12-30T23:48:15Z",
+        "body": "This update has not been tested on the console, but in theory you should sort the folders alphabetically.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 8847219,
+            "name": "CuteManga.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/darkxex/CuteManga/releases/download/1.0.4/CuteManga.nro"
+          }
+        ]
+      }
+    },
+    "darkxex/gamelad-for-nintendo-switch": {
+      "checked": 1796830732,
+      "etag": "\"a96ee3d9cb290114c97da59f5ec4b1bf1f4c8485da135dd4ddfd31cff04cf1db\"",
+      "release": {
+        "tag_name": "1.0",
+        "published_at": "2021-04-29T01:08:49Z",
+        "body": "\r\n![switch0](https://user-images.githubusercontent.com/17991404/116491526-12c68f80-a868-11eb-8922-e7ff45d752e4.jpg)\r\n![switch2](https://user-images.githubusercontent.com/17991404/116491528-13f7bc80-a868-11eb-8b07-ba8e597b2481.jpg)\r\n\r\nSimple port for Nintendo Switch. Put your roms in \"gbroms\" folder in your SD, Press L3 + R3 for exit with SRAM Save.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 8437656,
+            "name": "GameLad.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases/download/1.0/GameLad.nro"
+          }
+        ]
+      }
+    },
+    "darkxex/prodinfoenabler": {
+      "checked": 1796830732,
+      "etag": "\"04ceedfa6de1b8e485d0b01a0b4d6a7dc252192b6a81f4294caabdace1082169\"",
+      "release": {
+        "tag_name": "1.0.1",
+        "published_at": "2020-01-23T15:03:42Z",
+        "body": "9.1.0 Module is based in ancl.\r\n![image](https://user-images.githubusercontent.com/17991404/72995904-7a29a000-3dd8-11ea-82a4-5e039ba9e036.png)\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 10157748,
+            "name": "ProdInfoEnabler.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/darkxex/prodinfoenabler/releases/download/1.0.1/ProdInfoEnabler.nro"
+          }
+        ]
+      }
+    },
+    "davidabejon/spotify-switch-remote": {
+      "checked": 1796830732,
+      "etag": "\"b1bcf804cf9949ad7f45d2985c7ca5d78ffd43cb7bebe7a6d36268e291ab0d27\"",
+      "release": {
+        "tag_name": "v0.1.3",
+        "published_at": "2026-08-06T11:48:53Z",
+        "body": "## What's Changed\r\n* Added 'Settings' tab, allowing for language change and logout functionalities\r\n* Added touchscreen controls\r\n* Fixed fetching HTTP calls using a worker thread so the main UI thread won't get interrupted\r\n\r\n\r\n**Full Changelog**: https://github.com/davidabejon/spotify-switch-remote/compare/v0.1.2...v0.1.3",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 10056313,
+            "name": "spotify-switch.nro",
+            "digest": "sha256:9b5a8bc82cd7a744976bc9008d33b0643982fea2687e8bd98fd91c6837d12d0a",
+            "browser_download_url": "https://github.com/davidabejon/spotify-switch-remote/releases/download/v0.1.3/spotify-switch.nro"
+          }
+        ]
+      }
+    },
+    "dcnigma/dc-ulaunch_updater": {
+      "checked": 1796830732,
+      "etag": "\"8baa453360409f9b46a738880e68d268aa1c15dda6b0720ca9a003d33656144e\"",
+      "release": {
+        "tag_name": "0.0.6",
+        "published_at": "2019-12-01T15:53:12Z",
+        "body": "Fixed to new version and new skins. \r\nEnjoy! Place in /switch/Ulaunch-update/\r\nOr use in app update ;-)",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 9697986,
+            "name": "DC-uLaunch_Updater.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/Dcnigma/DC-uLaunch_Updater/releases/download/0.0.6/DC-uLaunch_Updater.nro"
+          }
+        ]
+      }
     }
   },
-  "overlays": {}
+  "overlays": {
+    "ezRemoteClient": {
+      "base": [
+        "cy33hc/switch-ezremote-client",
+        "1.14",
+        "72b119d4292652a68577709ddaefe8cca9bdc8c339035be94ccc7a3f53b5f9b7",
+        "0a736fceab31f44acbc020205bc9cfba",
+        "/switch/ezremote-client.nro"
+      ],
+      "tag": "1.15",
+      "release_id": "60ccfe0f4dc5d1f1400579fc0c51760d83aa20daad382cf33a9d0b2693acf57f",
+      "fields": {
+        "version": "1.15",
+        "updated": "04/12/2026",
+        "filesize": 34532,
+        "extracted": 34532,
+        "sha256": "e200511d122c07f3d3a847b87e6700fc021d8772fdb22ea1a53dbcdb0cf0f198",
+        "md5": "3c3d0e86394077c2342ba02ba12c2f18",
+        "changelog": "### Changes\r\n[Created a dockerfile and github build workflow](https://github.com/cy33hc/switch-ezremote-client/commit/8b17ea6a2efbaecba391a130d9464f63492cb9b0) by @Dracrius \r\n[Updated README.md with the build instructions.](https://github.com/cy33hc/switch-ezremote-client/commit/c78ded1f14d8c2ef3692654b60c72ab2c21cb5da) by @Dracrius\r\n[Connection Button QOL Fixes](https://github.com/cy33hc/switch-ezremote-client/commit/56c8ea82ed018733487db17c17e9958e8bf51973) by @Dracrius\r\n[Right Stick Navigation (Accessibility)](https://github.com/cy33hc/switch-ezremote-client/commit/d59d2ea50b30f7699a34326805f2253961ffcd4f) by @Dracrius\r\n[Auto Select Remote on Successful Connection](https://github.com/cy33hc/switch-ezremote-client/commit/8de2849274b1555ee564f1824822fb5429fc88b2)  by @Dracrius\r\n[apply memory optimization from ps4/ps5 port](https://github.com/cy33hc/switch-ezremote-client/commit/3775733f4f05f3bf7aac696a6d983e56161f1222)\r\n[parse the files.xml in archiveorg repo instead of the html](https://github.com/cy33hc/switch-ezremote-client/commit/2f10559b3c048b57cf76b9441078a22669ebf2f9)\r\n[add all missing translation copied form ps4 port](https://github.com/cy33hc/switch-ezremote-client/commit/7eee108ca7c1546364a061847bc303c8af720636)\r\n[apply language/font changes immediately](https://github.com/cy33hc/switch-ezremote-client/commit/60c9c5b07b6389fc04492f99be61f6be3020641f)\r\n[sync overwrite options from ps4/ps5 port](https://github.com/cy33hc/switch-ezremote-client/commit/a23cf914ae62a16e6e409ad6d90333f975fc37d3)\r\n[encrypt passwords like the ps4/ps5](https://github.com/cy33hc/switch-ezremote-client/commit/dbab87919d8e6b3aa2b0b305b7084173e4b17e72)\r\n[copy/paste into same directory creates new file like windows](https://github.com/cy33hc/switch-ezremote-client/commit/b3cf2793c9e59a7fe0ad8a3a839292be10fd7d33)\r\n[re-implement analog stick for navigation](https://github.com/cy33hc/switch-ezremote-client/commit/c8f1d94d22d5cecfe540d726aff0566c63ba7b46)\r\n[set focus on connect button if leaving the file browser](https://github.com/cy33hc/switch-ezremote-client/commit/5ef9e0f18862ce4d7b1442c238f8427d3ce6e83c)\r\n\r\n",
+        "download_url": "https://github.com/cy33hc/switch-ezremote-client/releases/download/1.15/ezremote-client.nro",
+        "upstream_manifest": "U: switch/ezremote-client.nro\n",
+        "upstream_raw": true
+      },
+      "verified": true
+    }
+  }
 }
