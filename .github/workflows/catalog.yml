@@ -332,6 +332,8 @@ jobs:
                   download=fixed_url or url,
                   size=asset['size'],
                   updated=release['published_at'],
+                  **({'release_notes': (release.get('body') or '').encode('utf-8')[:32768].decode('utf-8', errors='ignore')}
+                     if repo.casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere') else {}),
               )
 
 
