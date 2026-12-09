@@ -23,6 +23,50 @@ jobs:
         with:
           ref: catalog
 
+      - name: Mirror HB App Store catalog (phase 1)
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYCODE'
+          import json
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          url = 'https://switch.cdn.fortheusers.org/repo.json'
+          limit = 16 * 1024 * 1024
+          with urlopen(Request(url, headers={'User-Agent': 'SphereDock-Catalog'}), timeout=45) as response:
+              data = response.read(limit + 1)
+          if len(data) > limit:
+              raise ValueError('HB App Store catalog too large')
+          catalog = json.loads(data)
+          packages = catalog.get('packages') if isinstance(catalog, dict) else None
+          if not isinstance(packages, list) or not 0 < len(packages) <= 20000:
+              raise ValueError('Invalid packages list')
+          names = [p.get('name') if isinstance(p, dict) else None for p in packages]
+          if any(not isinstance(n, str) or not n.strip() for n in names) or len(set(names)) != len(names):
+              raise ValueError('Invalid or duplicate package names')
+          target = Path('hbappstore.json')
+          if target.exists():
+              old = json.loads(target.read_bytes())
+              if len(packages) < len(old.get('packages', [])) * 0.8:
+                  raise ValueError('Unexpected package count reduction; keeping previous catalog')
+          if not target.exists() or target.read_bytes() != data:
+              temp = target.with_suffix('.json.tmp')
+              temp.write_bytes(data)
+              temp.replace(target)
+          print(f'HB App Store: {len(packages)} packages validated')
+          PYCODE
+          git add -- hbappstore.json
+          if git diff --cached --quiet -- hbappstore.json; then
+            echo 'HB App Store catalog unchanged'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update HB App Store catalog' -- hbappstore.json
+          git push origin HEAD:refs/heads/catalog
+
       - name: Update SphereDock catalog
         env:
           GH_TOKEN: ${{ github.token }}
