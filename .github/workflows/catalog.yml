@@ -256,6 +256,21 @@ jobs:
               raise ValueError('Release pagination limit reached; refusing incomplete count')
 
 
+          def release_asset_metadata(asset, repo, tag):
+              name = asset['name']
+              url = asset['browser_download_url']
+              parsed = urlparse(url)
+              if (parsed.scheme != 'https' or parsed.netloc != 'github.com' or parsed.query or parsed.fragment
+                      or unquote(parsed.path) != f'/{repo}/releases/download/{tag}/{name}'):
+                  raise ValueError(f'Invalid asset URL: {name}')
+              if type(asset['size']) is not int or asset['size'] <= 0:
+                  raise ValueError(f'Invalid asset size: {name}')
+              fields = dict(download=url, size=asset['size'])
+              digest = asset.get('digest')
+              if digest and re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest):
+                  fields['sha256'] = digest[7:].lower()
+              return fields
+
           def update_component(key, component):
               repo = component['repository']
               if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
@@ -297,6 +312,22 @@ jobs:
                   asset for asset in release['assets']
                   if asset.get('state') == 'uploaded' and matches(asset['name'])
               ]
+              extra = {}
+              if repo.casefold() == 'yorunokyujitsu/dbipatcher':
+                  variants = {}
+                  for candidate in release['assets']:
+                      match = re.fullmatch(r'dbi_([a-z0-9]+)\.zip', candidate['name'])
+                      if candidate.get('state') != 'uploaded' or not match:
+                          continue
+                      language = match[1]
+                      if language in variants:
+                          raise ValueError('Duplicate DBI language asset')
+                      variants[language] = release_asset_metadata(candidate, repo, tag)
+                  if 'en' not in variants:
+                      raise ValueError('Missing DBI English fallback')
+                  extra['localized_assets'] = dict(sorted(variants.items()))
+                  assets = [a for a in release['assets'] if a.get('state') == 'uploaded' and a['name'] == 'dbi_en.zip']
+                  fixed_url = None
               if len(assets) != 1:
                   raise ValueError(f'{key}: expected one matching asset, found {len(assets)}')
 
@@ -326,12 +357,26 @@ jobs:
                       raise ValueError(f'{key}: Hekate tag and asset mismatch')
                   version = f'{pair[1]} & {pair[2]}'
 
+              payload_names = {}
+              if repo.casefold() == 'ctcaer/hekate' and key == 'hekate':
+                  payload_names = {'ram4': f'hekate_ctcaer_{pair[1]}.bin', 'ram8': f'hekate_ctcaer_{pair[1]}__ram8GB.bin'}
+              elif repo.casefold() == 'atmosphere-nx/atmosphere':
+                  payload_names = {'fusee': 'fusee.bin'}
+              if payload_names:
+                  payloads = {}
+                  for kind, filename in payload_names.items():
+                      found = [a for a in release['assets'] if a.get('state') == 'uploaded' and a['name'] == filename]
+                      if len(found) != 1:
+                          raise ValueError(f'Missing or duplicate required payload: {filename}')
+                      payloads[kind] = release_asset_metadata(found[0], repo, tag)
+                  extra['payloads'] = payloads
               print(f'{key}: {version} ({asset["name"]})')
               return dict(
                   version=version,
                   download=fixed_url or url,
                   size=asset['size'],
                   updated=release['published_at'],
+                  **extra,
                   **({'release_notes': (release.get('body') or '').encode('utf-8')[:32768].decode('utf-8', errors='ignore')}
                      if repo.casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere') else {}),
               )
@@ -414,59 +459,82 @@ jobs:
               temp.replace(path)
           PY
 
-      - name: Generate Atmosphere catalog icon
-        continue-on-error: true
+      - name: Register catalog icons
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m venv "$RUNNER_TEMP/catalog-icon-venv"
-          "$RUNNER_TEMP/catalog-icon-venv/bin/python" -m pip install --disable-pip-version-check Pillow
-          "$RUNNER_TEMP/catalog-icon-venv/bin/python" - <<'PY'
-          import io
+          python3 - <<'PY'
           import json
           from pathlib import Path
-          from urllib.request import Request, urlopen
-          from PIL import Image
-
           path = Path('spheredock_catalog.json')
           catalog = json.loads(path.read_text(encoding='utf-8'))
-          cfw = catalog.get('CFW', {})
-          entry = cfw.get('Atmosphere', cfw.get('atmosphere'))
-          if not isinstance(entry, dict):
-              raise SystemExit(0)
-
-          source = 'https://raw.githubusercontent.com/Atmosphere-NX/Atmosphere/master/img/banner_inline.png'
-          target = Path('icons/atmosphere.png')
-          icon_url = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/atmosphere.png'
-
-          def make_icon(data):
-              with Image.open(io.BytesIO(data)) as original:
-                  if original.format != 'PNG' or original.width * original.height > 16000000:
-                      raise ValueError('Invalid banner format or size')
-                  image = original.convert('RGBA')
-              image.thumbnail((256, 256), Image.Resampling.LANCZOS)
-              canvas = Image.new('RGBA', (256, 256), (0, 0, 0, 0))
-              canvas.paste(image, ((256-image.width)//2, (256-image.height)//2))
-              output = io.BytesIO()
-              canvas.save(output, format='PNG', optimize=True)
-              return output.getvalue()
-
-          try:
-              with urlopen(Request(source, headers={'User-Agent': 'ASAP-NX-Catalog'}), timeout=30) as response:
-                  data = response.read(8 * 1024 * 1024 + 1)
-              if len(data) > 8 * 1024 * 1024:
-                  raise ValueError('Banner too large')
-              png = make_icon(data)
-              if not target.exists() or target.read_bytes() != png:
-                  target.parent.mkdir(parents=True, exist_ok=True)
-                  temp = target.with_suffix('.png.tmp')
-                  temp.write_bytes(png)
-                  temp.replace(target)
-          except Exception as error:
-              print(f'::warning::Atmosphere icon unchanged: {type(error).__name__}: {error}')
-
-          if target.is_file() and entry.get('icon_url') != icon_url:
+          icons = {
+              'MissionControl': 'missioncontrol.png',
+              'sys-con': 'sys-con.png',
+              'SaltyNX': 'SaltyNX.png',
+              'nx-ovlloader': 'nx-ovlloader_ppkantorski.png',
+              'emuiibo': 'emuiibo_yorunokyujitsu.png',
+              'ReverseNX-RT': 'reversenx-rt_yorunokyujitsu.png',
+              'NX-FanControl': 'nx-fancontrol_yorunokyujitsu.png',
+              'FPSLocker': 'fpslocker_yorunokyujitsu.png',
+              'ovl-sysmodules': 'ovl-sysmodules_yorunokyujitsu.png',
+              'Status-Monitor-Overlay': 'status-monitor_yorunokyujitsu.png',
+              'EdiZon-Overlay': 'edizon_yorunokyujitsu.png',
+              'Ultrahand-Overlay': 'ultrahand_yorunokyujitsu.png',
+              'Horizon-OC': 'horizon_oc_yorunokyujitsu.png',
+              'DBI': 'dbi_yorunokyujitsu.png',
+          }
+          changed = False
+          for name, filename in icons.items():
+              entry = catalog['ASAP'].get(name)
+              target = Path('icons') / (name + '.png')
+              if not isinstance(entry, dict):
+                  continue
+              icon_url = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/' + target.as_posix()
+              old_url = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/asap/' + filename
+              if entry.get('icon_url') not in (None, '', old_url):
+                  continue
+              if not target.is_file():
+                  print(f'::warning::{name}: upload {target} to catalog branch first')
+                  continue
               entry['icon_url'] = icon_url
+              changed = True
+          from urllib.parse import quote
+          for name in ('Android TV', 'Android Tablet', 'Ubuntu Noble', 'Ubuntu Jammy', 'Ubuntu Bionic', 'Lakka'):
+              entry = catalog['L4T'].get(name)
+              target = Path('icons') / (name + '.png')
+              if not isinstance(entry, dict) or entry.get('icon_url'):
+                  continue
+              if not target.is_file():
+                  print(f'::warning::{name}: upload {target} to catalog branch first')
+                  continue
+              entry['icon_url'] = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/' + quote(target.as_posix())
+              changed = True
+          entry = catalog.get('CFW', {}).get('hekate')
+          target = Path('icons/hekate.png')
+          if isinstance(entry, dict) and not entry.get('icon_url'):
+              if target.is_file():
+                  entry['icon_url'] = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/hekate.png'
+                  changed = True
+              else:
+                  print(f'::warning::Hekate: upload {target} to catalog branch first')
+          entry = catalog.get('CFW', {}).get('Atmosphere')
+          target = Path('icons/atmosphere.png')
+          if isinstance(entry, dict) and not entry.get('icon_url'):
+              if target.is_file():
+                  entry['icon_url'] = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/atmosphere.png'
+                  changed = True
+              else:
+                  print(f'::warning::Atmosphere: upload {target} to catalog branch first')
+          entry = catalog['Firmware'].get('Horizon OS')
+          target = Path('icons/hos.png')
+          if isinstance(entry, dict) and not entry.get('icon_url'):
+              if target.is_file():
+                  entry['icon_url'] = 'https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/hos.png'
+                  changed = True
+              else:
+                  print(f'::warning::Horizon OS: upload {target} to catalog branch first')
+          if changed:
               sections = []
               for group, components in catalog.items():
                   entries = []
@@ -479,12 +547,39 @@ jobs:
               temp.replace(path)
           PY
 
+      - name: Normalize catalog field order
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          path = Path('spheredock_catalog.json')
+          catalog = json.loads(path.read_text(encoding='utf-8'))
+          order = ['auto_update', 'author', 'repository', 'asset_pattern', 'release_scope', 'version', 'download', 'size', 'updated', 'download_count', 'sha256', 'icon_url', 'description', 'details', 'release_notes', 'localized_assets', 'payloads', 'warehouse', 'versions', 'install']
+          groups = ['CFW', 'ASAP', 'L4T', 'Firmware']
+          sections = []
+          for group in groups + [g for g in catalog if g not in groups]:
+              if group not in catalog:
+                  continue
+              entries = []
+              for name, component in catalog[group].items():
+                  keys = order + [k for k in component if k not in order]
+                  ordered = {k: component[k] for k in keys if k in component}
+                  body = json.dumps(ordered, ensure_ascii=False, indent=2).replace('\n', '\n    ')
+                  entries.append('    ' + json.dumps(name, ensure_ascii=False) + ': ' + body)
+              sections.append('  ' + json.dumps(group, ensure_ascii=False) + ': {\n' + ',\n\n'.join(entries) + '\n  }')
+          data = '{\n' + ',\n\n'.join(sections) + '\n}\n'
+          if path.read_text(encoding='utf-8') != data:
+              temp = path.with_suffix('.json.tmp')
+              temp.write_text(data, encoding='utf-8')
+              temp.replace(path)
+          PY
+
       - name: Commit catalog changes
         shell: bash
         run: |
           set -euo pipefail
           git add -- spheredock_catalog.json
-          if [ -f icons/atmosphere.png ]; then git add -- icons/atmosphere.png; fi
           if git diff --cached --quiet; then
             echo 'No catalog changes to commit. Check update logs for any warnings.'
             exit 0
