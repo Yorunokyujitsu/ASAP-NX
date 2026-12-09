@@ -15,57 +15,13 @@ concurrency:
 jobs:
   Update-Catalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
 
     steps:
       - name: Checkout catalog branch
         uses: actions/checkout@v6
         with:
           ref: catalog
-
-      - name: Mirror HB App Store catalog (phase 1)
-        continue-on-error: true
-        shell: bash
-        run: |
-          set -euo pipefail
-          python3 - <<'PYCODE'
-          import json
-          from pathlib import Path
-          from urllib.request import Request, urlopen
-
-          url = 'https://switch.cdn.fortheusers.org/repo.json'
-          limit = 16 * 1024 * 1024
-          with urlopen(Request(url, headers={'User-Agent': 'SphereDock-Catalog'}), timeout=45) as response:
-              data = response.read(limit + 1)
-          if len(data) > limit:
-              raise ValueError('HB App Store catalog too large')
-          catalog = json.loads(data)
-          packages = catalog.get('packages') if isinstance(catalog, dict) else None
-          if not isinstance(packages, list) or not 0 < len(packages) <= 20000:
-              raise ValueError('Invalid packages list')
-          names = [p.get('name') if isinstance(p, dict) else None for p in packages]
-          if any(not isinstance(n, str) or not n.strip() for n in names) or len(set(names)) != len(names):
-              raise ValueError('Invalid or duplicate package names')
-          target = Path('hbappstore.json')
-          if target.exists():
-              old = json.loads(target.read_bytes())
-              if len(packages) < len(old.get('packages', [])) * 0.8:
-                  raise ValueError('Unexpected package count reduction; keeping previous catalog')
-          if not target.exists() or target.read_bytes() != data:
-              temp = target.with_suffix('.json.tmp')
-              temp.write_bytes(data)
-              temp.replace(target)
-          print(f'HB App Store: {len(packages)} packages validated')
-          PYCODE
-          git add -- hbappstore.json
-          if git diff --cached --quiet -- hbappstore.json; then
-            echo 'HB App Store catalog unchanged'
-            exit 0
-          fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update HB App Store catalog' -- hbappstore.json
-          git push origin HEAD:refs/heads/catalog
 
       - name: Update SphereDock catalog
         env:
@@ -642,4 +598,227 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update SphereDock catalog'
+          git push origin HEAD:refs/heads/catalog
+
+      - name: Refresh HB App Store catalog
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PYCODE'
+          import datetime as dt
+          import hashlib
+          import io
+          import json
+          import os
+          import re
+          import stat
+          import time
+          import zipfile
+          from pathlib import Path
+          from urllib.error import HTTPError
+          from urllib.parse import quote, urlsplit
+          from urllib.request import Request, urlopen
+          
+          BASE = 'https://switch.cdn.fortheusers.org'
+          TARGET = Path('hbappstore.json')
+          CACHE = Path('hbappstore_cache.json')
+          LIMIT = 64 * 1024 * 1024
+          MAX_CHECKS = 40
+          DEADLINE = time.monotonic() + 150
+          TOKEN = os.environ.get('GH_TOKEN', '')
+          
+          class RateLimited(Exception):
+              def __init__(self, message, until=None):
+                  super().__init__(message)
+                  self.until = until or int(time.time()) + 60
+          
+          
+          def fetch(url, limit, headers=None):
+              with urlopen(Request(url, headers={'User-Agent': 'SphereDock-Catalog', **(headers or {})}), timeout=15) as r:
+                  if urlsplit(r.geturl()).scheme != 'https':
+                      raise ValueError('Insecure redirect')
+                  data = r.read(limit + 1)
+                  if len(data) > limit: raise ValueError('Response too large')
+                  return data, r.headers
+          
+          def load(path, default):
+              try: return json.loads(path.read_bytes())
+              except (OSError, ValueError): return default
+          
+          def save(path, value):
+              data = (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode()
+              if not path.exists() or path.read_bytes() != data:
+                  tmp = path.with_suffix('.tmp'); tmp.write_bytes(data); tmp.replace(path)
+          
+          def repository(p):
+              try:
+                  u = urlsplit(p.get('url', '')); parts = u.path.strip('/').split('/')
+                  if u.scheme not in ('http', 'https') or u.hostname != 'github.com' or len(parts) < 2: return None
+                  if not all(re.fullmatch(r'[A-Za-z0-9_.-]+', x) and x not in ('.', '..') for x in parts[:2]): return None
+                  return (parts[0] + '/' + parts[1].removesuffix('.git')).lower()
+              except (ValueError, TypeError): return None
+          
+          def version(s):
+              if not isinstance(s, str) or not re.fullmatch(r'[vV]?\d+(?:\.\d+){0,5}', s): return None
+              parts = tuple(int(x) for x in s.lstrip('vV').split('.'))
+              return parts + (0,) * (6 - len(parts))
+          
+          def newer(a, b):
+              x, y = version(a), version(b)
+              return x is not None and y is not None and x > y
+          
+          def safe_path(p):
+              if not isinstance(p, str) or not p or len(p.encode()) >= 768 or any(ord(c) < 32 or c in '\\:' for c in p): return False
+              parts = p.split('/'); low = p.lower()
+              if any(not x or x in ('.', '..') or x.endswith((' ', '.')) for x in parts): return False
+              if low.startswith(('switch/spheredock', 'switch/appstore/', 'switch/.overlays/ovlmenu.', 'config/spheredock')): return False
+              return low.startswith(('switch/', 'config/', 'saltysd/')) or bool(re.fullmatch(r'atmosphere/contents/[0-9a-f]{16}/.+', low))
+          
+          def manifest(z):
+              data = z.read('manifest.install')
+              if len(data) > 1024 * 1024: raise ValueError('Large manifest')
+              result = {}
+              for line in data.decode('utf-8').splitlines():
+                  if not line or line.startswith('#') or line[0] not in 'EUG': continue
+                  if len(line) < 4: raise ValueError('Malformed manifest')
+                  p = line[3:].lstrip('/')
+                  if not safe_path(p) or p.lower() in {x.lower() for x in result}: raise ValueError('Unsafe or duplicate manifest path')
+                  result[p] = line[0]
+              if not result or len(result) > 4096: raise ValueError('Invalid manifest')
+              return result
+          
+          def zip_layout(data, expected):
+              with zipfile.ZipFile(io.BytesIO(data)) as z:
+                  seen = set(); found = {}; total = 0
+                  for f in z.infolist():
+                      if f.is_dir(): continue
+                      p = f.filename
+                      if p in ('manifest.install', 'info.json'): continue
+                      if not safe_path(p) or p.lower() in seen or f.flag_bits & 1 or stat.S_ISLNK(f.external_attr >> 16): raise ValueError('Unsafe ZIP member')
+                      seen.add(p.lower()); found[p] = f
+                      total += f.file_size
+                      if f.file_size > 512 * 1024**2 or total > 1536 * 1024**2: raise ValueError('ZIP size limit')
+                  if set(found) != set(expected): raise ValueError('ZIP layout differs from official manifest')
+                  if z.testzip() is not None: raise ValueError('ZIP CRC mismatch')
+                  return total
+          
+          def fingerprint(p):
+              return [repository(p), p.get('version'), p.get('sha256'), p.get('md5'), p.get('binary')]
+          
+          def release(repo, saved):
+              headers = {'Authorization': 'Bearer ' + TOKEN, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28'}
+              if saved.get('etag') and isinstance(saved.get('release'), dict): headers['If-None-Match'] = saved['etag']
+              try:
+                  data, h = fetch('https://api.github.com/repos/' + repo + '/releases/latest', 4 * 1024**2, headers)
+              except HTTPError as e:
+                  if e.code == 304: return saved['release'], saved.get('etag', '')
+                  if e.code in (403, 429):
+                      until = int(time.time()) + max(60, int(e.headers.get('Retry-After', '60')))
+                      if e.headers.get('X-RateLimit-Remaining') == '0': until = max(until, int(e.headers.get('X-RateLimit-Reset', '0')))
+                      raise RateLimited(str(e), until)
+                  if e.code == 404: return {}, ''
+                  raise
+              if int(h.get('X-RateLimit-Remaining', '1000')) < 100: raise RateLimited('API reserve reached', int(h.get('X-RateLimit-Reset', str(int(time.time()) + 3600))))
+              r = json.loads(data)
+              if not isinstance(r, dict) or r.get('draft') or r.get('prerelease'): return {}, ''
+              # Store only what is needed for the next conditional request.
+              return {'tag_name': r.get('tag_name'), 'published_at': r.get('published_at'), 'body': (r.get('body') or '')[:32768], 'assets': [{k: a.get(k) for k in ('state','size','name','digest','browser_download_url')} for a in r.get('assets', [])]}, h.get('ETag', '')
+          
+          def verify(p, r):
+              tag = r.get('tag_name')
+              if not newer(tag, p.get('version')): return None
+              if p.get('category') in ('cfw', 'legacy') or p.get('name', '').lower() in ('appstore', 'hb-appstore', 'hekate', 'atmosphere'): return None
+              binary = p.get('binary', '').lstrip('/')
+              assets = [a for a in r.get('assets', []) if a.get('state') == 'uploaded' and isinstance(a.get('size'), int) and 0 < a['size'] <= LIMIT and isinstance(a.get('name'), str)]
+              # Avoid selecting PC, Switch 2, source or debug archives automatically.
+              assets = [a for a in assets if not re.search(r'(?i)(switch[ _-]?2|ounce|windows|android|linux|macos|debug|source|symbols|psvita|3ds|wiiu|x86|aarch64-linux)', a['name'])]
+              raw = [a for a in assets if safe_path(binary) and binary.lower().endswith(('.nro','.ovl')) and a['name'].lower() == binary.rsplit('/',1)[-1].lower()]
+              zips = [a for a in assets if a['name'].lower().endswith('.zip')]
+              if not raw and not zips or len(zips) > 8: return None
+              original, _ = fetch(BASE + '/zips/' + quote(p['name'], safe='') + '.zip', LIMIT)
+              if p.get('sha256') and hashlib.sha256(original).hexdigest().lower() != p['sha256'].lower(): raise ValueError('Official ZIP SHA256 mismatch')
+              if p.get('md5') and hashlib.md5(original).hexdigest().lower() != p['md5'].lower(): raise ValueError('Official ZIP MD5 mismatch')
+              if not p.get('sha256') and not p.get('md5'): return None
+              with zipfile.ZipFile(io.BytesIO(original)) as z: expected = manifest(z)
+              # Raw files are accepted only if the entire original package was one executable.
+              candidates = [(a, 'raw') for a in raw if len(expected) == 1 and binary in expected and expected[binary] in 'EU'] + [(a, 'zip') for a in zips]
+              matches = []
+              for a, kind in candidates[:8]:
+                  if time.monotonic() > DEADLINE: raise TimeoutError('Run budget reached')
+                  url = a.get('browser_download_url', '')
+                  u = urlsplit(url)
+                  if u.scheme != 'https' or u.hostname != 'github.com' or not u.path.lower().startswith('/' + repository(p) + '/releases/download/') or u.query or u.fragment: continue
+                  data, _ = fetch(url, LIMIT)
+                  if len(data) != a['size']: continue
+                  sha = hashlib.sha256(data).hexdigest()
+                  if a.get('digest') and a['digest'].lower() != 'sha256:' + sha: continue
+                  try:
+                      if kind == 'zip': total = zip_layout(data, expected)
+                      else:
+                          if data[16:20] != b'NRO0': continue
+                          total = len(data)
+                  except (ValueError, OSError, zipfile.BadZipFile, RuntimeError): continue
+                  matches.append({'version': tag.lstrip('vV'), 'updated': dt.datetime.fromisoformat(r['published_at'].replace('Z','+00:00')).strftime('%d/%m/%Y'), 'filesize': (len(data)+1023)//1024, 'extracted': (total+1023)//1024, 'sha256': sha, 'md5': hashlib.md5(data).hexdigest(), 'changelog': (r.get('body') or '')[:32768], 'download_url': url, 'upstream_manifest': ''.join(f'{op}: {path}\n' for path,op in expected.items()), 'upstream_raw': kind == 'raw'})
+              # Multiple valid but different archives are ambiguous. Prefer nothing.
+              return matches[0] if len(matches) == 1 and len(candidates) <= 8 else None
+          
+          def main():
+              data, _ = fetch(BASE + '/repo.json', 16 * 1024**2)
+              catalog = json.loads(data); packages = catalog.get('packages')
+              if not isinstance(packages, list) or not 0 < len(packages) <= 20000: raise ValueError('Invalid packages')
+              names = [p.get('name') for p in packages if isinstance(p, dict)]
+              if len(names) != len(packages) or any(not isinstance(n,str) or not n.strip() for n in names) or len(set(names)) != len(names): raise ValueError('Invalid names')
+              old = load(TARGET, {}); cache = load(CACHE, {})
+              if len(packages) < len(old.get('packages', [])) * .8: raise ValueError('Unexpected package count reduction')
+              repos = cache.get('repos', {}); overlays = cache.get('overlays', {})
+              grouped = {}
+              for p in packages:
+                  repo = repository(p)
+                  if repo: grouped.setdefault(repo, []).append(p)
+              now = int(time.time()); checked = 0; blocked_until = cache.get('blocked_until', 0)
+              for repo in sorted(grouped, key=lambda r: (repos.get(r, {}).get('checked', 0), r)):
+                  if now < blocked_until or checked >= MAX_CHECKS or time.monotonic() > DEADLINE: break
+                  previous = repos.get(repo, {})
+                  if now - previous.get('checked', 0) < 3600: continue
+                  checked += 1
+                  try:
+                      r, etag = release(repo, previous)
+                      repos[repo] = {'checked': now, 'etag': etag, 'release': r}
+                      for p in grouped[repo]:
+                          if time.monotonic() > DEADLINE: break
+                          name = p['name']; prior = overlays.get(name, {})
+                          release_id = hashlib.sha256(json.dumps(r, sort_keys=True).encode()).hexdigest()
+                          if prior.get('base') == fingerprint(p) and prior.get('release_id') == release_id and prior.get('verified'): continue
+                          try:
+                              fields = verify(p, r)
+                              if fields and (prior.get('base') != fingerprint(p) or not newer(prior.get('fields', {}).get('version'), fields['version'])): overlays[name] = {'base': fingerprint(p), 'tag': r.get('tag_name'), 'release_id': release_id, 'fields': fields, 'verified': True}
+                          except Exception as e: print(f'::warning::{name}: {type(e).__name__}: {e}')
+                  except RateLimited as e:
+                      blocked_until = e.until; print(f'::warning::HB App Store paused: {e}'); break
+                  except Exception as e:
+                      repos[repo] = {**previous, 'checked': now}; print(f'::warning::{repo}: {type(e).__name__}: {e}')
+              applied = 0
+              for p in packages:
+                  record = overlays.get(p['name'], {})
+                  fields = record.get('fields', {})
+                  if record.get('base') == fingerprint(p) and newer(fields.get('version'), p.get('version')):
+                      p.update(fields); applied += 1
+              # Prune removed apps and repositories; preserve all last verified overlays on API failure.
+              save(TARGET, catalog)
+              save(CACHE, {'blocked_until': blocked_until, 'repos': {r:v for r,v in repos.items() if r in grouped}, 'overlays': {n:v for n,v in overlays.items() if n in names}})
+              print(f'HB App Store: {len(packages)} packages, {checked} repositories checked, {applied} verified upstream updates')
+          
+          if __name__ == '__main__': main()
+          PYCODE
+          git add -- hbappstore.json hbappstore_cache.json
+          if git diff --cached --quiet -- hbappstore.json hbappstore_cache.json; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update HB App Store catalog' -- hbappstore.json hbappstore_cache.json
           git push origin HEAD:refs/heads/catalog
