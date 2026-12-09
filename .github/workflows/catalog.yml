@@ -213,14 +213,8 @@ jobs:
           cfw = catalog.setdefault('CFW', {})
           if not isinstance(cfw, dict):
               raise ValueError('CFW must be an object')
-          seed_hekate = 'hekate' not in cfw
-          if seed_hekate:
-              cfw['hekate'] = dict(auto_update=True, author='CTCaer', repository='CTCaer/hekate',
-                                   asset_pattern=r'^hekate_ctcaer_\d+\.\d+\.\d+_Nyx_\d+\.\d+\.\d+\.zip$')
-          seed_atmosphere = 'Atmosphere' not in cfw and 'atmosphere' not in cfw
-          if seed_atmosphere:
-              cfw['Atmosphere'] = dict(auto_update=True, author='Atmosphere-NX', repository='Atmosphere-NX/Atmosphere',
-                                       asset_pattern=r'^atmosphere-.*\.zip$')
+          if 'hekate' not in cfw or not ('Atmosphere' in cfw or 'atmosphere' in cfw):
+              raise ValueError('CFW entries must be configured in the catalog before updating')
           components = []
           for group, entries in catalog.items():
               if not isinstance(entries, dict):
@@ -368,7 +362,30 @@ jobs:
                       found = [a for a in release['assets'] if a.get('state') == 'uploaded' and a['name'] == filename]
                       if len(found) != 1:
                           raise ValueError(f'Missing or duplicate required payload: {filename}')
-                      payloads[kind] = release_asset_metadata(found[0], repo, tag)
+                      previous = component.get('payloads', {}).get(kind, {})
+                      metadata = release_asset_metadata(found[0], repo, tag)
+                      payloads[kind] = {k: v for k, v in previous.items()
+                                        if k not in ('download', 'size', 'sha256')}
+                      payloads[kind].update(metadata)
+                  if key == 'hekate' and repo.casefold() == 'ctcaer/hekate':
+                      for kind, source, filename in (
+                          ('tegraexplorer', 'suchmememanyskill/TegraExplorer', 'TegraExplorer.bin'),
+                          ('lockpick_rcm', 'THZoria/Lockpick_RCMaster', 'Lockpick_RCM.bin'),
+                      ):
+                          try:
+                              auxiliary = fetch_release_json(source, '/latest')
+                              if auxiliary['draft'] or auxiliary['prerelease']:
+                                  raise ValueError('Expected stable auxiliary release')
+                              candidates = [a for a in auxiliary['assets'] if a.get('state') == 'uploaded' and a['name'] == filename]
+                              if len(candidates) != 1:
+                                  raise ValueError(f'Missing or duplicate {filename}')
+                              payloads[kind] = dict(version=auxiliary['tag_name'], **release_asset_metadata(candidates[0], source, auxiliary['tag_name']))
+                          except Exception as error:
+                              previous = component.get('payloads', {}).get(kind)
+                              if not previous:
+                                  raise
+                              payloads[kind] = previous
+                              print(f'::warning::{kind}: existing metadata preserved: {error}')
                   extra['payloads'] = payloads
               print(f'{key}: {version} ({asset["name"]})')
               return dict(
@@ -377,8 +394,6 @@ jobs:
                   size=asset['size'],
                   updated=release['published_at'],
                   **extra,
-                  **({'release_notes': (release.get('body') or '').encode('utf-8')[:32768].decode('utf-8', errors='ignore')}
-                     if repo.casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere') else {}),
               )
 
 
@@ -409,13 +424,6 @@ jobs:
               if any(component.get(k) != v for k, v in fields.items()):
                   component.update(fields)
                   changed = True
-
-          if seed_hekate and 'version' not in cfw['hekate']:
-              del cfw['hekate']
-          if seed_atmosphere and 'version' not in cfw['Atmosphere']:
-              del cfw['Atmosphere']
-          if not cfw:
-              del catalog['CFW']
 
           # This is branch content, not an additional ASAP app or a release.
           # Update it independently of the FPSLocker release lookup.
@@ -555,7 +563,10 @@ jobs:
           from pathlib import Path
           path = Path('spheredock_catalog.json')
           catalog = json.loads(path.read_text(encoding='utf-8'))
-          order = ['auto_update', 'author', 'repository', 'asset_pattern', 'release_scope', 'version', 'download', 'size', 'updated', 'download_count', 'sha256', 'icon_url', 'description', 'details', 'release_notes', 'localized_assets', 'payloads', 'warehouse', 'versions', 'install']
+          order = ['auto_update', 'author', 'repository', 'asset_pattern', 'release_scope', 'version', 'download', 'size', 'updated', 'download_count', 'sha256', 'icon_url', 'description', 'details', 'localized_assets', 'payloads', 'warehouse', 'versions', 'install']
+          for component in catalog.get('CFW', {}).values():
+              if component.get('repository', '').casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere'):
+                  component.pop('release_notes', None)
           groups = ['CFW', 'ASAP', 'L4T', 'Firmware']
           sections = []
           for group in groups + [g for g in catalog if g not in groups]:
