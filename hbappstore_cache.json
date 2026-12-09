@@ -1,0 +1,943 @@
+{
+  "blocked_until": 0,
+  "repos": {
+    "16bitwonder/nx-update-checker": {
+      "checked": 1796830010,
+      "etag": "\"2380728e7a841d7a2106e8594d94980eae32d29ff90c0d9755f09005dc84e4b0\"",
+      "release": {
+        "tag_name": "v1.5.4.2",
+        "published_at": "2026-01-23T04:11:42Z",
+        "body": "Rebuild with latest Libnx to correct console clearing behavior: https://github.com/switchbrew/libnx/pull/698",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 739244,
+            "name": "NX-Update-Checker.nro",
+            "digest": "sha256:3f9844744a17d66be80ac70a5760cb42e2d3126d4a619aaf0e69dbaac3e06921",
+            "browser_download_url": "https://github.com/16BitWonder/NX-Update-Checker/releases/download/v1.5.4.2/NX-Update-Checker.nro"
+          }
+        ]
+      }
+    },
+    "16bitwonder/pixel-painter-switch": {
+      "checked": 1796830010,
+      "etag": "\"956fee40e6430e49cd400793e64585eb24b969d530d6a3bd3403d4df503d0f8a\"",
+      "release": {
+        "tag_name": "v1.8.0",
+        "published_at": "2020-08-19T22:46:17Z",
+        "body": "Changes:\r\n - Removed deprecated gfx API code (Yes, v1.7.0 was that old)\r\n - Built with latest libnx (v3.3.0) for 9.0.0+ compatibility\r\n\r\nOnce again, this will likely be the final release unless it's somehow broken again.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 322254,
+            "name": "Pixel-Painter.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/16BitWonder/Pixel-Painter-Switch/releases/download/v1.8.0/Pixel-Painter.nro"
+          }
+        ]
+      }
+    },
+    "3096/ipswitch": {
+      "checked": 1796830010,
+      "etag": "\"a91cfed48024c99790ac2edf52300a1a4f040e3e159b7b20ace73141da4908e5\"",
+      "release": {
+        "tag_name": "0.2.2",
+        "published_at": "2020-02-24T19:48:05Z",
+        "body": "This release is mainly aimed at solving the 9.0.0 HID change issue. No major functionality changes were made.\r\n\r\nChangelog:\r\n- Build with newer libnx: 9.0.0+ HID works again\r\n- Increased line buffer used in pchtxt parsing to 4096 bytes\r\n- Added a more comprehensive message when build id is not found in pchtxt\r\n- Added a check for Atmosphere directory\r\n- General software stability improvements to enhance the user's experience\r\n\r\nSHA256:\r\n8b97b74e21e40a39959c9163eb99c07f92e8f4ba2cb054bae5390eecdae7cce5  ipswitch.nro\r\n\r\nFor support on using IPSwitch, please join our [Discord server](https://discord.gg/v8Rueaf)\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 375700,
+            "name": "ipswitch.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/3096/ipswitch/releases/download/0.2.2/ipswitch.nro"
+          }
+        ]
+      }
+    },
+    "3096/nut": {
+      "checked": 1796830010,
+      "etag": "\"b0cd896d9f88ebcdc2a663024af7f18b6b809984a1e428f9a3566bc651763e94\"",
+      "release": {
+        "tag_name": "0.1.2",
+        "published_at": "2019-09-18T07:20:09Z",
+        "body": "As long as one person out there still use this, I should probably keep the support. Shout out to you @meisaboo haha.\r\n\r\nChange log:\r\n\r\n- Built with latest libnx release; should solve HID incompatibility (or any problem it had before as well)\r\n- Icon actually says the name now\r\n- General software stability improvements to enhance the user's experience\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 841601,
+            "name": "nut.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/3096/nut/releases/download/0.1.2/nut.nro"
+          }
+        ]
+      }
+    },
+    "3096/switch-time": {
+      "checked": 1796830010,
+      "etag": "\"1056bb706aaf3b58c88e6497c2606f9c6aafd5b123f72f8aeb8b23ec792725e1\"",
+      "release": {
+        "tag_name": "0.1.6",
+        "published_at": "2026-01-05T06:45:13Z",
+        "body": "Changelog:\r\n- Update to a more user friendly interaction behavior, courtesy of @ZHDreamer \r\n  - Any unit of time can now easily be \"left and right\" navigated to and changed at ease\r\n- Streamline build and release with GH Actions, initiated by @gzk47 \r\n  - Builds can now be obtained more easily and will run on a commit-by-commit basis on GitHub\r\n- Built with latest toolchain versions for HOS 21+ ABI support\r\n- General software stability improvements to enhance the user's experience\r\n\r\nCredits:\r\n- [@thedax](https://github.com/thedax) for NX-ntpc, from which the parent project is forked.\r\n- [@Cytraen](https://github.com/Cytraen) for changing the servers to cloudfare.\r\n- [@vonhabsbourg](https://github.com/vonhabsbourg) for adding month and year change.\r\n- [@izenn](https://github.com/izenn) for the <a href=\"https://www.flaticon.com/free-icons/watch\" title=\"watch icons\">watch icon created by Freepik - Flaticon</a>.\r\n- [@ZHDreamer](https://github.com/3096/switch-time/commits?author=ZHDreamer) for adding left-right navigable interaction.\r\n- [@gzk47](https://github.com/3096/switch-time/commits?author=gzk47) for starting the GH Actions CI for this project.\r\n\r\n**Full Changelog**: https://github.com/3096/switch-time/compare/0.1.5...0.1.6",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 295149,
+            "name": "switch-time.nro",
+            "digest": "sha256:e8f19340411af6d2b6808d0ce534b346599b785132490e9f09a5f7e6eeb0a742",
+            "browser_download_url": "https://github.com/3096/switch-time/releases/download/0.1.6/switch-time.nro"
+          }
+        ]
+      }
+    },
+    "3096/wae": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "aagallag/dxx-switch": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "abdelali221/snakenx": {
+      "checked": 1796830010,
+      "etag": "\"ce12796f6af75b8779d19fec3880291a19f5ed634d7ab06ea14f8a466f64d798\"",
+      "release": {
+        "tag_name": "1.1",
+        "published_at": "2025-05-14T12:20:37Z",
+        "body": "Fixed some minor bugs.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 7679005,
+            "name": "SnakeNX.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/abdelali221/SnakeNX/releases/download/1.1/SnakeNX.nro"
+          }
+        ]
+      }
+    },
+    "abysphalt/nx-dungeonrush": {
+      "checked": 1796830010,
+      "etag": "\"abb9a5c3d0086217dcc5c571f2d4b5f17caf6ea39ae17ef6eebb1ad2dc25cddd\"",
+      "release": {
+        "tag_name": "1.2.1",
+        "published_at": "2021-06-14T12:38:02Z",
+        "body": "Added icon\r\nAdded all the /res folder into the NRO.\r\nchanged text.txt file to config.ini\r\n\r\nkeep config.ini in the same folder as the NRO.\r\n\r\nYou can edit config.ini to change player 1 name\r\n\r\nRemoved networking",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 172,
+            "name": "config.ini",
+            "digest": null,
+            "browser_download_url": "https://github.com/abysphalt/nx-DungeonRush/releases/download/1.2.1/config.ini"
+          },
+          {
+            "state": "uploaded",
+            "size": 19701805,
+            "name": "nx-DungeonRush.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/abysphalt/nx-DungeonRush/releases/download/1.2.1/nx-DungeonRush.nro"
+          }
+        ]
+      }
+    },
+    "acnh-game/acnh-manager": {
+      "checked": 1796830010,
+      "etag": "\"8b7750114fdeb336c497f3d004f62186ad8b562962865e9f886d14da4bf8991f\"",
+      "release": {
+        "tag_name": "v2.4.7",
+        "published_at": "2026-12-06T15:18:50Z",
+        "body": "# ACNH-Manager 2.4.7\n\n发布范围：ACNH 3.0.3。\n\n## 内置 Game Agent\n\n- 内置 Game Agent：`1.15.11`\n- Agent commit：`8f49e87bc2a4`\n- Agent release tag：`release-1.15.11`\n- 新安装、离线安装与联网更新均使用正式签名验证过的 Agent 1.15.11\n\n2.4.7 从 acnh-agent 的 `release-1.15.11` 标签重新构建并导入，不读取开发工作树中的\n未提交改动。\n\n## 主要变化\n\n- 修复已经由 Agent 1.15.9 写成 schema 3 的 `agent.dat` 无法恢复配对的问题；\n- 同时兼容 1.15.8 和 1.15.10 使用的 schema 2，并把新文件统一规范化为不含\n  `update` 元数据的 schema 3；\n- 保留 1.15.9 的 MyDesign 空槽识别修复；\n- Agent 更新提示功能继续保持完全移除；\n- Manager 自身安装、卸载、快捷方式、游戏安装器与更新中心流程不变。\n\n## 升级说明\n\n- 2.4.6 用户可从现有更新中心升级到 2.4.7；\n- 已经使用 1.15.9 或 1.15.10 的已配对用户升级 Agent 后不需要重新扫码；\n- 发布 Manifest 同时指向 Agent 1.15.11 与 Manager 2.4.7，Gitee 镜像和 API 正式源保持\n  同一份内容；\n- 支持游戏仍只有 ACNH 3.0.3。\n\n## 验证范围\n\n- Agent 配置了 schema 2 与 1.15.9 schema 3 的兼容回归，覆盖配对、权限和自动打开设置；\n- Agent host tests、Python tests 与 `make audit` 通过；\n- 发布链重新构建 Agent、派生 NPDM、导入签名发布记录并构建 Manager NRO；\n- 双 Manifest 签名、NRO 内嵌内容、forwarder provenance 与版本化 NRO 自检通过；\n- API 正式源上传后执行公网回读，并运行全渠道分发检查。\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4360333,
+            "name": "acnh-manager-2.4.7.nro",
+            "digest": "sha256:845ee3648efffa606015171989f9e4286d008a6998968e02f2cc09cb40ad4e0f",
+            "browser_download_url": "https://github.com/acnh-game/acnh-manager/releases/download/v2.4.7/acnh-manager-2.4.7.nro"
+          }
+        ]
+      }
+    },
+    "adubbz/gag-order": {
+      "checked": 1796830010,
+      "etag": "\"1e63c3f350d0ec59ca9e7572a08d70b3a7eabe830a7820646f5f09d5aff32c6d\"",
+      "release": {
+        "tag_name": "0.1.0",
+        "published_at": "2018-05-31T03:51:30Z",
+        "body": "- Improved the user experience\r\n- Fixed hex printing\r\n- Fixed padding issues\r\n- Added an unpatch option",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 256197,
+            "name": "gag-order.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/Adubbz/Gag-Order/releases/download/0.1.0/gag-order.nro"
+          }
+        ]
+      }
+    },
+    "alicelr/megazeux": {
+      "checked": 1796830010,
+      "etag": "\"641c1168ec12d06cb8d07ff2e445e023127b78855f12101f3e879cca8076acff\"",
+      "release": {
+        "tag_name": "v2.93d",
+        "published_at": "2025-06-09T20:28:41Z",
+        "body": "Released on June 9th, 2025.\r\nRebuilt Emscripten on June 14th, 2025 to use Emscripten 3.1.73 and SDL2 to work around Emscripten breaking filesystem support.\r\n\r\n<details>\r\n<summary>Release archive SHA-256s (click to expand).</summary>\r\n\r\nWindows/DOS:\r\n```\r\n9a3ae910d75c4b5a5592248245ff3c9809a10a87ee7935b70297aa737f37643b  mzx293d-x64.debug.zip\r\n48872f89ed1859f08d576ac1b87b3194a7cff54ec0f4edf31cd04e9f753cc396  mzx293d-x64.zip\r\n25255b839d941f22a1272b1b79d12ffe1e751d9792bfff3842ef422c05e115fe  mzx293d-x86.debug.zip\r\n8075fb4b88b2091b2f6197027c3248ddaaef6dab3059bc4dc1d28d613c5f95ff  mzx293d-x86.zip\r\n1384ea8e7dd13238b5e7853960f6e166af8714ef61ef0995aec1644a6b67ca7c  mzx293d-djgpp.debug.zip\r\n699d9d8b99c2e443ecd30345b2a0456223037386b73449b1502cc5c0206dab70  mzx293d-djgpp.zip\r\n```\r\nmacOS:\r\n```\r\n7b0eb19a6040ff57ea2623f0243987255074ea2db3ce031e1cd91309a5bbaf85  mzx293d-compat.dmg\r\n96a3e9232bc11ebadaed6d24f2c18cfb3f06c3c1048e6ce1116ccbdd02927311  mzx293d-x64-arm.dmg\r\n```\r\nLinux:\r\n```\r\n3f0a966380b1e40b1a5f3246ca7855ad533e7c508ae50cd15837809f4065e331  megazeux_2.93.3-1ubuntu1_interim-amd64.deb\r\n5014bc875e7a17fc8f7e29ec23dcd2e78bb36e7e539cba43b1eedaea5c261d1b  megazeux_2.93.3-1ubuntu1_lts-amd64.deb\r\n19cd35787994dab763ca326702c7e802a30da35b04f46c02f5a994b0713832f2  megazeux_2.93.3+deb12+rpi1_raspbian-armhf.deb\r\nbe6dea38c5ef542423175a4e8522136db53ebd4b19fe73d6987c66eebe85d06d  megazeux_2.93.3+deb12_stable-amd64.deb\r\n00f49d120689313d78ebb97a32d4aa2b8806059bf4310b3ddb94c4865c9d61a8  megazeux_2.93.3+deb12_stable-i386.deb\r\ndff3688535d8967097b4a06d3c46f5e170fb401f7c4bda217014dc1f66bbbf98  megazeux-2.93d-1.fc41.x86_64.rpm\r\nd8b679bd3c4ee2dd99845acaf26b3b21f76c7fdabc9778f1c5caa5cdba9777c5  megazeux-debuginfo-2.93d-1.fc41.x86_64.rpm\r\nbb2670c3291842e056cee7cf19fc8f7fa96fe6d93d63025e15e833d8572b11ec  megazeux-debugsource-2.93d-1.fc41.x86_64.rpm\r\n0fcebe71fb888492f6a971bcdaa4a8b2f86f51e0603f65c32bd89fb96656a318  mzx293d.flatpak\r\n```\r\nOther:\r\n```\r\n5d9fc15dab7f5f51843cff35796170eb60ec0b24b783404024edf47298fd9cff  mzx293d-3ds.zip\r\n439d92641cdcc9bad27456b311c4e95822d50567c7acc41f2e64f7e094345b70  mzx293d-android.apk\r\nc361885b2699ab4886b6c3c06499795ce3b400423e843abb6cd7ef034a9f9d31  mzx293d-dreamcast.zip\r\n41f7c276dfe110dce9b63110509cf0dfdd49a79db63a7527672fe706a54806b2  mzx293d-emscripten-v2.zip\r\nbddcdc160719b79e501c78d86dc2d838cf083b6037a2889906c8ffb5f0385451  mzx293d-nds-blocksds.zip\r\ne74c2e4b649f0aee160d4404ed3387556cb15c40349f439aa4f2eccc447bd1cc  mzx293d-psp.zip\r\nf09c57ea56610faea3a4c669e567bd97b9774437c1f990385bc92bedb5f2e833  mzx293d-psvita.zip\r\n9192d5c3e1d32943d6ee265ded1a0bc0e7632ba8ca2ae0511b215c23cc8bdfb7  mzx293d-switch.zip\r\n5eb8ed9640b6f9af4f192e332ddd50a4ed8a57298d781478d782c6faf3417fb1  mzx293d-wiiu.zip\r\n3304f35dacc2d4e2cda3bf575060e244bff2fea508d735b1fe89bc0bbe0f88dd  mzx293d-wii.zip\r\n```\r\nSource:\r\n```\r\n33dd6bced55dcbe5dcaf89e640191ee4c70e7a63fd5b66a6150a59740f20bc29  mzx293dsrc.tar.xz\r\n```\r\n</details>",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 1754383,
+            "name": "megazeux-2.93d-1.fc41.x86_64.rpm",
+            "digest": "sha256:dff3688535d8967097b4a06d3c46f5e170fb401f7c4bda217014dc1f66bbbf98",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux-2.93d-1.fc41.x86_64.rpm"
+          },
+          {
+            "state": "uploaded",
+            "size": 2932218,
+            "name": "megazeux-debuginfo-2.93d-1.fc41.x86_64.rpm",
+            "digest": "sha256:d8b679bd3c4ee2dd99845acaf26b3b21f76c7fdabc9778f1c5caa5cdba9777c5",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux-debuginfo-2.93d-1.fc41.x86_64.rpm"
+          },
+          {
+            "state": "uploaded",
+            "size": 877644,
+            "name": "megazeux-debugsource-2.93d-1.fc41.x86_64.rpm",
+            "digest": "sha256:bb2670c3291842e056cee7cf19fc8f7fa96fe6d93d63025e15e833d8572b11ec",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux-debugsource-2.93d-1.fc41.x86_64.rpm"
+          },
+          {
+            "state": "uploaded",
+            "size": 1400216,
+            "name": "megazeux_2.93.3+deb12+rpi1_raspbian-armhf.deb",
+            "digest": "sha256:19cd35787994dab763ca326702c7e802a30da35b04f46c02f5a994b0713832f2",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux_2.93.3%2Bdeb12%2Brpi1_raspbian-armhf.deb"
+          },
+          {
+            "state": "uploaded",
+            "size": 1592504,
+            "name": "megazeux_2.93.3+deb12_stable-amd64.deb",
+            "digest": "sha256:be6dea38c5ef542423175a4e8522136db53ebd4b19fe73d6987c66eebe85d06d",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux_2.93.3%2Bdeb12_stable-amd64.deb"
+          },
+          {
+            "state": "uploaded",
+            "size": 1539732,
+            "name": "megazeux_2.93.3+deb12_stable-i386.deb",
+            "digest": "sha256:00f49d120689313d78ebb97a32d4aa2b8806059bf4310b3ddb94c4865c9d61a8",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux_2.93.3%2Bdeb12_stable-i386.deb"
+          },
+          {
+            "state": "uploaded",
+            "size": 1700290,
+            "name": "megazeux_2.93.3-1ubuntu1_interim-amd64.deb",
+            "digest": "sha256:3f0a966380b1e40b1a5f3246ca7855ad533e7c508ae50cd15837809f4065e331",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux_2.93.3-1ubuntu1_interim-amd64.deb"
+          },
+          {
+            "state": "uploaded",
+            "size": 1694662,
+            "name": "megazeux_2.93.3-1ubuntu1_lts-amd64.deb",
+            "digest": "sha256:5014bc875e7a17fc8f7e29ec23dcd2e78bb36e7e539cba43b1eedaea5c261d1b",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/megazeux_2.93.3-1ubuntu1_lts-amd64.deb"
+          },
+          {
+            "state": "uploaded",
+            "size": 2899136,
+            "name": "mzx293d-3ds.zip",
+            "digest": "sha256:5d9fc15dab7f5f51843cff35796170eb60ec0b24b783404024edf47298fd9cff",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-3ds.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 6213771,
+            "name": "mzx293d-android.apk",
+            "digest": "sha256:439d92641cdcc9bad27456b311c4e95822d50567c7acc41f2e64f7e094345b70",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-android.apk"
+          },
+          {
+            "state": "uploaded",
+            "size": 19167502,
+            "name": "mzx293d-compat.dmg",
+            "digest": "sha256:7b0eb19a6040ff57ea2623f0243987255074ea2db3ce031e1cd91309a5bbaf85",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-compat.dmg"
+          },
+          {
+            "state": "uploaded",
+            "size": 726065,
+            "name": "mzx293d-djgpp.debug.zip",
+            "digest": "sha256:1384ea8e7dd13238b5e7853960f6e166af8714ef61ef0995aec1644a6b67ca7c",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-djgpp.debug.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 3691099,
+            "name": "mzx293d-djgpp.zip",
+            "digest": "sha256:699d9d8b99c2e443ecd30345b2a0456223037386b73449b1502cc5c0206dab70",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-djgpp.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 1531707,
+            "name": "mzx293d-dreamcast.zip",
+            "digest": "sha256:c361885b2699ab4886b6c3c06499795ce3b400423e843abb6cd7ef034a9f9d31",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-dreamcast.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 1533275,
+            "name": "mzx293d-emscripten-v2.zip",
+            "digest": "sha256:41f7c276dfe110dce9b63110509cf0dfdd49a79db63a7527672fe706a54806b2",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-emscripten-v2.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 1555455,
+            "name": "mzx293d-nds-blocksds.zip",
+            "digest": "sha256:bddcdc160719b79e501c78d86dc2d838cf083b6037a2889906c8ffb5f0385451",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-nds-blocksds.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 1545893,
+            "name": "mzx293d-psp.zip",
+            "digest": "sha256:e74c2e4b649f0aee160d4404ed3387556cb15c40349f439aa4f2eccc447bd1cc",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-psp.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 4558227,
+            "name": "mzx293d-psvita.zip",
+            "digest": "sha256:f09c57ea56610faea3a4c669e567bd97b9774437c1f990385bc92bedb5f2e833",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-psvita.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 4901261,
+            "name": "mzx293d-switch.zip",
+            "digest": "sha256:9192d5c3e1d32943d6ee265ded1a0bc0e7632ba8ca2ae0511b215c23cc8bdfb7",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-switch.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 3474302,
+            "name": "mzx293d-wii.zip",
+            "digest": "sha256:3304f35dacc2d4e2cda3bf575060e244bff2fea508d735b1fe89bc0bbe0f88dd",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-wii.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 3163394,
+            "name": "mzx293d-wiiu.zip",
+            "digest": "sha256:5eb8ed9640b6f9af4f192e332ddd50a4ed8a57298d781478d782c6faf3417fb1",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-wiiu.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 9125395,
+            "name": "mzx293d-x64-arm.dmg",
+            "digest": "sha256:96a3e9232bc11ebadaed6d24f2c18cfb3f06c3c1048e6ce1116ccbdd02927311",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-x64-arm.dmg"
+          },
+          {
+            "state": "uploaded",
+            "size": 882322,
+            "name": "mzx293d-x64.debug.zip",
+            "digest": "sha256:9a3ae910d75c4b5a5592248245ff3c9809a10a87ee7935b70297aa737f37643b",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-x64.debug.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 4475928,
+            "name": "mzx293d-x64.zip",
+            "digest": "sha256:48872f89ed1859f08d576ac1b87b3194a7cff54ec0f4edf31cd04e9f753cc396",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-x64.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 822294,
+            "name": "mzx293d-x86.debug.zip",
+            "digest": "sha256:25255b839d941f22a1272b1b79d12ffe1e751d9792bfff3842ef422c05e115fe",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-x86.debug.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 4310177,
+            "name": "mzx293d-x86.zip",
+            "digest": "sha256:8075fb4b88b2091b2f6197027c3248ddaaef6dab3059bc4dc1d28d613c5f95ff",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d-x86.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 2120736,
+            "name": "mzx293d.flatpak",
+            "digest": "sha256:0fcebe71fb888492f6a971bcdaa4a8b2f86f51e0603f65c32bd89fb96656a318",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293d.flatpak"
+          },
+          {
+            "state": "uploaded",
+            "size": 4543612,
+            "name": "mzx293dsrc.tar.xz",
+            "digest": "sha256:33dd6bced55dcbe5dcaf89e640191ee4c70e7a63fd5b66a6150a59740f20bc29",
+            "browser_download_url": "https://github.com/MegaZeux/megazeux/releases/download/v2.93d/mzx293dsrc.tar.xz"
+          }
+        ]
+      }
+    },
+    "alphonseelric/flavortown": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "amarkham23/zelda-save-editor": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "anime0t4ku/mister-companion-nx": {
+      "checked": 1796830010,
+      "etag": "\"f17c4570fb9e35132c3f7e355d65f87c5c82695a28ccc4452b38a5ca2f8e65e2\"",
+      "release": {
+        "tag_name": "v1.0.4",
+        "published_at": "2026-06-10T13:41:22Z",
+        "body": "# MiSTer Companion NX v1.0.4\r\n\r\nThis update improves Companion Remote support.\r\n\r\n## Changes\r\n\r\n* Added MiSTer-side Remote Daemon version checking\r\n* Added Remote Daemon update support directly from GitHub\r\n* Improved handling when the installed daemon is outdated or has no version information\r\n* Remote controls are now disabled until the required daemon update is installed\r\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 1691157,
+            "name": "mister-companion-nx.nro",
+            "digest": "sha256:521961ec703e5d024c9472fee658064bb52402e20da4385cff8029c9f7d3c372",
+            "browser_download_url": "https://github.com/Anime0t4ku/mister-companion-nx/releases/download/v1.0.4/mister-companion-nx.nro"
+          }
+        ]
+      }
+    },
+    "antoinebou12/nxsand": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "arcdelta/melonds": {
+      "checked": 1796830010,
+      "etag": "\"b6bbb2fa3c64c93adcf12d53b0cb25edfea0e52741eee8b0d39b6407fb4e5be0\"",
+      "release": {
+        "tag_name": "7.2.1",
+        "published_at": "2025-11-19T01:59:30Z",
+        "body": "7.2.1 is not an actual update (and therefore, there were not any changes in the version of the program compared with the Gheovgos release). This is just a recompiled binary of the Release 7.2 using the latest libnx, in order to be compatible with HOS and AMS changes. ",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 3252598,
+            "name": "melonDS.nro",
+            "digest": "sha256:aa358df9261f8a7f160060fbaaf8b39c4b1d0a43cb72b608334f32c4cf8aef42",
+            "browser_download_url": "https://github.com/ArcDelta/melonDS/releases/download/7.2.1/melonDS.nro"
+          }
+        ]
+      }
+    },
+    "avellea/tamatool-nx": {
+      "checked": 1796830010,
+      "etag": "\"760c47ccfd2921c550d55b56af7bf93c962488dcf334c5dfbe7547dcd99e00d5\"",
+      "release": {
+        "tag_name": "1.0.0",
+        "published_at": "2024-07-11T15:04:11Z",
+        "body": "Everything works, but the screen is stretched. No idea why. May or may not fix.\r\n\r\nROM can be found in the README.\r\n\r\n**Full Changelog**: https://github.com/Avellea/tamatool-nx/commits/1.0.0",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4059465,
+            "name": "tamatool-nx.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Avellea/tamatool-nx/releases/download/1.0.0/tamatool-nx.zip"
+          }
+        ]
+      }
+    },
+    "averne/switchwave": {
+      "checked": 1796830010,
+      "etag": "\"62859dfd8c3cac859628b41843164086025d74aed2aa74c18327b7ed92f8b4c4\"",
+      "release": {
+        "tag_name": "v1.1.2",
+        "published_at": "2026-09-16T09:18:47Z",
+        "body": "Fix playback over USB FAT32/exFAT-formatted drives",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 13594365,
+            "name": "SwitchWave-1.1.2-e9a7737.zip",
+            "digest": "sha256:5d087ee92345236b271e216aa629bff9145d9329e9fb9c0a1e226170a34ab927",
+            "browser_download_url": "https://github.com/averne/SwitchWave/releases/download/v1.1.2/SwitchWave-1.1.2-e9a7737.zip"
+          }
+        ]
+      }
+    },
+    "averne/turnips": {
+      "checked": 1796830010,
+      "etag": "\"4c7c0159d60cfdef6a1ca514dad968e31952e27b13ab41fd8c3f85790d8ea08e\"",
+      "release": {
+        "tag_name": "v1.7.7",
+        "published_at": "2026-05-16T18:34:32Z",
+        "body": "Update Chinese translation",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 858444,
+            "name": "Turnips-1.7.7-6c8fda4.zip",
+            "digest": "sha256:11077bba053a2ee6778105676e793af48156f416536ffcf956d27347d982a90b",
+            "browser_download_url": "https://github.com/averne/Turnips/releases/download/v1.7.7/Turnips-1.7.7-6c8fda4.zip"
+          }
+        ]
+      }
+    },
+    "bakatrouble/sys-screenuploader": {
+      "checked": 1796830010,
+      "etag": "\"74a894ec1e50715092ec151558e57491e5a3a6697390b9c537cc229601ba7ffd\"",
+      "release": {
+        "tag_name": "v0.0.10",
+        "published_at": "2020-05-02T08:27:54Z",
+        "body": "* Logging was remade completely: added an option to clear logs on launch; format was changed; log file is now readable even while the sysmodule is running (mostly)\r\n* https://screenuploader.bakatrouble.me now supports placeholders for captions: `{date}`, `{time}` and {`title`}",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 775615,
+            "name": "sys-screenuploader.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/bakatrouble/sys-screenuploader/releases/download/v0.0.10/sys-screenuploader.zip"
+          }
+        ]
+      }
+    },
+    "bandithedoge/switch-pl": {
+      "checked": 1796830010,
+      "etag": "\"86f2d1d77fbd2ff686d7e8be70c3684e434986d1b17083cdc2b71b36a7507047\"",
+      "release": {
+        "tag_name": "1.6",
+        "published_at": "2021-07-18T10:32:13Z",
+        "body": "Yes, we are aware that this release comes exactly one year after the last one. No, it was not intended, but we thought it was funny. The next release date is scheduled around the summer season of 2036. Every time someone asks for ETA the date will be pushed by a week. \r\n\r\nThis release brings full support for 12.1.0 along with major improvements in our translation workflow.\r\n\r\n**NOTE: The zip was changed on July 18 2021 14:00 UTC+1. If you downloaded it before this date, download it again.**",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 365606,
+            "name": "switch-pl_1.6.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/bandithedoge/switch-pl/releases/download/1.6/switch-pl_1.6.zip"
+          }
+        ]
+      }
+    },
+    "bemardev/hekatebrew": {
+      "checked": 1796830010,
+      "etag": "\"b9c68511930e9110822c3e90e1ac739392a1a067fd6ca0d5c3668521e60f3937\"",
+      "release": {
+        "tag_name": "1.0",
+        "published_at": "2019-10-10T12:43:41Z",
+        "body": "#### Add option to define a hekate config or payload to autoboot (when launching HekateBrew)\r\n*(If autoboot is enabled, you have 3 seconds to press any key or touch the screen to cancel it)*",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4486710,
+            "name": "HekateBrew_1.0.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/bemardev/HekateBrew/releases/download/1.0/HekateBrew_1.0.zip"
+          }
+        ]
+      }
+    },
+    "bernardogiordano/pickr": {
+      "checked": 1796830010,
+      "etag": "\"8fc1ee4f5be88c2c590628fa280fa808153d2209b9f0f851778cb5228b758076\"",
+      "release": {
+        "tag_name": "1.1.1-1",
+        "published_at": "2018-07-17T20:04:30Z",
+        "body": "Fixes loading issues on latest Switch firmware versions.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 175392,
+            "name": "Pickr.3dsx",
+            "digest": null,
+            "browser_download_url": "https://github.com/FlagBrew/Pickr/releases/download/1.1.1-1/Pickr.3dsx"
+          },
+          {
+            "state": "uploaded",
+            "size": 209856,
+            "name": "Pickr.cia",
+            "digest": null,
+            "browser_download_url": "https://github.com/FlagBrew/Pickr/releases/download/1.1.1-1/Pickr.cia"
+          },
+          {
+            "state": "uploaded",
+            "size": 1464517,
+            "name": "Pickr.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/FlagBrew/Pickr/releases/download/1.1.1-1/Pickr.nro"
+          }
+        ]
+      }
+    },
+    "bmollot/liero": {
+      "checked": 1796830010,
+      "etag": "\"d225f767be8358169c313e3567cf4b6c3e202f0263ecac730f6e6a11af51ffd3\"",
+      "release": {
+        "tag_name": "1.39a_nx",
+        "published_at": "2018-07-12T22:02:45Z",
+        "body": "Just adds an icon to the NRO, and screenshots to the README.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 2002670,
+            "name": "openliero.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/bmollot/liero/releases/download/1.39a_nx/openliero.nro"
+          }
+        ]
+      }
+    },
+    "brewjs/switch": {
+      "checked": 1796830010,
+      "etag": "\"40d9ece7579118966e8dc38f56b7f33fdc14722380e89864d75b219482b8c386\"",
+      "release": {
+        "tag_name": "1.0",
+        "published_at": "2018-07-01T16:55:20Z",
+        "body": "# Dunno how to start? Read this!\r\n## ChangeLog of this huge version\r\n\r\n- UI improved:\r\n  - New dark blue theme, all graphics updated\r\n  - Main font changed from Tahoma to Roboto\r\n  - Use ZL and ZR to move between project blocks\r\n  - Use D-pad or joysticks to move between projects\r\n  - Select projects by A button or touching them\r\n  - Use L or R to display help\r\n  - Use + or - to exit to hbmenu\r\n- Brand, new remade API: (read documentation)\r\n  - Modules must be called by `require` function, Node-style\r\n  - Graphics module `gfx` replaced by `sdl`, now using SDL2 rendering\r\n  - System module `device` replaced by `nx`\r\n  - Global vars `__dirname` and `__filename` added (only if the source is loaded from a file)\r\n  - Some Node modules were partially added: `fs`, `os`, `path`, `process` (more will be added)\r\n  - New modules have been added, to port some basic C and C++ elements, which are `stdio` and `stdlib`.\r\n  - Within `sdl` module, audio support has been added because SDL2 supports audio: MP3, OGG, FLAC and WAV files can be played!\r\n  - More specific API stuff can be checked within the [documentation](https://brewjs.github.io)\r\n- Projects have also been changed:\r\n  - Now projects are identified by folders which have a `package.json` file inside, like Node and NPM do.\r\n  - Those JSON files should have this attributes: `name` (the project's name), `version` (the project's version), `description` (the project's description) and `main` (the entry source file to load, doesn't need to be `*.js` anymore).\r\n  - If the project doesn't have the JSON file, it won't be shown in the interpreter.\r\n- Can I use Brew.js API on my C/C++ homebrew app? Yes!\r\n  - Brew.js API's C++ core has been completely remade, so it can now be embedded with other C/C++ projects.\r\n  - IMPORTANT: You must have it's JS libraries stored somewhere, so that Brew.js accesses them. In this interpreter's case, they're stored inside RomFS (`\"romfs:/Lib\"`).\r\n  - Brew.js API searches there by default, so I recommend storing them there. Don't worry about RomFS, when Brew.js API is initialized it automatically enabled RomFS support, and disables it when it's exited.\r\n  - Brew.js API doesn't need a documentation, as it's main header (`\"Brew.js/Brew.js.h\"`) only has 4 functions: `Brew::Init(string Path)`, which initializes Brew.js API with given library path (`\"romfs:/Lib\"` by default); `Brew::Exit()`, which exits Brew.js API's services, `Brew::Evaluate(string Source)`, which evaluates JS source and returns the result as a string; and `Brew::EvaluateFile(string Path)`, which does the same as the previous function but from a source file, adding `__dirname` and `__filename` global vars. Enjoy embedding Brew.js API!\r\n- Yay, new examples!\r\n  - There are some new examples, as always, but this time there are even more. (audio player, simple notepad...)\r\n  - Obviously, all the examples have been updated to be useful with the new API.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4582438,
+            "name": "Brew.js.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/XorTroll/Brew.js/releases/download/1.0/Brew.js.nro"
+          },
+          {
+            "state": "uploaded",
+            "size": 911698,
+            "name": "BrewEmbed.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/XorTroll/Brew.js/releases/download/1.0/BrewEmbed.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 3210214,
+            "name": "Examples.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/XorTroll/Brew.js/releases/download/1.0/Examples.zip"
+          }
+        ]
+      }
+    },
+    "butt-fartington/switchcast": {
+      "checked": 1796830010,
+      "etag": "\"b1d7a5b792e28afbdb59fd8d184e3f09686a2bdae52c31817dab4930ef3befe0\"",
+      "release": {
+        "tag_name": "v0.4.4",
+        "published_at": "2026-08-01T02:08:03Z",
+        "body": "SwitchCast 0.4.4 brings the low-delay H.264 signaling validated in Chromecast mode to the native USB Dock path as well.\n\n### Highlights\n\n- Signals `max_num_reorder_frames = 0` and `max_dec_frame_buffering = 1` for the known Switch GRC H.264 stream in both Chromecast and USB Dock modes.\n- Rewrites the initial exact-match SPS and emits matching recovery SPS/PPS data with every IDR, while leaving unknown encoder configurations untouched.\n- Improves USB unplug/replug recovery with bounded transfer timeouts, cancellation, and stale-session isolation.\n- Shares and tests the SPS transformation across Cast fMP4 and USB Annex-B packetization.\n\nUse this release with the existing **SwitchCast Dock 0.1.16** image; the Pi does not need to be reflashed. Chromecast remains video-only, while USB Dock supports HDMI video and stereo PCM audio.\n\nInstall by extracting `SwitchCast-Standalone-v0.4.4.zip` to the SD-card root and rebooting the console. Do not run a separate SysDVR sysmodule alongside SwitchCast.\n\nSysDVR by exelix and its contributors is the principal foundation of SwitchCast. SwitchCast remains GPLv2 open-source software and retains the complete upstream attribution, license, and third-party notices.\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 205,
+            "name": "SwitchCast-Standalone-v0.4.4-SHA256SUMS.txt",
+            "digest": "sha256:f877fd1da5d5fd858ad630c7b00a6e7f361216f2dccbcf22aff846194eeeffb2",
+            "browser_download_url": "https://github.com/Butt-Fartington/SwitchCast/releases/download/v0.4.4/SwitchCast-Standalone-v0.4.4-SHA256SUMS.txt"
+          },
+          {
+            "state": "uploaded",
+            "size": 4343310,
+            "name": "SwitchCast-Standalone-v0.4.4-source.zip",
+            "digest": "sha256:42b2996066299a733806e5e7c2e252c4615f4411d48e4eff80880bb19e9ef2fd",
+            "browser_download_url": "https://github.com/Butt-Fartington/SwitchCast/releases/download/v0.4.4/SwitchCast-Standalone-v0.4.4-source.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 3421899,
+            "name": "SwitchCast-Standalone-v0.4.4.zip",
+            "digest": "sha256:4d74f7bfda7106f8231cbb50f6af7e0c4b8727dc310d04027cfc33fbb4ecc29d",
+            "browser_download_url": "https://github.com/Butt-Fartington/SwitchCast/releases/download/v0.4.4/SwitchCast-Standalone-v0.4.4.zip"
+          }
+        ]
+      }
+    },
+    "bvschaik/julius": {
+      "checked": 1796830010,
+      "etag": "\"2caf82e9c88870d7c9e23393eee3b62f2d1d5a99252d966fb150c399ce1ac144\"",
+      "release": {
+        "tag_name": "v1.8.0",
+        "published_at": "2025-07-31T17:46:57Z",
+        "body": "### General improvements\r\n\r\n- The game now enters military mode when going to a legion with hotkey\r\n- Water range is always shown when building a reservoir, even when it cannot be placed\r\n- Added on-screen notice when a screenshot is saved\r\n- Editor: allowed map editors to set player rank to \"Caesar\"\r\n- Campaign: Brundisium can now be played for 2 years after winning the mission\r\n- Added option to invert direction of right-click-to-drag-map\r\n- Added command line options:\r\n  - `--fullscreen` starts the game fullscreen\r\n  - `--display ID` start the game on the specified display; ID starts counting from 0\r\n- Android: enabled setting display scale on tablets\r\n- Windows: improved fullscreen handling: the game no longer scrolls when the mouse moves out of the window on Alt-Tab\r\n\r\n### Language improvements\r\n\r\n- Added support for Czech, Greek and Japanese\r\n- Added support for Russian editor files\r\n\r\n### Bugfixes\r\n\r\n- Fixed clone building hotkey not honoring disallowed buildings\r\n- Fixed crash when Caesar 3 settings contain an invalid advisor\r\n- Fixed sounds in videos on big endian systems\r\n- Fixed multiple horn sounds on large invasions\r\n- Fixed water buildings sometimes getting corrupted\r\n- Fixed trees not forming forest on elevation\r\n- Fixed visual inconsistencies on some building animations\r\n- Fixed Android app not honoring rotation lock\r\n\r\n### Technical improvements\r\n\r\n- Upgraded SDL to 2.32.8, SDL_mixer to 2.8.1\r\n- Android: upgraded build tools and SDK version",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 9323591,
+            "name": "julius-1.8.0-android.apk",
+            "digest": "sha256:f5a0226e458da9f75efa4f704c0e654ed3ea764c468079b90c39cdf5d4856adb",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-android.apk"
+          },
+          {
+            "state": "uploaded",
+            "size": 1149217,
+            "name": "julius-1.8.0-emscripten.zip",
+            "digest": "sha256:5be6448c104d23568bca469cd3bc342003da41b253d82be3c1c2f3734b1685af",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-emscripten.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 743465,
+            "name": "julius-1.8.0-linux-x86_64.zip",
+            "digest": "sha256:0e7fa24b52c068d906e9635ee6b9d88f18829193ac724ae704598f0433a20f53",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-linux-x86_64.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 8104440,
+            "name": "julius-1.8.0-linux.AppImage",
+            "digest": "sha256:904de2fc11a653b49428ad9009b5ba1ddba29dbd289141841db9dee15eb60686",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-linux.AppImage"
+          },
+          {
+            "state": "uploaded",
+            "size": 2815648,
+            "name": "julius-1.8.0-linux.flatpak",
+            "digest": "sha256:c8459fb294d30c3d1e0265a9775379c34bd3ebb32c969ef3dc840ac2eced85ab",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-linux.flatpak"
+          },
+          {
+            "state": "uploaded",
+            "size": 5340503,
+            "name": "julius-1.8.0-mac.dmg",
+            "digest": "sha256:457686314e1c4b819f1d7fd9af0b1edf63f072832d1aa01366bec4f481a88d93",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-mac.dmg"
+          },
+          {
+            "state": "uploaded",
+            "size": 8159940,
+            "name": "julius-1.8.0-source.tar.gz",
+            "digest": "sha256:e479e0b60074497b3e81b30749e040c423f493d469d630a774c06b3d61d91159",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-source.tar.gz"
+          },
+          {
+            "state": "uploaded",
+            "size": 8457487,
+            "name": "julius-1.8.0-source.zip",
+            "digest": "sha256:a19f86ca4af0ffad7d7fb79a392b04cd71049a7311a8ae030aa8a0dd1c4ba67b",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-source.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 3851976,
+            "name": "julius-1.8.0-switch.zip",
+            "digest": "sha256:070274c5bf592f54803f1db9c748c882d12beb98ce423682276b51ed4d165522",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-switch.zip"
+          },
+          {
+            "state": "uploaded",
+            "size": 2838611,
+            "name": "julius-1.8.0-vita.vpk",
+            "digest": "sha256:f78d166dd06b0bf8af869ce11bcc78c7534603d7a2b17156fb12104165ea83e1",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-vita.vpk"
+          },
+          {
+            "state": "uploaded",
+            "size": 1738805,
+            "name": "julius-1.8.0-windows.zip",
+            "digest": "sha256:1ccfd0660f33e39d2ec23f192f6a9d1aff76267ba2b1ec6d31651de3bfdc12c5",
+            "browser_download_url": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-windows.zip"
+          }
+        ]
+      }
+    },
+    "c0ck3r/xrick": {
+      "checked": 1796830010,
+      "etag": "\"9fd23e64450f8f4cc747b4825c2e0a4e9c84b1b10a699a047d22b803aa807eb9\"",
+      "release": {
+        "tag_name": "0.0.1",
+        "published_at": "2019-08-26T15:15:04Z",
+        "body": "# Instructions\r\nWalk through the maps, avoid traps, kill the Bad Guys ... and try to stay alive long enough to accomplish your mission!\r\n\r\nRick can fire bullets, lay sticks of dynamite, walk, crawl, climb, and also poke walls or Bad Guys with his stick. Poking walls can trigger traps, open doors, etc. although sometime a dynamite stick or a bullet is needed ... go figure. Rick starts with six bullets in his gun, and six sticks of dynamite, as shown by the icons at the top of the screen.\r\n\r\n# Controls\r\nUse the D-Pad to control Rick and use the following action combinations\r\n\r\nB+UP = fire a bullet.\r\nB+DOWN = lay a stick of dynamite \r\nB+LEFT, B+RIGHT = poke a wall (or anything else) with your stick \r\n\r\n ",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4279202,
+            "name": "xrick.0.0.1.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/C0Ck3r/xrick/releases/download/0.0.1/xrick.0.0.1.zip"
+          }
+        ]
+      }
+    },
+    "capsterx-switch/abuse": {
+      "checked": 1796830010,
+      "etag": "\"12b713113779c32a86a74b4ebf40d737f885c920d328d8a4cb8cfbfacf19f973\"",
+      "release": {
+        "tag_name": "v0.8r3",
+        "published_at": "2020-11-14T02:41:35Z",
+        "body": "This should hopefully fix the odd aspect ratio 320x200 does. Along with remapping ZR/ZL",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 63224357,
+            "name": "abuse-0.8r3.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/capsterx-switch/abuse/releases/download/v0.8r3/abuse-0.8r3.zip"
+          }
+        ]
+      }
+    },
+    "capsterx-switch/broguece": {
+      "checked": 1796830010,
+      "etag": "\"1ed79f149338057ec88c09c98f623365aeaabb61306e5926d656ffab859fb3c4\"",
+      "release": {
+        "tag_name": "v1.9.2-r2",
+        "published_at": "2020-11-23T18:12:59Z",
+        "body": "The default key mapping has been changed to\r\nA = ENTER\r\nB = ESC\r\nX = CTRL-I\r\nDUP = UP\r\nDRIGHT = RIGHT\r\nDDOWN = DOWN\r\nDLEFT = LEFT\r\nR = CTRL-Z\r\nL = CTRL-Z\r\n\r\nI also added a icon",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4425335,
+            "name": "BrogueCE-1.9.2-r2.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/capsterx-switch/BrogueCE/releases/download/v1.9.2-r2/BrogueCE-1.9.2-r2.zip"
+          }
+        ]
+      }
+    },
+    "capsterx-switch/systemshock": {
+      "checked": 1796830010,
+      "etag": "\"b29145e5797549ddeec78b08671c1cc4e79c87ba5d125c7936d74df8239f3be1\"",
+      "release": {
+        "tag_name": "v0.8.2-r5",
+        "published_at": "2020-12-22T19:16:01Z",
+        "body": "Fixing a crash when audio log was playing and you pressed keys.  Also fixed a bug if you paused with the audio log playing.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 4153281,
+            "name": "systemshock-v0.8.2-r5.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/capsterx-switch/systemshock/releases/download/v0.8.2-r5/systemshock-v0.8.2-r5.zip"
+          }
+        ]
+      }
+    },
+    "capsterx-switch/vanilla-conquer": {
+      "checked": 1796830010,
+      "etag": "\"f16d3313c7e579775632bf3f0fe298b436ec7dc6635b15d0b02afaba06e95c70\"",
+      "release": {
+        "tag_name": "v0-r6",
+        "published_at": "2021-01-02T03:23:59Z",
+        "body": "This removes a huge vtable hack to replace cnc save/load games with a similar (hack) as redalert uses",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 10538472,
+            "name": "cnc-redalert-v0-r6.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/capsterx-switch/Vanilla-Conquer/releases/download/v0-r6/cnc-redalert-v0-r6.zip"
+          }
+        ]
+      }
+    },
+    "capsterx/solarus": {
+      "checked": 1796830010,
+      "etag": "\"665228f616e1d82f6bcc4f88f3f31763efa42d43637b3aac3f0238d49226874f\"",
+      "release": {
+        "tag_name": "v0.4.3-luajit",
+        "published_at": "2021-02-22T03:59:23Z",
+        "body": "Switching to use switch-utils keymapper for configurable keys per-game",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 5631096,
+            "name": "solarus-v0.4.3-luajit-1.6.4.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/capsterx/solarus/releases/download/v0.4.3-luajit/solarus-v0.4.3-luajit-1.6.4.zip"
+          }
+        ]
+      }
+    },
+    "carstene1ns/hexgem": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "carstene1ns/super-methane-brothers": {
+      "checked": 1796830010,
+      "etag": "\"3fd35bfb1681bb029a7f684faa1d2db7fca4116b4b1358a5426afea301ae015d\"",
+      "release": {
+        "tag_name": "release_1",
+        "published_at": "2014-06-27T02:00:24Z",
+        "body": "Reupload from bitbucket.\n",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 3639341,
+            "name": "super-methane-brothers_gamecube_r1.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/carstene1ns/super-methane-brothers/releases/download/release_1/super-methane-brothers_gamecube_r1.zip"
+          }
+        ]
+      }
+    },
+    "caseif/skymm-nx": {
+      "checked": 1796830010,
+      "etag": "\"507879126a299e063cc79a78bb6f91b71c80444c3e28bc3941cabecbaa083851\"",
+      "release": {
+        "tag_name": "1.1.2",
+        "published_at": "2020-07-03T04:29:57Z",
+        "body": "SkyMM-NX v1.2 fixes issues with the Atmosphere version check, and fixes compilation against newer libnx versions.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 906036,
+            "name": "SkyMM-NX.nro",
+            "digest": null,
+            "browser_download_url": "https://github.com/caseif/SkyMM-NX/releases/download/1.1.2/SkyMM-NX.nro"
+          }
+        ]
+      }
+    },
+    "cathery/sys-ftpd-light": {
+      "checked": 1796830010,
+      "etag": "\"961810f0a374b4a0cca163cefae6006923d814a34116b81ee2291e629eaef971\"",
+      "release": {
+        "tag_name": "1.0.5",
+        "published_at": "2024-11-06T18:53:57Z",
+        "body": "Changelog:\r\n   - Updated to work with latest Atmosphere/FW (19.0.0)\r\n\r\nMake sure to update your console to [Atmosphere 1.8.0](https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.8.0-prerelease)! Otherwise the sysmodule might not start up.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 130642,
+            "name": "sys-ftpd-1.0.5.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/cathery/sys-ftpd/releases/download/1.0.5/sys-ftpd-1.0.5.zip"
+          }
+        ]
+      }
+    },
+    "cesura/nxsh": {
+      "checked": 1796830010,
+      "etag": "",
+      "release": {}
+    },
+    "ch0ww/odamex": {
+      "checked": 1796830010,
+      "etag": "\"4640930a698529d361907946a16355184b70d00b4deecfd65e55d9ce4c19dbf4\"",
+      "release": {
+        "tag_name": "switch081-v3",
+        "published_at": "2019-09-15T23:10:08Z",
+        "body": "- **Updated with the latest libnx libraries, for 9.0 support.**\r\n- Automap is now bound by default to (-) instead of RSHOULDER.\r\n- Fix for bug #1280 (forced colors after switching teams aren't properly refreshed)\r\n- Fix team scores increasing during warmup\r\n- Fix callvote arguments being case-sensitive\r\n- (unsure if will be felt or not) mouse support is disabled because of the latest update.\r\n- <devs only> compiling Odamex is now easier since it is integrated within the CMake file.",
+        "assets": [
+          {
+            "state": "uploaded",
+            "size": 6312580,
+            "name": "odamex-081-rev3.zip",
+            "digest": null,
+            "browser_download_url": "https://github.com/Ch0wW/odamex/releases/download/switch081-v3/odamex-081-rev3.zip"
+          }
+        ]
+      }
+    }
+  },
+  "overlays": {}
+}
