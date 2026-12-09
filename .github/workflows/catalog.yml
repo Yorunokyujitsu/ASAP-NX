@@ -15,7 +15,7 @@ concurrency:
 jobs:
   Update-Catalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
 
     steps:
       - name: Checkout catalog branch
@@ -627,8 +627,9 @@ jobs:
           TARGET = Path('hbappstore.json')
           CACHE = Path('hbappstore_cache.json')
           LIMIT = 64 * 1024 * 1024
-          MAX_CHECKS = 40
-          DEADLINE = time.monotonic() + 150
+          MANUAL = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
+          DEADLINE = time.monotonic() + 1800
+          SCAN_INTERVAL = 6 * 3600
           TOKEN = os.environ.get('GH_TOKEN', '')
           
           class RateLimited(Exception):
@@ -767,6 +768,16 @@ jobs:
               return matches[0] if len(matches) == 1 and len(candidates) <= 8 else None
           
           def main():
+              cache = load(CACHE, {})
+              now = int(time.time())
+              last_completed = cache.get('last_scan_completed', 0)
+              pending = cache.get('pending_repos', [])
+              if not MANUAL and TARGET.exists() and not pending and last_completed and now - last_completed < SCAN_INTERVAL:
+                  print(f'HB App Store: skipped; next full scan in {SCAN_INTERVAL - (now - last_completed)} seconds')
+                  return
+              if now < cache.get('blocked_until', 0):
+                  print('HB App Store: waiting for GitHub API rate-limit reset')
+                  return
               data, _ = fetch(BASE + '/repo.json', 16 * 1024**2)
               catalog = json.loads(data); packages = catalog.get('packages')
               if not isinstance(packages, list) or not 0 < len(packages) <= 20000: raise ValueError('Invalid packages')
@@ -780,10 +791,15 @@ jobs:
                   repo = repository(p)
                   if repo: grouped.setdefault(repo, []).append(p)
               now = int(time.time()); checked = 0; blocked_until = cache.get('blocked_until', 0)
-              for repo in sorted(grouped, key=lambda r: (repos.get(r, {}).get('checked', 0), r)):
-                  if now < blocked_until or checked >= MAX_CHECKS or time.monotonic() > DEADLINE: break
+              if MANUAL or not pending or not TARGET.exists():
+                  pending = sorted(grouped, key=lambda r: (repos.get(r, {}).get('checked', 0), r))
+              else:
+                  pending = list(dict.fromkeys(r for r in pending if r in grouped))
+              remaining = set(pending)
+              print(f'HB App Store: mode={"manual" if MANUAL else "scheduled"}, limit={len(pending)}, interval=6h')
+              for repo in pending:
+                  if int(time.time()) < blocked_until or time.monotonic() > DEADLINE: break
                   previous = repos.get(repo, {})
-                  if now - previous.get('checked', 0) < 3600: continue
                   checked += 1
                   try:
                       r, etag = release(repo, previous)
@@ -801,6 +817,10 @@ jobs:
                       blocked_until = e.until; print(f'::warning::HB App Store paused: {e}'); break
                   except Exception as e:
                       repos[repo] = {**previous, 'checked': now}; print(f'::warning::{repo}: {type(e).__name__}: {e}')
+                  if time.monotonic() > DEADLINE: break
+                  remaining.discard(repo)
+              if not remaining:
+                  last_completed = int(time.time())
               applied = 0
               for p in packages:
                   record = overlays.get(p['name'], {})
@@ -809,8 +829,8 @@ jobs:
                       p.update(fields); applied += 1
               # Prune removed apps and repositories; preserve all last verified overlays on API failure.
               save(TARGET, catalog)
-              save(CACHE, {'blocked_until': blocked_until, 'repos': {r:v for r,v in repos.items() if r in grouped}, 'overlays': {n:v for n,v in overlays.items() if n in names}})
-              print(f'HB App Store: {len(packages)} packages, {checked} repositories checked, {applied} verified upstream updates')
+              save(CACHE, {'last_scan_completed': last_completed, 'pending_repos': [r for r in pending if r in remaining], 'blocked_until': blocked_until, 'repos': {r:v for r,v in repos.items() if r in grouped}, 'overlays': {n:v for n,v in overlays.items() if n in names}})
+              print(f'HB App Store: {len(packages)} packages, {checked} repositories checked, {applied} verified upstream updates, {len(remaining)} repositories pending')
           
           if __name__ == '__main__': main()
           PYCODE
