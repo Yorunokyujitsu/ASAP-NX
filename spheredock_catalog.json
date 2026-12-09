@@ -8,7 +8,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/latest/download/dbi_ko.zip",
       "size": 7865269,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9197
+      "download_count": 9272
     },
 
     "EdiZon-Overlay": {
@@ -70,7 +70,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801095
+      "download_count": 801274
     },
 
     "NX-FanControl": {
@@ -92,7 +92,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131626
+      "download_count": 131685
     },
 
     "ovl-sysmodules": {
@@ -125,7 +125,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 308958
+      "download_count": 309089
     },
 
     "Status-Monitor-Overlay": {
@@ -148,7 +148,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 33929
+      "download_count": 33994
     },
 
     "Ultrahand-Overlay": {
@@ -1167,7 +1167,8 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8266420
+      "download_count": 8267722,
+      "release_notes": "![hekate-nyx-banner](https://user-images.githubusercontent.com/3665130/60391760-bc1e8c00-9afe-11e9-8b7a-b065873081b2.png)\r\n\r\n**Supports booting ALL current CFWs, Android, Linux and payload tools.**\r\n**No more SD card removals**\r\n\r\n### Latest HOS supported: 23.5.0\r\n\r\n**Updated** to fix fat32 NOGC at 2026/11/11 UTC 20:50\r\n\r\nhekate v6.5.5 changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\n\r\n\r\nemuMMC Changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\nAs always based on https://github.com/m4xw/emuMMC\r\n\r\n\r\n\r\nNyx v1.9.5 changes\r\n-------------\r\n- **HOS 23.5.0 support**\r\n\r\nFAQ\r\n-------------\r\n\r\n<details>\r\n    <summary>Click to expand FAQ notes</summary>\r\n\r\n- **Which Linux/Android distributions are supported in Partition Manager?**\r\n For L4T Linux you can use the official Ubuntu Bionic 3.4.0 and newer or any other supported distro.\r\n For android you can get Android 11 (legacy) or 13/14 (dynamic) or newer.\r\n\r\n- **I don't care about emuMMC/Linux/Android. Can the Part manager be used for something else?**\r\n Yes. You can still reformat your SD card to a single FAT32 partition.\r\n You can even use it when you have exFAT and you want to format to FAT32.\r\n It is also suggested to format your sd card via hekate. That's because it prepares it for **performance**. something that many partitioning tools neglect.\r\n</details>\r\n\r\n\r\n\r\nNotes\r\n-------------\r\n\r\nCheck [readme.md](./README.md) for more.\r\n\r\n**NOTE:**\r\nFor maximum performance of UMS in Windows, you need to run `nyx_usb_max_rate__run_only_once_per_windows_pc.reg`, only once per PC you have.\r\nIt only affects hekate's usb device. You can also view that file with text editor and see what it does. Linux/Mac OS users do not need that.\r\n\r\n# How to update:\r\n- Drag n drop `bootloader` folder into sd card root and hit merge/replace.\r\n **No need to delete that folder first**, especially if you want your configs and payloads.\r\n- You can choose to update your RCM injection device or PC with the new `hekate_ctcaer_x.x.x.bin` or not.\r\n  In any case, `bootloader/update.bin`, will be checked and if newer it will get loaded.\r\n  `update.bin` is hekate and it is already copied with the `bootloader` folder drag n drop update process.\r\n\r\n\r\n# Download:"
     },
 
     "Atmosphere": {
@@ -1179,7 +1180,8 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12433425
+      "download_count": 12434686,
+      "release_notes": "**1.12.2** is Atmosphère's ninety-fifth official release.\r\n\r\n**Please be sure to update fusee when upgrading to 1.12.2**. fusee-primary no longer exists, and will not work any more.\r\n\r\n**Note**: `fusee.bin` was updated on 2026/11/13 at 12:08 PM PDT to fix a failure to apply a nogc patch on 23.5.0. The updated fusee has a sha256 hash prefix of `E8B8D926D5...`\r\n\r\nWith thanks to the @switchbrew team, Atmosphère 1.12.2 is bundled with [hbl](https://github.com/switchbrew/nx-hbloader) 2.4.5, and [hbmenu](https://github.com/switchbrew/nx-hbmenu) 3.6.1.\r\n\r\nThe following was changed since the last release:\r\n* Basic support was added for 23.5.0.\r\n* General system stability improvements to enhance the user's experience.\r\n\r\nAnd the following was changed in 1.12.0:\r\n* Support was added for 23.0.0.\r\n* Special thanks to @alula for handling the implementation of several kernel changes.\r\n    * The console should boot and atmosphère should be fully functional.\r\n    * **Please note**: As a result of changes made to nintendo's software in 23.0.0, there is even less memory available for custom system modules.\r\n        * The amount of memory we can steal from the applet pool has been reduced beyond 7MB and we can no longer launch browser applets (e.g.: eshop) without crashing.\r\n        * To compensate for this, a set of patches for the browser applets has been introduced.\r\n            * Thanks to the redesign of the browser applets in 22.0.0 there are only 3 applets we need to worry about: systemWeb, openWeb and LibAppletOff.\r\n            * With the added burden of maintaining patches for these applets, we can reclaim around 9MB of reserved memory by patching out their allocations.\r\n            * This memory is provably unused and stealing it should not affect the browser applets in any way as the applets themselves tag it as reserved and never access it.\r\n            * As a result, the memory available for custom system modules has been experimentally increased to 16MB.\r\n            * Preliminary testing has seemingly shown no downsides to the overall functioning of the OS and the browser applets in particular.\r\n            * Nonetheless, please report any issues you may face to ensure no edge cases have been missed and to determine if the memory amount needs to be adjusted. \r\n            * These patches may be deprecated at any point in the future if a better solution is devised.     \r\n    * `exosphère` was updated to reflect the latest official secure monitor behavior.\r\n        * A new ConfigItem was added to the secure monitor for the first time since firmware 5.0.0.\r\n    * `mesosphère` was updated to reflect the latest official kernel behavior.\r\n        * The kernel now supports a 42bit wide address space.\r\n        * A new memory region dubbed ShadowStack has been introduced.\r\n        * Kernel RNG was changed to CTR-DRBG.\r\n    * `boot` was updated to reflect the latest official behavior and to implement a previously missing change.\r\n        * The way battery i2c shutdown was being enabled changed in firmware 18.0.0 and we missed it.\r\n        * It is possible this might have been related to a known battery draining issue reported to have started around firmware 18.0.0. Further testing will be needed to confirm.\r\n    * `loader` was updated to reflect the latest official behavior.\r\n    * `erpt` was updated to reflect the latest official behavior.\r\n    * `pgl` was updated to reflect the latest official behavior.\r\n    * `ro` was updated to reflect the latest official behavior.\r\n        * NROs can now be lz4 frame compressed.\r\n* ZBIC compresison/decompression has been properly implemented. Applications using it should now launch and work properly.\r\n* A dockerfile has been added to atmosphère (thanks @alula).\r\n* R_DISCARD macro has been adopted across the entire codebase where applicable. This finishes the work started in version 1.10.0 and eliminates the nodiscard warnings during compilation.\r\n* General system stability improvements to enhance the user's experience.\r\n\r\nFor information on the featureset supported by 1.12, please see [the official release notes](https://github.com/Atmosphere-NX/Atmosphere/releases/tag/1.12.0)."
     }
   }
 }
