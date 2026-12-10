@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8272060,
+      "download_count": 8269494,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -104,7 +104,6 @@
         "exosphere_content": "[exosphere]\ndebugmode=1\ndebugmode_user=0\ndisable_user_exception_handlers=0\nenable_user_pmu_access=0\nenable_mem_mode=0\nblank_prodinfo_sysmmc=0\nblank_prodinfo_emummc=1\nallow_writing_to_cal_sysmmc=0\nlog_port=0\nlog_baud_rate=115200\nlog_inverted=0\n"
       }
     },
-
     "Atmosphere": {
       "auto_update": true,
       "author": "Atmosphere-NX",
@@ -114,7 +113,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12439527,
+      "download_count": 12436682,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -247,7 +246,6 @@
       }
     }
   },
-
   "ASAP": {
     "DBI": {
       "auto_update": true,
@@ -258,7 +256,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9417,
+      "download_count": 9320,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -319,7 +317,6 @@
         "binary": "switch/DBI/DBI.nro"
       }
     },
-
     "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, ppkantorski, ASAP-NX",
@@ -371,7 +368,6 @@
         "uninstall_allowed": true
       }
     },
-
     "emuiibo": {
       "auto_update": true,
       "author": "XorTroll, ASAP-NX",
@@ -425,7 +421,6 @@
         "uninstall_allowed": true
       }
     },
-
     "FPSLocker": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -484,7 +479,6 @@
         "uninstall_allowed": true
       }
     },
-
     "Horizon-OC": {
       "auto_update": true,
       "author": "Horizon-OC, ASAP-NX",
@@ -537,7 +531,6 @@
         "uninstall_allowed": true
       }
     },
-
     "MissionControl": {
       "auto_update": true,
       "author": "ndeadly",
@@ -547,7 +540,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801821,
+      "download_count": 801512,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -603,7 +596,6 @@
         "uninstall_allowed": true
       }
     },
-
     "NX-FanControl": {
       "auto_update": true,
       "author": "Zathawo, ppkantorski, ASAP-NX",
@@ -656,7 +648,6 @@
         "uninstall_allowed": true
       }
     },
-
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
@@ -665,7 +656,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131926,
+      "download_count": 131794,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -709,7 +700,6 @@
         "uninstall_allowed": true
       }
     },
-
     "ovl-sysmodules": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski, ASAP-NX",
@@ -761,7 +751,6 @@
         "uninstall_allowed": true
       }
     },
-
     "ReverseNX-RT": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -814,7 +803,6 @@
         "uninstall_allowed": true
       }
     },
-
     "SaltyNX": {
       "auto_update": true,
       "author": "shinyquagsire23, masagrator",
@@ -823,7 +811,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309561,
+      "download_count": 309293,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -867,7 +855,6 @@
         "uninstall_allowed": true
       }
     },
-
     "Status-Monitor-Overlay": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -920,7 +907,6 @@
         "uninstall_allowed": true
       }
     },
-
     "sys-con": {
       "auto_update": true,
       "author": "cathery, o0Zz",
@@ -930,7 +916,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34186,
+      "download_count": 34065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -995,7 +981,6 @@
         "uninstall_allowed": true
       }
     },
-
     "Ultrahand-Overlay": {
       "auto_update": true,
       "author": "ppkantorski, ASAP-NX",
@@ -1047,7 +1032,6 @@
       }
     }
   },
-
   "L4T": {
     "Android TV": {
       "auto_update": false,
@@ -1091,7 +1075,6 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android TV 環境。  \n以控制器操作為主的電視介面支援媒體播放及相容應用程式。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
-
     "Android Tablet": {
       "auto_update": false,
       "version": "22.2-261108",
@@ -1134,7 +1117,6 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android 平板環境。  \n以觸控操作為主的介面支援相容的 Android 應用程式及多媒體功能。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
-
     "Ubuntu Noble": {
       "auto_update": false,
       "version": "24.04-NOBLE",
@@ -1177,7 +1159,6 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 24.04 Noble Numbat LTS。  \n提供桌面環境、Linux 應用程式及開發工具。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
-
     "Ubuntu Jammy": {
       "auto_update": false,
       "version": "22.04-JAMMY",
@@ -1220,7 +1201,6 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 22.04 Jammy Jellyfish LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n較早的 LTS 版本；如需更新的 Ubuntu 環境，請考慮 Noble。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
-
     "Ubuntu Bionic": {
       "auto_update": false,
       "version": "18.04-BIONIC",
@@ -1263,7 +1243,6 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 18.04 Bionic Beaver LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n舊版 LTS。請確認軟體相容性及安全性更新的可用性。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
-
     "Lakka": {
       "auto_update": false,
       "version": "AARCH64-6.1",
@@ -1307,7 +1286,6 @@
       }
     }
   },
-
   "Firmware": {
     "Horizon OS": {
       "auto_update": true,
@@ -2264,13 +2242,68 @@
       ]
     }
   },
-
   "Emulators": {
+    "ARMSX2-NaGaa95": {
+      "auto_update": false,
+      "title": "ARMSX2 (NaGaa95)",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/ARMSX2-nx",
+      "version": "1.0.2",
+      "description": {
+        "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
+        "en-GB": "PlayStation 2 emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/ARMSX2-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png"
+    },
+    "ARMSX2-PalindromicBreadLoaf": {
+      "auto_update": false,
+      "title": "ARMSX2 (PalindromicBreadLoaf)",
+      "category": "emu",
+      "source_url": "https://github.com/PalindromicBreadLoaf/ARMSX2-NX",
+      "version": "3.0.0",
+      "description": {
+        "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
+        "en-GB": "PlayStation 2 emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "PalindromicBreadLoaf/ARMSX2-NX",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png"
+    },
+    "Autorun": {
+      "auto_update": false,
+      "title": "Autorun",
+      "category": "emu",
+      "source_url": "https://github.com/danfromtico/autorun",
+      "version": "test-build-4",
+      "description": {
+        "en-US": "Windows emulator or runtime for Nintendo Switch.",
+        "en-GB": "Windows emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "danfromtico/autorun",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png"
+    },
     "AXChip8": {
       "auto_update": false,
+      "title": "AXChip8",
       "author": "darkxex",
-      "repository": "darkxex/AXChip8",
-      "asset_pattern": "^AXChip8\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/darkxex/AXChip8/releases",
+      "license": "n/a",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/AXChip8.png",
       "description": {
@@ -2286,11 +2319,9 @@
         "binary": "switch/AXChip8/AXChip8.nro",
         "extract_dir": "switch/AXChip8"
       },
-      "title": "AXChip8",
-      "category": "emu",
-      "source_url": "https://github.com/darkxex/AXChip8/releases",
-      "license": "n/a",
       "install_ready": false,
+      "repository": "darkxex/AXChip8",
+      "asset_pattern": "^AXChip8\\.nro$",
       "candidate": {
         "version": "1.0",
         "download": "https://github.com/darkxex/AXChip8/releases/download/1.0/AXChip8.nro",
@@ -2300,11 +2331,31 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
+    "Cemu": {
+      "auto_update": false,
+      "title": "Cemu",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/Cemu-nx",
+      "version": "1.3.4",
+      "description": {
+        "en-US": "Wii U emulator or runtime for Nintendo Switch.",
+        "en-GB": "Wii U emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/Cemu-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png"
+    },
     "CHIP8": {
       "auto_update": false,
+      "title": "CHIP8-NX",
       "author": "marice",
-      "repository": "Marice/CHIP8-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Marice/CHIP8-NX/releases",
+      "license": "Copyright",
       "version": "v0.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
       "description": {
@@ -2319,18 +2370,150 @@
         "uninstall_allowed": true,
         "binary": "switch/CHIP8-NX.nro"
       },
-      "title": "CHIP8-NX",
-      "category": "emu",
-      "source_url": "https://github.com/Marice/CHIP8-NX/releases",
-      "license": "Copyright",
       "install_ready": false,
+      "repository": "Marice/CHIP8-NX",
       "status": "no_release_in_cache"
     },
-
+    "D.Smile-NX": {
+      "auto_update": false,
+      "title": "D.Smile NX",
+      "category": "emu",
+      "source_url": "https://github.com/1timewire1/D.Smile_nx",
+      "version": "1.2.0",
+      "description": {
+        "en-US": "V.Smile emulator or runtime for Nintendo Switch.",
+        "en-GB": "V.Smile emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "1timewire1/D.Smile_nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/D.Smile-NX.png"
+    },
+    "Dekopon": {
+      "auto_update": false,
+      "title": "Dekopon",
+      "category": "emu",
+      "source_url": "https://github.com/PalindromicBreadLoaf/dekopon",
+      "version": "2.2.2",
+      "description": {
+        "en-US": "3DS emulator or runtime for Nintendo Switch.",
+        "en-GB": "3DS emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "PalindromicBreadLoaf/dekopon",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png"
+    },
+    "desmume": {
+      "auto_update": false,
+      "title": "DeSmuME-NX",
+      "author": "Laproxi MasterFeizz",
+      "category": "emu",
+      "source_url": "https://github.com/Laproxi/DeSmuME-NX/releases",
+      "license": "GPLv2",
+      "version": "0.0.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/desmume.png",
+      "description": {
+        "en-US": "Play DS roms! (in sd:/switch/desmume/roms)",
+        "en-GB": "Play DS roms! (in sd:/switch/desmume/roms)"
+      },
+      "details": {
+        "en-US": "The last couple of days I decided to mess around with the switch, so for my first release I decided on a DS emulator.\\nThe interface is very crude based on the Vita port I worked on a few years back. Basically just put some roms inside sdmc:/switch/desmume/roms and play.\n\nPress + and - to exit",
+        "en-GB": "The last couple of days I decided to mess around with the switch, so for my first release I decided on a DS emulator.\\nThe interface is very crude based on the Vita port I worked on a few years back. Basically just put some roms inside sdmc:/switch/desmume/roms and play.\n\nPress + and - to exit"
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/desmume/DeSmuME-NX.nro"
+      },
+      "install_ready": false,
+      "repository": "Laproxi/DeSmuME-NX",
+      "status": "no_release_in_cache"
+    },
+    "Dolphin": {
+      "auto_update": false,
+      "title": "Dolphin",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/dolphin-nx",
+      "version": "1.2.3",
+      "description": {
+        "en-US": "GameCube / Wii emulator or runtime for Nintendo Switch.",
+        "en-GB": "GameCube / Wii emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/dolphin-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png"
+    },
+    "DrasticDS": {
+      "auto_update": false,
+      "title": "DrasticDS",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/DrasticDS_nx",
+      "version": "1.2.2",
+      "description": {
+        "en-US": "Nintendo DS emulator or runtime for Nintendo Switch.",
+        "en-GB": "Nintendo DS emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/DrasticDS_nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png"
+    },
+    "Duckstation-JohnJames29": {
+      "auto_update": false,
+      "title": "Duckstation (JohnJames29)",
+      "category": "emu",
+      "source_url": "https://github.com/JohnJames29/duckstation-nx",
+      "version": "3.0",
+      "description": {
+        "en-US": "PlayStation emulator or runtime for Nintendo Switch.",
+        "en-GB": "PlayStation emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "JohnJames29/duckstation-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png"
+    },
+    "Duckstation-shooterspps": {
+      "auto_update": false,
+      "title": "Duckstation (shooterspps)",
+      "category": "emu",
+      "source_url": "https://github.com/shooterspps/duckstation",
+      "version": "PR 3",
+      "description": {
+        "en-US": "PlayStation emulator or runtime for Nintendo Switch.",
+        "en-GB": "PlayStation emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "shooterspps/duckstation",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png"
+    },
     "Fake-08": {
       "auto_update": false,
+      "title": "Fake-08",
       "author": "jtothebell",
-      "repository": "jtothebell/fake-08",
+      "category": "emu",
+      "source_url": "https://github.com/jtothebell/fake-08/releases",
+      "license": "MIT",
       "version": "0.0.2.20",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "description": {
@@ -2345,19 +2528,41 @@
         "uninstall_allowed": true,
         "binary": "switch/Fake-08/FAKE-08.nro"
       },
-      "title": "Fake-08",
-      "category": "emu",
-      "source_url": "https://github.com/jtothebell/fake-08/releases",
-      "license": "MIT",
       "install_ready": false,
+      "repository": "jtothebell/fake-08",
       "status": "no_release_in_cache"
     },
-
+    "fceumm": {
+      "auto_update": false,
+      "title": "FCEUMM",
+      "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
+      "version": "very beta",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/fceumm.png",
+      "description": {
+        "en-US": "NES Retroarch Core",
+        "en-GB": "NES Retroarch Core"
+      },
+      "details": {
+        "en-US": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input.",
+        "en-GB": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/libretro_fceumm.nro"
+      },
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
     "FlashNX": {
       "auto_update": false,
+      "title": "FlashNX",
       "author": "Jonathan8520",
-      "repository": "Jonathan8520/FlashNX",
-      "asset_pattern": "^FlashNX\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/Jonathan8520/FlashNX",
+      "license": "MIT",
       "version": "2.1.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "description": {
@@ -2373,11 +2578,9 @@
         "binary": "switch/FlashNX/FlashNX.nro",
         "extract_dir": "switch/FlashNX"
       },
-      "title": "FlashNX",
-      "category": "emu",
-      "source_url": "https://github.com/Jonathan8520/FlashNX",
-      "license": "MIT",
       "install_ready": false,
+      "repository": "Jonathan8520/FlashNX",
+      "asset_pattern": "^FlashNX\\.nro$",
       "candidate": {
         "version": "v2.1.2",
         "download": "https://github.com/Jonathan8520/FlashNX/releases/download/v2.1.2/FlashNX.nro",
@@ -2388,12 +2591,71 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
+    "Flycast": {
+      "auto_update": false,
+      "title": "Flycast",
+      "category": "emu",
+      "source_url": "https://flyinghead.github.io/",
+      "version": "commit d023ffa",
+      "description": {
+        "en-US": "Dreamcast emulator or runtime for Nintendo Switch.",
+        "en-GB": "Dreamcast emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png"
+    },
+    "FreeJ2ME": {
+      "auto_update": false,
+      "title": "FreeJ2ME",
+      "category": "emu",
+      "source_url": "https://github.com/MiaouMeowMiaou/j2me-for-switch",
+      "version": "Proto",
+      "description": {
+        "en-US": "J2ME emulator or runtime for Nintendo Switch.",
+        "en-GB": "J2ME emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "MiaouMeowMiaou/j2me-for-switch"
+    },
+    "gambatte": {
+      "auto_update": false,
+      "title": "Gambatte",
+      "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
+      "version": "beta 11_03_2018",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gambatte.png",
+      "description": {
+        "en-US": "A GBC Retroarch Core",
+        "en-GB": "A GBC Retroarch Core"
+      },
+      "details": {
+        "en-US": "A very beta version of this core , games play from the SD card.\\nCurrent Issues\\nScreen settings\\nButton Config\\nAnalog input.",
+        "en-GB": "A very beta version of this core , games play from the SD card.\\nCurrent Issues\\nScreen settings\\nButton Config\\nAnalog input."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/gambatte.nro"
+      },
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
     "GameLad": {
       "auto_update": false,
+      "title": "GameLad",
       "author": "darkxex",
-      "repository": "darkxex/GameLad-for-Nintendo-Switch",
-      "asset_pattern": "^GameLad\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
+      "license": "MIT",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/GameLad.png",
       "description": {
@@ -2409,11 +2671,9 @@
         "binary": "switch/GameLad/GameLad.nro",
         "extract_dir": "switch/GameLad"
       },
-      "title": "GameLad",
-      "category": "emu",
-      "source_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
-      "license": "MIT",
       "install_ready": false,
+      "repository": "darkxex/GameLad-for-Nintendo-Switch",
+      "asset_pattern": "^GameLad\\.nro$",
       "candidate": {
         "version": "1.0",
         "download": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases/download/1.0/GameLad.nro",
@@ -2423,390 +2683,13 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
-    "Honeydew": {
-      "auto_update": false,
-      "author": "FrcJules",
-      "repository": "FrcJules/honeydew",
-      "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
-      "version": "0.5.1",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Honeydew.png",
-      "description": {
-        "en-US": "Nintendo DS emulator, based on melonDS",
-        "en-GB": "Nintendo DS emulator, based on melonDS"
-      },
-      "details": {
-        "en-US": "Honeydew is a Nintendo DS emulator for Switch, based on melonDS (GPL-3.0). Unofficial fork of the latest melonDS core, not made or supported by the melonDS team (formerly named \"melonDS Switch\"). JIT, 2x GPU rendering, no BIOS needed. Auto CPU boost, touch screen via right stick + R3 (TV mode), per-game settings, 4 save state slots. 60 fps in Mario Kart DS, Pokemon, NSMB, Layton, Metroid Prime Hunters. Run hbmenu in app mode (hold R). No games included. Discord: rateur42\\n\\nAI use: Co-written with AI. AI also used for: description text.",
-        "en-GB": "Honeydew is a Nintendo DS emulator for Switch, based on melonDS (GPL-3.0). Unofficial fork of the latest melonDS core, not made or supported by the melonDS team (formerly named \"melonDS Switch\"). JIT, 2x GPU rendering, no BIOS needed. Auto CPU boost, touch screen via right stick + R3 (TV mode), per-game settings, 4 save state slots. 60 fps in Mario Kart DS, Pokemon, NSMB, Layton, Metroid Prime Hunters. Run hbmenu in app mode (hold R). No games included. Discord: rateur42\\n\\nAI use: Co-written with AI. AI also used for: description text."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/Honeydew/honeydew.nro"
-      },
-      "title": "Honeydew",
-      "category": "emu",
-      "source_url": "https://github.com/FrcJules/honeydew",
-      "license": "GPLv3",
-      "install_ready": false,
-      "candidate": {
-        "version": "v0.5.1",
-        "download": "https://github.com/FrcJules/honeydew/releases/download/v0.5.1/Honeydew-0.5.1.zip",
-        "size": 4672912,
-        "asset": "Honeydew-0.5.1.zip",
-        "updated": "2026-11-20T07:40:35Z",
-        "sha256": "25a233db86c30995eed8cda63440667fa54f579cd77d59cf0dde37085240bd14"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "J2MENXX": {
-      "auto_update": false,
-      "author": "Tô Quang Thắng",
-      "repository": "ToThangGTVT/j2me-nxx",
-      "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
-      "version": "0.8.15",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
-      "description": {
-        "en-US": "J2ME emulator for Nintendo Switch",
-        "en-GB": "J2ME emulator for Nintendo Switch"
-      },
-      "details": {
-        "en-US": "J2ME (Java ME / MIDP 2.0) emulator for Nintendo Switch, written in C with devkitPro + SDL2. Custom Java VM that runs old mobile phone .jar games directly on Switch: 2D/3D (M3G) graphics, MIDI/WAV/MP3 audio, HTTP/HTTPS/socket networking, RMS save data.\\n\\n",
-        "en-GB": "J2ME (Java ME / MIDP 2.0) emulator for Nintendo Switch, written in C with devkitPro + SDL2. Custom Java VM that runs old mobile phone .jar games directly on Switch: 2D/3D (M3G) graphics, MIDI/WAV/MP3 audio, HTTP/HTTPS/socket networking, RMS save data.\\n\\n"
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/j2me-nxx.nro"
-      },
-      "title": "J2meNXX",
-      "category": "emu",
-      "source_url": "https://github.com/ToThangGTVT/j2me-nxx",
-      "license": "n/a",
-      "install_ready": false,
-      "candidate": {
-        "version": "v0.8.15",
-        "download": "https://github.com/ToThangGTVT/j2me-nxx/releases/download/v0.8.15/j2me-nxx-v0.8.15.zip",
-        "size": 10978488,
-        "asset": "j2me-nxx-v0.8.15.zip",
-        "updated": "2026-11-20T15:40:16Z",
-        "sha256": "d886f0fb8de9f2b54565f175b4a7200481a51ab41d69b5ae3c5069d5ae3a44a7"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "MAME-NX": {
-      "auto_update": false,
-      "author": "lantus",
-      "repository": "lantus/mame-nx",
-      "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
-      "version": "2.3",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MAME-NX.png",
-      "description": {
-        "en-US": "MAME 0.72 for the Nintendo Switch",
-        "en-GB": "MAME 0.72 for the Nintendo Switch"
-      },
-      "details": {
-        "en-US": "MAME 0.72 for the Nintendo Switch",
-        "en-GB": "MAME 0.72 for the Nintendo Switch"
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/MAME-NX/mame.nro"
-      },
-      "title": "MAME-NX",
-      "category": "emu",
-      "source_url": "https://github.com/lantus/mame-nx/releases",
-      "license": "none",
-      "install_ready": false,
-      "candidate": {
-        "version": "2.3",
-        "download": "https://github.com/lantus/mame-nx/releases/download/2.3/mame-nx_r2.3.zip",
-        "size": 11448397,
-        "asset": "mame-nx_r2.3.zip",
-        "updated": "2020-04-17T15:25:27Z"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "NooDS": {
-      "auto_update": false,
-      "author": "Hydr8gon",
-      "repository": "Hydr8gon/NooDS",
-      "asset_pattern": "^noods-switch\\.zip$",
-      "version": "release",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
-      "description": {
-        "en-US": "A (hopefully!) speedy DS emulator",
-        "en-GB": "A (hopefully!) speedy DS emulator"
-      },
-      "details": {
-        "en-US": "The goal of NooDS is to be a fast and portable DS and GBA emulator. It features accurate software rendering with upscaling, and can take advantage of multiple cores for better performance.\\n\\nNooDS is available for Windows, macOS, Linux, Android, Switch, Wii U, and Vita. NooDS should be able to run most things without any setup. DS BIOS and firmware files must be provided to boot the system menu, a GBA BIOS file can be optionally provided.",
-        "en-GB": "The goal of NooDS is to be a fast and portable DS and GBA emulator. It features accurate software rendering with upscaling, and can take advantage of multiple cores for better performance.\\n\\nNooDS is available for Windows, macOS, Linux, Android, Switch, Wii U, and Vita. NooDS should be able to run most things without any setup. DS BIOS and firmware files must be provided to boot the system menu, a GBA BIOS file can be optionally provided."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/noods.nro"
-      },
-      "title": "NooDS",
-      "category": "emu",
-      "source_url": "https://github.com/Hydr8gon/NooDS/releases",
-      "license": "GPLv3",
-      "install_ready": false,
-      "candidate": {
-        "version": "release",
-        "download": "https://github.com/Hydr8gon/NooDS/releases/download/release/noods-switch.zip",
-        "size": 2714438,
-        "asset": "noods-switch.zip",
-        "updated": "2026-08-09T19:30:22Z",
-        "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "RetroNX": {
-      "auto_update": false,
-      "author": "m4xw, libretro, and more",
-      "repository": "libretro/RetroArch",
-      "version": "1.22.1",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
-      "description": {
-        "en-US": "Many Retroarch emulators all-in-one",
-        "en-GB": "Many Retroarch emulators all-in-one"
-      },
-      "details": {
-        "en-US": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end.",
-        "en-GB": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/retroarch_switch.nro"
-      },
-      "title": "Retroarch",
-      "category": "emu",
-      "source_url": "https://github.com/libretro/RetroArch/releases",
-      "license": "GPLv3",
-      "install_ready": false,
-      "status": "no_compatible_asset_in_cache"
-    },
-
-    "SwitchP8": {
-      "auto_update": false,
-      "author": "voliva",
-      "repository": "voliva/ps4-p8",
-      "asset_pattern": "^switch-p8\\.nro$",
-      "version": "0.5.0",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
-      "description": {
-        "en-US": "Pico-8 emulator for nintendo switch",
-        "en-GB": "Pico-8 emulator for nintendo switch"
-      },
-      "details": {
-        "en-US": "A Pico-8 emulator for the switch.\\n\\nStatus: Not finished - Compatibility is still limited, but there are many cartridges it can run already.\\n\\nFeatures:\\n- Play many of the pico-8 cartridges (compatibility limited, works best with old ones)\\n- Play with some pre-bundled cartridges, or add your own in /data/p8-cartridges\\n- Load cartridges directly from Lexaloffle's BBS \"featured\" and \"new\" lists.\\n- Save states (at the moment simplistic, one save state per cartridge).\\n- Sound effects and music implemented.\\n\\nProject developed freely by a pico-8 fan. Although it uses Lexaloffle's Pico-8 cartridges, this is not endorsed in any way by them or any of the original cartridge creators.",
-        "en-GB": "A Pico-8 emulator for the switch.\\n\\nStatus: Not finished - Compatibility is still limited, but there are many cartridges it can run already.\\n\\nFeatures:\\n- Play many of the pico-8 cartridges (compatibility limited, works best with old ones)\\n- Play with some pre-bundled cartridges, or add your own in /data/p8-cartridges\\n- Load cartridges directly from Lexaloffle's BBS \"featured\" and \"new\" lists.\\n- Save states (at the moment simplistic, one save state per cartridge).\\n- Sound effects and music implemented.\\n\\nProject developed freely by a pico-8 fan. Although it uses Lexaloffle's Pico-8 cartridges, this is not endorsed in any way by them or any of the original cartridge creators."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/SwitchP8/switch-p8.nro",
-        "extract_dir": "switch/SwitchP8"
-      },
-      "title": "Switch P8",
-      "category": "emu",
-      "source_url": "https://github.com/voliva/ps4-p8/tree/switch",
-      "license": "MIT",
-      "install_ready": false,
-      "candidate": {
-        "version": "0.5.0",
-        "download": "https://github.com/voliva/ps4-p8/releases/download/0.5.0/switch-p8.nro",
-        "size": 8492978,
-        "asset": "switch-p8.nro",
-        "updated": "2025-10-17T22:14:05Z",
-        "sha256": "1359eeceb7ff1d92cccb72f17c3a3ac5aeacf7eb47a19038f130966281568fb9"
-      },
-      "status": "raw_candidate_needs_validation"
-    },
-
-    "TamatoolNX": {
-      "auto_update": false,
-      "author": "Avellea",
-      "repository": "Avellea/tamatool-nx",
-      "asset_pattern": "^tamatool-nx\\.zip$",
-      "version": "1.0.0",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/TamatoolNX.png",
-      "description": {
-        "en-US": "Tamagotchi P1 Emulator",
-        "en-GB": "Tamagotchi P1 Emulator"
-      },
-      "details": {
-        "en-US": "Tamagotchi P1 Emulator based on jcrona's tamatool project, and nn9dev's tamatool-vita port.\\n\\nFeatures basic saving and loading, as well as speeding up the emulator.",
-        "en-GB": "Tamagotchi P1 Emulator based on jcrona's tamatool project, and nn9dev's tamatool-vita port.\\n\\nFeatures basic saving and loading, as well as speeding up the emulator."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/tamatool-nx/tamatool-nx.nro"
-      },
-      "title": "Tamatool-NX",
-      "category": "emu",
-      "source_url": "https://github.com/Avellea/tamatool-nx",
-      "license": "GPLv2",
-      "install_ready": false,
-      "candidate": {
-        "version": "1.0.0",
-        "download": "https://github.com/Avellea/tamatool-nx/releases/download/1.0.0/tamatool-nx.zip",
-        "size": 4059465,
-        "asset": "tamatool-nx.zip",
-        "updated": "2024-07-11T15:04:11Z"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "VBA_NEXT": {
-      "auto_update": false,
-      "author": "RSDuck",
-      "repository": "RSDuck/vba-next-switch",
-      "asset_pattern": "^vba-next\\.zip$",
-      "version": "0.7",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/VBA_NEXT.png",
-      "description": {
-        "en-US": "VBA Next Emulator",
-        "en-GB": "VBA Next Emulator"
-      },
-      "details": {
-        "en-US": "A VBA-M port for Nintendo Switch. It's based of the libretro port(the actual emulator) and 3DSGBA(the GUI, although heavily refactored).\\n\\nAfter porting 3DSGBA(which often crashed probably because of a huge amount of memory leaks), I tried porting mGBA which ran not so well. That's why I decided to experiment with a lighter less accurate emulator, which lead to this port.\\n\\nNeeds libnx and devkitPro to build. Just run make.\\n\\nFeatures\\nQuite high compability(haven't tried many games)\\nSave games and save states\\nFrameskip\\n\\nCurrent Version Updates\\n\\nComplete UI overhaul. Now it looks almost native!\\nSetting to offset the real time clock",
-        "en-GB": "A VBA-M port for Nintendo Switch. It's based of the libretro port(the actual emulator) and 3DSGBA(the GUI, although heavily refactored).\\n\\nAfter porting 3DSGBA(which often crashed probably because of a huge amount of memory leaks), I tried porting mGBA which ran not so well. That's why I decided to experiment with a lighter less accurate emulator, which lead to this port.\\n\\nNeeds libnx and devkitPro to build. Just run make.\\n\\nFeatures\\nQuite high compability(haven't tried many games)\\nSave games and save states\\nFrameskip\\n\\nCurrent Version Updates\\n\\nComplete UI overhaul. Now it looks almost native!\\nSetting to offset the real time clock"
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/VBA_NEXT/vba-next.nro"
-      },
-      "title": "vba-next-switch",
-      "category": "emu",
-      "source_url": "https://github.com/RSDuck/vba-next-switch",
-      "license": ".",
-      "install_ready": false,
-      "candidate": {
-        "version": "0.7",
-        "download": "https://github.com/RSDuck/vba-next-switch/releases/download/0.7/vba-next.zip",
-        "size": 1019360,
-        "asset": "vba-next.zip",
-        "updated": "2018-07-14T14:02:01Z"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "Vapor_spec": {
-      "auto_update": false,
-      "author": "minkcv",
-      "repository": "minkcv/vm-switch",
-      "asset_pattern": "^VaporSpecSwitch\\.zip$",
-      "version": "1.3",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vapor_spec.png",
-      "description": {
-        "en-US": "Vapor Spec for Nintendo Switch",
-        "en-GB": "Vapor Spec for Nintendo Switch"
-      },
-      "details": {
-        "en-US": "This App is outdated. Use the retroarch core instead.\\n\\nVapor Spec is a virtual game platform with capabilities similar to 80s game consoles. It can run on Windows, Linux, and the Switch, which allows you to develop a game once and run it on multiple platforms.\\n\\nThere are example programs and documentation available in the main repo here:\\nhttps://github.com/minkcv/vm",
-        "en-GB": "This App is outdated. Use the retroarch core instead.\\n\\nVapor Spec is a virtual game platform with capabilities similar to 80s game consoles. It can run on Windows, Linux, and the Switch, which allows you to develop a game once and run it on multiple platforms.\\n\\nThere are example programs and documentation available in the main repo here:\\nhttps://github.com/minkcv/vm"
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/vm-switch/vm-switch.nro"
-      },
-      "title": "Vapor Spec",
-      "category": "emu",
-      "source_url": "https://github.com/minkcv/vm-switch/releases",
-      "license": "n/a",
-      "install_ready": false,
-      "candidate": {
-        "version": "1.3",
-        "download": "https://github.com/minkcv/vm-switch/releases/download/1.3/VaporSpecSwitch.zip",
-        "size": 5125055,
-        "asset": "VaporSpecSwitch.zip",
-        "updated": "2020-04-28T22:39:03Z"
-      },
-      "status": "zip_layout_needs_validation"
-    },
-
-    "desmume": {
-      "auto_update": false,
-      "author": "Laproxi MasterFeizz",
-      "repository": "Laproxi/DeSmuME-NX",
-      "version": "0.0.3",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/desmume.png",
-      "description": {
-        "en-US": "Play DS roms! (in sd:/switch/desmume/roms)",
-        "en-GB": "Play DS roms! (in sd:/switch/desmume/roms)"
-      },
-      "details": {
-        "en-US": "The last couple of days I decided to mess around with the switch, so for my first release I decided on a DS emulator.\\nThe interface is very crude based on the Vita port I worked on a few years back. Basically just put some roms inside sdmc:/switch/desmume/roms and play.\n\nPress + and - to exit",
-        "en-GB": "The last couple of days I decided to mess around with the switch, so for my first release I decided on a DS emulator.\\nThe interface is very crude based on the Vita port I worked on a few years back. Basically just put some roms inside sdmc:/switch/desmume/roms and play.\n\nPress + and - to exit"
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/desmume/DeSmuME-NX.nro"
-      },
-      "title": "DeSmuME-NX",
-      "category": "emu",
-      "source_url": "https://github.com/Laproxi/DeSmuME-NX/releases",
-      "license": "GPLv2",
-      "install_ready": false,
-      "status": "no_release_in_cache"
-    },
-
-    "fceumm": {
-      "auto_update": false,
-      "author": "Retroarch",
-      "version": "very beta",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/fceumm.png",
-      "description": {
-        "en-US": "NES Retroarch Core",
-        "en-GB": "NES Retroarch Core"
-      },
-      "details": {
-        "en-US": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input.",
-        "en-GB": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/libretro_fceumm.nro"
-      },
-      "title": "FCEUMM",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-
-    "gambatte": {
-      "auto_update": false,
-      "author": "Retroarch",
-      "version": "beta 11_03_2018",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gambatte.png",
-      "description": {
-        "en-US": "A GBC Retroarch Core",
-        "en-GB": "A GBC Retroarch Core"
-      },
-      "details": {
-        "en-US": "A very beta version of this core , games play from the SD card.\\nCurrent Issues\\nScreen settings\\nButton Config\\nAnalog input.",
-        "en-GB": "A very beta version of this core , games play from the SD card.\\nCurrent Issues\\nScreen settings\\nButton Config\\nAnalog input."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/gambatte.nro"
-      },
-      "title": "Gambatte",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-
     "gdkgba": {
       "auto_update": false,
+      "title": "gdkGBA",
       "author": "jakibaki",
-      "repository": "jakibaki/gdkGBA",
+      "category": "emu",
+      "source_url": "https://github.com/jakibaki/gdkGBA",
+      "license": "n/a",
       "version": "v9",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gdkgba.png",
       "description": {
@@ -2821,17 +2704,17 @@
         "uninstall_allowed": true,
         "binary": "switch/gdkGBA.nro"
       },
-      "title": "gdkGBA",
-      "category": "emu",
-      "source_url": "https://github.com/jakibaki/gdkGBA",
-      "license": "n/a",
       "install_ready": false,
+      "repository": "jakibaki/gdkGBA",
       "status": "no_release_in_cache"
     },
-
     "gearboy": {
       "auto_update": false,
+      "title": "Gearboy",
       "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gearboy.png",
       "description": {
@@ -2846,17 +2729,16 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_gearboy.nro"
       },
-      "title": "Gearboy",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
-
     "genesisgx": {
       "auto_update": false,
+      "title": "Genesis Plus GX",
       "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/genesisgx.png",
       "description": {
@@ -2871,43 +2753,102 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_genesisgx.nro"
       },
-      "title": "Genesis Plus GX",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
-
-    "jaguar": {
+    "Hollycast": {
       "auto_update": false,
-      "author": "Natehaxx",
-      "version": "beta",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/jaguar.png",
+      "title": "Hollycast",
+      "category": "emu",
+      "source_url": "https://github.com/nexus382/Hollycast",
+      "version": "1.4.5",
       "description": {
-        "en-US": "Virtual Jaguar Emulator.",
-        "en-GB": "Virtual Jaguar Emulator."
+        "en-US": "Dreamcast emulator or runtime for Nintendo Switch.",
+        "en-GB": "Dreamcast emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "nexus382/Hollycast",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png"
+    },
+    "Honeydew": {
+      "auto_update": false,
+      "title": "Honeydew",
+      "author": "FrcJules",
+      "category": "emu",
+      "source_url": "https://github.com/FrcJules/honeydew",
+      "license": "GPLv3",
+      "version": "0.5.1",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Honeydew.png",
+      "description": {
+        "en-US": "Nintendo DS emulator, based on melonDS",
+        "en-GB": "Nintendo DS emulator, based on melonDS"
       },
       "details": {
-        "en-US": "Virtual Jaguar libretro core  a initial beta release.",
-        "en-GB": "Virtual Jaguar libretro core  a initial beta release."
+        "en-US": "Honeydew is a Nintendo DS emulator for Switch, based on melonDS (GPL-3.0). Unofficial fork of the latest melonDS core, not made or supported by the melonDS team (formerly named \"melonDS Switch\"). JIT, 2x GPU rendering, no BIOS needed. Auto CPU boost, touch screen via right stick + R3 (TV mode), per-game settings, 4 save state slots. 60 fps in Mario Kart DS, Pokemon, NSMB, Layton, Metroid Prime Hunters. Run hbmenu in app mode (hold R). No games included. Discord: rateur42\\n\\nAI use: Co-written with AI. AI also used for: description text.",
+        "en-GB": "Honeydew is a Nintendo DS emulator for Switch, based on melonDS (GPL-3.0). Unofficial fork of the latest melonDS core, not made or supported by the melonDS team (formerly named \"melonDS Switch\"). JIT, 2x GPU rendering, no BIOS needed. Auto CPU boost, touch screen via right stick + R3 (TV mode), per-game settings, 4 save state slots. 60 fps in Mario Kart DS, Pokemon, NSMB, Layton, Metroid Prime Hunters. Run hbmenu in app mode (hold R). No games included. Discord: rateur42\\n\\nAI use: Co-written with AI. AI also used for: description text."
       },
       "install": {
         "uninstall_allowed": true,
-        "binary": "switch/Jaguar/Virtual_Jaguar.nro"
+        "binary": "switch/Honeydew/honeydew.nro"
       },
-      "title": "Virtual Jaguar",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
-      "license": "n/a",
       "install_ready": false,
-      "status": "no_github_repository"
+      "repository": "FrcJules/honeydew",
+      "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
+      "candidate": {
+        "version": "v0.5.1",
+        "download": "https://github.com/FrcJules/honeydew/releases/download/v0.5.1/Honeydew-0.5.1.zip",
+        "size": 4672912,
+        "asset": "Honeydew-0.5.1.zip",
+        "updated": "2026-11-20T07:40:35Z",
+        "sha256": "25a233db86c30995eed8cda63440667fa54f579cd77d59cf0dde37085240bd14"
+      },
+      "status": "zip_layout_needs_validation"
     },
-
+    "J2MENXX": {
+      "auto_update": false,
+      "title": "J2meNXX",
+      "author": "Tô Quang Thắng",
+      "category": "emu",
+      "source_url": "https://github.com/ToThangGTVT/j2me-nxx",
+      "license": "n/a",
+      "version": "0.8.15",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
+      "description": {
+        "en-US": "J2ME emulator for Nintendo Switch",
+        "en-GB": "J2ME emulator for Nintendo Switch"
+      },
+      "details": {
+        "en-US": "J2ME (Java ME / MIDP 2.0) emulator for Nintendo Switch, written in C with devkitPro + SDL2. Custom Java VM that runs old mobile phone .jar games directly on Switch: 2D/3D (M3G) graphics, MIDI/WAV/MP3 audio, HTTP/HTTPS/socket networking, RMS save data.\\n\\n",
+        "en-GB": "J2ME (Java ME / MIDP 2.0) emulator for Nintendo Switch, written in C with devkitPro + SDL2. Custom Java VM that runs old mobile phone .jar games directly on Switch: 2D/3D (M3G) graphics, MIDI/WAV/MP3 audio, HTTP/HTTPS/socket networking, RMS save data.\\n\\n"
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/j2me-nxx.nro"
+      },
+      "install_ready": false,
+      "repository": "ToThangGTVT/j2me-nxx",
+      "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
+      "candidate": {
+        "version": "v0.8.15",
+        "download": "https://github.com/ToThangGTVT/j2me-nxx/releases/download/v0.8.15/j2me-nxx-v0.8.15.zip",
+        "size": 10978488,
+        "asset": "j2me-nxx-v0.8.15.zip",
+        "updated": "2026-11-20T15:40:16Z",
+        "sha256": "d886f0fb8de9f2b54565f175b4a7200481a51ab41d69b5ae3c5069d5ae3a44a7"
+      },
+      "status": "zip_layout_needs_validation"
+    },
     "khedgb": {
       "auto_update": false,
+      "title": "khedgb",
       "author": "jakibaki",
-      "repository": "jakibaki/khedgb",
+      "category": "emu",
+      "source_url": "https://github.com/jakibaki/khedgb",
+      "license": "MIT",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/khedgb.png",
       "description": {
@@ -2922,19 +2863,35 @@
         "uninstall_allowed": true,
         "binary": "switch/khedgb.nro"
       },
-      "title": "khedgb",
-      "category": "emu",
-      "source_url": "https://github.com/jakibaki/khedgb",
-      "license": "MIT",
       "install_ready": false,
+      "repository": "jakibaki/khedgb",
       "status": "no_release_in_cache"
     },
-
+    "Kirikiroid2-NX": {
+      "auto_update": false,
+      "title": "Kirikiroid2-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Erige005/Kirikiroid2-NX",
+      "version": "1.0.1",
+      "description": {
+        "en-US": "KiriKiri emulator or runtime for Nintendo Switch.",
+        "en-GB": "KiriKiri emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "Erige005/Kirikiroid2-NX",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png"
+    },
     "laines": {
       "auto_update": false,
+      "title": "LaiNES",
       "author": "Kevoot",
-      "repository": "Kevoot/LaiNESwitch",
-      "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
+      "category": "emu",
+      "source_url": "https://github.com/Kevoot/LaiNESwitch",
+      "license": "BSD-2-Clause",
       "version": "1.4",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/laines.png",
       "description": {
@@ -2949,11 +2906,9 @@
         "uninstall_allowed": true,
         "binary": "switch/LaiNes/LaiNes.nro"
       },
-      "title": "LaiNES",
-      "category": "emu",
-      "source_url": "https://github.com/Kevoot/LaiNESwitch",
-      "license": "BSD-2-Clause",
       "install_ready": false,
+      "repository": "Kevoot/LaiNESwitch",
+      "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
       "candidate": {
         "version": "1.4",
         "download": "https://github.com/Kevoot/LaiNESwitch/releases/download/1.4/LaiNESwitch_1.4.7z",
@@ -2963,70 +2918,13 @@
       },
       "status": "unsupported_archive_format"
     },
-
-    "mGBA": {
+    "mame2003": {
       "auto_update": false,
-      "author": "endrift",
-      "repository": "mgba-emu/mgba",
-      "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
-      "version": "0.10.5",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
-      "description": {
-        "en-US": "Game Boy Advance Emulator",
-        "en-GB": "Game Boy Advance Emulator"
-      },
-      "details": {
-        "en-US": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games.\\n\\nUp-to-date news and downloads can be found at https://mgba.io\\n\\nFeatures\\nHighly accurate Game Boy Advance hardware support[1].\\nGame Boy/Game Boy Color hardware support.\\nFast emulation. Known to run at full speed even on low end hardware, such as netbooks.\\nQt and SDL ports for a heavy-weight and a light-weight frontend.\\nLocal (same computer) link cable support.\\nSave type detection, even for flash memory size[2].\\nSupport for cartridges with motion sensors and rumble (only usable with game controllers).\\nReal-time clock support, even without configuration.\\nSolar sensor support for Boktai games.\\nGame Boy Camera and Game Boy Printer support.\\nA built-in BIOS implementation, and ability to load external BIOS files.\\nTurbo/fast-forward support by holding Tab.\\nRewind by holding Backquote.\\nFrameskip, configurable up to 10.\\nScreenshot support.\\nCheat code support.\\n9 savestate slots. Savestates are also viewable as screenshots.\\nVideo and GIF recording.\\nRemappable controls for both keyboards and gamepads.\\nLoading from ZIP and 7z files.\\nIPS, UPS and BPS patch support.\\nGame debugging via a command-line interface and GDB remote support, compatible with IDA Pro.\\nConfigurable emulation rewinding.\\nSupport for loading and exporting GameShark and Action Replay snapshots.\\nCores available for RetroArch/Libretro and OpenEmu.\\nMany, many smaller things.",
-        "en-GB": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games.\\n\\nUp-to-date news and downloads can be found at https://mgba.io\\n\\nFeatures\\nHighly accurate Game Boy Advance hardware support[1].\\nGame Boy/Game Boy Color hardware support.\\nFast emulation. Known to run at full speed even on low end hardware, such as netbooks.\\nQt and SDL ports for a heavy-weight and a light-weight frontend.\\nLocal (same computer) link cable support.\\nSave type detection, even for flash memory size[2].\\nSupport for cartridges with motion sensors and rumble (only usable with game controllers).\\nReal-time clock support, even without configuration.\\nSolar sensor support for Boktai games.\\nGame Boy Camera and Game Boy Printer support.\\nA built-in BIOS implementation, and ability to load external BIOS files.\\nTurbo/fast-forward support by holding Tab.\\nRewind by holding Backquote.\\nFrameskip, configurable up to 10.\\nScreenshot support.\\nCheat code support.\\n9 savestate slots. Savestates are also viewable as screenshots.\\nVideo and GIF recording.\\nRemappable controls for both keyboards and gamepads.\\nLoading from ZIP and 7z files.\\nIPS, UPS and BPS patch support.\\nGame debugging via a command-line interface and GDB remote support, compatible with IDA Pro.\\nConfigurable emulation rewinding.\\nSupport for loading and exporting GameShark and Action Replay snapshots.\\nCores available for RetroArch/Libretro and OpenEmu.\\nMany, many smaller things."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/mgba.nro"
-      },
-      "title": "mGBA",
-      "category": "emu",
-      "source_url": "https://github.com/mgba-emu/mgba/releases",
-      "license": "MPL-2.0",
-      "install_ready": false,
-      "candidate": {
-        "version": "0.10.5",
-        "download": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-switch.7z",
-        "size": 2211306,
-        "asset": "mGBA-0.10.5-switch.7z",
-        "updated": "2025-03-09T03:59:39Z",
-        "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016"
-      },
-      "status": "unsupported_archive_format"
-    },
-
-    "mame2000": {
-      "auto_update": false,
+      "title": "MAME",
       "author": "Retroarch",
-      "version": "very beta",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2000.png",
-      "description": {
-        "en-US": "MAME Arcade Retroarch Core",
-        "en-GB": "MAME Arcade Retroarch Core"
-      },
-      "details": {
-        "en-US": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input.",
-        "en-GB": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/libretro_mame2000.nro"
-      },
-      "title": "MAME 2000",
       "category": "emu",
       "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
       "license": "none listed",
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-
-    "mame2003": {
-      "auto_update": false,
-      "author": "Retroarch",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2003.png",
       "description": {
@@ -3041,19 +2939,73 @@
         "uninstall_allowed": true,
         "binary": "switch/mame2003.nro"
       },
-      "title": "MAME",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
-
+    "mame2000": {
+      "auto_update": false,
+      "title": "MAME 2000",
+      "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
+      "version": "very beta",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2000.png",
+      "description": {
+        "en-US": "MAME Arcade Retroarch Core",
+        "en-GB": "MAME Arcade Retroarch Core"
+      },
+      "details": {
+        "en-US": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input.",
+        "en-GB": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/libretro_mame2000.nro"
+      },
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
+    "MAME-NX": {
+      "auto_update": false,
+      "title": "MAME-NX",
+      "author": "lantus",
+      "category": "emu",
+      "source_url": "https://github.com/lantus/mame-nx/releases",
+      "license": "none",
+      "version": "2.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MAME-NX.png",
+      "description": {
+        "en-US": "MAME 0.72 for the Nintendo Switch",
+        "en-GB": "MAME 0.72 for the Nintendo Switch"
+      },
+      "details": {
+        "en-US": "MAME 0.72 for the Nintendo Switch",
+        "en-GB": "MAME 0.72 for the Nintendo Switch"
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/MAME-NX/mame.nro"
+      },
+      "install_ready": false,
+      "repository": "lantus/mame-nx",
+      "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
+      "candidate": {
+        "version": "2.3",
+        "download": "https://github.com/lantus/mame-nx/releases/download/2.3/mame-nx_r2.3.zip",
+        "size": 11448397,
+        "asset": "mame-nx_r2.3.zip",
+        "updated": "2020-04-17T15:25:27Z"
+      },
+      "status": "zip_layout_needs_validation"
+    },
     "melonDS": {
       "auto_update": false,
+      "title": "melonDS",
       "author": "ArcDelta / Gheoygos / Arisotura / RSDuck / Hydr8gon",
-      "repository": "ArcDelta/melonDS",
-      "asset_pattern": "^melonDS\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/ArcDelta/melonDS",
+      "license": "GPLv3",
       "version": "7.2.1",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "description": {
@@ -3069,11 +3021,9 @@
         "binary": "switch/melonds/melonDS.nro",
         "extract_dir": "switch/melonds"
       },
-      "title": "melonDS",
-      "category": "emu",
-      "source_url": "https://github.com/ArcDelta/melonDS",
-      "license": "GPLv3",
       "install_ready": false,
+      "repository": "ArcDelta/melonDS",
+      "asset_pattern": "^melonDS\\.nro$",
       "candidate": {
         "version": "7.2.1",
         "download": "https://github.com/ArcDelta/melonDS/releases/download/7.2.1/melonDS.nro",
@@ -3084,10 +3034,83 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
+    "mGBA": {
+      "auto_update": false,
+      "title": "mGBA",
+      "author": "endrift",
+      "category": "emu",
+      "source_url": "https://github.com/mgba-emu/mgba/releases",
+      "license": "MPL-2.0",
+      "version": "0.10.5",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
+      "description": {
+        "en-US": "Game Boy Advance Emulator",
+        "en-GB": "Game Boy Advance Emulator"
+      },
+      "details": {
+        "en-US": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games.\\n\\nUp-to-date news and downloads can be found at https://mgba.io\\n\\nFeatures\\nHighly accurate Game Boy Advance hardware support[1].\\nGame Boy/Game Boy Color hardware support.\\nFast emulation. Known to run at full speed even on low end hardware, such as netbooks.\\nQt and SDL ports for a heavy-weight and a light-weight frontend.\\nLocal (same computer) link cable support.\\nSave type detection, even for flash memory size[2].\\nSupport for cartridges with motion sensors and rumble (only usable with game controllers).\\nReal-time clock support, even without configuration.\\nSolar sensor support for Boktai games.\\nGame Boy Camera and Game Boy Printer support.\\nA built-in BIOS implementation, and ability to load external BIOS files.\\nTurbo/fast-forward support by holding Tab.\\nRewind by holding Backquote.\\nFrameskip, configurable up to 10.\\nScreenshot support.\\nCheat code support.\\n9 savestate slots. Savestates are also viewable as screenshots.\\nVideo and GIF recording.\\nRemappable controls for both keyboards and gamepads.\\nLoading from ZIP and 7z files.\\nIPS, UPS and BPS patch support.\\nGame debugging via a command-line interface and GDB remote support, compatible with IDA Pro.\\nConfigurable emulation rewinding.\\nSupport for loading and exporting GameShark and Action Replay snapshots.\\nCores available for RetroArch/Libretro and OpenEmu.\\nMany, many smaller things.",
+        "en-GB": "mGBA is an emulator for running Game Boy Advance games. It aims to be faster and more accurate than many existing Game Boy Advance emulators, as well as adding features that other emulators lack. It also supports Game Boy and Game Boy Color games.\\n\\nUp-to-date news and downloads can be found at https://mgba.io\\n\\nFeatures\\nHighly accurate Game Boy Advance hardware support[1].\\nGame Boy/Game Boy Color hardware support.\\nFast emulation. Known to run at full speed even on low end hardware, such as netbooks.\\nQt and SDL ports for a heavy-weight and a light-weight frontend.\\nLocal (same computer) link cable support.\\nSave type detection, even for flash memory size[2].\\nSupport for cartridges with motion sensors and rumble (only usable with game controllers).\\nReal-time clock support, even without configuration.\\nSolar sensor support for Boktai games.\\nGame Boy Camera and Game Boy Printer support.\\nA built-in BIOS implementation, and ability to load external BIOS files.\\nTurbo/fast-forward support by holding Tab.\\nRewind by holding Backquote.\\nFrameskip, configurable up to 10.\\nScreenshot support.\\nCheat code support.\\n9 savestate slots. Savestates are also viewable as screenshots.\\nVideo and GIF recording.\\nRemappable controls for both keyboards and gamepads.\\nLoading from ZIP and 7z files.\\nIPS, UPS and BPS patch support.\\nGame debugging via a command-line interface and GDB remote support, compatible with IDA Pro.\\nConfigurable emulation rewinding.\\nSupport for loading and exporting GameShark and Action Replay snapshots.\\nCores available for RetroArch/Libretro and OpenEmu.\\nMany, many smaller things."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/mgba.nro"
+      },
+      "install_ready": false,
+      "repository": "mgba-emu/mgba",
+      "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
+      "candidate": {
+        "version": "0.10.5",
+        "download": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-switch.7z",
+        "size": 2211306,
+        "asset": "mGBA-0.10.5-switch.7z",
+        "updated": "2025-03-09T03:59:39Z",
+        "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016"
+      },
+      "status": "unsupported_archive_format"
+    },
+    "MKXP-Z-NX": {
+      "auto_update": false,
+      "title": "MKXP-Z-NX",
+      "category": "emu",
+      "source_url": "https://github.com/eonlynx/mkxp-z-nx",
+      "version": "1.1.0",
+      "description": {
+        "en-US": "RPG Maker emulator or runtime for Nintendo Switch.",
+        "en-GB": "RPG Maker emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "eonlynx/mkxp-z-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png"
+    },
+    "Model2-NX": {
+      "auto_update": false,
+      "title": "Model2 NX",
+      "category": "emu",
+      "source_url": "https://github.com/toniisound/model2-nx",
+      "version": "1.0",
+      "description": {
+        "en-US": "Model 2 emulator or runtime for Nintendo Switch.",
+        "en-GB": "Model 2 emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "toniisound/model2-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png"
+    },
     "neopop_SDL": {
       "auto_update": false,
+      "title": "neopop-SDL",
       "author": "Nop90",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
+      "license": "N/A",
       "version": "0.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/neopop_SDL.png",
       "description": {
@@ -3102,19 +3125,52 @@
         "uninstall_allowed": true,
         "binary": "switch/neopop-SDL/neopop/neopop.nro"
       },
-      "title": "neopop-SDL",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
-      "license": "N/A",
       "install_ready": false,
       "status": "no_github_repository"
     },
-
+    "NetherSX2": {
+      "auto_update": false,
+      "title": "NetherSX2",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/NetherSX2_nx",
+      "version": "1.4.1",
+      "description": {
+        "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
+        "en-GB": "PlayStation 2 emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/NetherSX2_nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png"
+    },
+    "Nezumiiruka": {
+      "auto_update": false,
+      "title": "Nezumiiruka",
+      "category": "emu",
+      "source_url": "https://github.com/PalindromicBreadLoaf/nezumiiruka",
+      "version": "1.1.1",
+      "description": {
+        "en-US": "GameCube / Wii emulator or runtime for Nintendo Switch.",
+        "en-GB": "GameCube / Wii emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "PalindromicBreadLoaf/nezumiiruka",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png"
+    },
     "noies": {
       "auto_update": false,
+      "title": "NoiES",
       "author": "Hydr8gon",
-      "repository": "Hydr8gon/NoiES",
-      "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
+      "category": "emu",
+      "source_url": "https://github.com/Hydr8gon/NoiES/releases",
+      "license": "GPLv3",
       "version": "1.2",
       "description": {
         "en-US": "A noice NES emulator",
@@ -3128,11 +3184,9 @@
         "uninstall_allowed": true,
         "binary": "switch/noies/noies.nro"
       },
-      "title": "NoiES",
-      "category": "emu",
-      "source_url": "https://github.com/Hydr8gon/NoiES/releases",
-      "license": "GPLv3",
       "install_ready": false,
+      "repository": "Hydr8gon/NoiES",
+      "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
       "candidate": {
         "version": "v1.2",
         "download": "https://github.com/Hydr8gon/NoiES/releases/download/v1.2/noies-v1.2-switch.zip",
@@ -3140,14 +3194,50 @@
         "asset": "noies-v1.2-switch.zip",
         "updated": "2019-05-05T23:19:03Z"
       },
+      "status": "zip_layout_needs_validation",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/noies.png"
+    },
+    "NooDS": {
+      "auto_update": false,
+      "title": "NooDS",
+      "author": "Hydr8gon",
+      "category": "emu",
+      "source_url": "https://github.com/Hydr8gon/NooDS/releases",
+      "license": "GPLv3",
+      "version": "release",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
+      "description": {
+        "en-US": "A (hopefully!) speedy DS emulator",
+        "en-GB": "A (hopefully!) speedy DS emulator"
+      },
+      "details": {
+        "en-US": "The goal of NooDS is to be a fast and portable DS and GBA emulator. It features accurate software rendering with upscaling, and can take advantage of multiple cores for better performance.\\n\\nNooDS is available for Windows, macOS, Linux, Android, Switch, Wii U, and Vita. NooDS should be able to run most things without any setup. DS BIOS and firmware files must be provided to boot the system menu, a GBA BIOS file can be optionally provided.",
+        "en-GB": "The goal of NooDS is to be a fast and portable DS and GBA emulator. It features accurate software rendering with upscaling, and can take advantage of multiple cores for better performance.\\n\\nNooDS is available for Windows, macOS, Linux, Android, Switch, Wii U, and Vita. NooDS should be able to run most things without any setup. DS BIOS and firmware files must be provided to boot the system menu, a GBA BIOS file can be optionally provided."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/noods.nro"
+      },
+      "install_ready": false,
+      "repository": "Hydr8gon/NooDS",
+      "asset_pattern": "^noods-switch\\.zip$",
+      "candidate": {
+        "version": "release",
+        "download": "https://github.com/Hydr8gon/NooDS/releases/download/release/noods-switch.zip",
+        "size": 2714438,
+        "asset": "noods-switch.zip",
+        "updated": "2026-08-09T19:30:22Z",
+        "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552"
+      },
       "status": "zip_layout_needs_validation"
     },
-
     "openbor": {
       "auto_update": false,
+      "title": "OpenBor",
       "author": "cpasjuste",
-      "repository": "Cpasjuste/openbor",
-      "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/openbor",
+      "license": "n/a",
       "version": "3.0.7087-2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/openbor.png",
       "description": {
@@ -3162,11 +3252,9 @@
         "uninstall_allowed": true,
         "binary": "switch/Openbor/OpenBOR.nro"
       },
-      "title": "OpenBor",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/openbor",
-      "license": "n/a",
       "install_ready": false,
+      "repository": "Cpasjuste/openbor",
+      "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
       "candidate": {
         "version": "v3.0.7087-2",
         "download": "https://github.com/Cpasjuste/openbor/releases/download/v3.0.7087-2/OpenBOR-3.0.7087-2_switch.zip",
@@ -3176,12 +3264,30 @@
       },
       "status": "zip_layout_needs_validation"
     },
-
+    "pEMU": {
+      "auto_update": false,
+      "title": "pEMU",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu",
+      "version": "7.2",
+      "description": {
+        "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
+        "en-GB": "Multiple systems emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "Cpasjuste/pemu"
+    },
     "pFBA": {
       "auto_update": false,
+      "title": "pFBNEO",
       "author": "cpasjuste",
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^pfbneo\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pFBA.png",
       "description": {
@@ -3197,11 +3303,9 @@
         "binary": "switch/pfbneo/pfbneo.nro",
         "extract_dir": "switch/pfbneo"
       },
-      "title": "pFBNEO",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
       "install_ready": false,
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^pfbneo\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.nro",
@@ -3212,12 +3316,37 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
+    "picodrive": {
+      "auto_update": false,
+      "title": "Picodrive",
+      "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
+      "version": "1.1.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/picodrive.png",
+      "description": {
+        "en-US": "A SEGA Retroarch Core",
+        "en-GB": "A SEGA Retroarch Core"
+      },
+      "details": {
+        "en-US": "A very beta version of this core , games play from the SD card.\\nCurrent problems:\\nScreen settings\\nAnalog input.",
+        "en-GB": "A very beta version of this core , games play from the SD card.\\nCurrent problems:\\nScreen settings\\nAnalog input."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/picodrive.nro"
+      },
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
     "pNES": {
       "auto_update": false,
+      "title": "pNES",
       "author": "Cpasjuste",
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^pnes\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "description": {
@@ -3233,11 +3362,9 @@
         "binary": "switch/pnes/pnes.nro",
         "extract_dir": "switch/pnes"
       },
-      "title": "pNES",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
       "install_ready": false,
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^pnes\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.nro",
@@ -3248,62 +3375,49 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
-    "picodrive": {
-      "auto_update": false,
-      "author": "Retroarch",
-      "version": "1.1.0",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/picodrive.png",
-      "description": {
-        "en-US": "A SEGA Retroarch Core",
-        "en-GB": "A SEGA Retroarch Core"
-      },
-      "details": {
-        "en-US": "A very beta version of this core , games play from the SD card.\\nCurrent problems:\\nScreen settings\\nAnalog input.",
-        "en-GB": "A very beta version of this core , games play from the SD card.\\nCurrent problems:\\nScreen settings\\nAnalog input."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/picodrive.nro"
-      },
-      "title": "Picodrive",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-
     "ppsspp": {
       "auto_update": false,
-      "author": "m4xw",
-      "version": "1.17.x (Sept 9, 2024)",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
+      "title": "PPSSPP",
+      "category": "emu",
+      "source_url": "https://github.com/SirSamael/ppsspp-switch-community-build",
+      "version": "0.7.0",
       "description": {
-        "en-US": "PPSSPP Standalone Switch",
-        "en-GB": "PPSSPP Standalone Switch"
-      },
-      "details": {
-        "en-US": "PPSSPP Standalone Switch by m4xw\\n============================================\\n\\nThis is the first Standalone Release for PPSSPP.\\nIt's based on my libretro port with some few distinctions:\\n-JIT improvements (should now work on all Horizon version), masking is no longer required, thus JIT masking bugs are a thing of the past (will be backported to the libretro ver. this week).\\n-All config files reside in /switch/ppsspp/, the path can not be changed for the time being.\\n-You can copy your PPSSPP files from /retroarch/cores/savefiles/PPSSPP/ (savefiles are compatible, savestates are NOT, however I will add a export option to the Core soon-ish).\\n\\nNote:\\n\\n-Due to a toolchain Issue, starting like 15~ games in a row might lead to a crash, your mileage might vary depending of the number of JIT buffer allocations\\n\\nNotes\\n============================================\\n-If you are using ANY method of loading PPSSPP OTHER than Atmosphere's title redirection feature, DO NOT report issues that you encounter.\\n-Don't use NSP's.\\n-After upstreaming, this port will likely become the official\\n\\nSupport\\n============================================\\nSpecial thanks to hrydgard for everything he has done for the PPSSPP Project.\\n\\nIf you want to support his work, consider buying PPSSPP Gold https://central.ppsspp.org/buygold even if you don't use it!\\n\\nMy Patreon: https://www.patreon.com/m4xwdev\\n\\nLinks\\n============================================\\nSwitch Port Github: https://github.com/m4xw/ppsspp/\\nUpstream Github: https://github.com/hrydgard/ppsspp",
-        "en-GB": "PPSSPP Standalone Switch by m4xw\\n============================================\\n\\nThis is the first Standalone Release for PPSSPP.\\nIt's based on my libretro port with some few distinctions:\\n-JIT improvements (should now work on all Horizon version), masking is no longer required, thus JIT masking bugs are a thing of the past (will be backported to the libretro ver. this week).\\n-All config files reside in /switch/ppsspp/, the path can not be changed for the time being.\\n-You can copy your PPSSPP files from /retroarch/cores/savefiles/PPSSPP/ (savefiles are compatible, savestates are NOT, however I will add a export option to the Core soon-ish).\\n\\nNote:\\n\\n-Due to a toolchain Issue, starting like 15~ games in a row might lead to a crash, your mileage might vary depending of the number of JIT buffer allocations\\n\\nNotes\\n============================================\\n-If you are using ANY method of loading PPSSPP OTHER than Atmosphere's title redirection feature, DO NOT report issues that you encounter.\\n-Don't use NSP's.\\n-After upstreaming, this port will likely become the official\\n\\nSupport\\n============================================\\nSpecial thanks to hrydgard for everything he has done for the PPSSPP Project.\\n\\nIf you want to support his work, consider buying PPSSPP Gold https://central.ppsspp.org/buygold even if you don't use it!\\n\\nMy Patreon: https://www.patreon.com/m4xwdev\\n\\nLinks\\n============================================\\nSwitch Port Github: https://github.com/m4xw/ppsspp/\\nUpstream Github: https://github.com/hrydgard/ppsspp"
+        "en-US": "PSP emulator or runtime for Nintendo Switch.",
+        "en-GB": "PSP emulator or runtime for Nintendo Switch."
       },
       "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/ppsspp/PPSSPP_GL.nro"
+        "uninstall_allowed": true
       },
-      "title": "PPSSPP Standalone",
-      "category": "emu",
-      "source_url": "https://www.ppsspp.org/legacybuilds/",
-      "license": "GPLv2",
       "install_ready": false,
-      "status": "no_github_repository"
+      "status": "switchports_pending_validation",
+      "repository": "SirSamael/ppsspp-switch-community-build",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png"
     },
-
+    "PPSSPP-NX": {
+      "auto_update": false,
+      "title": "PPSSPP-NX",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/ppsspp-nx",
+      "version": "1.1.3",
+      "description": {
+        "en-US": "PSP emulator or runtime for Nintendo Switch.",
+        "en-GB": "PSP emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/ppsspp-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png"
+    },
     "psnes": {
       "auto_update": false,
+      "title": "pSNES",
       "author": "Cpasjuste",
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^psnes\\.nro$",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "description": {
@@ -3319,11 +3433,9 @@
         "binary": "switch/psnes/psnes.nro",
         "extract_dir": "switch/psnes"
       },
-      "title": "pSNES",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
       "install_ready": false,
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^psnes\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.nro",
@@ -3334,11 +3446,54 @@
       },
       "status": "raw_candidate_needs_validation"
     },
-
+    "Raika-Azahar": {
+      "auto_update": false,
+      "title": "Raika Azahar",
+      "category": "emu",
+      "source_url": "https://github.com/Raibatsu/raikopon",
+      "version": "2.5.0",
+      "description": {
+        "en-US": "3DS emulator or runtime for Nintendo Switch.",
+        "en-GB": "3DS emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "Raibatsu/raikopon",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png"
+    },
+    "RetroNX": {
+      "auto_update": false,
+      "title": "RetroArch",
+      "category": "emu",
+      "source_url": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/",
+      "version": "nightly",
+      "description": {
+        "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
+        "en-GB": "Multiple systems emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
+      "license": "GPLv3",
+      "author": "m4xw, libretro, and more",
+      "details": {
+        "en-US": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end.",
+        "en-GB": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end."
+      }
+    },
     "scummvm": {
       "auto_update": false,
+      "title": "ScummVM",
       "author": "scummvm",
-      "repository": "scummvm/scummvm",
+      "category": "emu",
+      "source_url": "https://github.com/scummvm/scummvm/releases",
+      "license": "GPLv3",
       "version": "2026.3.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/scummvm.png",
       "description": {
@@ -3353,17 +3508,17 @@
         "uninstall_allowed": true,
         "binary": "switch/scummvm/scummvm.nro"
       },
-      "title": "ScummVM",
-      "category": "emu",
-      "source_url": "https://github.com/scummvm/scummvm/releases",
-      "license": "GPLv3",
       "install_ready": false,
+      "repository": "scummvm/scummvm",
       "status": "no_compatible_asset_in_cache"
     },
-
     "snes9x_2010": {
       "auto_update": false,
+      "title": "SNES9x_2010",
       "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/snes9x_2010.png",
       "description": {
@@ -3378,17 +3533,16 @@
         "uninstall_allowed": true,
         "binary": "switch/retroarch_switch.nro"
       },
-      "title": "SNES9x_2010",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
-
     "snes9x_2010_nx": {
       "auto_update": false,
+      "title": "SNES9x_2010_NX",
       "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/snes9x_2010_nx.png",
       "description": {
@@ -3403,19 +3557,138 @@
         "uninstall_allowed": true,
         "binary": "switch/snes9x2010nx/snes9x2010nx.nro"
       },
-      "title": "SNES9x_2010_NX",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
-
+    "Supermodel-NX": {
+      "auto_update": false,
+      "title": "Supermodel-NX",
+      "category": "emu",
+      "source_url": "https://github.com/toniisound/supermodel-nx",
+      "version": "1.5.3",
+      "description": {
+        "en-US": "Model 3 emulator or runtime for Nintendo Switch.",
+        "en-GB": "Model 3 emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "toniisound/supermodel-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png"
+    },
+    "SwitchP8": {
+      "auto_update": false,
+      "title": "Switch P8",
+      "author": "voliva",
+      "category": "emu",
+      "source_url": "https://github.com/voliva/ps4-p8/tree/switch",
+      "license": "MIT",
+      "version": "0.5.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
+      "description": {
+        "en-US": "Pico-8 emulator for nintendo switch",
+        "en-GB": "Pico-8 emulator for nintendo switch"
+      },
+      "details": {
+        "en-US": "A Pico-8 emulator for the switch.\\n\\nStatus: Not finished - Compatibility is still limited, but there are many cartridges it can run already.\\n\\nFeatures:\\n- Play many of the pico-8 cartridges (compatibility limited, works best with old ones)\\n- Play with some pre-bundled cartridges, or add your own in /data/p8-cartridges\\n- Load cartridges directly from Lexaloffle's BBS \"featured\" and \"new\" lists.\\n- Save states (at the moment simplistic, one save state per cartridge).\\n- Sound effects and music implemented.\\n\\nProject developed freely by a pico-8 fan. Although it uses Lexaloffle's Pico-8 cartridges, this is not endorsed in any way by them or any of the original cartridge creators.",
+        "en-GB": "A Pico-8 emulator for the switch.\\n\\nStatus: Not finished - Compatibility is still limited, but there are many cartridges it can run already.\\n\\nFeatures:\\n- Play many of the pico-8 cartridges (compatibility limited, works best with old ones)\\n- Play with some pre-bundled cartridges, or add your own in /data/p8-cartridges\\n- Load cartridges directly from Lexaloffle's BBS \"featured\" and \"new\" lists.\\n- Save states (at the moment simplistic, one save state per cartridge).\\n- Sound effects and music implemented.\\n\\nProject developed freely by a pico-8 fan. Although it uses Lexaloffle's Pico-8 cartridges, this is not endorsed in any way by them or any of the original cartridge creators."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/SwitchP8/switch-p8.nro",
+        "extract_dir": "switch/SwitchP8"
+      },
+      "install_ready": false,
+      "repository": "voliva/ps4-p8",
+      "asset_pattern": "^switch-p8\\.nro$",
+      "candidate": {
+        "version": "0.5.0",
+        "download": "https://github.com/voliva/ps4-p8/releases/download/0.5.0/switch-p8.nro",
+        "size": 8492978,
+        "asset": "switch-p8.nro",
+        "updated": "2025-10-17T22:14:05Z",
+        "sha256": "1359eeceb7ff1d92cccb72f17c3a3ac5aeacf7eb47a19038f130966281568fb9"
+      },
+      "status": "raw_candidate_needs_validation"
+    },
+    "System22-nx": {
+      "auto_update": false,
+      "title": "System22-nx",
+      "category": "emu",
+      "source_url": "https://github.com/r4dius/system22-nx",
+      "version": "0.1 beta",
+      "description": {
+        "en-US": "System 22 emulator or runtime for Nintendo Switch.",
+        "en-GB": "System 22 emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "r4dius/system22-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/System22-nx.png"
+    },
+    "TamatoolNX": {
+      "auto_update": false,
+      "title": "Tamatool-NX",
+      "author": "Avellea",
+      "category": "emu",
+      "source_url": "https://github.com/Avellea/tamatool-nx",
+      "license": "GPLv2",
+      "version": "1.0.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/TamatoolNX.png",
+      "description": {
+        "en-US": "Tamagotchi P1 Emulator",
+        "en-GB": "Tamagotchi P1 Emulator"
+      },
+      "details": {
+        "en-US": "Tamagotchi P1 Emulator based on jcrona's tamatool project, and nn9dev's tamatool-vita port.\\n\\nFeatures basic saving and loading, as well as speeding up the emulator.",
+        "en-GB": "Tamagotchi P1 Emulator based on jcrona's tamatool project, and nn9dev's tamatool-vita port.\\n\\nFeatures basic saving and loading, as well as speeding up the emulator."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/tamatool-nx/tamatool-nx.nro"
+      },
+      "install_ready": false,
+      "repository": "Avellea/tamatool-nx",
+      "asset_pattern": "^tamatool-nx\\.zip$",
+      "candidate": {
+        "version": "1.0.0",
+        "download": "https://github.com/Avellea/tamatool-nx/releases/download/1.0.0/tamatool-nx.zip",
+        "size": 4059465,
+        "asset": "tamatool-nx.zip",
+        "updated": "2024-07-11T15:04:11Z"
+      },
+      "status": "zip_layout_needs_validation"
+    },
+    "Tico": {
+      "auto_update": false,
+      "title": "Tico",
+      "category": "emu",
+      "source_url": "https://github.com/ticohq/tico",
+      "version": "0.8.2",
+      "description": {
+        "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
+        "en-GB": "Multiple systems emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "ticohq/tico",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png"
+    },
     "uae4all2": {
       "auto_update": false,
+      "title": "uae4all2",
       "author": "rsn8887",
-      "repository": "rsn8887/uae4all2",
-      "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
+      "category": "emu",
+      "source_url": "https://github.com/rsn8887/uae4all2/releases/",
+      "license": "GPLv2",
       "version": "2.12",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/uae4all2.png",
       "description": {
@@ -3430,11 +3703,9 @@
         "uninstall_allowed": true,
         "binary": "switch/uae4all2/uae4all2.nro"
       },
-      "title": "uae4all2",
-      "category": "emu",
-      "source_url": "https://github.com/rsn8887/uae4all2/releases/",
-      "license": "GPLv2",
       "install_ready": false,
+      "repository": "rsn8887/uae4all2",
+      "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
       "candidate": {
         "version": "2.12",
         "download": "https://github.com/rsn8887/uae4all2/releases/download/2.12/uae4all2_2.12_switch.zip",
@@ -3444,10 +3715,64 @@
       },
       "status": "zip_layout_needs_validation"
     },
-
+    "UAE4ALL2-HD": {
+      "auto_update": false,
+      "title": "UAE4ALL2 HD",
+      "category": "emu",
+      "source_url": "https://github.com/theheroGAC/UAE4ALL2-HD-SWITCH",
+      "version": "1.07",
+      "description": {
+        "en-US": "Amiga emulator or runtime for Nintendo Switch.",
+        "en-GB": "Amiga emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/UAE4ALL2-HD.png"
+    },
+    "Vapor_spec": {
+      "auto_update": false,
+      "title": "Vapor Spec",
+      "author": "minkcv",
+      "category": "emu",
+      "source_url": "https://github.com/minkcv/vm-switch/releases",
+      "license": "n/a",
+      "version": "1.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vapor_spec.png",
+      "description": {
+        "en-US": "Vapor Spec for Nintendo Switch",
+        "en-GB": "Vapor Spec for Nintendo Switch"
+      },
+      "details": {
+        "en-US": "This App is outdated. Use the retroarch core instead.\\n\\nVapor Spec is a virtual game platform with capabilities similar to 80s game consoles. It can run on Windows, Linux, and the Switch, which allows you to develop a game once and run it on multiple platforms.\\n\\nThere are example programs and documentation available in the main repo here:\\nhttps://github.com/minkcv/vm",
+        "en-GB": "This App is outdated. Use the retroarch core instead.\\n\\nVapor Spec is a virtual game platform with capabilities similar to 80s game consoles. It can run on Windows, Linux, and the Switch, which allows you to develop a game once and run it on multiple platforms.\\n\\nThere are example programs and documentation available in the main repo here:\\nhttps://github.com/minkcv/vm"
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/vm-switch/vm-switch.nro"
+      },
+      "install_ready": false,
+      "repository": "minkcv/vm-switch",
+      "asset_pattern": "^VaporSpecSwitch\\.zip$",
+      "candidate": {
+        "version": "1.3",
+        "download": "https://github.com/minkcv/vm-switch/releases/download/1.3/VaporSpecSwitch.zip",
+        "size": 5125055,
+        "asset": "VaporSpecSwitch.zip",
+        "updated": "2020-04-28T22:39:03Z"
+      },
+      "status": "zip_layout_needs_validation"
+    },
     "vba-next": {
       "auto_update": false,
+      "title": "VBA-NEXT",
       "author": "Retroarch",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/vba-next.png",
       "description": {
@@ -3462,12 +3787,119 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_vbanext.nro"
       },
-      "title": "VBA-NEXT",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
+    },
+    "VBA_NEXT": {
+      "auto_update": false,
+      "title": "vba-next-switch",
+      "author": "RSDuck",
+      "category": "emu",
+      "source_url": "https://github.com/RSDuck/vba-next-switch",
+      "license": ".",
+      "version": "0.7",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/VBA_NEXT.png",
+      "description": {
+        "en-US": "VBA Next Emulator",
+        "en-GB": "VBA Next Emulator"
+      },
+      "details": {
+        "en-US": "A VBA-M port for Nintendo Switch. It's based of the libretro port(the actual emulator) and 3DSGBA(the GUI, although heavily refactored).\\n\\nAfter porting 3DSGBA(which often crashed probably because of a huge amount of memory leaks), I tried porting mGBA which ran not so well. That's why I decided to experiment with a lighter less accurate emulator, which lead to this port.\\n\\nNeeds libnx and devkitPro to build. Just run make.\\n\\nFeatures\\nQuite high compability(haven't tried many games)\\nSave games and save states\\nFrameskip\\n\\nCurrent Version Updates\\n\\nComplete UI overhaul. Now it looks almost native!\\nSetting to offset the real time clock",
+        "en-GB": "A VBA-M port for Nintendo Switch. It's based of the libretro port(the actual emulator) and 3DSGBA(the GUI, although heavily refactored).\\n\\nAfter porting 3DSGBA(which often crashed probably because of a huge amount of memory leaks), I tried porting mGBA which ran not so well. That's why I decided to experiment with a lighter less accurate emulator, which lead to this port.\\n\\nNeeds libnx and devkitPro to build. Just run make.\\n\\nFeatures\\nQuite high compability(haven't tried many games)\\nSave games and save states\\nFrameskip\\n\\nCurrent Version Updates\\n\\nComplete UI overhaul. Now it looks almost native!\\nSetting to offset the real time clock"
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/VBA_NEXT/vba-next.nro"
+      },
+      "install_ready": false,
+      "repository": "RSDuck/vba-next-switch",
+      "asset_pattern": "^vba-next\\.zip$",
+      "candidate": {
+        "version": "0.7",
+        "download": "https://github.com/RSDuck/vba-next-switch/releases/download/0.7/vba-next.zip",
+        "size": 1019360,
+        "asset": "vba-next.zip",
+        "updated": "2018-07-14T14:02:01Z"
+      },
+      "status": "zip_layout_needs_validation"
+    },
+    "jaguar": {
+      "auto_update": false,
+      "title": "Virtual Jaguar",
+      "author": "Natehaxx",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
+      "license": "n/a",
+      "version": "beta",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/jaguar.png",
+      "description": {
+        "en-US": "Virtual Jaguar Emulator.",
+        "en-GB": "Virtual Jaguar Emulator."
+      },
+      "details": {
+        "en-US": "Virtual Jaguar libretro core  a initial beta release.",
+        "en-GB": "Virtual Jaguar libretro core  a initial beta release."
+      },
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/Jaguar/Virtual_Jaguar.nro"
+      },
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
+    "Vita3K": {
+      "auto_update": false,
+      "title": "Vita3K",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/Vita3K-nx",
+      "version": "1.5.1",
+      "description": {
+        "en-US": "PS Vita emulator or runtime for Nintendo Switch.",
+        "en-GB": "PS Vita emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "NaGaa95/Vita3K-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png"
+    },
+    "YabaSanshiro": {
+      "auto_update": false,
+      "title": "YabaSanshiro",
+      "category": "emu",
+      "source_url": "https://github.com/Thorhax/yabasanshiro-nx",
+      "version": "1.3.3",
+      "description": {
+        "en-US": "Saturn emulator or runtime for Nintendo Switch.",
+        "en-GB": "Saturn emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "Thorhax/yabasanshiro-nx",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro.png"
+    },
+    "Yokoi": {
+      "auto_update": false,
+      "title": "Yokoi",
+      "category": "emu",
+      "source_url": "https://github.com/1timewire1/Yokoi_Game_-_Watch_emulator_switch",
+      "version": "1.0.4",
+      "description": {
+        "en-US": "Game & Watch emulator or runtime for Nintendo Switch.",
+        "en-GB": "Game & Watch emulator or runtime for Nintendo Switch."
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "repository": "1timewire1/Yokoi_Game_-_Watch_emulator_switch",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Yokoi.png"
     }
   }
 }
