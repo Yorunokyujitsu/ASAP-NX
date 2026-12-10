@@ -2401,7 +2401,7 @@
       "sha256": "9c77d60b78c94f332339d3033a3d28bd3964b1e4458c1c9f3a26b56b0c745f72",
       "updated": "2018-05-24T20:00:16Z",
       "download_count": 733,
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8-NX.png",
       "category": "emu",
       "license": "Copyright",
       "description": {
@@ -2719,7 +2719,7 @@
       "sha256": "d61a155d48d18a2b0f87d372ddae4a1b5fc4be1fe87866b95af0345b7d41c910",
       "updated": "2021-04-29T01:08:49Z",
       "download_count": 689,
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/GameLad.png",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/GameLADNX.png",
       "category": "emu",
       "license": "MIT",
       "description": {
@@ -2876,7 +2876,7 @@
 
     "J2ME-NXX": {
       "auto_update": false,
-      "author": "Tô Quang Thắng",
+      "author": "ToThangGTVT",
       "repository": "ToThangGTVT/j2me-nxx",
       "asset_pattern": "^j2me-nxx-v\\d+(?:\\.\\d+)+\\.zip$",
       "version": "0.8.15",
@@ -3397,7 +3397,7 @@
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
       "download_count": 369688,
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pFBA.png",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
       "description": {
@@ -3428,6 +3428,7 @@
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
       "download_count": 369688,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "install_ready": true,
       "status": "publisher_hash_verified",
@@ -3449,6 +3450,7 @@
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
       "download_count": 369688,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "install_ready": true,
       "status": "publisher_hash_verified",
