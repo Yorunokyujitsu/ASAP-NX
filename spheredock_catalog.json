@@ -2854,6 +2854,7 @@
       "sha256": "f29db995e2dab6c97b62abb0cf05b1c86f948ed96606e235a5d736e5a87d3ff4",
       "updated": "2026-09-02T20:59:22Z",
       "download_count": 244,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "category": "emu",
       "description": {
         "en-US": "J2ME emulator or runtime for Nintendo Switch.",
