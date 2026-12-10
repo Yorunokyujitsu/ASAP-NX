@@ -2278,7 +2278,7 @@
   },
 
   "Emulators": {
-    "ARMSX2-nx": {
+    "ARMSX2-NX": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/ARMSX2-nx",
@@ -2304,7 +2304,7 @@
       }
     },
 
-    "autorun": {
+    "Autorun": {
       "auto_update": false,
       "author": "danfromtico",
       "repository": "autorunhq/autorun",
@@ -2321,15 +2321,15 @@
         "en-US": "Windows emulator or runtime for Nintendo Switch.",
         "en-GB": "Windows emulator or runtime for Nintendo Switch."
       },
-      "install_ready": false,
-      "status": "archive_layout_needs_review",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
             "switch/wine/"
           ]
         },
-        "uninstall_allowed": true
+        "uninstall_allowed": true,
+        "binary": "switch/wine/wine-nx-runtime.nro"
       }
     },
 
@@ -2364,7 +2364,7 @@
       }
     },
 
-    "Cemu-nx": {
+    "Cemu": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/Cemu-nx",
@@ -2398,6 +2398,7 @@
       "version": "0.3",
       "download": "https://github.com/Marice/CHIP8-NX/releases/download/0.3/CHIP8-NX-v0.3.zip",
       "size": 505182,
+      "sha256": "9c77d60b78c94f332339d3033a3d28bd3964b1e4458c1c9f3a26b56b0c745f72",
       "updated": "2018-05-24T20:00:16Z",
       "download_count": 731,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
@@ -2411,14 +2412,20 @@
         "en-US": "A working early stage CHIP8 emulator for the Nintendo Switch.\\n\\nFeel free to help and improve the code!\\n\\nExit to HBmenu using PLUS button",
         "en-GB": "A working early stage CHIP8 emulator for the Nintendo Switch.\\n\\nFeel free to help and improve the code!\\n\\nExit to HBmenu using PLUS button"
       },
-      "install_ready": false,
-      "status": "archive_layout_needs_review",
+      "install_ready": true,
+      "status": "archive_verified",
       "install": {
-        "uninstall_allowed": true
+        "archive": {
+          "include": [
+            "switch/CHIP8-NX.nro"
+          ]
+        },
+        "uninstall_allowed": true,
+        "binary": "switch/CHIP8-NX.nro"
       }
     },
 
-    "D.Smile_nx": {
+    "D.Smile NX": {
       "auto_update": false,
       "author": "1timewire1",
       "repository": "1timewire1/D.Smile_nx",
@@ -2501,7 +2508,7 @@
       }
     },
 
-    "dolphin-nx": {
+    "Dolphin": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/dolphin-nx",
@@ -2527,7 +2534,7 @@
       }
     },
 
-    "DrasticDS_nx": {
+    "DraStic DS": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/DrasticDS_nx",
@@ -2553,7 +2560,7 @@
       }
     },
 
-    "duckstation": {
+    "DuckStation": {
       "auto_update": false,
       "author": "shooterspps",
       "repository": "shooterspps/duckstation",
@@ -2583,7 +2590,7 @@
       }
     },
 
-    "duckstation-nx": {
+    "DuckStation-NX": {
       "auto_update": false,
       "author": "JohnJames29",
       "repository": "JohnJames29/duckstation-nx",
@@ -2607,7 +2614,7 @@
       }
     },
 
-    "fake-08": {
+    "FAKE-08": {
       "auto_update": false,
       "author": "jtothebell",
       "repository": "jtothebell/fake-08",
@@ -2669,7 +2676,7 @@
       }
     },
 
-    "flycast": {
+    "Flycast": {
       "auto_update": false,
       "author": "flyinghead",
       "repository": "flyinghead/flycast",
@@ -2695,7 +2702,7 @@
       }
     },
 
-    "GameLad-for-Nintendo-Switch": {
+    "GameLad": {
       "auto_update": false,
       "author": "darkxex",
       "repository": "darkxex/GameLad-for-Nintendo-Switch",
@@ -2787,7 +2794,7 @@
       }
     },
 
-    "honeydew": {
+    "Honeydew": {
       "auto_update": false,
       "author": "FrcJules",
       "repository": "FrcJules/honeydew",
@@ -2822,7 +2829,7 @@
       }
     },
 
-    "j2me-for-switch": {
+    "J2ME": {
       "auto_update": false,
       "author": "MiaouMeowMiaou",
       "repository": "MiaouMeowMiaou/j2me-for-switch",
@@ -2838,14 +2845,22 @@
         "en-US": "J2ME emulator or runtime for Nintendo Switch.",
         "en-GB": "J2ME emulator or runtime for Nintendo Switch."
       },
-      "install_ready": false,
-      "status": "archive_layout_needs_review",
+      "install_ready": true,
+      "status": "archive_verified",
       "install": {
-        "uninstall_allowed": true
+        "archive": {
+          "include": [
+            "switch/switch-j2me-runner.nro",
+            "switch/java/",
+            "switch/j2me/switch-j2me.jar"
+          ]
+        },
+        "uninstall_allowed": true,
+        "binary": "switch/switch-j2me-runner.nro"
       }
     },
 
-    "j2me-nxx": {
+    "J2ME-NXX": {
       "auto_update": false,
       "author": "Tô Quang Thắng",
       "repository": "ToThangGTVT/j2me-nxx",
@@ -3039,7 +3054,7 @@
       }
     },
 
-    "mgba": {
+    "mGBA": {
       "auto_update": false,
       "author": "endrift",
       "repository": "mgba-emu/mgba",
@@ -3077,7 +3092,7 @@
       }
     },
 
-    "mkxp-z-nx": {
+    "MKXP-Z-NX": {
       "auto_update": false,
       "author": "eonlynx",
       "repository": "eonlynx/mkxp-z-nx",
@@ -3107,7 +3122,7 @@
       }
     },
 
-    "model2-nx": {
+    "Model2-NX": {
       "auto_update": false,
       "author": "toniisound",
       "repository": "toniisound/model2-nx",
@@ -3161,7 +3176,7 @@
       }
     },
 
-    "NetherSX2_nx": {
+    "NetherSX2": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/NetherSX2_nx",
@@ -3289,7 +3304,7 @@
       }
     },
 
-    "openbor": {
+    "OpenBOR": {
       "auto_update": false,
       "author": "cpasjuste",
       "repository": "Cpasjuste/openbor",
@@ -3429,7 +3444,7 @@
       }
     },
 
-    "ppsspp-nx": {
+    "PPSSPP-NX": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/ppsspp-nx",
@@ -3455,7 +3470,7 @@
       }
     },
 
-    "ppsspp-switch-community-build": {
+    "PPSSPP": {
       "auto_update": false,
       "author": "SirSamael",
       "repository": "SirSamael/ppsspp-switch-community-build",
@@ -3473,9 +3488,15 @@
         "en-GB": "PSP emulator or runtime for Nintendo Switch."
       },
       "install_ready": false,
-      "status": "archive_layout_and_path_conflict_needs_review",
+      "status": "archive_verified_path_conflict",
       "install": {
-        "uninstall_allowed": true
+        "archive": {
+          "include": [
+            "switch/ppsspp/"
+          ]
+        },
+        "uninstall_allowed": true,
+        "binary": "switch/ppsspp/PPSSPP.nro"
       }
     },
 
@@ -3589,7 +3610,7 @@
       }
     },
 
-    "scummvm": {
+    "scummVM": {
       "auto_update": false,
       "author": "scummvm",
       "repository": "scummvm/scummvm",
@@ -3616,7 +3637,7 @@
       }
     },
 
-    "supermodel-nx": {
+    "Supermodel-NX": {
       "auto_update": false,
       "author": "toniisound",
       "repository": "toniisound/supermodel-nx",
@@ -3642,7 +3663,7 @@
       }
     },
 
-    "system22-nx": {
+    "System22-NX": {
       "auto_update": false,
       "author": "r4dius",
       "repository": "r4dius/system22-nx",
@@ -3674,7 +3695,7 @@
       }
     },
 
-    "tamatool-nx": {
+    "TamaTool-NX": {
       "auto_update": false,
       "author": "Avellea",
       "repository": "Avellea/tamatool-nx",
@@ -3735,7 +3756,7 @@
       }
     },
 
-    "uae4all2": {
+    "UAE4ALL2": {
       "auto_update": false,
       "author": "rsn8887",
       "repository": "rsn8887/uae4all2",
@@ -3771,7 +3792,7 @@
       }
     },
 
-    "UAE4ALL2-HD-SWITCH": {
+    "UAE4ALL2 HD": {
       "auto_update": false,
       "author": "theheroGAC",
       "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
@@ -3797,7 +3818,7 @@
       }
     },
 
-    "vba-next-switch": {
+    "VBA-NEXT": {
       "auto_update": false,
       "author": "RSDuck",
       "repository": "RSDuck/vba-next-switch",
@@ -3838,7 +3859,7 @@
       }
     },
 
-    "Vita3K-nx": {
+    "Vita3K": {
       "auto_update": false,
       "author": "NaGaa95",
       "repository": "NaGaa95/Vita3K-nx",
@@ -3901,7 +3922,7 @@
       }
     },
 
-    "yabasanshiro-nx": {
+    "YabaSanshiro NX": {
       "auto_update": false,
       "author": "Thorhax",
       "repository": "Thorhax/yabasanshiro-nx",
@@ -3931,7 +3952,7 @@
       }
     },
 
-    "Yadokari": {
+    "ARMSX2": {
       "auto_update": false,
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/Yadokari",
@@ -3957,7 +3978,7 @@
       }
     },
 
-    "Yokoi_Game_-_Watch_emulator_switch": {
+    "Yokoi Game & Watch": {
       "auto_update": false,
       "author": "1timewire1",
       "repository": "1timewire1/Yokoi_Game_-_Watch_emulator_switch",
