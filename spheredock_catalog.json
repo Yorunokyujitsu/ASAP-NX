@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8272827,
+      "download_count": 8273113,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12440403,
+      "download_count": 12440753,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -258,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9426,
+      "download_count": 9430,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -547,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801865,
+      "download_count": 801892,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -665,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131958,
+      "download_count": 131979,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -823,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309642,
+      "download_count": 309676,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -930,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34212,
+      "download_count": 34221,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2314,7 +2314,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30486,
+      "download_count": 30502,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2374,7 +2374,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21446,
+      "download_count": 21461,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2400,7 +2400,7 @@
       "size": 505182,
       "sha256": "9c77d60b78c94f332339d3033a3d28bd3964b1e4458c1c9f3a26b56b0c745f72",
       "updated": "2018-05-24T20:00:16Z",
-      "download_count": 731,
+      "download_count": 733,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
       "category": "emu",
       "license": "Copyright",
@@ -2461,7 +2461,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19682,
+      "download_count": 19688,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2518,7 +2518,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26388,
+      "download_count": 26401,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -2544,7 +2544,7 @@
       "size": 102651377,
       "sha256": "ff203542fcf4901b159344d49e97397cd9ab5310da38a4c8814ffb447f54a4a5",
       "updated": "2026-11-22T21:21:29Z",
-      "download_count": 16878,
+      "download_count": 16888,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "category": "emu",
       "description": {
@@ -2570,7 +2570,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2148,
+      "download_count": 2153,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2600,7 +2600,7 @@
       "size": 7117339,
       "sha256": "c8f37cb857315c1046ad1d22be90dff338f01b4cc24d9ba5cb5163196066183b",
       "updated": "2026-10-30T10:32:45Z",
-      "download_count": 610,
+      "download_count": 613,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2630,7 +2630,7 @@
       "size": 7990036,
       "sha256": "0ca3e7903be15acd377a8dfa440371bfbd2d106931e398bdc48deedba75b9de1",
       "updated": "2023-03-11T15:09:59Z",
-      "download_count": 37209,
+      "download_count": 37213,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "category": "emu",
       "license": "MIT",
@@ -2692,7 +2692,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 979324,
+      "download_count": 979471,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -2781,7 +2781,7 @@
       "size": 34731491,
       "sha256": "c5ba283208fc7094f4e99b4ccca7291334912522c66d3772a64536250df4e156",
       "updated": "2026-12-06T19:16:38Z",
-      "download_count": 6989,
+      "download_count": 6996,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -2852,7 +2852,7 @@
       "size": 47907661,
       "sha256": "f29db995e2dab6c97b62abb0cf05b1c86f948ed96606e235a5d736e5a87d3ff4",
       "updated": "2026-09-02T20:59:22Z",
-      "download_count": 242,
+      "download_count": 244,
       "category": "emu",
       "description": {
         "en-US": "J2ME emulator or runtime for Nintendo Switch.",
@@ -2883,7 +2883,7 @@
       "size": 10978488,
       "sha256": "d886f0fb8de9f2b54565f175b4a7200481a51ab41d69b5ae3c5069d5ae3a44a7",
       "updated": "2026-11-20T15:40:16Z",
-      "download_count": 858,
+      "download_count": 859,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "category": "emu",
       "license": "n/a",
@@ -2976,7 +2976,7 @@
       "size": 1268644,
       "sha256": "b1aa5f99c25d5ff96ccfa495a38a968b7334282334d7bd543a37a40b927e996c",
       "updated": "2018-07-25T23:50:52Z",
-      "download_count": 10695,
+      "download_count": 10696,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/laines.png",
       "category": "emu",
       "license": "BSD-2-Clause",
@@ -3097,7 +3097,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16648369,
+      "download_count": 16649010,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -3229,7 +3229,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 43801,
+      "download_count": 43814,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -3255,7 +3255,7 @@
       "size": 38400415,
       "sha256": "f9794a60f920d6f030409b8f4af8fde0c305bf0036d6dc0c467f4f97c5249182",
       "updated": "2026-11-04T21:24:27Z",
-      "download_count": 3941,
+      "download_count": 3946,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "category": "emu",
       "description": {
@@ -3316,7 +3316,7 @@
       "size": 2714438,
       "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552",
       "updated": "2026-08-09T19:30:22Z",
-      "download_count": 7233,
+      "download_count": 7255,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3357,7 +3357,7 @@
       "size": 3896293,
       "sha256": "356ba2a2d6bd8bf94cc3cb0834f2557a8ecc559db9cea06bdbb8e35a97a6d0d7",
       "updated": "2020-05-07T08:37:20Z",
-      "download_count": 5035,
+      "download_count": 5036,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/openbor.png",
       "category": "emu",
       "license": "n/a",
@@ -3393,7 +3393,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369663,
+      "download_count": 369670,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pFBA.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3424,7 +3424,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369663,
+      "download_count": 369670,
       "category": "emu",
       "install_ready": true,
       "status": "publisher_hash_verified",
@@ -3445,7 +3445,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369663,
+      "download_count": 369670,
       "category": "emu",
       "install_ready": true,
       "status": "publisher_hash_verified",
@@ -3466,7 +3466,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369663,
+      "download_count": 369670,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3497,7 +3497,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 7738,
+      "download_count": 7751,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -3523,7 +3523,7 @@
       "size": 42575790,
       "sha256": "78ae639f28e371260f52dccb05dfd820bc81c8086457a251674e0185922c6297",
       "updated": "2026-08-26T05:30:08Z",
-      "download_count": 11995,
+      "download_count": 12001,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "category": "emu",
       "description": {
@@ -3584,7 +3584,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369663,
+      "download_count": 369670,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3615,7 +3615,7 @@
       "size": 45934357,
       "sha256": "f790c1d81abf21af6d02cb5b350e254784349695688714a21846fff46eac4b33",
       "updated": "2026-08-18T10:18:59Z",
-      "download_count": 6975,
+      "download_count": 6976,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "category": "emu",
       "description": {
@@ -3637,6 +3637,9 @@
       "asset_pattern": "^\\d{4}-\\d{2}-\\d{2}_RetroArch\\.7z$",
       "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/2026-12-09_RetroArch.7z",
+      "size": 366256844,
+      "sha256": "8b4360cacc6469671016d5a0dba60972858583554c19c6c94dc39367f4d9b888",
+      "updated": "2026-12-09T23:18:42Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3699,7 +3702,7 @@
       "size": 10808600,
       "sha256": "c610e594e59b9de9799b08ee21e4a50ddb7cb5ecbd7ed89ddc4e0ff75fcda1ff",
       "updated": "2026-12-04T08:23:09Z",
-      "download_count": 634,
+      "download_count": 635,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png",
       "category": "emu",
       "description": {
@@ -3792,7 +3795,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 208685,
+      "download_count": 208774,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -3921,7 +3924,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32325,
+      "download_count": 32350,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -4014,7 +4017,7 @@
       "size": 48965630,
       "sha256": "ef77e21d2eb61ee08226a453db88817fd59bdddc67691ee31ab0f3ebee2f4e1f",
       "updated": "2026-08-24T18:18:41Z",
-      "download_count": 7474,
+      "download_count": 7475,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -4062,15 +4065,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^2048_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/2048_libretro_libnx.nro.zip",
+      "size": 8104889,
+      "sha256": "779d8f939b57da95841053ad15f18184f2d2b42bbf8d6d3320141010a97b3594",
+      "updated": "2026-12-09T09:16:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "2048 core for RetroArch on Nintendo Switch.",
         "en-GB": "2048 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch 2048 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4087,15 +4093,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^81_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/81_libretro_libnx.nro.zip",
+      "size": 8181695,
+      "sha256": "6e63fc1810bdf569d3ef7d8f96336b35c7c654212116f91a3228bab1ed5af315",
+      "updated": "2026-12-09T07:25:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "81 core for RetroArch on Nintendo Switch.",
         "en-GB": "81 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch 81 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4112,15 +4121,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^a5200_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/a5200_libretro_libnx.nro.zip",
+      "size": 8176699,
+      "sha256": "d6b933a4e3ab95562566deb7b2e35aee93b2b5fe7743c68a165ae812dc9f8512",
+      "updated": "2026-12-09T06:56:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "a5200 core for RetroArch on Nintendo Switch.",
         "en-GB": "a5200 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch a5200 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4137,15 +4149,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^amiarcadia_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/amiarcadia_libretro_libnx.nro.zip",
+      "size": 8321187,
+      "sha256": "ed1ffde8e9b348d3d9b31c9f940b707af428122ffedd1685be2fe0e096c9247f",
+      "updated": "2026-12-09T06:07:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "amiarcadia core for RetroArch on Nintendo Switch.",
         "en-GB": "amiarcadia core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch amiarcadia 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4162,15 +4177,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^anarch_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/anarch_libretro_libnx.nro.zip",
+      "size": 8161782,
+      "sha256": "dd53276c0354cb8b827406646a494f3ebcf3892cc410ed3bf108d8eedd15bfde",
+      "updated": "2026-12-09T06:31:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "anarch core for RetroArch on Nintendo Switch.",
         "en-GB": "anarch core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch anarch 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4187,15 +4205,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ardens_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ardens_libretro_libnx.nro.zip",
+      "size": 8393822,
+      "sha256": "4ac8f7aeb8873a32634fd6b2cea21c02041b712257792ef8de3eb796d9a98a79",
+      "updated": "2026-12-09T06:34:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ardens core for RetroArch on Nintendo Switch.",
         "en-GB": "ardens core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch ardens 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4212,15 +4233,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^arduous_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/arduous_libretro_libnx.nro.zip",
+      "size": 8291851,
+      "sha256": "3b4633ae1b26d3201b38dbb9cc8c85396ba5393432612bfe0ce960c395491225",
+      "updated": "2026-12-09T06:49:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "arduous core for RetroArch on Nintendo Switch.",
         "en-GB": "arduous core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch arduous 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4237,15 +4261,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^atari800_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/atari800_libretro_libnx.nro.zip",
+      "size": 8421111,
+      "sha256": "7445bade8657c0d19576b7b65d37828e34f31c35ebe3ee34b449cacb8a5d1314",
+      "updated": "2026-12-09T09:01:56Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "atari800 core for RetroArch on Nintendo Switch.",
         "en-GB": "atari800 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch atari800 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4262,15 +4289,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bk_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bk_libretro_libnx.nro.zip",
+      "size": 8128565,
+      "sha256": "d01f9ecdd823c34def8e743114682d695365721b504dbc2bc28a19f6ff1688b8",
+      "updated": "2026-12-09T07:50:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "bk core for RetroArch on Nintendo Switch.",
         "en-GB": "bk core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch bk 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4287,15 +4317,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bluemsx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bluemsx_libretro_libnx.nro.zip",
+      "size": 8744642,
+      "sha256": "5ca45c71a2e3a5802c5a4a4ce97bcc525118ca78c317a712b0822e2d6c487dac",
+      "updated": "2026-12-09T08:39:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "bluemsx core for RetroArch on Nintendo Switch.",
         "en-GB": "bluemsx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch bluemsx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4312,15 +4345,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^boom3_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/boom3_libretro_libnx.nro.zip",
+      "size": 11135067,
+      "sha256": "4f5a32d698807305719db7f891414405fc24ed983b01fde5a5a8a4dba792e646",
+      "updated": "2026-12-09T08:11:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "boom3 core for RetroArch on Nintendo Switch.",
         "en-GB": "boom3 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch boom3 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4337,15 +4373,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^boom3_xp_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-07-04",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/boom3_xp_libretro_libnx.nro.zip",
+      "size": 8886500,
+      "sha256": "7ff0d89d4965f921a85094b8bc4314cb1c580393eb5742b5ea958e38cbf8eded",
+      "updated": "2026-07-04T22:08:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "boom3_xp core for RetroArch on Nintendo Switch.",
         "en-GB": "boom3_xp core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch boom3_xp 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4362,15 +4401,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bsnes_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bsnes_libretro_libnx.nro.zip",
+      "size": 8800641,
+      "sha256": "4ce1be8517d76c0d5444554ec8f119ebba7950ca05f999f6b8544862d3d97650",
+      "updated": "2026-12-09T07:05:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "bsnes core for RetroArch on Nintendo Switch.",
         "en-GB": "bsnes core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch bsnes 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4387,15 +4429,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bsnes_hd_beta_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bsnes_hd_beta_libretro_libnx.nro.zip",
+      "size": 8683999,
+      "sha256": "2ea9ae9b68898c0af151e9624a6302c363ea35096db6c5e0bad3d83e61cc4a4d",
+      "updated": "2026-12-09T07:11:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "bsnes_hd_beta core for RetroArch on Nintendo Switch.",
         "en-GB": "bsnes_hd_beta core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch bsnes_hd_beta 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4412,15 +4457,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^cannonball_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cannonball_libretro_libnx.nro.zip",
+      "size": 8245208,
+      "sha256": "f97cd07f60809ad8ebf0384988768f68191a113d617268227b90c5c22bd528ed",
+      "updated": "2026-12-09T08:38:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "cannonball core for RetroArch on Nintendo Switch.",
         "en-GB": "cannonball core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch cannonball 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4437,15 +4485,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^cap32_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cap32_libretro_libnx.nro.zip",
+      "size": 8455087,
+      "sha256": "5a9699a6bca0dba03cda21583bb1753681550814e3cda63d1c1f134164f57cff",
+      "updated": "2026-12-09T20:04:40Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "cap32 core for RetroArch on Nintendo Switch.",
         "en-GB": "cap32 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch cap32 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4462,15 +4513,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^chailove_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/chailove_libretro_libnx.nro.zip",
+      "size": 9102905,
+      "sha256": "db8da42e00c83991db9e68353838346e6fa729661d882edfc0350119a5d8a34e",
+      "updated": "2026-12-09T08:10:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "chailove core for RetroArch on Nintendo Switch.",
         "en-GB": "chailove core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch chailove 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4487,15 +4541,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^clownmdemu_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/clownmdemu_libretro_libnx.nro.zip",
+      "size": 8330572,
+      "sha256": "1111439f3376ad3ef1b10be4c2e1c4b321476ec2162a211da4b40af97d3a9578",
+      "updated": "2026-12-09T06:33:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "clownmdemu core for RetroArch on Nintendo Switch.",
         "en-GB": "clownmdemu core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch clownmdemu 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4512,15 +4569,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^crocods_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/crocods_libretro_libnx.nro.zip",
+      "size": 8303970,
+      "sha256": "acefbfff8ee3458de95eb336193359fcada74b5d690fedf1f4f3a7f32b427299",
+      "updated": "2026-12-09T08:34:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "crocods core for RetroArch on Nintendo Switch.",
         "en-GB": "crocods core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch crocods 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4537,15 +4597,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^cubspielecom_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cubspielecom_libretro_libnx.nro.zip",
+      "size": 8142478,
+      "sha256": "7bcca428cb794136e9c8eaea18140d6c8ce5ea66eee667e9f77f2e5042e32d65",
+      "updated": "2026-12-09T05:11:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "cubspielecom core for RetroArch on Nintendo Switch.",
         "en-GB": "cubspielecom core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch cubspielecom 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4562,15 +4625,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^desmume_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/desmume_libretro_libnx.nro.zip",
+      "size": 9061566,
+      "sha256": "10cdea6f83fa176c96567f621a9aad6a22538b03659bcf1920deae04b909827e",
+      "updated": "2026-12-09T08:07:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "desmume core for RetroArch on Nintendo Switch.",
         "en-GB": "desmume core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch desmume 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4587,15 +4653,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dice_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dice_libretro_libnx.nro.zip",
+      "size": 8476913,
+      "sha256": "cc82372b94c5f8a0a28555dbd17a37f543d208e5d00c42d5e8334f0cf303545a",
+      "updated": "2026-12-09T06:26:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "dice core for RetroArch on Nintendo Switch.",
         "en-GB": "dice core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch dice 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4612,15 +4681,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dinothawr_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dinothawr_libretro_libnx.nro.zip",
+      "size": 8129608,
+      "sha256": "ab3675a0f112f07629bc4f13c82adc5e3714d76de0adf171b8fa3f8961b53eaf",
+      "updated": "2026-12-09T08:28:48Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "dinothawr core for RetroArch on Nintendo Switch.",
         "en-GB": "dinothawr core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch dinothawr 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4637,15 +4709,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dosbox_core_libretro_libnx\\.nro\\.zip$",
+      "version": "2021-03-06",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_core_libretro_libnx.nro.zip",
+      "size": 6103733,
+      "sha256": "f6fb146f681f5682c937133f9fc4930acd70715d733fb6b0df6e9766500029c1",
+      "updated": "2021-03-06T13:36:19Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "dosbox_core core for RetroArch on Nintendo Switch.",
         "en-GB": "dosbox_core core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch dosbox_core 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4662,15 +4737,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dosbox_pure_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_pure_libretro_libnx.nro.zip",
+      "size": 9525832,
+      "sha256": "9d8aaf7c3a8d77f7932ff4a4632894c1d53d459c4a926e17c831f4ad699cf881",
+      "updated": "2026-12-09T07:16:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "dosbox_pure core for RetroArch on Nintendo Switch.",
         "en-GB": "dosbox_pure core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch dosbox_pure 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4687,15 +4765,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dosbox_svn_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_svn_libretro_libnx.nro.zip",
+      "size": 9302046,
+      "sha256": "7b6f423aa0d8bb882bcd4fc436a43d39bab820b790047c6c713b7db66cce19ad",
+      "updated": "2026-12-09T08:15:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "dosbox_svn core for RetroArch on Nintendo Switch.",
         "en-GB": "dosbox_svn core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch dosbox_svn 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4712,15 +4793,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^DoubleCherryGB_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/DoubleCherryGB_libretro_libnx.nro.zip",
+      "size": 8468756,
+      "sha256": "1eaeef48d6780b5cbdc7c1a7e7f7cea9183ec467e86bc3a2f4165b96435feb93",
+      "updated": "2026-12-09T06:36:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "DoubleCherryGB core for RetroArch on Nintendo Switch.",
         "en-GB": "DoubleCherryGB core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch DoubleCherryGB 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4737,15 +4821,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^easyrpg_libretro_libnx\\.nro\\.zip$",
+      "version": "2025-03-05",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/easyrpg_libretro_libnx.nro.zip",
+      "size": 11103156,
+      "sha256": "30e1ba44d010d6cd8a702b0dc4fac8adddb308e7e514d8b643fa589f73a387dd",
+      "updated": "2025-03-05T15:06:43Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "easyrpg core for RetroArch on Nintendo Switch.",
         "en-GB": "easyrpg core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch easyrpg 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4762,15 +4849,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ecwolf_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ecwolf_libretro_libnx.nro.zip",
+      "size": 8806910,
+      "sha256": "a62aeac9165eb232ce807c4efe62f810a3b6d296a8e9dce7248c4fa46d74d489",
+      "updated": "2026-12-09T08:44:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ecwolf core for RetroArch on Nintendo Switch.",
         "en-GB": "ecwolf core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch ecwolf 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4787,15 +4877,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha_libretro_libnx\\.nro\\.zip$",
+      "version": "2022-10-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha_libretro_libnx.nro.zip",
+      "size": 17006571,
+      "sha256": "a5dd557085b848f4e01b27f58f8e4956aec0a281a3c2f845632d64ed528ba8e4",
+      "updated": "2022-10-10T02:06:45Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fbalpha core for RetroArch on Nintendo Switch.",
         "en-GB": "fbalpha core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fbalpha 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4812,15 +4905,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_libretro_libnx.nro.zip",
+      "size": 11471791,
+      "sha256": "c92225e5ce729121ad4ec9bc3f32648feb506a3431138d4800bfd18d5363ea1c",
+      "updated": "2026-12-09T08:29:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fbalpha2012 core for RetroArch on Nintendo Switch.",
         "en-GB": "fbalpha2012 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fbalpha2012 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4837,15 +4933,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_cps1_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_cps1_libretro_libnx.nro.zip",
+      "size": 8428692,
+      "sha256": "75c1229745c08280d13021b255524caf34897d1832df7874967813645ed3440c",
+      "updated": "2026-12-09T08:21:48Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fbalpha2012_cps1 core for RetroArch on Nintendo Switch.",
         "en-GB": "fbalpha2012_cps1 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fbalpha2012_cps1 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4862,15 +4961,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_cps2_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_cps2_libretro_libnx.nro.zip",
+      "size": 8379827,
+      "sha256": "2d3a5cd6cadd9ede74d57fcdd9f7d19b9919fc52044d2db09ee6ef45a3a36909",
+      "updated": "2026-12-09T08:14:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fbalpha2012_cps2 core for RetroArch on Nintendo Switch.",
         "en-GB": "fbalpha2012_cps2 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fbalpha2012_cps2 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4887,15 +4989,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_neogeo_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_neogeo_libretro_libnx.nro.zip",
+      "size": 8485779,
+      "sha256": "636fdbadab76414d901b715eae1dfd0476a04d84ad6b50bc122486c7a949e6e9",
+      "updated": "2026-12-09T07:06:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fbalpha2012_neogeo core for RetroArch on Nintendo Switch.",
         "en-GB": "fbalpha2012_neogeo core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fbalpha2012_neogeo 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4912,15 +5017,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbneo_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbneo_libretro_libnx.nro.zip",
+      "size": 23489484,
+      "sha256": "5620f25747fa111c0d499c42ccdd81c2c4c222cc3f23d16ab36f6531459c83c0",
+      "updated": "2026-12-09T08:35:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fbneo core for RetroArch on Nintendo Switch.",
         "en-GB": "fbneo core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fbneo 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4937,15 +5045,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fceumm_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fceumm_libretro_libnx.nro.zip",
+      "size": 8550184,
+      "sha256": "dfecca89bb3e07244453ead6d186991d637716746e0308524afdbbd27daf57bb",
+      "updated": "2026-12-09T06:35:22Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/fceumm.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "FCEUMM core for RetroArch on Nintendo Switch.",
         "en-GB": "FCEUMM core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch FCEUMM 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4955,23 +5067,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/fceumm_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/fceumm.png"
+      }
     },
 
     "flycast": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^flycast_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/flycast_libretro_libnx.nro.zip",
+      "size": 11851027,
+      "sha256": "48e382a1afef00fd425fd832dfc2b148e687fd5772b08edf2f693f64e6c08144",
+      "updated": "2026-12-09T07:29:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "flycast core for RetroArch on Nintendo Switch.",
         "en-GB": "flycast core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch flycast 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -4988,15 +5102,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fmsx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fmsx_libretro_libnx.nro.zip",
+      "size": 8187462,
+      "sha256": "056b0bd3e0eda2ec841142d4a6bc2f9bcfba4a137d8157255bd34139144070b9",
+      "updated": "2026-12-09T06:58:50Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fmsx core for RetroArch on Nintendo Switch.",
         "en-GB": "fmsx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fmsx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5013,15 +5130,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^freechaf_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/freechaf_libretro_libnx.nro.zip",
+      "size": 8115000,
+      "sha256": "48fa8cb725297dda4683c7b49abc823a554df0180c1ce8c53bd06112276e4926",
+      "updated": "2026-12-09T08:33:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "freechaf core for RetroArch on Nintendo Switch.",
         "en-GB": "freechaf core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch freechaf 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5038,15 +5158,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^freeintv_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/freeintv_libretro_libnx.nro.zip",
+      "size": 8575452,
+      "sha256": "79141535f44056175a353a977e196a6b9c2f86a60e0501ef857421a02d97e334",
+      "updated": "2026-12-09T08:31:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "freeintv core for RetroArch on Nintendo Switch.",
         "en-GB": "freeintv core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch freeintv 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5063,15 +5186,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^frodo_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/frodo_libretro_libnx.nro.zip",
+      "size": 8234082,
+      "sha256": "ca140810169d4468dadd8034c2608b6c328b0973e9c7a299edbad8fd6781a472",
+      "updated": "2026-12-09T08:04:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "frodo core for RetroArch on Nintendo Switch.",
         "en-GB": "frodo core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch frodo 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5088,15 +5214,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fuse_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fuse_libretro_libnx.nro.zip",
+      "size": 8633371,
+      "sha256": "c89e7e942294467e1a5f2ee76d6b399cea400a259351b41d1daac8b4bbc3ee13",
+      "updated": "2026-12-09T07:30:56Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "fuse core for RetroArch on Nintendo Switch.",
         "en-GB": "fuse core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch fuse 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5113,15 +5242,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gam4980_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gam4980_libretro_libnx.nro.zip",
+      "size": 8111953,
+      "sha256": "c3b39e7d4d80dc0e0c5f07e3ed199455633f5718c4b6f72453853f0d00dcc23b",
+      "updated": "2026-12-09T06:20:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gam4980 core for RetroArch on Nintendo Switch.",
         "en-GB": "gam4980 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gam4980 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5138,15 +5270,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gambatte_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gambatte_libretro_libnx.nro.zip",
+      "size": 8367384,
+      "sha256": "d65cf6e6eb8e98d82082b9bd70db18c48e17b1d85237267c7899db98514f76a7",
+      "updated": "2026-12-09T08:59:20Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gambatte.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "Gambatte core for RetroArch on Nintendo Switch.",
         "en-GB": "Gambatte core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch Gambatte 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5156,23 +5292,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/gambatte_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gambatte.png"
+      }
     },
 
     "gametank": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gametank_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gametank_libretro_libnx.nro.zip",
+      "size": 8120445,
+      "sha256": "6c0a765aa8d5f2e0382091a4a632bcae8504ca924117957fe4a4d52a6ca862c6",
+      "updated": "2026-12-09T05:09:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gametank core for RetroArch on Nintendo Switch.",
         "en-GB": "gametank core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gametank 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5189,15 +5327,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearboy_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearboy_libretro_libnx.nro.zip",
+      "size": 8423231,
+      "sha256": "02ae8fc36e854d563e9841b6f1b1d7fcfafd868fe7874810f2168c044dbe1b80",
+      "updated": "2026-12-09T07:23:22Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gearboy.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "Gearboy core for RetroArch on Nintendo Switch.",
         "en-GB": "Gearboy core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch Gearboy 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5207,23 +5349,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/gearboy_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gearboy.png"
+      }
     },
 
     "gearcoleco": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearcoleco_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearcoleco_libretro_libnx.nro.zip",
+      "size": 8440886,
+      "sha256": "ad267d41380df6c5964e82508b75f3063a71f3dc362a96e5a7cc0712175f1ec7",
+      "updated": "2026-12-09T07:01:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gearcoleco core for RetroArch on Nintendo Switch.",
         "en-GB": "gearcoleco core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gearcoleco 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5240,15 +5384,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^geargrafx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/geargrafx_libretro_libnx.nro.zip",
+      "size": 9117522,
+      "sha256": "8b6e574cc8f04eb5b7d89358510b54f1887a64a22a2ad0cd49ff9f3af1f24903",
+      "updated": "2026-12-09T06:43:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "geargrafx core for RetroArch on Nintendo Switch.",
         "en-GB": "geargrafx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch geargrafx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5265,15 +5412,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearlynx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearlynx_libretro_libnx.nro.zip",
+      "size": 8507178,
+      "sha256": "85efbc84bd5df13f02a48535dde28d7e74a2a93923d7fa82c60d84fc7c4d55ba",
+      "updated": "2026-12-09T06:25:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gearlynx core for RetroArch on Nintendo Switch.",
         "en-GB": "gearlynx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gearlynx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5290,15 +5440,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearsystem_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearsystem_libretro_libnx.nro.zip",
+      "size": 8414789,
+      "sha256": "45b6d82ab7207121201ef010e718ce41a55bbfbffe715c4dfbea0ff25d2a2893",
+      "updated": "2026-12-09T07:19:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gearsystem core for RetroArch on Nintendo Switch.",
         "en-GB": "gearsystem core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gearsystem 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5315,15 +5468,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^geartowns_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/geartowns_libretro_libnx.nro.zip",
+      "size": 9537422,
+      "sha256": "01453127a0751233ed8d2e08febf458cfa09315069266c8d82c2a7ca625416b2",
+      "updated": "2026-12-09T05:45:14Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "geartowns core for RetroArch on Nintendo Switch.",
         "en-GB": "geartowns core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch geartowns 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5340,15 +5496,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^genesis_plus_gx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/genesis_plus_gx_libretro_libnx.nro.zip",
+      "size": 8869562,
+      "sha256": "9e7ca939d56dd00053cc92f6f3cc04b31c192ec260272bf6cd107d2087fccb76",
+      "updated": "2026-12-09T09:02:56Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/genesisgx.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "Genesis Plus GX core for RetroArch on Nintendo Switch.",
         "en-GB": "Genesis Plus GX core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch Genesis Plus GX 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5358,23 +5518,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/genesis_plus_gx_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/genesisgx.png"
+      }
     },
 
     "genesis_plus_gx_wide": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^genesis_plus_gx_wide_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/genesis_plus_gx_wide_libretro_libnx.nro.zip",
+      "size": 8754289,
+      "sha256": "da774ea2ca00bad365e2a502457ff8952dc45fe46d560a27ca0b89122c0d8296",
+      "updated": "2026-12-09T07:14:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "genesis_plus_gx_wide core for RetroArch on Nintendo Switch.",
         "en-GB": "genesis_plus_gx_wide core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch genesis_plus_gx_wide 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5391,15 +5553,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gme_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gme_libretro_libnx.nro.zip",
+      "size": 8265386,
+      "sha256": "90f0f9b1c71448688913f9168a719659576a153c0e645810b31657e51adde34c",
+      "updated": "2026-12-09T08:20:46Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gme core for RetroArch on Nintendo Switch.",
         "en-GB": "gme core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gme 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5416,15 +5581,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gong_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gong_libretro_libnx.nro.zip",
+      "size": 8099660,
+      "sha256": "445af9d6e8b976b53fb4ef53d4bb13a7825d048969ed522c67844b8da8bf686d",
+      "updated": "2026-12-09T07:02:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gong core for RetroArch on Nintendo Switch.",
         "en-GB": "gong core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gong 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5441,15 +5609,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gpsp_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gpsp_libretro_libnx.nro.zip",
+      "size": 8328152,
+      "sha256": "bb89c359fa6cdc856c51f2efdb65e3ba838732eb32557bb747ce8842ece7d834",
+      "updated": "2026-12-09T08:40:46Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gpsp core for RetroArch on Nintendo Switch.",
         "en-GB": "gpsp core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gpsp 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5466,15 +5637,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gw_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gw_libretro_libnx.nro.zip",
+      "size": 8256320,
+      "sha256": "d01082a42587a09763f5b7909d390669b068d83c602b13f8faf0b4cbc8af2457",
+      "updated": "2026-12-09T07:19:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "gw core for RetroArch on Nintendo Switch.",
         "en-GB": "gw core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch gw 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5491,15 +5665,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^handy_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/handy_libretro_libnx.nro.zip",
+      "size": 8169931,
+      "sha256": "e275f994abb946a243916ad27234c6fa80850a9ef6188a74f9d064ca05fe8f34",
+      "updated": "2026-12-09T08:20:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "handy core for RetroArch on Nintendo Switch.",
         "en-GB": "handy core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch handy 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5516,15 +5693,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^hatari_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hatari_libretro_libnx.nro.zip",
+      "size": 11835853,
+      "sha256": "74bdb0d0d71cf9012ff271ca9f39076a3d997cc1a80e318918b30e5593dafaa0",
+      "updated": "2026-12-09T08:40:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "hatari core for RetroArch on Nintendo Switch.",
         "en-GB": "hatari core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch hatari 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5541,15 +5721,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^hatarib_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hatarib_libretro_libnx.nro.zip",
+      "size": 12539053,
+      "sha256": "b86ec4685d49faead7c2982d8dfdb48e4a481876325f15aadc6e80f865120a61",
+      "updated": "2026-12-09T06:51:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "hatarib core for RetroArch on Nintendo Switch.",
         "en-GB": "hatarib core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch hatarib 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5566,15 +5749,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^jaxe_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/jaxe_libretro_libnx.nro.zip",
+      "size": 8102716,
+      "sha256": "773db8d944bc2daefee38de9f7b05d9fd94a327c99750f6ee0a487ee0258780b",
+      "updated": "2026-12-09T06:57:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "jaxe core for RetroArch on Nintendo Switch.",
         "en-GB": "jaxe core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch jaxe 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5591,15 +5777,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^jumpnbump_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/jumpnbump_libretro_libnx.nro.zip",
+      "size": 8138728,
+      "sha256": "270b249174bec05102edaad07eff03d9b169cdbb593bb9067b15dc68c017732b",
+      "updated": "2026-12-09T06:52:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "jumpnbump core for RetroArch on Nintendo Switch.",
         "en-GB": "jumpnbump core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch jumpnbump 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5616,15 +5805,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^lowresnx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/lowresnx_libretro_libnx.nro.zip",
+      "size": 8151137,
+      "sha256": "ff7f29cd6391897ac8c4e409fba50e6cc91b89a9b7093709117c9d9392b1ce87",
+      "updated": "2026-12-09T07:11:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "lowresnx core for RetroArch on Nintendo Switch.",
         "en-GB": "lowresnx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch lowresnx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5641,15 +5833,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^lutro_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/lutro_libretro_libnx.nro.zip",
+      "size": 8446416,
+      "sha256": "a5e33d880280cd74ac7d9626cf0afda3681d9be325ca35b5e1692b811fa1a8d1",
+      "updated": "2026-12-09T07:07:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "lutro core for RetroArch on Nintendo Switch.",
         "en-GB": "lutro core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch lutro 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5666,15 +5861,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_libretro_libnx.nro.zip",
+      "size": 14482659,
+      "sha256": "684042bd720dd86fd220bf0fc674988dc7043c9ac9a0f42744bc0fad0a55a867",
+      "updated": "2026-12-09T09:23:16Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2003.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "MAME core for RetroArch on Nintendo Switch.",
         "en-GB": "MAME core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch MAME 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5684,23 +5883,26 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/mame2003_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2003.png"
+      }
     },
 
     "MAME 2000": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2000_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2000_libretro_libnx.nro.zip",
+      "size": 10633678,
+      "sha256": "0c20f20ba2ac53c980a4094f1ff9b358cf6ab2f8204cc4bfb8db5c8df5cb5294",
+      "updated": "2026-12-09T08:37:50Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2000.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "MAME 2000 core for RetroArch on Nintendo Switch.",
         "en-GB": "MAME 2000 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch MAME 2000 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5710,23 +5912,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/mame2000_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2000.png"
+      }
     },
 
     "mame2003_midway": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_midway_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_midway_libretro_libnx.nro.zip",
+      "size": 8715227,
+      "sha256": "83fb5dd6cf85615a6c465741e12b31fa4efed29c3d04c73117b343011fddfcf6",
+      "updated": "2026-12-09T07:54:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mame2003_midway core for RetroArch on Nintendo Switch.",
         "en-GB": "mame2003_midway core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mame2003_midway 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5743,15 +5947,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_plus_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_plus_libretro_libnx.nro.zip",
+      "size": 16102114,
+      "sha256": "a04245dcc63d096722374a41807c2b03720b16df097df4564effc1c045c58702",
+      "updated": "2026-12-09T22:43:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mame2003_plus core for RetroArch on Nintendo Switch.",
         "en-GB": "mame2003_plus core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mame2003_plus 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5768,15 +5975,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_lynx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_lynx_libretro_libnx.nro.zip",
+      "size": 8165724,
+      "sha256": "60dcf604576ee5d0fcc99c3e87b580e042c9e4c1fa5c9dfd30401db859b827a5",
+      "updated": "2026-12-09T08:09:56Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_lynx core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_lynx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_lynx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5793,15 +6003,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_ngp_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_ngp_libretro_libnx.nro.zip",
+      "size": 8166702,
+      "sha256": "d84a75a549ab06a3306d972036745566cd652989e54fd67da9d264c57e23fe7c",
+      "updated": "2026-12-09T09:10:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_ngp core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_ngp core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_ngp 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5818,15 +6031,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_pce_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pce_libretro_libnx.nro.zip",
+      "size": 8589870,
+      "sha256": "8a24a431eabf197b677d30b4e7651c59970fa55624e460b8c4a088e318e82258",
+      "updated": "2026-12-09T06:25:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_pce core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_pce core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_pce 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5843,15 +6059,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_pce_fast_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pce_fast_libretro_libnx.nro.zip",
+      "size": 8528549,
+      "sha256": "42c297567eec0cc4bae6e61b3a0f518ce89b43ba6465257da94cd5c756fea417",
+      "updated": "2026-12-09T09:13:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_pce_fast core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_pce_fast core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_pce_fast 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5868,15 +6087,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_pcfx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pcfx_libretro_libnx.nro.zip",
+      "size": 8391273,
+      "sha256": "5d44874ec57498ff795fb733e039e77b327ced07a7f5a0080709e7115fbb1183",
+      "updated": "2026-12-09T06:48:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_pcfx core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_pcfx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_pcfx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5893,15 +6115,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_supafaust_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_supafaust_libretro_libnx.nro.zip",
+      "size": 8655218,
+      "sha256": "d0345d796162dfd9160dc0e2b8772f6a9202f31fad4414a080961e021f63a7e5",
+      "updated": "2026-12-09T09:01:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_supafaust core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_supafaust core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_supafaust 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5918,15 +6143,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_supergrafx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_supergrafx_libretro_libnx.nro.zip",
+      "size": 8368598,
+      "sha256": "a26b17c8d2183eb79abf2c6974957b2a8768eb31ce48abc9f2b8aced1d67bf77",
+      "updated": "2026-12-09T09:03:14Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_supergrafx core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_supergrafx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_supergrafx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5943,15 +6171,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_vb_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_vb_libretro_libnx.nro.zip",
+      "size": 8162772,
+      "sha256": "3f27b5c1ddbac788a94698ab0c13f4e6836897e6da1200fe3d5d92f8cd469d00",
+      "updated": "2026-12-09T09:08:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_vb core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_vb core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_vb 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5968,15 +6199,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_wswan_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_wswan_libretro_libnx.nro.zip",
+      "size": 8218573,
+      "sha256": "e8cb5b8d58d2bea92335a272899d09afd16d1e501f26dda46b6ea6bf33d8f4e7",
+      "updated": "2026-12-09T09:11:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mednafen_wswan core for RetroArch on Nintendo Switch.",
         "en-GB": "mednafen_wswan core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mednafen_wswan 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -5993,15 +6227,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^melonds_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/melonds_libretro_libnx.nro.zip",
+      "size": 8682106,
+      "sha256": "8c97b122d0b156eaea5b421a277fc80a19f69ba05c18c555a15d0cd25a4070a0",
+      "updated": "2026-12-09T09:12:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "melonds core for RetroArch on Nintendo Switch.",
         "en-GB": "melonds core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch melonds 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6018,15 +6255,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesen_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen_libretro_libnx.nro.zip",
+      "size": 9194864,
+      "sha256": "17a62fb9246eef446de0809488a4ba64898d3f088e0f965f3c073f82ae3aa508",
+      "updated": "2026-12-09T09:03:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mesen core for RetroArch on Nintendo Switch.",
         "en-GB": "mesen core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mesen 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6043,15 +6283,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesen\\-s_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen-s_libretro_libnx.nro.zip",
+      "size": 8974095,
+      "sha256": "61389114c3b582a5b08aa55314c9a389b7ead23847f0e0dab0588b3cd61a16d9",
+      "updated": "2026-12-09T08:59:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mesen-s core for RetroArch on Nintendo Switch.",
         "en-GB": "mesen-s core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mesen-s 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6068,15 +6311,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesen2_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen2_libretro_libnx.nro.zip",
+      "size": 11577449,
+      "sha256": "f3435f2b98df81c6d5369610399d3343c34690329f9ff0fdf917d231760b4fac",
+      "updated": "2026-12-09T06:02:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mesen2 core for RetroArch on Nintendo Switch.",
         "en-GB": "mesen2 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mesen2 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6093,15 +6339,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesens_libretro_libnx\\.nro\\.zip$",
+      "version": "2021-01-03",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesens_libretro_libnx.nro.zip",
+      "size": 5556588,
+      "sha256": "464b07e33c36f61dae6b7e2f8b389ad172c5f76676023cb576264dad1ff65720",
+      "updated": "2021-01-03T02:03:19Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mesens core for RetroArch on Nintendo Switch.",
         "en-GB": "mesens core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mesens 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6118,15 +6367,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mgba_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mgba_libretro_libnx.nro.zip",
+      "size": 8505129,
+      "sha256": "03146f9418bdb15dd00e569de181c79490b8710014785c3d2eb0f92570b4fd6f",
+      "updated": "2026-12-09T07:50:46Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mgba core for RetroArch on Nintendo Switch.",
         "en-GB": "mgba core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mgba 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6143,15 +6395,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^minivmac_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/minivmac_libretro_libnx.nro.zip",
+      "size": 8275411,
+      "sha256": "2e0f3a4ccb1a8bb1ce3d9d1fe904bb6e95a3d8bc07371c5251ee9d4f76e5048c",
+      "updated": "2026-12-09T08:09:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "minivmac core for RetroArch on Nintendo Switch.",
         "en-GB": "minivmac core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch minivmac 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6168,15 +6423,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mojozork_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mojozork_libretro_libnx.nro.zip",
+      "size": 8125731,
+      "sha256": "8e79e06377ccd2c03ff3fa71ebc193a6e1c3ba22925c75a1f484cef6533cdf7f",
+      "updated": "2026-12-09T06:44:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mojozork core for RetroArch on Nintendo Switch.",
         "en-GB": "mojozork core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mojozork 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6193,15 +6451,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mrboom_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mrboom_libretro_libnx.nro.zip",
+      "size": 11520249,
+      "sha256": "e28522b617dc7de23f1faa7134cd7bd22a0108ba4b1a91d9cb94ac9c629d3b07",
+      "updated": "2026-12-09T08:41:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mrboom core for RetroArch on Nintendo Switch.",
         "en-GB": "mrboom core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mrboom 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6218,15 +6479,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mu_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mu_libretro_libnx.nro.zip",
+      "size": 8218514,
+      "sha256": "73fa8e9e7b786c1d342c7b2bbb0149f371208507d7dd7233481c0dc3cecc450b",
+      "updated": "2026-12-09T07:30:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mu core for RetroArch on Nintendo Switch.",
         "en-GB": "mu core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mu 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6243,15 +6507,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mupen64plus_next_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mupen64plus_next_libretro_libnx.nro.zip",
+      "size": 10041368,
+      "sha256": "f9b2eb802efb8b31425454aa0d30130761097d9a2a97ecf3c4aaf2a1a9648761",
+      "updated": "2026-12-09T09:27:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "mupen64plus_next core for RetroArch on Nintendo Switch.",
         "en-GB": "mupen64plus_next core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch mupen64plus_next 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6268,15 +6535,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^neocd_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/neocd_libretro_libnx.nro.zip",
+      "size": 8537786,
+      "sha256": "22a51c8449f76af8369ea9036a55a44de4b3b021f43fdc017e0591b45f382769",
+      "updated": "2026-12-09T08:58:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "neocd core for RetroArch on Nintendo Switch.",
         "en-GB": "neocd core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch neocd 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6293,15 +6563,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^nestopia_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nestopia_libretro_libnx.nro.zip",
+      "size": 8873869,
+      "sha256": "33b61c91fa74f1da5f8136b64bd7f9cbf828db666012713db141098b64a66394",
+      "updated": "2026-12-09T18:58:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "nestopia core for RetroArch on Nintendo Switch.",
         "en-GB": "nestopia core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch nestopia 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6318,15 +6591,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^np2kai_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/np2kai_libretro_libnx.nro.zip",
+      "size": 8681927,
+      "sha256": "211e5c3c6348b47666bec16cea3f98293c67f6f476bc475bf3ff83c48b87e1b7",
+      "updated": "2026-12-09T07:51:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "np2kai core for RetroArch on Nintendo Switch.",
         "en-GB": "np2kai core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch np2kai 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6343,15 +6619,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^numero_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/numero_libretro_libnx.nro.zip",
+      "size": 8561894,
+      "sha256": "c37afd5ae169cc11e8bbfb1a1631c01186db88b82dc47613d08308c4bb694bdc",
+      "updated": "2026-12-09T06:47:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "numero core for RetroArch on Nintendo Switch.",
         "en-GB": "numero core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch numero 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6368,15 +6647,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^nxengine_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nxengine_libretro_libnx.nro.zip",
+      "size": 8265527,
+      "sha256": "c14f4f846bd834ecc358c3ae33c3ac27390eb6ec0e9a51a5777a430ff4256bdb",
+      "updated": "2026-12-09T08:53:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "nxengine core for RetroArch on Nintendo Switch.",
         "en-GB": "nxengine core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch nxengine 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6393,15 +6675,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^o2em_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/o2em_libretro_libnx.nro.zip",
+      "size": 8183662,
+      "sha256": "76329949e4f166d525cf4f146e598a40a4fd8f5800b475fdb850ba3495a0269d",
+      "updated": "2026-12-09T08:51:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "o2em core for RetroArch on Nintendo Switch.",
         "en-GB": "o2em core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch o2em 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6418,15 +6703,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^opera_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/opera_libretro_libnx.nro.zip",
+      "size": 8195470,
+      "sha256": "18d9c8989595296e1de830669009b6ca42b60582bb1f34b7d708b4ebf15d562c",
+      "updated": "2026-12-09T08:23:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "opera core for RetroArch on Nintendo Switch.",
         "en-GB": "opera core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch opera 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6443,15 +6731,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^parallel_dc_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/parallel_dc_libretro_libnx.nro.zip",
+      "size": 9589065,
+      "sha256": "5e0b11ac20a4114cc3c7f1e2920a193ff6c1f9454e288ed100a5dccc3b278ec2",
+      "updated": "2026-12-09T23:05:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "parallel_dc core for RetroArch on Nintendo Switch.",
         "en-GB": "parallel_dc core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch parallel_dc 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6468,15 +6759,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pcsx_rearmed_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pcsx_rearmed_libretro_libnx.nro.zip",
+      "size": 8647200,
+      "sha256": "83b81148343c1b1785c40cf608923cb75f6089c88336e6cfa6d80e6373b75cf1",
+      "updated": "2026-12-09T07:24:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "pcsx_rearmed core for RetroArch on Nintendo Switch.",
         "en-GB": "pcsx_rearmed core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch pcsx_rearmed 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6493,15 +6787,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pd777_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pd777_libretro_libnx.nro.zip",
+      "size": 8124785,
+      "sha256": "d8dba614cb7e636bca5c7dccdc0663ffc5d659d9ab1b55bcdd22aeb829fbe7d8",
+      "updated": "2026-12-09T06:17:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "pd777 core for RetroArch on Nintendo Switch.",
         "en-GB": "pd777 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch pd777 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6518,15 +6815,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^picodrive_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/picodrive_libretro_libnx.nro.zip",
+      "size": 8699192,
+      "sha256": "915c757611853d2a6f1ddb7bbc5706caa9e34a9368be281f61534f7d3527d7fe",
+      "updated": "2026-12-09T06:55:48Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/picodrive.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "Picodrive core for RetroArch on Nintendo Switch.",
         "en-GB": "Picodrive core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch Picodrive 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6536,23 +6837,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/picodrive_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/picodrive.png"
+      }
     },
 
     "pocketcdg": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pocketcdg_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pocketcdg_libretro_libnx.nro.zip",
+      "size": 8157874,
+      "sha256": "5a5326d224235cda7c64e106f52f443fba8050ebc36789b6d1f632689beee21e",
+      "updated": "2026-12-09T08:51:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "pocketcdg core for RetroArch on Nintendo Switch.",
         "en-GB": "pocketcdg core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch pocketcdg 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6569,15 +6872,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pokemini_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pokemini_libretro_libnx.nro.zip",
+      "size": 8172785,
+      "sha256": "70ec5d3df7ed29240182946feee97e7aec42be008dcac6d8f642cad6731c5a6b",
+      "updated": "2026-12-09T08:45:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "pokemini core for RetroArch on Nintendo Switch.",
         "en-GB": "pokemini core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch pokemini 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6594,15 +6900,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^potator_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/potator_libretro_libnx.nro.zip",
+      "size": 8115235,
+      "sha256": "9d463e674a89138af8b4896ff3a4773630518c811f53b83606ecb2977ac526e2",
+      "updated": "2026-12-09T07:09:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "potator core for RetroArch on Nintendo Switch.",
         "en-GB": "potator core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch potator 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6619,15 +6928,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ppsspp_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ppsspp_libretro_libnx.nro.zip",
+      "size": 13622241,
+      "sha256": "0412f8e68102d4821bfa16def1a9c6ddd835630c6684b5595389c194ed181e8c",
+      "updated": "2026-12-09T14:37:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ppsspp core for RetroArch on Nintendo Switch.",
         "en-GB": "ppsspp core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch ppsspp 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6644,15 +6956,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^prboom_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/prboom_libretro_libnx.nro.zip",
+      "size": 9021432,
+      "sha256": "46adda0b826afe2e462ae07bca331b96505ca2ca3aafb5d0136b8f6d7b1f962b",
+      "updated": "2026-12-09T06:09:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "prboom core for RetroArch on Nintendo Switch.",
         "en-GB": "prboom core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch prboom 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6669,15 +6984,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^prosystem_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/prosystem_libretro_libnx.nro.zip",
+      "size": 8133762,
+      "sha256": "d23cf62ffaccf384d1183135c53c306c27f80297ff27832537b0bfdc3d81ed5b",
+      "updated": "2026-12-09T08:52:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "prosystem core for RetroArch on Nintendo Switch.",
         "en-GB": "prosystem core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch prosystem 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6694,15 +7012,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^puae_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/puae_libretro_libnx.nro.zip",
+      "size": 14302946,
+      "sha256": "1059cdf29b21da11269e724302786dc7b4df411d9e09c4baddca7ba3e746fc74",
+      "updated": "2026-12-09T07:10:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "puae core for RetroArch on Nintendo Switch.",
         "en-GB": "puae core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch puae 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6719,15 +7040,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^puae2021_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/puae2021_libretro_libnx.nro.zip",
+      "size": 11484089,
+      "sha256": "9fc98a49ba2a3dd3123d4a4f3532052cac088dafea6dcd02226d1518901eda18",
+      "updated": "2026-12-09T06:55:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "puae2021 core for RetroArch on Nintendo Switch.",
         "en-GB": "puae2021 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch puae2021 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6744,15 +7068,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^px68k_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/px68k_libretro_libnx.nro.zip",
+      "size": 8631384,
+      "sha256": "5d98a66a69d66ae0cf3d00dc5aa11b405fb77c0b0f6d1ea0e4b8013448fbd742",
+      "updated": "2026-12-09T21:27:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "px68k core for RetroArch on Nintendo Switch.",
         "en-GB": "px68k core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch px68k 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6769,15 +7096,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^quasi88_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/quasi88_libretro_libnx.nro.zip",
+      "size": 8551564,
+      "sha256": "95838cb62c32bf731a24afb165d4fd9a9d58e907ae8b39ccc396c9f8b6163405",
+      "updated": "2026-12-09T08:05:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "quasi88 core for RetroArch on Nintendo Switch.",
         "en-GB": "quasi88 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch quasi88 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6794,15 +7124,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^quicknes_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/quicknes_libretro_libnx.nro.zip",
+      "size": 8250837,
+      "sha256": "334338e15575535f9f48aa234f781534e5ea8b120c9c48024f88817e401ec01d",
+      "updated": "2026-12-09T09:01:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "quicknes core for RetroArch on Nintendo Switch.",
         "en-GB": "quicknes core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch quicknes 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6819,15 +7152,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^race_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/race_libretro_libnx.nro.zip",
+      "size": 8164973,
+      "sha256": "f468aa7a256fc47ed521fd2301b6f3180e31e86036ada0bdec16ba13701bb827",
+      "updated": "2026-12-09T09:08:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "race core for RetroArch on Nintendo Switch.",
         "en-GB": "race core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch race 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6844,15 +7180,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^reminiscence_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/reminiscence_libretro_libnx.nro.zip",
+      "size": 8310129,
+      "sha256": "b462f6c63da7c07bc84331461bac5be0af54d690e3037b68b3945e1b990d73a2",
+      "updated": "2026-12-09T08:45:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "reminiscence core for RetroArch on Nintendo Switch.",
         "en-GB": "reminiscence core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch reminiscence 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6869,15 +7208,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^retro8_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/retro8_libretro_libnx.nro.zip",
+      "size": 8372679,
+      "sha256": "e1687bc813b21cfab5a0bf9eb02f10bb6e27b5212ed69a84f9d99a60d16a93fc",
+      "updated": "2026-12-09T07:27:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "retro8 core for RetroArch on Nintendo Switch.",
         "en-GB": "retro8 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch retro8 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6894,15 +7236,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^sameboy_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/sameboy_libretro_libnx.nro.zip",
+      "size": 8194487,
+      "sha256": "44e5ab1a7304e3e7642d7885375570266ffb8b5be4044d94df67bc25974dd491",
+      "updated": "2026-12-09T06:15:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "sameboy core for RetroArch on Nintendo Switch.",
         "en-GB": "sameboy core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch sameboy 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6919,15 +7264,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^sameduck_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/sameduck_libretro_libnx.nro.zip",
+      "size": 8128840,
+      "sha256": "0e6961ddedc76ac80fbeca277bcaefb2c417dc52bda1a4d226607d41cab0d150",
+      "updated": "2026-12-09T06:33:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "sameduck core for RetroArch on Nintendo Switch.",
         "en-GB": "sameduck core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch sameduck 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6944,15 +7292,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^scummvm_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/scummvm_libretro_libnx.nro.zip",
+      "size": 62861776,
+      "sha256": "b5f3681d997d7b39cc53fa78cdac20928624e5162e20a9094b3b41668ac57645",
+      "updated": "2026-12-09T16:26:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "scummvm core for RetroArch on Nintendo Switch.",
         "en-GB": "scummvm core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch scummvm 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6969,15 +7320,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^smsplus_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/smsplus_libretro_libnx.nro.zip",
+      "size": 8186758,
+      "sha256": "7580251644710141975a11440cbfa1778bd23067696c6d8c0dfa328d6f34fee9",
+      "updated": "2026-12-09T08:34:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "smsplus core for RetroArch on Nintendo Switch.",
         "en-GB": "smsplus core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch smsplus 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -6994,15 +7348,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^snes9x_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x_libretro_libnx.nro.zip",
+      "size": 9116110,
+      "sha256": "b5a629d35b51cdca86128815b9921fa621a73d89a0923eda71072210f0882ee7",
+      "updated": "2026-12-09T06:54:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "snes9x core for RetroArch on Nintendo Switch.",
         "en-GB": "snes9x core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch snes9x 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7019,15 +7376,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^snes9x2010_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x2010_libretro_libnx.nro.zip",
+      "size": 8798213,
+      "sha256": "83b8aca27bb644a53e9c208dcd66e6275bf146c0bf34c8633aced3069a1eade8",
+      "updated": "2026-12-09T09:31:10Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/Snes9x%202010.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "Snes9x 2010 core for RetroArch on Nintendo Switch.",
         "en-GB": "Snes9x 2010 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch Snes9x 2010 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7037,23 +7398,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/snes9x2010_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/Snes9x%202010.png"
+      }
     },
 
     "squirreljme": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^squirreljme_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/squirreljme_libretro_libnx.nro.zip",
+      "size": 8317368,
+      "sha256": "850d921b64aedd4fc5890d745fc0a042f3266b52dd9dfbf5f1a7a3970150b128",
+      "updated": "2026-12-09T07:45:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "squirreljme core for RetroArch on Nintendo Switch.",
         "en-GB": "squirreljme core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch squirreljme 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7070,15 +7433,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^stella_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella_libretro_libnx.nro.zip",
+      "size": 9558513,
+      "sha256": "11164572a45174d2b0a6a0d3db3bd04a89597960df5505269c3316b9664aad4d",
+      "updated": "2026-12-09T06:14:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "stella core for RetroArch on Nintendo Switch.",
         "en-GB": "stella core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch stella 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7095,15 +7461,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^stella2014_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2014_libretro_libnx.nro.zip",
+      "size": 8568628,
+      "sha256": "42eb66f58e013e04afee0e40eb67472f8c56611c07c17a637d39d1576c55f053",
+      "updated": "2026-12-09T08:58:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "stella2014 core for RetroArch on Nintendo Switch.",
         "en-GB": "stella2014 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch stella2014 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7120,15 +7489,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^stella2023_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2023_libretro_libnx.nro.zip",
+      "size": 9123545,
+      "sha256": "7f4fc0f5b8d25a4c281101fb0ef418c9ee3594d4cbed4a3f5eaae038cab54e54",
+      "updated": "2026-12-09T06:37:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "stella2023 core for RetroArch on Nintendo Switch.",
         "en-GB": "stella2023 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch stella2023 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7145,15 +7517,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^superbroswar_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/superbroswar_libretro_libnx.nro.zip",
+      "size": 9143357,
+      "sha256": "2a9b746b7eb1a1b921979c7241865201ccc21dcf5e30fadbfcfc53f7ff385203",
+      "updated": "2026-12-09T06:52:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "superbroswar core for RetroArch on Nintendo Switch.",
         "en-GB": "superbroswar core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch superbroswar 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7170,15 +7545,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tamalibretro_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tamalibretro_libretro_libnx.nro.zip",
+      "size": 8122585,
+      "sha256": "525f3fc98c6cb07a1aef69a576d0476b476bd989c470ae9365788487e2cbe46e",
+      "updated": "2026-12-09T06:21:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "tamalibretro core for RetroArch on Nintendo Switch.",
         "en-GB": "tamalibretro core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch tamalibretro 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7195,15 +7573,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tgbdual_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tgbdual_libretro_libnx.nro.zip",
+      "size": 8130846,
+      "sha256": "e30ecd7030adaca3511c239817ec39526b352b2f61c9b2fd031738d2bd897659",
+      "updated": "2026-12-09T08:59:34Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "tgbdual core for RetroArch on Nintendo Switch.",
         "en-GB": "tgbdual core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch tgbdual 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7220,15 +7601,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^theodore_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/theodore_libretro_libnx.nro.zip",
+      "size": 8945887,
+      "sha256": "f3a4040af4be2d38dd8c0425b5d52e6c920de3db456292024a2d45ad42c2d206",
+      "updated": "2026-12-09T07:14:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "theodore core for RetroArch on Nintendo Switch.",
         "en-GB": "theodore core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch theodore 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7245,15 +7629,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tia_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tia_libretro_libnx.nro.zip",
+      "size": 8124702,
+      "sha256": "69339ca6e9ac7db1616a8eb3ed7fca379669ff7e6e7b6953ef5e69a6c4cf44a8",
+      "updated": "2026-12-09T06:05:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "tia core for RetroArch on Nintendo Switch.",
         "en-GB": "tia core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch tia 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7270,15 +7657,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tic80_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tic80_libretro_libnx.nro.zip",
+      "size": 8189665,
+      "sha256": "24ee4d9b5bc77b68cae89009fbcc7833f56e13cac2878517052f8b4aada8a3c2",
+      "updated": "2026-12-09T07:44:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "tic80 core for RetroArch on Nintendo Switch.",
         "en-GB": "tic80 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch tic80 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7295,15 +7685,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tyrquake_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tyrquake_libretro_libnx.nro.zip",
+      "size": 8524576,
+      "sha256": "db7f5795cdee2dc0cf05b033e8b2eef94c655c9210138cd03ee9bf46c8b0ce66",
+      "updated": "2026-12-09T06:53:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "tyrquake core for RetroArch on Nintendo Switch.",
         "en-GB": "tyrquake core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch tyrquake 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7320,15 +7713,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^uw8_libretro_libnx\\.nro\\.zip$",
+      "version": "2023-04-14",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/uw8_libretro_libnx.nro.zip",
+      "size": 5211363,
+      "sha256": "63d4dd6112f7c18d9e44965517d794a1a66cc1ba967d2ae47224b0f1fc43dea3",
+      "updated": "2023-04-14T18:03:53Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "uw8 core for RetroArch on Nintendo Switch.",
         "en-GB": "uw8 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch uw8 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7345,15 +7741,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^uzem_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/uzem_libretro_libnx.nro.zip",
+      "size": 8118649,
+      "sha256": "9476f88510003594b4e8613cd89ed347edf3ba1dec3963328581b262cd8d4536",
+      "updated": "2026-12-09T08:02:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "uzem core for RetroArch on Nintendo Switch.",
         "en-GB": "uzem core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch uzem 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7370,15 +7769,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vaporspec_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vaporspec_libretro_libnx.nro.zip",
+      "size": 8099975,
+      "sha256": "4023c88249dfeecb4a9e4f4a1cbfb039cbd8fb25a3474442d860fff27668379f",
+      "updated": "2026-12-09T06:54:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vaporspec core for RetroArch on Nintendo Switch.",
         "en-GB": "vaporspec core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vaporspec 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7395,15 +7797,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vba_next_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vba_next_libretro_libnx.nro.zip",
+      "size": 8218086,
+      "sha256": "df6cbf7ff0de37a3bc6999b03f12dfc46c30a8ccd452fe55c5485023bb91fcb2",
+      "updated": "2026-12-09T09:07:26Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/vba-next.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "VBA-NEXT core for RetroArch on Nintendo Switch.",
         "en-GB": "VBA-NEXT core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch VBA-NEXT 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7413,23 +7819,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/vba_next_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/vba-next.png"
+      }
     },
 
     "vbam": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vbam_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vbam_libretro_libnx.nro.zip",
+      "size": 8355287,
+      "sha256": "a517ac8e3a52a59f3ac7107a28d3e0460ff4bb31d7f234ecac527f3714135a27",
+      "updated": "2026-12-09T06:18:40Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vbam core for RetroArch on Nintendo Switch.",
         "en-GB": "vbam core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vbam 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7446,15 +7854,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vecx_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vecx_libretro_libnx.nro.zip",
+      "size": 8130914,
+      "sha256": "f49e1b29f53642af42d961da15200656a70a7c2397fc362d2d23b4464275536c",
+      "updated": "2026-12-09T08:49:48Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vecx core for RetroArch on Nintendo Switch.",
         "en-GB": "vecx core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vecx 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7471,15 +7882,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_x128_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x128_libretro_libnx.nro.zip",
+      "size": 9561264,
+      "sha256": "496c86c28e1162299c7ada84f7cf7fffc01b42c6d167dc6eeccab28062dc4c90",
+      "updated": "2026-12-09T09:14:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_x128 core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_x128 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_x128 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7496,15 +7910,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_x64_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x64_libretro_libnx.nro.zip",
+      "size": 9449752,
+      "sha256": "e3118e43fd34db1b2fb85a58e9866b5fe9ed0c1c0988ddd25176ecb74df019cc",
+      "updated": "2026-12-09T09:16:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_x64 core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_x64 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_x64 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7521,15 +7938,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_x64sc_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x64sc_libretro_libnx.nro.zip",
+      "size": 9436810,
+      "sha256": "2b8a6a7852159cab36aee61cc46c2d4b87bfed9de977a6772042eefc34b755cc",
+      "updated": "2026-12-09T09:17:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_x64sc core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_x64sc core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_x64sc 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7546,15 +7966,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xcbm2_libretro_libnx\\.nro\\.zip$",
+      "version": "2025-02-23",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xcbm2_libretro_libnx.nro.zip",
+      "size": 6484036,
+      "sha256": "5669757c9d700babad7ee283144fb016c27e41492bc0217f2cf9f552a526a0c6",
+      "updated": "2025-02-23T15:07:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_xcbm2 core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_xcbm2 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_xcbm2 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7571,15 +7994,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xcbm5x0_libretro_libnx\\.nro\\.zip$",
+      "version": "2025-02-23",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xcbm5x0_libretro_libnx.nro.zip",
+      "size": 6519684,
+      "sha256": "a234fcf15e3e05cf8a2cd921dcbc1c35a69e24118200c2cdfe872a189ddafd87",
+      "updated": "2025-02-23T15:07:25Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_xcbm5x0 core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_xcbm5x0 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_xcbm5x0 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7596,15 +8022,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xpet_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xpet_libretro_libnx.nro.zip",
+      "size": 9153536,
+      "sha256": "f6b6c7971a8c3856cb7bd91142167fef2c7fb0b1067cb2faf5a9d40cf376845c",
+      "updated": "2026-12-09T09:20:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_xpet core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_xpet core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_xpet 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7621,15 +8050,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xplus4_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xplus4_libretro_libnx.nro.zip",
+      "size": 9217046,
+      "sha256": "7e3dfefd014ec94a12e5d57825ed901bcecfd6e232f81987bc969807d1a8b59a",
+      "updated": "2026-12-09T09:22:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_xplus4 core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_xplus4 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_xplus4 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7646,15 +8078,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xscpu64_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xscpu64_libretro_libnx.nro.zip",
+      "size": 9465935,
+      "sha256": "ddda1eb8504fac8965ae88e506990a5c1c69180e5a010b7118e40651cff7ad98",
+      "updated": "2026-12-09T09:28:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_xscpu64 core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_xscpu64 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_xscpu64 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7671,15 +8106,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xvic_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xvic_libretro_libnx.nro.zip",
+      "size": 9212630,
+      "sha256": "42cdef78fc31eb9de7148bb823d339f636cb5bc1a6e9ad0f4fc576f94e7a31fc",
+      "updated": "2026-12-09T09:30:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vice_xvic core for RetroArch on Nintendo Switch.",
         "en-GB": "vice_xvic core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vice_xvic 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7696,15 +8134,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vircon32_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vircon32_libretro_libnx.nro.zip",
+      "size": 8741027,
+      "sha256": "6dd8a055afa3441789b25f8107b1b52e420299dd81abde7395bb6157ff52cb39",
+      "updated": "2026-12-09T06:33:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vircon32 core for RetroArch on Nintendo Switch.",
         "en-GB": "vircon32 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vircon32 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7721,15 +8162,19 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^virtualjaguar_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/virtualjaguar_libretro_libnx.nro.zip",
+      "size": 8876574,
+      "sha256": "2ebc810da680fce6179ba751034b5e3f0556a32977fc3a0aeb91716efde0afa4",
+      "updated": "2026-12-09T09:05:08Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/jaguar.png",
       "category": "retroarch_core",
       "description": {
         "en-US": "Virtual Jaguar core for RetroArch on Nintendo Switch.",
         "en-GB": "Virtual Jaguar core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch Virtual Jaguar 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7739,23 +8184,25 @@
         "uninstall_allowed": true,
         "extract_dir": "retroarch/cores",
         "binary": "retroarch/cores/virtualjaguar_libretro_libnx.nro"
-      },
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/jaguar.png"
+      }
     },
 
     "vitaquake2": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2_libretro_libnx.nro.zip",
+      "size": 8816027,
+      "sha256": "6ca28345881eb59e57c99822ebf18c229a7165a204476039c9c95288e22cc80e",
+      "updated": "2026-12-09T07:04:50Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vitaquake2 core for RetroArch on Nintendo Switch.",
         "en-GB": "vitaquake2 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vitaquake2 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7772,15 +8219,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2\\-rogue_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-rogue_libretro_libnx.nro.zip",
+      "size": 8920386,
+      "sha256": "6b10fcd26a58017705e06a71e8738779eb373896eede3f81d928a6f680bd817f",
+      "updated": "2026-12-09T07:11:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vitaquake2-rogue core for RetroArch on Nintendo Switch.",
         "en-GB": "vitaquake2-rogue core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vitaquake2-rogue 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7797,15 +8247,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2\\-xatrix_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-xatrix_libretro_libnx.nro.zip",
+      "size": 8847422,
+      "sha256": "12c71c970fee6258c91ab872d0262675606dbc89f772e7177d5b35bf36460432",
+      "updated": "2026-12-09T07:17:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vitaquake2-xatrix core for RetroArch on Nintendo Switch.",
         "en-GB": "vitaquake2-xatrix core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vitaquake2-xatrix 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7822,15 +8275,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2\\-zaero_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-zaero_libretro_libnx.nro.zip",
+      "size": 8848524,
+      "sha256": "0f377bd6e2d956f3594b1f3b9b45fcd63d8e116369e4cdfb6c18f18b742515e0",
+      "updated": "2026-12-09T07:24:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vitaquake2-zaero core for RetroArch on Nintendo Switch.",
         "en-GB": "vitaquake2-zaero core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vitaquake2-zaero 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7847,15 +8303,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake3_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake3_libretro_libnx.nro.zip",
+      "size": 8878488,
+      "sha256": "79d624f27b824933ab98edf45d32ad92329883ca7a4bb7c64805fd14e6f6eed2",
+      "updated": "2026-12-09T08:01:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "vitaquake3 core for RetroArch on Nintendo Switch.",
         "en-GB": "vitaquake3 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch vitaquake3 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7872,15 +8331,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^wasm4_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/wasm4_libretro_libnx.nro.zip",
+      "size": 8140938,
+      "sha256": "0604198b18731bc66e49f62d1681ee291fd1969173fc6626c9f9665218339eb9",
+      "updated": "2026-12-09T06:53:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "wasm4 core for RetroArch on Nintendo Switch.",
         "en-GB": "wasm4 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch wasm4 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7897,15 +8359,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^x1_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/x1_libretro_libnx.nro.zip",
+      "size": 8189960,
+      "sha256": "ae6f8b3d82d656778f4ba48bcb232f290b61b1114189a6dd53da856c1a4cc796",
+      "updated": "2026-12-09T07:51:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "x1 core for RetroArch on Nintendo Switch.",
         "en-GB": "x1 core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch x1 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7922,15 +8387,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^xrick_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/xrick_libretro_libnx.nro.zip",
+      "size": 8193640,
+      "sha256": "a636c85e6141e40312548bbcd3f81ea9ae03c630b37672ee8555025c80067959",
+      "updated": "2026-12-09T08:43:34Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "xrick core for RetroArch on Nintendo Switch.",
         "en-GB": "xrick core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch xrick 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
@@ -7947,15 +8415,18 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^yabause_libretro_libnx\\.nro\\.zip$",
+      "version": "2026-12-09",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/yabause_libretro_libnx.nro.zip",
+      "size": 8492221,
+      "sha256": "7d2f12b2d28873a55d08257ec8ad08a5602b9acfb6340e89cb84bc0b803be5d0",
+      "updated": "2026-12-09T07:24:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "yabause core for RetroArch on Nintendo Switch.",
         "en-GB": "yabause core for RetroArch on Nintendo Switch.",
         "ko": "Nintendo Switch용 RetroArch yabause 코어."
       },
-      "install_ready": false,
-      "status": "external_core_pending_validation",
+      "install_ready": true,
       "install": {
         "archive": {
           "include": [
