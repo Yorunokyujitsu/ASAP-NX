@@ -104,6 +104,7 @@
         "exosphere_content": "[exosphere]\ndebugmode=1\ndebugmode_user=0\ndisable_user_exception_handlers=0\nenable_user_pmu_access=0\nenable_mem_mode=0\nblank_prodinfo_sysmmc=0\nblank_prodinfo_emummc=1\nallow_writing_to_cal_sysmmc=0\nlog_port=0\nlog_baud_rate=115200\nlog_inverted=0\n"
       }
     },
+
     "Atmosphere": {
       "auto_update": true,
       "author": "Atmosphere-NX",
@@ -246,6 +247,7 @@
       }
     }
   },
+
   "ASAP": {
     "DBI": {
       "auto_update": true,
@@ -317,6 +319,7 @@
         "binary": "switch/DBI/DBI.nro"
       }
     },
+
     "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, ppkantorski, ASAP-NX",
@@ -368,6 +371,7 @@
         "uninstall_allowed": true
       }
     },
+
     "emuiibo": {
       "auto_update": true,
       "author": "XorTroll, ASAP-NX",
@@ -421,6 +425,7 @@
         "uninstall_allowed": true
       }
     },
+
     "FPSLocker": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -479,6 +484,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Horizon-OC": {
       "auto_update": true,
       "author": "Horizon-OC, ASAP-NX",
@@ -531,6 +537,7 @@
         "uninstall_allowed": true
       }
     },
+
     "MissionControl": {
       "auto_update": true,
       "author": "ndeadly",
@@ -596,6 +603,7 @@
         "uninstall_allowed": true
       }
     },
+
     "NX-FanControl": {
       "auto_update": true,
       "author": "Zathawo, ppkantorski, ASAP-NX",
@@ -648,6 +656,7 @@
         "uninstall_allowed": true
       }
     },
+
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
@@ -700,6 +709,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ovl-sysmodules": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski, ASAP-NX",
@@ -751,6 +761,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ReverseNX-RT": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -803,6 +814,7 @@
         "uninstall_allowed": true
       }
     },
+
     "SaltyNX": {
       "auto_update": true,
       "author": "shinyquagsire23, masagrator",
@@ -855,6 +867,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Status-Monitor-Overlay": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -907,6 +920,7 @@
         "uninstall_allowed": true
       }
     },
+
     "sys-con": {
       "auto_update": true,
       "author": "cathery, o0Zz",
@@ -981,6 +995,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Ultrahand-Overlay": {
       "auto_update": true,
       "author": "ppkantorski, ASAP-NX",
@@ -1032,6 +1047,7 @@
       }
     }
   },
+
   "L4T": {
     "Android TV": {
       "auto_update": false,
@@ -1075,6 +1091,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android TV 環境。  \n以控制器操作為主的電視介面支援媒體播放及相容應用程式。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Android Tablet": {
       "auto_update": false,
       "version": "22.2-261108",
@@ -1117,6 +1134,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android 平板環境。  \n以觸控操作為主的介面支援相容的 Android 應用程式及多媒體功能。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Noble": {
       "auto_update": false,
       "version": "24.04-NOBLE",
@@ -1159,6 +1177,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 24.04 Noble Numbat LTS。  \n提供桌面環境、Linux 應用程式及開發工具。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Jammy": {
       "auto_update": false,
       "version": "22.04-JAMMY",
@@ -1201,6 +1220,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 22.04 Jammy Jellyfish LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n較早的 LTS 版本；如需更新的 Ubuntu 環境，請考慮 Noble。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Bionic": {
       "auto_update": false,
       "version": "18.04-BIONIC",
@@ -1243,6 +1263,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 18.04 Bionic Beaver LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n舊版 LTS。請確認軟體相容性及安全性更新的可用性。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Lakka": {
       "auto_update": false,
       "version": "AARCH64-6.1",
@@ -1286,6 +1307,7 @@
       }
     }
   },
+
   "Firmware": {
     "Horizon OS": {
       "auto_update": true,
@@ -2242,10 +2264,11 @@
       ]
     }
   },
+
   "Emulators": {
     "ARMSX2-NaGaa95": {
       "auto_update": false,
-      "title": "ARMSX2 (NaGaa95)",
+      "title": "ARMSX2",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/ARMSX2-nx",
       "version": "1.0.2",
@@ -2259,11 +2282,13 @@
       "install_ready": false,
       "status": "switchports_pending_validation",
       "repository": "NaGaa95/ARMSX2-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png"
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
+      "author": "NaGaa95"
     },
+
     "ARMSX2-PalindromicBreadLoaf": {
       "auto_update": false,
-      "title": "ARMSX2 (PalindromicBreadLoaf)",
+      "title": "ARMSX2",
       "category": "emu",
       "source_url": "https://github.com/PalindromicBreadLoaf/ARMSX2-NX",
       "version": "3.0.0",
@@ -2277,10 +2302,13 @@
       "install_ready": false,
       "status": "switchports_pending_validation",
       "repository": "PalindromicBreadLoaf/ARMSX2-NX",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png"
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
+      "author": "PalindromicBreadLoaf"
     },
+
     "Autorun": {
       "auto_update": false,
+      "author": "danfromtico",
       "title": "Autorun",
       "category": "emu",
       "source_url": "https://github.com/danfromtico/autorun",
@@ -2297,6 +2325,7 @@
       "repository": "danfromtico/autorun",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png"
     },
+
     "AXChip8": {
       "auto_update": false,
       "title": "AXChip8",
@@ -2331,8 +2360,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "Cemu": {
       "auto_update": false,
+      "author": "NaGaa95",
       "title": "Cemu",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/Cemu-nx",
@@ -2349,6 +2380,7 @@
       "repository": "NaGaa95/Cemu-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png"
     },
+
     "CHIP8": {
       "auto_update": false,
       "title": "CHIP8-NX",
@@ -2374,8 +2406,10 @@
       "repository": "Marice/CHIP8-NX",
       "status": "no_release_in_cache"
     },
+
     "D.Smile-NX": {
       "auto_update": false,
+      "author": "1timewire1",
       "title": "D.Smile NX",
       "category": "emu",
       "source_url": "https://github.com/1timewire1/D.Smile_nx",
@@ -2392,8 +2426,10 @@
       "repository": "1timewire1/D.Smile_nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/D.Smile-NX.png"
     },
+
     "Dekopon": {
       "auto_update": false,
+      "author": "PalindromicBreadLoaf",
       "title": "Dekopon",
       "category": "emu",
       "source_url": "https://github.com/PalindromicBreadLoaf/dekopon",
@@ -2410,6 +2446,7 @@
       "repository": "PalindromicBreadLoaf/dekopon",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png"
     },
+
     "desmume": {
       "auto_update": false,
       "title": "DeSmuME-NX",
@@ -2435,8 +2472,10 @@
       "repository": "Laproxi/DeSmuME-NX",
       "status": "no_release_in_cache"
     },
+
     "Dolphin": {
       "auto_update": false,
+      "author": "NaGaa95",
       "title": "Dolphin",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/dolphin-nx",
@@ -2453,8 +2492,10 @@
       "repository": "NaGaa95/dolphin-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png"
     },
+
     "DrasticDS": {
       "auto_update": false,
+      "author": "NaGaa95",
       "title": "DrasticDS",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/DrasticDS_nx",
@@ -2471,9 +2512,10 @@
       "repository": "NaGaa95/DrasticDS_nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png"
     },
+
     "Duckstation-JohnJames29": {
       "auto_update": false,
-      "title": "Duckstation (JohnJames29)",
+      "title": "Duckstation",
       "category": "emu",
       "source_url": "https://github.com/JohnJames29/duckstation-nx",
       "version": "3.0",
@@ -2487,11 +2529,13 @@
       "install_ready": false,
       "status": "switchports_pending_validation",
       "repository": "JohnJames29/duckstation-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png"
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
+      "author": "JohnJames29"
     },
+
     "Duckstation-shooterspps": {
       "auto_update": false,
-      "title": "Duckstation (shooterspps)",
+      "title": "Duckstation",
       "category": "emu",
       "source_url": "https://github.com/shooterspps/duckstation",
       "version": "PR 3",
@@ -2505,8 +2549,10 @@
       "install_ready": false,
       "status": "switchports_pending_validation",
       "repository": "shooterspps/duckstation",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png"
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
+      "author": "shooterspps"
     },
+
     "Fake-08": {
       "auto_update": false,
       "title": "Fake-08",
@@ -2532,6 +2578,7 @@
       "repository": "jtothebell/fake-08",
       "status": "no_release_in_cache"
     },
+
     "fceumm": {
       "auto_update": false,
       "title": "FCEUMM",
@@ -2556,6 +2603,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "FlashNX": {
       "auto_update": false,
       "title": "FlashNX",
@@ -2591,8 +2639,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "Flycast": {
       "auto_update": false,
+      "author": "flyinghead",
       "title": "Flycast",
       "category": "emu",
       "source_url": "https://flyinghead.github.io/",
@@ -2608,8 +2658,10 @@
       "status": "switchports_pending_validation",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png"
     },
+
     "FreeJ2ME": {
       "auto_update": false,
+      "author": "MiaouMeowMiaou",
       "title": "FreeJ2ME",
       "category": "emu",
       "source_url": "https://github.com/MiaouMeowMiaou/j2me-for-switch",
@@ -2625,6 +2677,7 @@
       "status": "switchports_pending_validation",
       "repository": "MiaouMeowMiaou/j2me-for-switch"
     },
+
     "gambatte": {
       "auto_update": false,
       "title": "Gambatte",
@@ -2649,6 +2702,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "GameLad": {
       "auto_update": false,
       "title": "GameLad",
@@ -2683,6 +2737,7 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "gdkgba": {
       "auto_update": false,
       "title": "gdkGBA",
@@ -2708,6 +2763,7 @@
       "repository": "jakibaki/gdkGBA",
       "status": "no_release_in_cache"
     },
+
     "gearboy": {
       "auto_update": false,
       "title": "Gearboy",
@@ -2732,6 +2788,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "genesisgx": {
       "auto_update": false,
       "title": "Genesis Plus GX",
@@ -2756,8 +2813,10 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "Hollycast": {
       "auto_update": false,
+      "author": "nexus382",
       "title": "Hollycast",
       "category": "emu",
       "source_url": "https://github.com/nexus382/Hollycast",
@@ -2774,6 +2833,7 @@
       "repository": "nexus382/Hollycast",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png"
     },
+
     "Honeydew": {
       "auto_update": false,
       "title": "Honeydew",
@@ -2808,6 +2868,7 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "J2MENXX": {
       "auto_update": false,
       "title": "J2meNXX",
@@ -2842,6 +2903,7 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "khedgb": {
       "auto_update": false,
       "title": "khedgb",
@@ -2867,8 +2929,10 @@
       "repository": "jakibaki/khedgb",
       "status": "no_release_in_cache"
     },
+
     "Kirikiroid2-NX": {
       "auto_update": false,
+      "author": "Erige005",
       "title": "Kirikiroid2-NX",
       "category": "emu",
       "source_url": "https://github.com/Erige005/Kirikiroid2-NX",
@@ -2885,6 +2949,7 @@
       "repository": "Erige005/Kirikiroid2-NX",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png"
     },
+
     "laines": {
       "auto_update": false,
       "title": "LaiNES",
@@ -2918,6 +2983,7 @@
       },
       "status": "unsupported_archive_format"
     },
+
     "mame2003": {
       "auto_update": false,
       "title": "MAME",
@@ -2942,6 +3008,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "mame2000": {
       "auto_update": false,
       "title": "MAME 2000",
@@ -2966,6 +3033,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "MAME-NX": {
       "auto_update": false,
       "title": "MAME-NX",
@@ -2999,6 +3067,7 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "melonDS": {
       "auto_update": false,
       "title": "melonDS",
@@ -3034,6 +3103,7 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "mGBA": {
       "auto_update": false,
       "title": "mGBA",
@@ -3068,8 +3138,10 @@
       },
       "status": "unsupported_archive_format"
     },
+
     "MKXP-Z-NX": {
       "auto_update": false,
+      "author": "eonlynx",
       "title": "MKXP-Z-NX",
       "category": "emu",
       "source_url": "https://github.com/eonlynx/mkxp-z-nx",
@@ -3086,8 +3158,10 @@
       "repository": "eonlynx/mkxp-z-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png"
     },
+
     "Model2-NX": {
       "auto_update": false,
+      "author": "toniisound",
       "title": "Model2 NX",
       "category": "emu",
       "source_url": "https://github.com/toniisound/model2-nx",
@@ -3104,6 +3178,7 @@
       "repository": "toniisound/model2-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png"
     },
+
     "neopop_SDL": {
       "auto_update": false,
       "title": "neopop-SDL",
@@ -3128,8 +3203,10 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "NetherSX2": {
       "auto_update": false,
+      "author": "NaGaa95",
       "title": "NetherSX2",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/NetherSX2_nx",
@@ -3146,8 +3223,10 @@
       "repository": "NaGaa95/NetherSX2_nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png"
     },
+
     "Nezumiiruka": {
       "auto_update": false,
+      "author": "PalindromicBreadLoaf",
       "title": "Nezumiiruka",
       "category": "emu",
       "source_url": "https://github.com/PalindromicBreadLoaf/nezumiiruka",
@@ -3164,6 +3243,7 @@
       "repository": "PalindromicBreadLoaf/nezumiiruka",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png"
     },
+
     "noies": {
       "auto_update": false,
       "title": "NoiES",
@@ -3197,6 +3277,7 @@
       "status": "zip_layout_needs_validation",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/noies.png"
     },
+
     "NooDS": {
       "auto_update": false,
       "title": "NooDS",
@@ -3231,6 +3312,7 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "openbor": {
       "auto_update": false,
       "title": "OpenBor",
@@ -3264,8 +3346,10 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "pEMU": {
       "auto_update": false,
+      "author": "Cpasjuste",
       "title": "pEMU",
       "category": "emu",
       "source_url": "https://github.com/Cpasjuste/pemu",
@@ -3281,6 +3365,7 @@
       "status": "switchports_pending_validation",
       "repository": "Cpasjuste/pemu"
     },
+
     "pFBA": {
       "auto_update": false,
       "title": "pFBNEO",
@@ -3316,6 +3401,7 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "picodrive": {
       "auto_update": false,
       "title": "Picodrive",
@@ -3340,6 +3426,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "pNES": {
       "auto_update": false,
       "title": "pNES",
@@ -3375,8 +3462,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "ppsspp": {
       "auto_update": false,
+      "author": "SirSamael",
       "title": "PPSSPP",
       "category": "emu",
       "source_url": "https://github.com/SirSamael/ppsspp-switch-community-build",
@@ -3393,8 +3482,10 @@
       "repository": "SirSamael/ppsspp-switch-community-build",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png"
     },
+
     "PPSSPP-NX": {
       "auto_update": false,
+      "author": "NaGaa95",
       "title": "PPSSPP-NX",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/ppsspp-nx",
@@ -3411,6 +3502,7 @@
       "repository": "NaGaa95/ppsspp-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png"
     },
+
     "psnes": {
       "auto_update": false,
       "title": "pSNES",
@@ -3446,8 +3538,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "Raika-Azahar": {
       "auto_update": false,
+      "author": "Raibatsu",
       "title": "Raika Azahar",
       "category": "emu",
       "source_url": "https://github.com/Raibatsu/raikopon",
@@ -3464,6 +3558,7 @@
       "repository": "Raibatsu/raikopon",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png"
     },
+
     "RetroNX": {
       "auto_update": false,
       "title": "RetroArch",
@@ -3487,6 +3582,7 @@
         "en-GB": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end."
       }
     },
+
     "scummvm": {
       "auto_update": false,
       "title": "ScummVM",
@@ -3512,39 +3608,16 @@
       "repository": "scummvm/scummvm",
       "status": "no_compatible_asset_in_cache"
     },
-    "snes9x_2010": {
-      "auto_update": false,
-      "title": "SNES9x_2010",
-      "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
-      "version": "beta",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/snes9x_2010.png",
-      "description": {
-        "en-US": "A SNES Retroarch Core",
-        "en-GB": "A SNES Retroarch Core"
-      },
-      "details": {
-        "en-US": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input.",
-        "en-GB": "A very beta version of this core , games play from the SD card.\\n\\nScreen settings\\nGame Saves\\nButton Config\\nAnalog input."
-      },
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/retroarch_switch.nro"
-      },
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
+
     "snes9x_2010_nx": {
       "auto_update": false,
-      "title": "SNES9x_2010_NX",
+      "title": "Snes9x 2010",
       "author": "Retroarch",
       "category": "emu",
       "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
       "license": "none listed",
       "version": "beta",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/snes9x_2010_nx.png",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Snes9x%202010.png",
       "description": {
         "en-US": "A SNES Retroarch Core",
         "en-GB": "A SNES Retroarch Core"
@@ -3560,8 +3633,10 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "Supermodel-NX": {
       "auto_update": false,
+      "author": "toniisound",
       "title": "Supermodel-NX",
       "category": "emu",
       "source_url": "https://github.com/toniisound/supermodel-nx",
@@ -3578,6 +3653,7 @@
       "repository": "toniisound/supermodel-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png"
     },
+
     "SwitchP8": {
       "auto_update": false,
       "title": "Switch P8",
@@ -3613,8 +3689,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "System22-nx": {
       "auto_update": false,
+      "author": "r4dius",
       "title": "System22-nx",
       "category": "emu",
       "source_url": "https://github.com/r4dius/system22-nx",
@@ -3631,6 +3709,7 @@
       "repository": "r4dius/system22-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/System22-nx.png"
     },
+
     "TamatoolNX": {
       "auto_update": false,
       "title": "Tamatool-NX",
@@ -3664,8 +3743,10 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "Tico": {
       "auto_update": false,
+      "author": "ticohq",
       "title": "Tico",
       "category": "emu",
       "source_url": "https://github.com/ticohq/tico",
@@ -3682,6 +3763,7 @@
       "repository": "ticohq/tico",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png"
     },
+
     "uae4all2": {
       "auto_update": false,
       "title": "uae4all2",
@@ -3715,8 +3797,10 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "UAE4ALL2-HD": {
       "auto_update": false,
+      "author": "theheroGAC",
       "title": "UAE4ALL2 HD",
       "category": "emu",
       "source_url": "https://github.com/theheroGAC/UAE4ALL2-HD-SWITCH",
@@ -3733,6 +3817,7 @@
       "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/UAE4ALL2-HD.png"
     },
+
     "Vapor_spec": {
       "auto_update": false,
       "title": "Vapor Spec",
@@ -3766,6 +3851,7 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "vba-next": {
       "auto_update": false,
       "title": "VBA-NEXT",
@@ -3790,6 +3876,7 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "VBA_NEXT": {
       "auto_update": false,
       "title": "vba-next-switch",
@@ -3823,6 +3910,7 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "jaguar": {
       "auto_update": false,
       "title": "Virtual Jaguar",
@@ -3847,8 +3935,10 @@
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "Vita3K": {
       "auto_update": false,
+      "author": "NaGaa95",
       "title": "Vita3K",
       "category": "emu",
       "source_url": "https://github.com/NaGaa95/Vita3K-nx",
@@ -3865,8 +3955,10 @@
       "repository": "NaGaa95/Vita3K-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png"
     },
+
     "YabaSanshiro": {
       "auto_update": false,
+      "author": "Thorhax",
       "title": "YabaSanshiro",
       "category": "emu",
       "source_url": "https://github.com/Thorhax/yabasanshiro-nx",
@@ -3883,8 +3975,10 @@
       "repository": "Thorhax/yabasanshiro-nx",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro.png"
     },
+
     "Yokoi": {
       "auto_update": false,
+      "author": "1timewire1",
       "title": "Yokoi",
       "category": "emu",
       "source_url": "https://github.com/1timewire1/Yokoi_Game_-_Watch_emulator_switch",
