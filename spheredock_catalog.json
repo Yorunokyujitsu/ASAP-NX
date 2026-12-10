@@ -2559,9 +2559,8 @@
       "repository": "shooterspps/duckstation",
       "asset_pattern": "^duckstation_switch_prerelease_\\d+-[0-9a-fA-F]{7,40}-\\d{6}\\.zip$",
       "version": "prerelease-3",
-      "download": "https://github.com/shooterspps/duckstation/releases/download/prerelease-3/duckstation_switch_prerelease_2-a7feccf-260807.zip",
-      "size": 10991703,
-      "sha256": "97e3086df6cac5d514c1c392f4a18a274154df6c5ee62d694df2bb3ba6e31739",
+      "download": "https://github.com/shooterspps/duckstation/releases/download/prerelease-3/duckstation_switch_prerelease_3-9cb25f7-261030.zip",
+      "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
       "download_count": 2147,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
@@ -2571,7 +2570,7 @@
         "en-GB": "PlayStation emulator or runtime for Nintendo Switch."
       },
       "install_ready": true,
-      "status": "zip_archive_verified",
+      "status": "publisher_hash_verified",
       "install": {
         "archive": {
           "include": [
@@ -2690,8 +2689,8 @@
       "status": "publisher_hash_verified",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": "switch/flycast-2.7",
-        "binary": "switch/flycast-2.7/flycast-2.7.nro"
+        "extract_dir": "switch/flycast",
+        "binary": "switch/flycast/flycast-2.7.nro"
       }
     },
 
