@@ -892,7 +892,6 @@ jobs:
               for name, component in catalog[group].items():
                   if group not in ('CFW', 'ASAP', 'L4T', 'Firmware'):
                       component.pop('source_url', None)
-                      component.pop('title', None)
                   keys = order[:-1] + [k for k in component if k not in order] + ['install']
                   ordered = {k: component[k] for k in keys if k in component}
                   body = json.dumps(ordered, ensure_ascii=False, indent=2).replace('\n', '\n    ')
