@@ -212,7 +212,7 @@ jobs:
               raise ValueError('Firmware pagination limit reached; refusing incomplete catalog')
 
           core_groups = {'ASAP', 'L4T', 'Firmware', 'CFW'}
-          store_groups = {'Emulators', 'Tools', 'Games', 'Advanced', 'Miscellaneous', 'Concept', 'Legacy', 'Uncategorized', 'Themes', 'Demos'}
+          store_groups = {'Emulators', 'RetroArch Cores', 'Tools', 'Games', 'Advanced', 'Miscellaneous', 'Concept', 'Legacy', 'Uncategorized', 'Themes', 'Demos'}
           if not {'ASAP', 'L4T', 'Firmware'} <= set(catalog) or set(catalog) - core_groups - store_groups:
               raise ValueError('Unexpected catalog groups')
           cfw = catalog.setdefault('CFW', {})
@@ -501,6 +501,9 @@ jobs:
 
 
           def direct_install_fields(component, name):
+              # Core destinations are curated separately; never apply homebrew defaults.
+              if component.get('category') == 'retroarch_core':
+                  return {}
               # Only direct binary assets use the default directory rules.
               if not isinstance(name, str) or not name or '/' in name or '\\' in name or name in ('.', '..'):
                   return {}
@@ -668,7 +671,8 @@ jobs:
                   fields['sha256'] = digest
               # Restrict automatic readiness promotion to explicit single-binary candidates.
               # ZIP/7z, external stores and RetroArch cores always retain manual approval gates.
-              eligible = (component.get('status') in ('pending_binary_validation','pending_release_validation')
+              eligible = (component.get('category') != 'retroarch_core'
+                          and component.get('status') in ('pending_binary_validation','pending_release_validation')
                           and name.lower().endswith('.nro') and pinned_version_equal(tag, component.get('version')))
               if eligible:
                   install = direct_install_fields(component, name)
@@ -866,7 +870,7 @@ jobs:
           for component in catalog.get('CFW', {}).values():
               if component.get('repository', '').casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere'):
                   component.pop('release_notes', None)
-          groups = ['CFW', 'ASAP', 'L4T', 'Firmware', 'Emulators', 'Tools', 'Games', 'Advanced', 'Miscellaneous', 'Concept', 'Legacy', 'Uncategorized', 'Themes', 'Demos']
+          groups = ['CFW', 'ASAP', 'L4T', 'Firmware', 'Emulators', 'RetroArch Cores', 'Tools', 'Games', 'Advanced', 'Miscellaneous', 'Concept', 'Legacy', 'Uncategorized', 'Themes', 'Demos']
           sections = []
           for group in groups + [g for g in catalog if g not in groups]:
               if group not in catalog:
