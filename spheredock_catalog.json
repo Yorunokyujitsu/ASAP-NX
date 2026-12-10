@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8269494,
+      "download_count": 8272233,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12436682,
+      "download_count": 12439717,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -258,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9320,
+      "download_count": 9422,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -547,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801512,
+      "download_count": 801838,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -665,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131794,
+      "download_count": 131938,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -823,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309293,
+      "download_count": 309587,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -930,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34065,
+      "download_count": 34193,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -1315,12 +1315,24 @@
       "repository": "THZoria/NX_Firmware",
       "asset_pattern": "^Firmware[. _]+.*\\.zip$",
       "release_scope": "all",
-      "version": "23.5.0",
-      "download": "https://github.com/THZoria/NX_Firmware/releases/download/23.5.0/Firmware.23.5.0.zip",
-      "size": 340474472,
-      "updated": "2026-11-10T01:55:36Z",
+      "version": "23.6.0",
+      "download": "https://github.com/THZoria/NX_Firmware/releases/download/23.6.0/Firmware.23.6.0.zip",
+      "size": 340509800,
+      "updated": "2026-12-10T05:40:28Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Firmware/hos.png",
       "versions": [
+        {
+          "version": "23.6.0",
+          "tag": "23.6.0",
+          "asset": "Firmware.23.6.0.zip",
+          "download": "https://github.com/THZoria/NX_Firmware/releases/download/23.6.0/Firmware.23.6.0.zip",
+          "size": 340509800,
+          "updated": "2026-12-10T05:40:28Z",
+          "prerelease": false,
+          "rebootless": false,
+          "rebootless_revision": 0,
+          "sha256": "aa65bbce3275d5501a4e0b887a13f9ae7ab153619929d9fafbc434e1a837583c"
+        },
         {
           "version": "23.5.0",
           "tag": "23.5.0",
@@ -2268,10 +2280,10 @@
   "Emulators": {
     "ARMSX2-NaGaa95": {
       "auto_update": false,
-      "title": "ARMSX2",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/ARMSX2-nx",
+      "author": "NaGaa95",
+      "repository": "NaGaa95/ARMSX2-nx",
       "version": "1.0.2",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "description": {
         "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
         "en-GB": "PlayStation 2 emulator or runtime for Nintendo Switch."
@@ -2279,19 +2291,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "ARMSX2",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/ARMSX2-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/ARMSX2-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
-      "author": "NaGaa95"
+      "status": "switchports_pending_validation"
     },
 
     "ARMSX2-PalindromicBreadLoaf": {
       "auto_update": false,
-      "title": "ARMSX2",
-      "category": "emu",
-      "source_url": "https://github.com/PalindromicBreadLoaf/ARMSX2-NX",
+      "author": "PalindromicBreadLoaf",
+      "repository": "PalindromicBreadLoaf/ARMSX2-NX",
       "version": "3.0.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "description": {
         "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
         "en-GB": "PlayStation 2 emulator or runtime for Nintendo Switch."
@@ -2299,20 +2311,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "ARMSX2",
+      "category": "emu",
+      "source_url": "https://github.com/PalindromicBreadLoaf/ARMSX2-NX",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "PalindromicBreadLoaf/ARMSX2-NX",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
-      "author": "PalindromicBreadLoaf"
+      "status": "switchports_pending_validation"
     },
 
     "Autorun": {
       "auto_update": false,
       "author": "danfromtico",
-      "title": "Autorun",
-      "category": "emu",
-      "source_url": "https://github.com/danfromtico/autorun",
+      "repository": "danfromtico/autorun",
       "version": "test-build-4",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "description": {
         "en-US": "Windows emulator or runtime for Nintendo Switch.",
         "en-GB": "Windows emulator or runtime for Nintendo Switch."
@@ -2320,19 +2331,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Autorun",
+      "category": "emu",
+      "source_url": "https://github.com/danfromtico/autorun",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "danfromtico/autorun",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png"
+      "status": "switchports_pending_validation"
     },
 
     "AXChip8": {
       "auto_update": false,
-      "title": "AXChip8",
       "author": "darkxex",
-      "category": "emu",
-      "source_url": "https://github.com/darkxex/AXChip8/releases",
-      "license": "n/a",
+      "repository": "darkxex/AXChip8",
+      "asset_pattern": "^AXChip8\\.nro$",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/AXChip8.png",
       "description": {
@@ -2348,9 +2358,11 @@
         "binary": "switch/AXChip8/AXChip8.nro",
         "extract_dir": "switch/AXChip8"
       },
+      "title": "AXChip8",
+      "category": "emu",
+      "source_url": "https://github.com/darkxex/AXChip8/releases",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "darkxex/AXChip8",
-      "asset_pattern": "^AXChip8\\.nro$",
       "candidate": {
         "version": "1.0",
         "download": "https://github.com/darkxex/AXChip8/releases/download/1.0/AXChip8.nro",
@@ -2364,10 +2376,9 @@
     "Cemu": {
       "auto_update": false,
       "author": "NaGaa95",
-      "title": "Cemu",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/Cemu-nx",
+      "repository": "NaGaa95/Cemu-nx",
       "version": "1.3.4",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "description": {
         "en-US": "Wii U emulator or runtime for Nintendo Switch.",
         "en-GB": "Wii U emulator or runtime for Nintendo Switch."
@@ -2375,19 +2386,17 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Cemu",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/Cemu-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/Cemu-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png"
+      "status": "switchports_pending_validation"
     },
 
     "CHIP8": {
       "auto_update": false,
-      "title": "CHIP8-NX",
       "author": "marice",
-      "category": "emu",
-      "source_url": "https://github.com/Marice/CHIP8-NX/releases",
-      "license": "Copyright",
+      "repository": "Marice/CHIP8-NX",
       "version": "v0.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
       "description": {
@@ -2402,18 +2411,20 @@
         "uninstall_allowed": true,
         "binary": "switch/CHIP8-NX.nro"
       },
+      "title": "CHIP8-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Marice/CHIP8-NX/releases",
+      "license": "Copyright",
       "install_ready": false,
-      "repository": "Marice/CHIP8-NX",
       "status": "no_release_in_cache"
     },
 
     "D.Smile-NX": {
       "auto_update": false,
       "author": "1timewire1",
-      "title": "D.Smile NX",
-      "category": "emu",
-      "source_url": "https://github.com/1timewire1/D.Smile_nx",
+      "repository": "1timewire1/D.Smile_nx",
       "version": "1.2.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/D.Smile-NX.png",
       "description": {
         "en-US": "V.Smile emulator or runtime for Nintendo Switch.",
         "en-GB": "V.Smile emulator or runtime for Nintendo Switch."
@@ -2421,19 +2432,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "D.Smile NX",
+      "category": "emu",
+      "source_url": "https://github.com/1timewire1/D.Smile_nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "1timewire1/D.Smile_nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/D.Smile-NX.png"
+      "status": "switchports_pending_validation"
     },
 
     "Dekopon": {
       "auto_update": false,
       "author": "PalindromicBreadLoaf",
-      "title": "Dekopon",
-      "category": "emu",
-      "source_url": "https://github.com/PalindromicBreadLoaf/dekopon",
+      "repository": "PalindromicBreadLoaf/dekopon",
       "version": "2.2.2",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "description": {
         "en-US": "3DS emulator or runtime for Nintendo Switch.",
         "en-GB": "3DS emulator or runtime for Nintendo Switch."
@@ -2441,19 +2452,17 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Dekopon",
+      "category": "emu",
+      "source_url": "https://github.com/PalindromicBreadLoaf/dekopon",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "PalindromicBreadLoaf/dekopon",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png"
+      "status": "switchports_pending_validation"
     },
 
     "desmume": {
       "auto_update": false,
-      "title": "DeSmuME-NX",
       "author": "Laproxi MasterFeizz",
-      "category": "emu",
-      "source_url": "https://github.com/Laproxi/DeSmuME-NX/releases",
-      "license": "GPLv2",
+      "repository": "Laproxi/DeSmuME-NX",
       "version": "0.0.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/desmume.png",
       "description": {
@@ -2468,18 +2477,20 @@
         "uninstall_allowed": true,
         "binary": "switch/desmume/DeSmuME-NX.nro"
       },
+      "title": "DeSmuME-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Laproxi/DeSmuME-NX/releases",
+      "license": "GPLv2",
       "install_ready": false,
-      "repository": "Laproxi/DeSmuME-NX",
       "status": "no_release_in_cache"
     },
 
     "Dolphin": {
       "auto_update": false,
       "author": "NaGaa95",
-      "title": "Dolphin",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/dolphin-nx",
+      "repository": "NaGaa95/dolphin-nx",
       "version": "1.2.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "description": {
         "en-US": "GameCube / Wii emulator or runtime for Nintendo Switch.",
         "en-GB": "GameCube / Wii emulator or runtime for Nintendo Switch."
@@ -2487,19 +2498,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Dolphin",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/dolphin-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/dolphin-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png"
+      "status": "switchports_pending_validation"
     },
 
     "DrasticDS": {
       "auto_update": false,
       "author": "NaGaa95",
-      "title": "DrasticDS",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/DrasticDS_nx",
+      "repository": "NaGaa95/DrasticDS_nx",
       "version": "1.2.2",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "description": {
         "en-US": "Nintendo DS emulator or runtime for Nintendo Switch.",
         "en-GB": "Nintendo DS emulator or runtime for Nintendo Switch."
@@ -2507,18 +2518,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "DrasticDS",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/DrasticDS_nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/DrasticDS_nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png"
+      "status": "switchports_pending_validation"
     },
 
     "Duckstation-JohnJames29": {
       "auto_update": false,
-      "title": "Duckstation",
-      "category": "emu",
-      "source_url": "https://github.com/JohnJames29/duckstation-nx",
+      "author": "JohnJames29",
+      "repository": "JohnJames29/duckstation-nx",
       "version": "3.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "description": {
         "en-US": "PlayStation emulator or runtime for Nintendo Switch.",
         "en-GB": "PlayStation emulator or runtime for Nintendo Switch."
@@ -2526,19 +2538,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Duckstation",
+      "category": "emu",
+      "source_url": "https://github.com/JohnJames29/duckstation-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "JohnJames29/duckstation-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
-      "author": "JohnJames29"
+      "status": "switchports_pending_validation"
     },
 
     "Duckstation-shooterspps": {
       "auto_update": false,
-      "title": "Duckstation",
-      "category": "emu",
-      "source_url": "https://github.com/shooterspps/duckstation",
+      "author": "shooterspps",
+      "repository": "shooterspps/duckstation",
       "version": "PR 3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "description": {
         "en-US": "PlayStation emulator or runtime for Nintendo Switch.",
         "en-GB": "PlayStation emulator or runtime for Nintendo Switch."
@@ -2546,20 +2558,17 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Duckstation",
+      "category": "emu",
+      "source_url": "https://github.com/shooterspps/duckstation",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "shooterspps/duckstation",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
-      "author": "shooterspps"
+      "status": "switchports_pending_validation"
     },
 
     "Fake-08": {
       "auto_update": false,
-      "title": "Fake-08",
       "author": "jtothebell",
-      "category": "emu",
-      "source_url": "https://github.com/jtothebell/fake-08/releases",
-      "license": "MIT",
+      "repository": "jtothebell/fake-08",
       "version": "0.0.2.20",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "description": {
@@ -2574,18 +2583,17 @@
         "uninstall_allowed": true,
         "binary": "switch/Fake-08/FAKE-08.nro"
       },
+      "title": "Fake-08",
+      "category": "emu",
+      "source_url": "https://github.com/jtothebell/fake-08/releases",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "jtothebell/fake-08",
       "status": "no_release_in_cache"
     },
 
     "fceumm": {
       "auto_update": false,
-      "title": "FCEUMM",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/fceumm.png",
       "description": {
@@ -2600,17 +2608,19 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_fceumm.nro"
       },
+      "title": "FCEUMM",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "FlashNX": {
       "auto_update": false,
-      "title": "FlashNX",
       "author": "Jonathan8520",
-      "category": "emu",
-      "source_url": "https://github.com/Jonathan8520/FlashNX",
-      "license": "MIT",
+      "repository": "Jonathan8520/FlashNX",
+      "asset_pattern": "^FlashNX\\.nro$",
       "version": "2.1.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "description": {
@@ -2626,9 +2636,11 @@
         "binary": "switch/FlashNX/FlashNX.nro",
         "extract_dir": "switch/FlashNX"
       },
+      "title": "FlashNX",
+      "category": "emu",
+      "source_url": "https://github.com/Jonathan8520/FlashNX",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "Jonathan8520/FlashNX",
-      "asset_pattern": "^FlashNX\\.nro$",
       "candidate": {
         "version": "v2.1.2",
         "download": "https://github.com/Jonathan8520/FlashNX/releases/download/v2.1.2/FlashNX.nro",
@@ -2643,10 +2655,8 @@
     "Flycast": {
       "auto_update": false,
       "author": "flyinghead",
-      "title": "Flycast",
-      "category": "emu",
-      "source_url": "https://flyinghead.github.io/",
       "version": "commit d023ffa",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "description": {
         "en-US": "Dreamcast emulator or runtime for Nintendo Switch.",
         "en-GB": "Dreamcast emulator or runtime for Nintendo Switch."
@@ -2654,17 +2664,17 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Flycast",
+      "category": "emu",
+      "source_url": "https://flyinghead.github.io/",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png"
+      "status": "switchports_pending_validation"
     },
 
     "FreeJ2ME": {
       "auto_update": false,
       "author": "MiaouMeowMiaou",
-      "title": "FreeJ2ME",
-      "category": "emu",
-      "source_url": "https://github.com/MiaouMeowMiaou/j2me-for-switch",
+      "repository": "MiaouMeowMiaou/j2me-for-switch",
       "version": "Proto",
       "description": {
         "en-US": "J2ME emulator or runtime for Nintendo Switch.",
@@ -2673,18 +2683,16 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "FreeJ2ME",
+      "category": "emu",
+      "source_url": "https://github.com/MiaouMeowMiaou/j2me-for-switch",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "MiaouMeowMiaou/j2me-for-switch"
+      "status": "switchports_pending_validation"
     },
 
     "gambatte": {
       "auto_update": false,
-      "title": "Gambatte",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta 11_03_2018",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gambatte.png",
       "description": {
@@ -2699,17 +2707,19 @@
         "uninstall_allowed": true,
         "binary": "switch/gambatte.nro"
       },
+      "title": "Gambatte",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "GameLad": {
       "auto_update": false,
-      "title": "GameLad",
       "author": "darkxex",
-      "category": "emu",
-      "source_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
-      "license": "MIT",
+      "repository": "darkxex/GameLad-for-Nintendo-Switch",
+      "asset_pattern": "^GameLad\\.nro$",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/GameLad.png",
       "description": {
@@ -2725,9 +2735,11 @@
         "binary": "switch/GameLad/GameLad.nro",
         "extract_dir": "switch/GameLad"
       },
+      "title": "GameLad",
+      "category": "emu",
+      "source_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "darkxex/GameLad-for-Nintendo-Switch",
-      "asset_pattern": "^GameLad\\.nro$",
       "candidate": {
         "version": "1.0",
         "download": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases/download/1.0/GameLad.nro",
@@ -2740,11 +2752,8 @@
 
     "gdkgba": {
       "auto_update": false,
-      "title": "gdkGBA",
       "author": "jakibaki",
-      "category": "emu",
-      "source_url": "https://github.com/jakibaki/gdkGBA",
-      "license": "n/a",
+      "repository": "jakibaki/gdkGBA",
       "version": "v9",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gdkgba.png",
       "description": {
@@ -2759,18 +2768,17 @@
         "uninstall_allowed": true,
         "binary": "switch/gdkGBA.nro"
       },
+      "title": "gdkGBA",
+      "category": "emu",
+      "source_url": "https://github.com/jakibaki/gdkGBA",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "jakibaki/gdkGBA",
       "status": "no_release_in_cache"
     },
 
     "gearboy": {
       "auto_update": false,
-      "title": "Gearboy",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gearboy.png",
       "description": {
@@ -2785,17 +2793,17 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_gearboy.nro"
       },
+      "title": "Gearboy",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "genesisgx": {
       "auto_update": false,
-      "title": "Genesis Plus GX",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/genesisgx.png",
       "description": {
@@ -2810,6 +2818,10 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_genesisgx.nro"
       },
+      "title": "Genesis Plus GX",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
@@ -2817,10 +2829,9 @@
     "Hollycast": {
       "auto_update": false,
       "author": "nexus382",
-      "title": "Hollycast",
-      "category": "emu",
-      "source_url": "https://github.com/nexus382/Hollycast",
+      "repository": "nexus382/Hollycast",
       "version": "1.4.5",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "description": {
         "en-US": "Dreamcast emulator or runtime for Nintendo Switch.",
         "en-GB": "Dreamcast emulator or runtime for Nintendo Switch."
@@ -2828,19 +2839,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Hollycast",
+      "category": "emu",
+      "source_url": "https://github.com/nexus382/Hollycast",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "nexus382/Hollycast",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png"
+      "status": "switchports_pending_validation"
     },
 
     "Honeydew": {
       "auto_update": false,
-      "title": "Honeydew",
       "author": "FrcJules",
-      "category": "emu",
-      "source_url": "https://github.com/FrcJules/honeydew",
-      "license": "GPLv3",
+      "repository": "FrcJules/honeydew",
+      "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
       "version": "0.5.1",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Honeydew.png",
       "description": {
@@ -2855,9 +2865,11 @@
         "uninstall_allowed": true,
         "binary": "switch/Honeydew/honeydew.nro"
       },
+      "title": "Honeydew",
+      "category": "emu",
+      "source_url": "https://github.com/FrcJules/honeydew",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "FrcJules/honeydew",
-      "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
       "candidate": {
         "version": "v0.5.1",
         "download": "https://github.com/FrcJules/honeydew/releases/download/v0.5.1/Honeydew-0.5.1.zip",
@@ -2871,11 +2883,9 @@
 
     "J2MENXX": {
       "auto_update": false,
-      "title": "J2meNXX",
       "author": "Tô Quang Thắng",
-      "category": "emu",
-      "source_url": "https://github.com/ToThangGTVT/j2me-nxx",
-      "license": "n/a",
+      "repository": "ToThangGTVT/j2me-nxx",
+      "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
       "version": "0.8.15",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "description": {
@@ -2890,9 +2900,11 @@
         "uninstall_allowed": true,
         "binary": "switch/j2me-nxx.nro"
       },
+      "title": "J2meNXX",
+      "category": "emu",
+      "source_url": "https://github.com/ToThangGTVT/j2me-nxx",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "ToThangGTVT/j2me-nxx",
-      "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
       "candidate": {
         "version": "v0.8.15",
         "download": "https://github.com/ToThangGTVT/j2me-nxx/releases/download/v0.8.15/j2me-nxx-v0.8.15.zip",
@@ -2906,11 +2918,8 @@
 
     "khedgb": {
       "auto_update": false,
-      "title": "khedgb",
       "author": "jakibaki",
-      "category": "emu",
-      "source_url": "https://github.com/jakibaki/khedgb",
-      "license": "MIT",
+      "repository": "jakibaki/khedgb",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/khedgb.png",
       "description": {
@@ -2925,18 +2934,20 @@
         "uninstall_allowed": true,
         "binary": "switch/khedgb.nro"
       },
+      "title": "khedgb",
+      "category": "emu",
+      "source_url": "https://github.com/jakibaki/khedgb",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "jakibaki/khedgb",
       "status": "no_release_in_cache"
     },
 
     "Kirikiroid2-NX": {
       "auto_update": false,
       "author": "Erige005",
-      "title": "Kirikiroid2-NX",
-      "category": "emu",
-      "source_url": "https://github.com/Erige005/Kirikiroid2-NX",
+      "repository": "Erige005/Kirikiroid2-NX",
       "version": "1.0.1",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png",
       "description": {
         "en-US": "KiriKiri emulator or runtime for Nintendo Switch.",
         "en-GB": "KiriKiri emulator or runtime for Nintendo Switch."
@@ -2944,19 +2955,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Kirikiroid2-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Erige005/Kirikiroid2-NX",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "Erige005/Kirikiroid2-NX",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png"
+      "status": "switchports_pending_validation"
     },
 
     "laines": {
       "auto_update": false,
-      "title": "LaiNES",
       "author": "Kevoot",
-      "category": "emu",
-      "source_url": "https://github.com/Kevoot/LaiNESwitch",
-      "license": "BSD-2-Clause",
+      "repository": "Kevoot/LaiNESwitch",
+      "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
       "version": "1.4",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/laines.png",
       "description": {
@@ -2971,9 +2981,11 @@
         "uninstall_allowed": true,
         "binary": "switch/LaiNes/LaiNes.nro"
       },
+      "title": "LaiNES",
+      "category": "emu",
+      "source_url": "https://github.com/Kevoot/LaiNESwitch",
+      "license": "BSD-2-Clause",
       "install_ready": false,
-      "repository": "Kevoot/LaiNESwitch",
-      "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
       "candidate": {
         "version": "1.4",
         "download": "https://github.com/Kevoot/LaiNESwitch/releases/download/1.4/LaiNESwitch_1.4.7z",
@@ -2986,11 +2998,7 @@
 
     "mame2003": {
       "auto_update": false,
-      "title": "MAME",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2003.png",
       "description": {
@@ -3005,17 +3013,17 @@
         "uninstall_allowed": true,
         "binary": "switch/mame2003.nro"
       },
+      "title": "MAME",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "mame2000": {
       "auto_update": false,
-      "title": "MAME 2000",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2000.png",
       "description": {
@@ -3030,17 +3038,19 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_mame2000.nro"
       },
+      "title": "MAME 2000",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "MAME-NX": {
       "auto_update": false,
-      "title": "MAME-NX",
       "author": "lantus",
-      "category": "emu",
-      "source_url": "https://github.com/lantus/mame-nx/releases",
-      "license": "none",
+      "repository": "lantus/mame-nx",
+      "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
       "version": "2.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MAME-NX.png",
       "description": {
@@ -3055,9 +3065,11 @@
         "uninstall_allowed": true,
         "binary": "switch/MAME-NX/mame.nro"
       },
+      "title": "MAME-NX",
+      "category": "emu",
+      "source_url": "https://github.com/lantus/mame-nx/releases",
+      "license": "none",
       "install_ready": false,
-      "repository": "lantus/mame-nx",
-      "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
       "candidate": {
         "version": "2.3",
         "download": "https://github.com/lantus/mame-nx/releases/download/2.3/mame-nx_r2.3.zip",
@@ -3070,11 +3082,9 @@
 
     "melonDS": {
       "auto_update": false,
-      "title": "melonDS",
       "author": "ArcDelta / Gheoygos / Arisotura / RSDuck / Hydr8gon",
-      "category": "emu",
-      "source_url": "https://github.com/ArcDelta/melonDS",
-      "license": "GPLv3",
+      "repository": "ArcDelta/melonDS",
+      "asset_pattern": "^melonDS\\.nro$",
       "version": "7.2.1",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "description": {
@@ -3090,9 +3100,11 @@
         "binary": "switch/melonds/melonDS.nro",
         "extract_dir": "switch/melonds"
       },
+      "title": "melonDS",
+      "category": "emu",
+      "source_url": "https://github.com/ArcDelta/melonDS",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "ArcDelta/melonDS",
-      "asset_pattern": "^melonDS\\.nro$",
       "candidate": {
         "version": "7.2.1",
         "download": "https://github.com/ArcDelta/melonDS/releases/download/7.2.1/melonDS.nro",
@@ -3106,11 +3118,9 @@
 
     "mGBA": {
       "auto_update": false,
-      "title": "mGBA",
       "author": "endrift",
-      "category": "emu",
-      "source_url": "https://github.com/mgba-emu/mgba/releases",
-      "license": "MPL-2.0",
+      "repository": "mgba-emu/mgba",
+      "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
       "version": "0.10.5",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "description": {
@@ -3125,9 +3135,11 @@
         "uninstall_allowed": true,
         "binary": "switch/mgba.nro"
       },
+      "title": "mGBA",
+      "category": "emu",
+      "source_url": "https://github.com/mgba-emu/mgba/releases",
+      "license": "MPL-2.0",
       "install_ready": false,
-      "repository": "mgba-emu/mgba",
-      "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
       "candidate": {
         "version": "0.10.5",
         "download": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-switch.7z",
@@ -3142,10 +3154,9 @@
     "MKXP-Z-NX": {
       "auto_update": false,
       "author": "eonlynx",
-      "title": "MKXP-Z-NX",
-      "category": "emu",
-      "source_url": "https://github.com/eonlynx/mkxp-z-nx",
+      "repository": "eonlynx/mkxp-z-nx",
       "version": "1.1.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png",
       "description": {
         "en-US": "RPG Maker emulator or runtime for Nintendo Switch.",
         "en-GB": "RPG Maker emulator or runtime for Nintendo Switch."
@@ -3153,19 +3164,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "MKXP-Z-NX",
+      "category": "emu",
+      "source_url": "https://github.com/eonlynx/mkxp-z-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "eonlynx/mkxp-z-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png"
+      "status": "switchports_pending_validation"
     },
 
     "Model2-NX": {
       "auto_update": false,
       "author": "toniisound",
-      "title": "Model2 NX",
-      "category": "emu",
-      "source_url": "https://github.com/toniisound/model2-nx",
+      "repository": "toniisound/model2-nx",
       "version": "1.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png",
       "description": {
         "en-US": "Model 2 emulator or runtime for Nintendo Switch.",
         "en-GB": "Model 2 emulator or runtime for Nintendo Switch."
@@ -3173,19 +3184,16 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Model2 NX",
+      "category": "emu",
+      "source_url": "https://github.com/toniisound/model2-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "toniisound/model2-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png"
+      "status": "switchports_pending_validation"
     },
 
     "neopop_SDL": {
       "auto_update": false,
-      "title": "neopop-SDL",
       "author": "Nop90",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
-      "license": "N/A",
       "version": "0.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/neopop_SDL.png",
       "description": {
@@ -3200,6 +3208,10 @@
         "uninstall_allowed": true,
         "binary": "switch/neopop-SDL/neopop/neopop.nro"
       },
+      "title": "neopop-SDL",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
+      "license": "N/A",
       "install_ready": false,
       "status": "no_github_repository"
     },
@@ -3207,10 +3219,9 @@
     "NetherSX2": {
       "auto_update": false,
       "author": "NaGaa95",
-      "title": "NetherSX2",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/NetherSX2_nx",
+      "repository": "NaGaa95/NetherSX2_nx",
       "version": "1.4.1",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "description": {
         "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
         "en-GB": "PlayStation 2 emulator or runtime for Nintendo Switch."
@@ -3218,19 +3229,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "NetherSX2",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/NetherSX2_nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/NetherSX2_nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png"
+      "status": "switchports_pending_validation"
     },
 
     "Nezumiiruka": {
       "auto_update": false,
       "author": "PalindromicBreadLoaf",
-      "title": "Nezumiiruka",
-      "category": "emu",
-      "source_url": "https://github.com/PalindromicBreadLoaf/nezumiiruka",
+      "repository": "PalindromicBreadLoaf/nezumiiruka",
       "version": "1.1.1",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "description": {
         "en-US": "GameCube / Wii emulator or runtime for Nintendo Switch.",
         "en-GB": "GameCube / Wii emulator or runtime for Nintendo Switch."
@@ -3238,20 +3249,20 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Nezumiiruka",
+      "category": "emu",
+      "source_url": "https://github.com/PalindromicBreadLoaf/nezumiiruka",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "PalindromicBreadLoaf/nezumiiruka",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png"
+      "status": "switchports_pending_validation"
     },
 
     "noies": {
       "auto_update": false,
-      "title": "NoiES",
       "author": "Hydr8gon",
-      "category": "emu",
-      "source_url": "https://github.com/Hydr8gon/NoiES/releases",
-      "license": "GPLv3",
+      "repository": "Hydr8gon/NoiES",
+      "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
       "version": "1.2",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/noies.png",
       "description": {
         "en-US": "A noice NES emulator",
         "en-GB": "A noice NES emulator"
@@ -3264,9 +3275,11 @@
         "uninstall_allowed": true,
         "binary": "switch/noies/noies.nro"
       },
+      "title": "NoiES",
+      "category": "emu",
+      "source_url": "https://github.com/Hydr8gon/NoiES/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Hydr8gon/NoiES",
-      "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
       "candidate": {
         "version": "v1.2",
         "download": "https://github.com/Hydr8gon/NoiES/releases/download/v1.2/noies-v1.2-switch.zip",
@@ -3274,17 +3287,14 @@
         "asset": "noies-v1.2-switch.zip",
         "updated": "2019-05-05T23:19:03Z"
       },
-      "status": "zip_layout_needs_validation",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/noies.png"
+      "status": "zip_layout_needs_validation"
     },
 
     "NooDS": {
       "auto_update": false,
-      "title": "NooDS",
       "author": "Hydr8gon",
-      "category": "emu",
-      "source_url": "https://github.com/Hydr8gon/NooDS/releases",
-      "license": "GPLv3",
+      "repository": "Hydr8gon/NooDS",
+      "asset_pattern": "^noods-switch\\.zip$",
       "version": "release",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "description": {
@@ -3299,9 +3309,11 @@
         "uninstall_allowed": true,
         "binary": "switch/noods.nro"
       },
+      "title": "NooDS",
+      "category": "emu",
+      "source_url": "https://github.com/Hydr8gon/NooDS/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Hydr8gon/NooDS",
-      "asset_pattern": "^noods-switch\\.zip$",
       "candidate": {
         "version": "release",
         "download": "https://github.com/Hydr8gon/NooDS/releases/download/release/noods-switch.zip",
@@ -3315,11 +3327,9 @@
 
     "openbor": {
       "auto_update": false,
-      "title": "OpenBor",
       "author": "cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/openbor",
-      "license": "n/a",
+      "repository": "Cpasjuste/openbor",
+      "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
       "version": "3.0.7087-2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/openbor.png",
       "description": {
@@ -3334,9 +3344,11 @@
         "uninstall_allowed": true,
         "binary": "switch/Openbor/OpenBOR.nro"
       },
+      "title": "OpenBor",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/openbor",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "Cpasjuste/openbor",
-      "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
       "candidate": {
         "version": "v3.0.7087-2",
         "download": "https://github.com/Cpasjuste/openbor/releases/download/v3.0.7087-2/OpenBOR-3.0.7087-2_switch.zip",
@@ -3350,9 +3362,7 @@
     "pEMU": {
       "auto_update": false,
       "author": "Cpasjuste",
-      "title": "pEMU",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu",
+      "repository": "Cpasjuste/pemu",
       "version": "7.2",
       "description": {
         "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
@@ -3361,18 +3371,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "pEMU",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "Cpasjuste/pemu"
+      "status": "switchports_pending_validation"
     },
 
     "pFBA": {
       "auto_update": false,
-      "title": "pFBNEO",
       "author": "cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^pfbneo\\.nro$",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pFBA.png",
       "description": {
@@ -3388,9 +3398,11 @@
         "binary": "switch/pfbneo/pfbneo.nro",
         "extract_dir": "switch/pfbneo"
       },
+      "title": "pFBNEO",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^pfbneo\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.nro",
@@ -3404,11 +3416,7 @@
 
     "picodrive": {
       "auto_update": false,
-      "title": "Picodrive",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "1.1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/picodrive.png",
       "description": {
@@ -3423,17 +3431,19 @@
         "uninstall_allowed": true,
         "binary": "switch/picodrive.nro"
       },
+      "title": "Picodrive",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "pNES": {
       "auto_update": false,
-      "title": "pNES",
       "author": "Cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^pnes\\.nro$",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "description": {
@@ -3449,9 +3459,11 @@
         "binary": "switch/pnes/pnes.nro",
         "extract_dir": "switch/pnes"
       },
+      "title": "pNES",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^pnes\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.nro",
@@ -3466,10 +3478,9 @@
     "ppsspp": {
       "auto_update": false,
       "author": "SirSamael",
-      "title": "PPSSPP",
-      "category": "emu",
-      "source_url": "https://github.com/SirSamael/ppsspp-switch-community-build",
+      "repository": "SirSamael/ppsspp-switch-community-build",
       "version": "0.7.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "description": {
         "en-US": "PSP emulator or runtime for Nintendo Switch.",
         "en-GB": "PSP emulator or runtime for Nintendo Switch."
@@ -3477,19 +3488,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "PPSSPP",
+      "category": "emu",
+      "source_url": "https://github.com/SirSamael/ppsspp-switch-community-build",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "SirSamael/ppsspp-switch-community-build",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png"
+      "status": "switchports_pending_validation"
     },
 
     "PPSSPP-NX": {
       "auto_update": false,
       "author": "NaGaa95",
-      "title": "PPSSPP-NX",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/ppsspp-nx",
+      "repository": "NaGaa95/ppsspp-nx",
       "version": "1.1.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "description": {
         "en-US": "PSP emulator or runtime for Nintendo Switch.",
         "en-GB": "PSP emulator or runtime for Nintendo Switch."
@@ -3497,19 +3508,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "PPSSPP-NX",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/ppsspp-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/ppsspp-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png"
+      "status": "switchports_pending_validation"
     },
 
     "psnes": {
       "auto_update": false,
-      "title": "pSNES",
       "author": "Cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^psnes\\.nro$",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "description": {
@@ -3525,9 +3535,11 @@
         "binary": "switch/psnes/psnes.nro",
         "extract_dir": "switch/psnes"
       },
+      "title": "pSNES",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^psnes\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.nro",
@@ -3542,10 +3554,9 @@
     "Raika-Azahar": {
       "auto_update": false,
       "author": "Raibatsu",
-      "title": "Raika Azahar",
-      "category": "emu",
-      "source_url": "https://github.com/Raibatsu/raikopon",
+      "repository": "Raibatsu/raikopon",
       "version": "2.5.0",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "description": {
         "en-US": "3DS emulator or runtime for Nintendo Switch.",
         "en-GB": "3DS emulator or runtime for Nintendo Switch."
@@ -3553,43 +3564,41 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Raika Azahar",
+      "category": "emu",
+      "source_url": "https://github.com/Raibatsu/raikopon",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "Raibatsu/raikopon",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png"
+      "status": "switchports_pending_validation"
     },
 
     "RetroNX": {
       "auto_update": false,
-      "title": "RetroArch",
-      "category": "emu",
-      "source_url": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/",
+      "author": "m4xw, libretro, and more",
       "version": "nightly",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
       "description": {
         "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
         "en-GB": "Multiple systems emulator or runtime for Nintendo Switch."
       },
-      "install": {
-        "uninstall_allowed": true
-      },
-      "install_ready": false,
-      "status": "switchports_pending_validation",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
-      "license": "GPLv3",
-      "author": "m4xw, libretro, and more",
       "details": {
         "en-US": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end.",
         "en-GB": "Notice: This is a fairly large package, so it may take some time to download! Therefore, in order to keep file sizes down, this package contains only six cores: melonds, mgba, gambatte, mupen64plus_next, snes9x, and nestopia. For other cores, use the built-in Online Updater. For more themes, use the built-in Online Updater.\\n\\nAdditionally, if you are seeing asset/icon issues with your theme, try: Main menu -> online updater -> update assets, and restarting.\\n\\nCourtesy of m4xw\\n----------------------------------------------------\\nFor more information regarding RetroArch, the location/names of BIOS files, and compatibility with ROMs, please refer to the official Libretro documentation at:\\nhttps://docs.libretro.com/\\nUse the sidebar under \"Core Documentation\" to read more about the core you're looking for.\\n\\nF.A.Q.\\n\\nQ: My Switch has crashed/softlocked, and RetroArch doesn't work properly!\\nA: First, make sure you are on a Horizon OS version (I.E. Nintendo's Switch OS) higher than 1.0.0. Second, no matter which firmware you are on, ALWAYS FORMAT YOUR SD CARD AS FAT32; NO EXCEPTIONS. If you continue to use RetroNX under the ExFAT filesystem, we cannot provide additional support beyond the previously elaborated-upon disclaimer.\\n\\nQ: I'm trying to save changes to the settings, but it doesn't commit!\\nA: Save the current configuration with no content loaded. You can do this from any core.\\n\\nQ: My question is not listed here/where can I go for additional support?\\nA: The fastest method for support and staying up-to-date on progress for RetroNX, you can join the Discord server with the following link:\\n  https://discord.gg/jTmfAEx\\nWhen you are posting about issues related to the cores (assuming you have read through this readme and identified your problem is uncommon/unrelated to the above), please list the following pieces of information in your report alongside the issue:\\n - Horizon OS version (I.E. Switch OS firmware version)\\n - Core used\\n - Whether core used is a Master/Stable or Nightly/Unstable; what is the builddate of said core?\\n - Version of the Hekate payload used\\nMake sure to post in the channel listed #retroarch-homebrew.\\n----------------------------------------------------\\nCredits:\\nm4wx - Primary developer of RetroNX/Libretro-NX.\\nlifajucejo, others - Supporting developers/contributers to the RetroNX project.\\nSwitchbrew - Developers/contributors for the LibNX project and API which RetroNX is built on.\\nOriginal Libretro Team - Primary developer of the Libretro/RetroArch project that RetroNX is built upon.\\nAll the testers and users that report notable issues.\\nAn Average Seong - Packaging the build in a convenient pack/writer of the very README you're reading! Thanks for reading to the end."
-      }
+      },
+      "install": {
+        "uninstall_allowed": true
+      },
+      "title": "RetroArch",
+      "category": "emu",
+      "source_url": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/",
+      "install_ready": false,
+      "status": "switchports_pending_validation",
+      "license": "GPLv3"
     },
 
     "scummvm": {
       "auto_update": false,
-      "title": "ScummVM",
       "author": "scummvm",
-      "category": "emu",
-      "source_url": "https://github.com/scummvm/scummvm/releases",
-      "license": "GPLv3",
+      "repository": "scummvm/scummvm",
       "version": "2026.3.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/scummvm.png",
       "description": {
@@ -3604,18 +3613,17 @@
         "uninstall_allowed": true,
         "binary": "switch/scummvm/scummvm.nro"
       },
+      "title": "ScummVM",
+      "category": "emu",
+      "source_url": "https://github.com/scummvm/scummvm/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "scummvm/scummvm",
       "status": "no_compatible_asset_in_cache"
     },
 
     "snes9x_2010_nx": {
       "auto_update": false,
-      "title": "Snes9x 2010",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Snes9x%202010.png",
       "description": {
@@ -3630,6 +3638,10 @@
         "uninstall_allowed": true,
         "binary": "switch/snes9x2010nx/snes9x2010nx.nro"
       },
+      "title": "Snes9x 2010",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
@@ -3637,10 +3649,9 @@
     "Supermodel-NX": {
       "auto_update": false,
       "author": "toniisound",
-      "title": "Supermodel-NX",
-      "category": "emu",
-      "source_url": "https://github.com/toniisound/supermodel-nx",
+      "repository": "toniisound/supermodel-nx",
       "version": "1.5.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png",
       "description": {
         "en-US": "Model 3 emulator or runtime for Nintendo Switch.",
         "en-GB": "Model 3 emulator or runtime for Nintendo Switch."
@@ -3648,19 +3659,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Supermodel-NX",
+      "category": "emu",
+      "source_url": "https://github.com/toniisound/supermodel-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "toniisound/supermodel-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png"
+      "status": "switchports_pending_validation"
     },
 
     "SwitchP8": {
       "auto_update": false,
-      "title": "Switch P8",
       "author": "voliva",
-      "category": "emu",
-      "source_url": "https://github.com/voliva/ps4-p8/tree/switch",
-      "license": "MIT",
+      "repository": "voliva/ps4-p8",
+      "asset_pattern": "^switch-p8\\.nro$",
       "version": "0.5.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
       "description": {
@@ -3676,9 +3686,11 @@
         "binary": "switch/SwitchP8/switch-p8.nro",
         "extract_dir": "switch/SwitchP8"
       },
+      "title": "Switch P8",
+      "category": "emu",
+      "source_url": "https://github.com/voliva/ps4-p8/tree/switch",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "voliva/ps4-p8",
-      "asset_pattern": "^switch-p8\\.nro$",
       "candidate": {
         "version": "0.5.0",
         "download": "https://github.com/voliva/ps4-p8/releases/download/0.5.0/switch-p8.nro",
@@ -3693,10 +3705,9 @@
     "System22-nx": {
       "auto_update": false,
       "author": "r4dius",
-      "title": "System22-nx",
-      "category": "emu",
-      "source_url": "https://github.com/r4dius/system22-nx",
+      "repository": "r4dius/system22-nx",
       "version": "0.1 beta",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/System22-nx.png",
       "description": {
         "en-US": "System 22 emulator or runtime for Nintendo Switch.",
         "en-GB": "System 22 emulator or runtime for Nintendo Switch."
@@ -3704,19 +3715,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "System22-nx",
+      "category": "emu",
+      "source_url": "https://github.com/r4dius/system22-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "r4dius/system22-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/System22-nx.png"
+      "status": "switchports_pending_validation"
     },
 
     "TamatoolNX": {
       "auto_update": false,
-      "title": "Tamatool-NX",
       "author": "Avellea",
-      "category": "emu",
-      "source_url": "https://github.com/Avellea/tamatool-nx",
-      "license": "GPLv2",
+      "repository": "Avellea/tamatool-nx",
+      "asset_pattern": "^tamatool-nx\\.zip$",
       "version": "1.0.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/TamatoolNX.png",
       "description": {
@@ -3731,9 +3741,11 @@
         "uninstall_allowed": true,
         "binary": "switch/tamatool-nx/tamatool-nx.nro"
       },
+      "title": "Tamatool-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Avellea/tamatool-nx",
+      "license": "GPLv2",
       "install_ready": false,
-      "repository": "Avellea/tamatool-nx",
-      "asset_pattern": "^tamatool-nx\\.zip$",
       "candidate": {
         "version": "1.0.0",
         "download": "https://github.com/Avellea/tamatool-nx/releases/download/1.0.0/tamatool-nx.zip",
@@ -3747,10 +3759,9 @@
     "Tico": {
       "auto_update": false,
       "author": "ticohq",
-      "title": "Tico",
-      "category": "emu",
-      "source_url": "https://github.com/ticohq/tico",
+      "repository": "ticohq/tico",
       "version": "0.8.2",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "description": {
         "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
         "en-GB": "Multiple systems emulator or runtime for Nintendo Switch."
@@ -3758,19 +3769,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Tico",
+      "category": "emu",
+      "source_url": "https://github.com/ticohq/tico",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "ticohq/tico",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png"
+      "status": "switchports_pending_validation"
     },
 
     "uae4all2": {
       "auto_update": false,
-      "title": "uae4all2",
       "author": "rsn8887",
-      "category": "emu",
-      "source_url": "https://github.com/rsn8887/uae4all2/releases/",
-      "license": "GPLv2",
+      "repository": "rsn8887/uae4all2",
+      "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
       "version": "2.12",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/uae4all2.png",
       "description": {
@@ -3785,9 +3795,11 @@
         "uninstall_allowed": true,
         "binary": "switch/uae4all2/uae4all2.nro"
       },
+      "title": "uae4all2",
+      "category": "emu",
+      "source_url": "https://github.com/rsn8887/uae4all2/releases/",
+      "license": "GPLv2",
       "install_ready": false,
-      "repository": "rsn8887/uae4all2",
-      "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
       "candidate": {
         "version": "2.12",
         "download": "https://github.com/rsn8887/uae4all2/releases/download/2.12/uae4all2_2.12_switch.zip",
@@ -3801,10 +3813,9 @@
     "UAE4ALL2-HD": {
       "auto_update": false,
       "author": "theheroGAC",
-      "title": "UAE4ALL2 HD",
-      "category": "emu",
-      "source_url": "https://github.com/theheroGAC/UAE4ALL2-HD-SWITCH",
+      "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
       "version": "1.07",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/UAE4ALL2-HD.png",
       "description": {
         "en-US": "Amiga emulator or runtime for Nintendo Switch.",
         "en-GB": "Amiga emulator or runtime for Nintendo Switch."
@@ -3812,19 +3823,18 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "UAE4ALL2 HD",
+      "category": "emu",
+      "source_url": "https://github.com/theheroGAC/UAE4ALL2-HD-SWITCH",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/UAE4ALL2-HD.png"
+      "status": "switchports_pending_validation"
     },
 
     "Vapor_spec": {
       "auto_update": false,
-      "title": "Vapor Spec",
       "author": "minkcv",
-      "category": "emu",
-      "source_url": "https://github.com/minkcv/vm-switch/releases",
-      "license": "n/a",
+      "repository": "minkcv/vm-switch",
+      "asset_pattern": "^VaporSpecSwitch\\.zip$",
       "version": "1.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vapor_spec.png",
       "description": {
@@ -3839,9 +3849,11 @@
         "uninstall_allowed": true,
         "binary": "switch/vm-switch/vm-switch.nro"
       },
+      "title": "Vapor Spec",
+      "category": "emu",
+      "source_url": "https://github.com/minkcv/vm-switch/releases",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "minkcv/vm-switch",
-      "asset_pattern": "^VaporSpecSwitch\\.zip$",
       "candidate": {
         "version": "1.3",
         "download": "https://github.com/minkcv/vm-switch/releases/download/1.3/VaporSpecSwitch.zip",
@@ -3854,11 +3866,7 @@
 
     "vba-next": {
       "auto_update": false,
-      "title": "VBA-NEXT",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/vba-next.png",
       "description": {
@@ -3873,17 +3881,19 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_vbanext.nro"
       },
+      "title": "VBA-NEXT",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
 
     "VBA_NEXT": {
       "auto_update": false,
-      "title": "vba-next-switch",
       "author": "RSDuck",
-      "category": "emu",
-      "source_url": "https://github.com/RSDuck/vba-next-switch",
-      "license": ".",
+      "repository": "RSDuck/vba-next-switch",
+      "asset_pattern": "^vba-next\\.zip$",
       "version": "0.7",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/VBA_NEXT.png",
       "description": {
@@ -3898,9 +3908,11 @@
         "uninstall_allowed": true,
         "binary": "switch/VBA_NEXT/vba-next.nro"
       },
+      "title": "vba-next-switch",
+      "category": "emu",
+      "source_url": "https://github.com/RSDuck/vba-next-switch",
+      "license": ".",
       "install_ready": false,
-      "repository": "RSDuck/vba-next-switch",
-      "asset_pattern": "^vba-next\\.zip$",
       "candidate": {
         "version": "0.7",
         "download": "https://github.com/RSDuck/vba-next-switch/releases/download/0.7/vba-next.zip",
@@ -3913,11 +3925,7 @@
 
     "jaguar": {
       "auto_update": false,
-      "title": "Virtual Jaguar",
       "author": "Natehaxx",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
-      "license": "n/a",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/jaguar.png",
       "description": {
@@ -3932,6 +3940,10 @@
         "uninstall_allowed": true,
         "binary": "switch/Jaguar/Virtual_Jaguar.nro"
       },
+      "title": "Virtual Jaguar",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
+      "license": "n/a",
       "install_ready": false,
       "status": "no_github_repository"
     },
@@ -3939,10 +3951,9 @@
     "Vita3K": {
       "auto_update": false,
       "author": "NaGaa95",
-      "title": "Vita3K",
-      "category": "emu",
-      "source_url": "https://github.com/NaGaa95/Vita3K-nx",
+      "repository": "NaGaa95/Vita3K-nx",
       "version": "1.5.1",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "description": {
         "en-US": "PS Vita emulator or runtime for Nintendo Switch.",
         "en-GB": "PS Vita emulator or runtime for Nintendo Switch."
@@ -3950,19 +3961,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Vita3K",
+      "category": "emu",
+      "source_url": "https://github.com/NaGaa95/Vita3K-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "NaGaa95/Vita3K-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png"
+      "status": "switchports_pending_validation"
     },
 
     "YabaSanshiro": {
       "auto_update": false,
       "author": "Thorhax",
-      "title": "YabaSanshiro",
-      "category": "emu",
-      "source_url": "https://github.com/Thorhax/yabasanshiro-nx",
+      "repository": "Thorhax/yabasanshiro-nx",
       "version": "1.3.3",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro.png",
       "description": {
         "en-US": "Saturn emulator or runtime for Nintendo Switch.",
         "en-GB": "Saturn emulator or runtime for Nintendo Switch."
@@ -3970,19 +3981,19 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "YabaSanshiro",
+      "category": "emu",
+      "source_url": "https://github.com/Thorhax/yabasanshiro-nx",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "Thorhax/yabasanshiro-nx",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro.png"
+      "status": "switchports_pending_validation"
     },
 
     "Yokoi": {
       "auto_update": false,
       "author": "1timewire1",
-      "title": "Yokoi",
-      "category": "emu",
-      "source_url": "https://github.com/1timewire1/Yokoi_Game_-_Watch_emulator_switch",
+      "repository": "1timewire1/Yokoi_Game_-_Watch_emulator_switch",
       "version": "1.0.4",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Yokoi.png",
       "description": {
         "en-US": "Game & Watch emulator or runtime for Nintendo Switch.",
         "en-GB": "Game & Watch emulator or runtime for Nintendo Switch."
@@ -3990,10 +4001,11 @@
       "install": {
         "uninstall_allowed": true
       },
+      "title": "Yokoi",
+      "category": "emu",
+      "source_url": "https://github.com/1timewire1/Yokoi_Game_-_Watch_emulator_switch",
       "install_ready": false,
-      "status": "switchports_pending_validation",
-      "repository": "1timewire1/Yokoi_Game_-_Watch_emulator_switch",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Yokoi.png"
+      "status": "switchports_pending_validation"
     }
   }
 }
