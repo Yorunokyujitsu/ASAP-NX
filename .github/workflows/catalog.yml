@@ -511,7 +511,9 @@ jobs:
               if not stem or stem in ('.', '..'):
                   return {}
               if suffix.lower() == '.nro':
-                  directory = 'switch/' + stem
+                  # Flycast uses a stable data/install directory across versioned NRO assets.
+                  directory = ('switch/flycast' if str(component.get('repository', '')).lower() == 'flyinghead/flycast'
+                               else 'switch/' + stem)
               elif suffix.lower() == '.ovl':
                   directory = 'switch/.overlays'
               else:
@@ -535,6 +537,17 @@ jobs:
                              and not switch2_asset(a['name']) and re.fullmatch(pattern, a['name'])]
               except re.error:
                   return None
+              # DuckStation publishes older builds under the same release tag.
+              # Select the highest build number, then date, never an older pin.
+              if component.get('repository', '').casefold() == 'shooterspps/duckstation':
+                  def duck_rank(asset):
+                      m = re.fullmatch(r'duckstation_switch_prerelease_(\d+)-[0-9a-fA-F]{7,40}-(\d{6})\.zip', asset['name'])
+                      return (int(m[1]), int(m[2])) if m else (-1, -1)
+                  if matches:
+                      highest = max(map(duck_rank, matches))
+                      matches = [a for a in matches if duck_rank(a) == highest and highest[0] >= 0]
+                  if len(matches) != 1:
+                      return None
               pinned_url = component.get('download')
               if isinstance(pinned_url, str) and pinned_url:
                   pinned_matches = [a for a in matches
