@@ -800,6 +800,10 @@ jobs:
               seen = set()
               total = 0
               count = 0
+              # Only the full RetroArch Nightly 7z gets the larger allowance;
+              # keep this in sync with SphereDock's staged ZIP/extraction caps.
+              max_count = 16384 if seven else 4096
+              max_total = (3584 if seven else 1536)*1024**2
               def member(name, size, kind):
                   nonlocal total, count
                   name = name.replace('\\', '/').removesuffix('/')
@@ -811,11 +815,11 @@ jobs:
                       any(low == r or low.startswith(r+'/') for r in ('switch/spheredock','config/spheredock'))):
                       raise ValueError('Unsafe or duplicate archive member: '+repr(name))
                   seen.add(low); count += 1
-                  if count>4096 or kind not in (stat.S_IFREG,stat.S_IFDIR):
-                      raise ValueError('Archive member count/type exceeds installer limits')
+                  if count>max_count or kind not in (stat.S_IFREG,stat.S_IFDIR):
+                      raise ValueError(f'Archive member count/type exceeds installer limits: {count}/{max_count}, {name}')
                   if kind==stat.S_IFDIR: return name
-                  if not 0<=size<=512*1024**2 or total+size>1536*1024**2:
-                      raise ValueError('Archive exceeds installer size limits')
+                  if not 0<=size<=512*1024**2 or total+size>max_total:
+                      raise ValueError(f'Archive exceeds installer size limits: member={name}, bytes={size}, total={total+size}, limit={max_total}')
                   total+=size
                   return name
               if not seven:
@@ -877,6 +881,7 @@ jobs:
                       files[name]=(size,head)
               finally:
                   free(a)
+              print(f'RetroArch 7z: {count} members, {total} unpacked bytes')
               return files
 
 
@@ -902,6 +907,34 @@ jobs:
                   binary=choices[0]
                   include=['retroarch/',binary]
                   if binary.count('/')>1: include.append(binary.rsplit('/',1)[0]+'/')
+              elif key=='neopop-SDL':
+                  # HB App Store's published binary is the nested emulator, not
+                  # the optional forwarder with a similar name in the same ZIP.
+                  primary='switch/neopop-SDL/neopop/neopop.nro'
+                  expected=[p for p in names if p.casefold()==primary.casefold()]
+                  if expected:
+                      if len(expected)!=1 or not external_nro_valid(files[expected[0]]):
+                          raise ValueError('Invalid published NeoPop primary NRO: '+repr(expected))
+                      binary=expected[0]
+                      include=['switch/neopop-SDL/']
+                  else:
+                      # Recognize older root-relative releases without accepting
+                      # unrelated NROs or arbitrary output locations.
+                      layouts={
+                          'neopop-sdl/neopop/neopop.nro':'switch',
+                          'neopop/neopop.nro':'switch/neopop-SDL',
+                          'neopop.nro':'switch/neopop-SDL/neopop',
+                          'switch/neopop/neopop.nro':'',
+                          'switch/neopop-sdl/neopop.nro':'',
+                          'switch/neopop.nro':'',
+                      }
+                      matches=[p for p in choices if p.casefold() in layouts]
+                      if len(matches)!=1:
+                          found=[(p,external_nro_valid(files[p])) for p in names if p.lower().endswith('.nro')]
+                          raise ValueError('NeoPop primary NRO not uniquely identified: '+repr(found))
+                      raw=matches[0]; base=layouts[raw.casefold()]
+                      binary=(base+'/' if base else '')+raw
+                      include=['switch/neopop-SDL/'] if binary.casefold().startswith('switch/neopop-sdl/') else ([binary.rsplit('/',1)[0]+'/'] if binary.count('/')>1 else [binary])
               elif key=='scummVM':
                   if len(choices)!=1: raise ValueError('Expected exactly one ScummVM NRO')
                   raw=choices[0]
