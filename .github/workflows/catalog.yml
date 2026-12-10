@@ -2,7 +2,9 @@ name: ASAP Catalog
 
 on:
   schedule:
-    - cron: '7,27,47 * * * *'
+    - cron: '27,47 * * * *'
+    - cron: '7 1-5,7-11,13-17,19-23 * * *'
+    - cron: '7 0,6,12,18 * * *'
   workflow_dispatch:
 
 permissions:
@@ -26,6 +28,7 @@ jobs:
       - name: Update SphereDock catalog
         env:
           GH_TOKEN: ${{ github.token }}
+          CATALOG_SCHEDULE: ${{ github.event.schedule }}
         shell: bash
         run: |
           set -euo pipefail
@@ -222,7 +225,7 @@ jobs:
               if not isinstance(entries, dict):
                   raise ValueError(f'{group}: expected a component object')
               if group in store_groups:
-                  continue  # Independent store entries are staged until installation is verified.
+                  continue  # General metadata is refreshed separately from installable components.
               for key, component in entries.items():
                   components.append((group, key, component))
 
@@ -447,6 +450,190 @@ jobs:
               print(f'{len(failures)} component(s) failed; existing entries preserved.')
               if not succeeded:
                   raise RuntimeError('All automatic component updates failed')
+
+
+          # General-store release metadata is independent of installation approval.
+          # Retain exact selected version/download/hash/install flags until verification.
+          class GeneralMetadataPause(Exception):
+              pass
+
+
+          def general_version_key(value):
+              if not isinstance(value, str):
+                  return ''
+              value = value.strip().casefold()
+              value = re.sub(r'^v(?=\d)', '', value)
+              if re.fullmatch(r'\d+(?:\.\d+)*', value):
+                  parts = [int(x) for x in value.split('.')]
+                  while len(parts) > 1 and parts[-1] == 0:
+                      parts.pop()
+                  return '.'.join(map(str, parts))
+              return value
+
+
+          def general_release_for_version(component, releases):
+              version = component.get('version')
+              if not isinstance(version, str) or not version.strip():
+                  return None
+              live = [r for r in releases if not r.get('draft') and isinstance(r.get('tag_name'), str)]
+              exact = [r for r in live if r['tag_name'].strip().casefold() == version.strip().casefold()]
+              if len(exact) == 1:
+                  return exact[0]
+              if len(exact) > 1:
+                  return None
+              key = general_version_key(version)
+              matched = [r for r in live if key and general_version_key(r['tag_name']) == key]
+              if matched:
+                  return matched[0] if len(matched) == 1 else None
+              # Some projects label releases by a human-readable name rather
+              # than the tag (e.g. PR builds). Require an unambiguous match.
+              named = [r for r in live if key and general_version_key(r.get('name')) == key]
+              return named[0] if len(named) == 1 else None
+
+
+          def general_metadata_fields(component, releases, total):
+              fields = {'download_count': total} if releases else {}
+              release = general_release_for_version(component, releases)
+              if release is None:
+                  return fields, 'no unique matching release for catalog version'
+              published = release.get('published_at')
+              if isinstance(published, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', published):
+                  # Validate the date rather than inventing one for a mismatched tag.
+                  try:
+                      datetime.fromisoformat(published.replace('Z', '+00:00'))
+                      fields['updated'] = published
+                  except ValueError:
+                      pass
+              # For browse-only entries, show size only if one explicitly configured
+              # asset matches. Never promote a candidate URL or modify install_ready.
+              if component.get('install_ready') is not True:
+                  pattern = component.get('asset_pattern')
+                  if isinstance(pattern, str) and pattern:
+                      try:
+                          matches = [a for a in release.get('assets', [])
+                                     if a.get('state') == 'uploaded' and isinstance(a.get('name'), str)
+                                     and re.fullmatch(pattern, a['name'])]
+                          if len(matches) == 1 and type(matches[0].get('size')) is int and matches[0]['size'] > 0:
+                              fields['size'] = matches[0]['size']
+                      except re.error:
+                          pass
+              return fields, 'matched release' if 'updated' in fields else 'release date unavailable'
+
+
+          def general_release_history(repo, fetch_page):
+              releases, seen_releases, seen_assets = [], set(), set()
+              total = 0
+              for page in range(1, 101):
+                  batch = fetch_page(repo, page)
+                  if not isinstance(batch, list) or len(batch) > 100:
+                      raise ValueError('Invalid release page')
+                  for release in batch:
+                      if not isinstance(release, dict) or type(release.get('id')) is not int or release['id'] in seen_releases:
+                          raise ValueError('Invalid or duplicate release; refusing incomplete count')
+                      seen_releases.add(release['id'])
+                      if release.get('draft') is True:
+                          continue
+                      assets = release.get('assets')
+                      if not isinstance(assets, list):
+                          raise ValueError('Invalid release assets')
+                      for asset in assets:
+                          if not isinstance(asset, dict):
+                              raise ValueError('Invalid asset')
+                          if asset.get('state') != 'uploaded':
+                              continue
+                          identity, count = asset.get('id'), asset.get('download_count')
+                          if type(identity) is not int or type(count) is not int or count < 0:
+                              raise ValueError('Invalid asset download count')
+                          if identity in seen_assets:
+                              raise ValueError('Duplicate asset; refusing incomplete count')
+                          seen_assets.add(identity)
+                          total += count
+                      releases.append(release)
+                  if len(batch) < 100:
+                      return releases, total
+              raise ValueError('Release pagination limit reached; refusing incomplete count')
+
+
+          def refresh_general_metadata(catalog, fetch_page):
+              grouped = {}
+              missing = 0
+              for group, entries in catalog.items():
+                  if group not in store_groups:
+                      continue
+                  for key, component in entries.items():
+                      if not isinstance(component, dict):
+                          continue
+                      repo = component.get('repository')
+                      if not isinstance(repo, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
+                          missing += 1
+                          continue
+                      grouped.setdefault(repo.casefold(), (repo, []))[1].append((group, key, component))
+              changed = False
+              checked = dated = counted = sized = failed = 0
+              for repo, entries in grouped.values():
+                  try:
+                      releases, total = general_release_history(repo, fetch_page)
+                      checked += 1
+                  except GeneralMetadataPause as error:
+                      print(f'::warning::General metadata paused: {error}; existing values retained')
+                      break
+                  except Exception as error:
+                      failed += 1
+                      print(f'::warning::{repo}: general metadata unchanged: {type(error).__name__}: {error}')
+                      continue
+                  for group, key, component in entries:
+                      fields, reason = general_metadata_fields(component, releases, total)
+                      dated += 'updated' in fields
+                      counted += 'download_count' in fields
+                      sized += 'size' in fields
+                      if any(component.get(k) != v for k, v in fields.items()):
+                          component.update(fields)
+                          changed = True
+                      print(f'{group}/{key}: {reason}; downloads={fields.get("download_count", "unknown")}')
+              print(f'General metadata: {checked}/{len(grouped)} repositories checked; {dated} dates, {counted} download totals, {sized} asset sizes, {failed} repository failures, {missing} without GitHub repository')
+              return changed
+
+
+          if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or os.environ.get('CATALOG_SCHEDULE') == '7 0,6,12,18 * * *':
+              from datetime import datetime
+              from urllib.error import HTTPError
+              import time
+
+              general_deadline = time.monotonic() + 900
+              general_requests = 0
+
+              def fetch_general_page(repo, page):
+                  global general_requests
+                  if time.monotonic() >= general_deadline or general_requests >= 500:
+                      raise GeneralMetadataPause('request/time budget reached')
+                  request = Request(
+                      f'https://api.github.com/repos/{repo}/releases?per_page=100&page={page}',
+                      headers={
+                          'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                          'Accept': 'application/vnd.github+json',
+                          'X-GitHub-Api-Version': '2022-11-28',
+                          'User-Agent': 'ASAP-NX-Catalog',
+                      },
+                  )
+                  general_requests += 1
+                  try:
+                      with urlopen(request, timeout=20) as response:
+                          remaining = response.headers.get('X-RateLimit-Remaining')
+                          if remaining is not None and int(remaining) < 100:
+                              raise GeneralMetadataPause('GitHub API reserve reached')
+                          return json.load(response)
+                  except HTTPError as error:
+                      if error.code == 429 or (error.code == 403 and (error.headers.get('X-RateLimit-Remaining') == '0' or error.headers.get('Retry-After'))):
+                          raise GeneralMetadataPause(f'GitHub API rate limit ({error.code})') from error
+                      # A 403 can be a secondary rate limit even without a Retry-After.
+                      if error.code == 403:
+                          raise GeneralMetadataPause('GitHub API returned 403') from error
+                      raise
+
+              if refresh_general_metadata(catalog, fetch_general_page):
+                  changed = True
+          else:
+              print('General metadata: skipped (6-hour schedule)')
 
 
           def format_catalog(catalog):
