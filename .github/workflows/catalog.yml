@@ -747,10 +747,7 @@ jobs:
               raise ValueError('Release pagination limit reached; refusing incomplete count')
 
 
-          def refresh_retroarch_download_count(catalog):
-              component = catalog.get('Emulators', {}).get('RetroArch')
-              if not isinstance(component, dict):
-                  return False
+          def refresh_external_download_counts(catalog):
               url = 'https://switch.cdn.fortheusers.org/repo.json'
               try:
                   with urlopen(Request(url, headers={'User-Agent': 'ASAP-NX-Catalog', 'Accept-Encoding': 'identity'}), timeout=45) as response:
@@ -762,19 +759,26 @@ jobs:
                   packages = json.loads(data)['packages']
                   if not isinstance(packages, list):
                       raise ValueError('Invalid HB App Store packages')
-                  matches = [p for p in packages if isinstance(p, dict) and p.get('name') == 'RetroNX']
-                  if len(matches) != 1:
-                      raise ValueError('Expected exactly one RetroNX package')
-                  total = matches[0].get('app_dls')
-                  if type(total) is not int or total < 0:
-                      raise ValueError('Invalid HB App Store download count')
-                  print(f'Emulators/RetroArch: HB App Store downloads={total}')
-                  if component.get('download_count') == total:
-                      return False
-                  component['download_count'] = total
-                  return True
+                  changed = False
+                  for key, package_id in (('RetroArch', 'RetroNX'), ('scummVM', 'scummvm')):
+                      component = catalog.get('Emulators', {}).get(key)
+                      if not isinstance(component, dict):
+                          continue
+                      matches = [p for p in packages if isinstance(p, dict) and p.get('name') == package_id]
+                      if len(matches) != 1:
+                          print(f'::warning::{key}: HB App Store package not uniquely identified; count retained')
+                          continue
+                      total = matches[0].get('app_dls')
+                      if type(total) is not int or total <= 0:
+                          print(f'::warning::{key}: invalid or zero HB App Store count; existing value retained')
+                          continue
+                      print(f'Emulators/{key}: HB App Store downloads={total}')
+                      if component.get('download_count') != total:
+                          component['download_count'] = total
+                          changed = True
+                  return changed
               except Exception as error:
-                  print(f'::warning::RetroArch download count unchanged: {type(error).__name__}: {error}')
+                  print(f'::warning::External download counts unchanged: {type(error).__name__}: {error}')
                   return False
 
 
@@ -791,10 +795,8 @@ jobs:
                       external = isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com'
                       if external:
                           # External packages retain their actual download URL, hash and version.
-                          # ScummVM uses GitHub totals; RetroArch uses HB App Store totals.
-                          repo = {'scummVM': 'scummvm/scummvm'}.get(key) if group == 'Emulators' else None
-                          if not repo:
-                              continue
+                          # External counts are refreshed separately; never overwrite them with GitHub totals.
+                          continue
                       else:
                           repo = component.get('repository')
                       if not isinstance(repo, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
@@ -803,7 +805,7 @@ jobs:
                       grouped.setdefault(repo.casefold(), (repo, []))[1].append((group, key, component))
               changed = False
               checked = dated = counted = sized = failed = 0
-              for repo, entries in sorted(grouped.values(), key=lambda item: item[0].casefold() not in ('scummvm/scummvm',)):
+              for repo, entries in grouped.values():
                   try:
                       releases, total = general_release_history(repo, fetch_page)
                       checked += 1
@@ -815,11 +817,7 @@ jobs:
                       print(f'::warning::{repo}: general metadata unchanged: {type(error).__name__}: {error}')
                       continue
                   for group, key, component in entries:
-                      download = component.get('download', '')
-                      if group == 'Emulators' and key == 'scummVM' and isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com':
-                          fields, reason = {'download_count': total}, 'official GitHub release totals only; external package unchanged'
-                      else:
-                          fields, reason = general_metadata_fields(component, releases, total)
+                      fields, reason = general_metadata_fields(component, releases, total)
                       dated += 'updated' in fields
                       counted += 'download_count' in fields
                       sized += 'size' in fields
@@ -842,7 +840,7 @@ jobs:
               total = 0
               count = 0
               # Only the full RetroArch Nightly 7z gets the larger allowance;
-              # keep this in sync with SphereDock's staged ZIP/extraction caps.
+              # keep this in sync with SphereDock's direct 7z extraction caps.
               max_count = 32768 if seven else 4096
               max_total = (16384 if seven else 1536)*1024**2
               def member(name, size, kind):
@@ -1233,7 +1231,11 @@ jobs:
                           raise GeneralMetadataPause('GitHub API returned 403') from error
                       raise
 
-              if refresh_retroarch_download_count(catalog):
+              j2me = catalog.get('Emulators', {}).get('J2ME-NXX')
+              if isinstance(j2me, dict) and j2me.get('author') != 'ToThangGTVT':
+                  j2me['author'] = 'ToThangGTVT'
+                  changed = True
+              if refresh_external_download_counts(catalog):
                   changed = True
               if refresh_general_metadata(catalog, fetch_general_page):
                   changed = True
