@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8272233,
+      "download_count": 8272265,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12439717,
+      "download_count": 12439763,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -258,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9422,
+      "download_count": 9423,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -547,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801838,
+      "download_count": 801840,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -665,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131938,
+      "download_count": 131940,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -823,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309587,
+      "download_count": 309590,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -930,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34193,
+      "download_count": 34196,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2283,6 +2283,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/ARMSX2-nx",
       "version": "1.0.2",
+      "updated": "2026-12-06T18:02:34Z",
+      "download_count": 448,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "description": {
         "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
@@ -2303,6 +2305,8 @@
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/ARMSX2-NX",
       "version": "3.0.0",
+      "updated": "2026-08-24T18:18:41Z",
+      "download_count": 7467,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "description": {
         "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
@@ -2323,6 +2327,8 @@
       "author": "danfromtico",
       "repository": "danfromtico/autorun",
       "version": "test-build-4",
+      "updated": "2026-09-24T10:59:45Z",
+      "download_count": 30474,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "description": {
         "en-US": "Windows emulator or runtime for Nintendo Switch.",
@@ -2344,6 +2350,9 @@
       "repository": "darkxex/AXChip8",
       "asset_pattern": "^AXChip8\\.nro$",
       "version": "1.0",
+      "size": 9443749,
+      "updated": "2020-03-05T02:27:21Z",
+      "download_count": 92,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/AXChip8.png",
       "description": {
         "en-US": "Chip 8 emulator",
@@ -2378,6 +2387,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/Cemu-nx",
       "version": "1.3.4",
+      "updated": "2026-11-24T15:27:29Z",
+      "download_count": 21433,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "description": {
         "en-US": "Wii U emulator or runtime for Nintendo Switch.",
@@ -2398,6 +2409,8 @@
       "author": "marice",
       "repository": "Marice/CHIP8-NX",
       "version": "v0.3",
+      "updated": "2018-05-24T20:00:16Z",
+      "download_count": 730,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
       "description": {
         "en-US": "Play CHIP8 roms and games!",
@@ -2424,6 +2437,8 @@
       "author": "1timewire1",
       "repository": "1timewire1/D.Smile_nx",
       "version": "1.2.0",
+      "updated": "2026-10-22T21:47:48Z",
+      "download_count": 139,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/D.Smile-NX.png",
       "description": {
         "en-US": "V.Smile emulator or runtime for Nintendo Switch.",
@@ -2444,6 +2459,8 @@
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/dekopon",
       "version": "2.2.2",
+      "updated": "2026-08-14T21:02:37Z",
+      "download_count": 19675,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "description": {
         "en-US": "3DS emulator or runtime for Nintendo Switch.",
@@ -2464,6 +2481,8 @@
       "author": "Laproxi MasterFeizz",
       "repository": "Laproxi/DeSmuME-NX",
       "version": "0.0.3",
+      "updated": "2018-07-10T17:03:08Z",
+      "download_count": 6692,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/desmume.png",
       "description": {
         "en-US": "Play DS roms! (in sd:/switch/desmume/roms)",
@@ -2490,6 +2509,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/dolphin-nx",
       "version": "1.2.3",
+      "updated": "2026-11-24T14:02:01Z",
+      "download_count": 26364,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "description": {
         "en-US": "GameCube / Wii emulator or runtime for Nintendo Switch.",
@@ -2510,6 +2531,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/DrasticDS_nx",
       "version": "1.2.2",
+      "updated": "2026-11-22T21:21:29Z",
+      "download_count": 16862,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "description": {
         "en-US": "Nintendo DS emulator or runtime for Nintendo Switch.",
@@ -2530,6 +2553,8 @@
       "author": "JohnJames29",
       "repository": "JohnJames29/duckstation-nx",
       "version": "3.0",
+      "updated": "2026-10-30T10:32:45Z",
+      "download_count": 608,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "description": {
         "en-US": "PlayStation emulator or runtime for Nintendo Switch.",
@@ -2550,6 +2575,7 @@
       "author": "shooterspps",
       "repository": "shooterspps/duckstation",
       "version": "PR 3",
+      "download_count": 2144,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "description": {
         "en-US": "PlayStation emulator or runtime for Nintendo Switch.",
@@ -2570,6 +2596,8 @@
       "author": "jtothebell",
       "repository": "jtothebell/fake-08",
       "version": "0.0.2.20",
+      "updated": "2023-03-11T15:09:59Z",
+      "download_count": 37203,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "description": {
         "en-US": "A Pico-8 player/emulator for consoles.",
@@ -2622,6 +2650,9 @@
       "repository": "Jonathan8520/FlashNX",
       "asset_pattern": "^FlashNX\\.nro$",
       "version": "2.1.2",
+      "size": 21670204,
+      "updated": "2026-12-01T23:21:14Z",
+      "download_count": 2179,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "description": {
         "en-US": "Play your Flash (.swf) games on Switch, powered by Ruffle.",
@@ -2676,6 +2707,8 @@
       "author": "MiaouMeowMiaou",
       "repository": "MiaouMeowMiaou/j2me-for-switch",
       "version": "Proto",
+      "updated": "2026-09-02T20:59:22Z",
+      "download_count": 241,
       "description": {
         "en-US": "J2ME emulator or runtime for Nintendo Switch.",
         "en-GB": "J2ME emulator or runtime for Nintendo Switch."
@@ -2721,6 +2754,9 @@
       "repository": "darkxex/GameLad-for-Nintendo-Switch",
       "asset_pattern": "^GameLad\\.nro$",
       "version": "1.0",
+      "size": 8437656,
+      "updated": "2021-04-29T01:08:49Z",
+      "download_count": 686,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/GameLad.png",
       "description": {
         "en-US": "An (almost) fully featured Game Boy emulator",
@@ -2831,6 +2867,8 @@
       "author": "nexus382",
       "repository": "nexus382/Hollycast",
       "version": "1.4.5",
+      "updated": "2026-12-06T19:16:38Z",
+      "download_count": 6982,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "description": {
         "en-US": "Dreamcast emulator or runtime for Nintendo Switch.",
@@ -2852,6 +2890,9 @@
       "repository": "FrcJules/honeydew",
       "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
       "version": "0.5.1",
+      "size": 4672912,
+      "updated": "2026-11-20T07:40:35Z",
+      "download_count": 77,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Honeydew.png",
       "description": {
         "en-US": "Nintendo DS emulator, based on melonDS",
@@ -2887,6 +2928,9 @@
       "repository": "ToThangGTVT/j2me-nxx",
       "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
       "version": "0.8.15",
+      "size": 10978488,
+      "updated": "2026-11-20T15:40:16Z",
+      "download_count": 854,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "description": {
         "en-US": "J2ME emulator for Nintendo Switch",
@@ -2947,6 +2991,8 @@
       "author": "Erige005",
       "repository": "Erige005/Kirikiroid2-NX",
       "version": "1.0.1",
+      "updated": "2026-10-18T17:01:12Z",
+      "download_count": 725,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png",
       "description": {
         "en-US": "KiriKiri emulator or runtime for Nintendo Switch.",
@@ -2968,6 +3014,9 @@
       "repository": "Kevoot/LaiNESwitch",
       "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
       "version": "1.4",
+      "size": 1268644,
+      "updated": "2018-07-25T23:50:52Z",
+      "download_count": 10695,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/laines.png",
       "description": {
         "en-US": "NES Emulator for Nintendo Switch",
@@ -3052,6 +3101,9 @@
       "repository": "lantus/mame-nx",
       "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
       "version": "2.3",
+      "size": 11448397,
+      "updated": "2020-04-17T15:25:27Z",
+      "download_count": 24380,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MAME-NX.png",
       "description": {
         "en-US": "MAME 0.72 for the Nintendo Switch",
@@ -3086,6 +3138,9 @@
       "repository": "ArcDelta/melonDS",
       "asset_pattern": "^melonDS\\.nro$",
       "version": "7.2.1",
+      "size": 3252598,
+      "updated": "2025-11-19T01:59:30Z",
+      "download_count": 4193,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "description": {
         "en-US": "DS emulator",
@@ -3122,6 +3177,9 @@
       "repository": "mgba-emu/mgba",
       "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
       "version": "0.10.5",
+      "size": 2211306,
+      "updated": "2025-03-09T03:59:39Z",
+      "download_count": 16647593,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "description": {
         "en-US": "Game Boy Advance Emulator",
@@ -3156,6 +3214,7 @@
       "author": "eonlynx",
       "repository": "eonlynx/mkxp-z-nx",
       "version": "1.1.0",
+      "download_count": 198,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png",
       "description": {
         "en-US": "RPG Maker emulator or runtime for Nintendo Switch.",
@@ -3176,6 +3235,8 @@
       "author": "toniisound",
       "repository": "toniisound/model2-nx",
       "version": "1.0",
+      "updated": "2026-11-13T08:07:35Z",
+      "download_count": 69,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png",
       "description": {
         "en-US": "Model 2 emulator or runtime for Nintendo Switch.",
@@ -3221,6 +3282,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/NetherSX2_nx",
       "version": "1.4.1",
+      "updated": "2026-11-02T22:32:50Z",
+      "download_count": 43777,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "description": {
         "en-US": "PlayStation 2 emulator or runtime for Nintendo Switch.",
@@ -3241,6 +3304,8 @@
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/nezumiiruka",
       "version": "1.1.1",
+      "updated": "2026-11-04T21:24:27Z",
+      "download_count": 3933,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "description": {
         "en-US": "GameCube / Wii emulator or runtime for Nintendo Switch.",
@@ -3262,6 +3327,9 @@
       "repository": "Hydr8gon/NoiES",
       "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
       "version": "1.2",
+      "size": 2530178,
+      "updated": "2019-05-05T23:19:03Z",
+      "download_count": 1323,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/noies.png",
       "description": {
         "en-US": "A noice NES emulator",
@@ -3296,6 +3364,9 @@
       "repository": "Hydr8gon/NooDS",
       "asset_pattern": "^noods-switch\\.zip$",
       "version": "release",
+      "size": 2714438,
+      "updated": "2026-08-09T19:30:22Z",
+      "download_count": 7205,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "description": {
         "en-US": "A (hopefully!) speedy DS emulator",
@@ -3331,6 +3402,9 @@
       "repository": "Cpasjuste/openbor",
       "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
       "version": "3.0.7087-2",
+      "size": 3896293,
+      "updated": "2020-05-07T08:37:20Z",
+      "download_count": 5032,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/openbor.png",
       "description": {
         "en-US": "OpenBOR is the ultimate 2D gaming engine",
@@ -3364,6 +3438,8 @@
       "author": "Cpasjuste",
       "repository": "Cpasjuste/pemu",
       "version": "7.2",
+      "updated": "2026-08-18T20:06:55Z",
+      "download_count": 369628,
       "description": {
         "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
         "en-GB": "Multiple systems emulator or runtime for Nintendo Switch."
@@ -3384,6 +3460,9 @@
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^pfbneo\\.nro$",
       "version": "7.2",
+      "size": 72115697,
+      "updated": "2026-08-18T20:06:55Z",
+      "download_count": 369628,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pFBA.png",
       "description": {
         "en-US": "final burn alpha emulator",
@@ -3445,6 +3524,9 @@
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^pnes\\.nro$",
       "version": "7.2",
+      "size": 32694687,
+      "updated": "2026-08-18T20:06:55Z",
+      "download_count": 369628,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "description": {
         "en-US": "Portable NES Emulator",
@@ -3480,6 +3562,8 @@
       "author": "SirSamael",
       "repository": "SirSamael/ppsspp-switch-community-build",
       "version": "0.7.0",
+      "updated": "2026-09-07T15:42:59Z",
+      "download_count": 11988,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "description": {
         "en-US": "PSP emulator or runtime for Nintendo Switch.",
@@ -3500,6 +3584,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/ppsspp-nx",
       "version": "1.1.3",
+      "updated": "2026-12-07T01:33:03Z",
+      "download_count": 7725,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "description": {
         "en-US": "PSP emulator or runtime for Nintendo Switch.",
@@ -3521,6 +3607,9 @@
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^psnes\\.nro$",
       "version": "7.2",
+      "size": 32052730,
+      "updated": "2026-08-18T20:06:55Z",
+      "download_count": 369628,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "description": {
         "en-US": "A Snes9x port",
@@ -3556,6 +3645,8 @@
       "author": "Raibatsu",
       "repository": "Raibatsu/raikopon",
       "version": "2.5.0",
+      "updated": "2026-08-18T10:18:59Z",
+      "download_count": 6968,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "description": {
         "en-US": "3DS emulator or runtime for Nintendo Switch.",
@@ -3600,6 +3691,8 @@
       "author": "scummvm",
       "repository": "scummvm/scummvm",
       "version": "2026.3.0",
+      "updated": "2026-06-20T21:03:57Z",
+      "download_count": 0,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/scummvm.png",
       "description": {
         "en-US": "Point and Click Adventures.",
@@ -3651,6 +3744,8 @@
       "author": "toniisound",
       "repository": "toniisound/supermodel-nx",
       "version": "1.5.3",
+      "updated": "2026-12-04T08:23:09Z",
+      "download_count": 633,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png",
       "description": {
         "en-US": "Model 3 emulator or runtime for Nintendo Switch.",
@@ -3672,6 +3767,9 @@
       "repository": "voliva/ps4-p8",
       "asset_pattern": "^switch-p8\\.nro$",
       "version": "0.5.0",
+      "size": 8492978,
+      "updated": "2025-10-17T22:14:05Z",
+      "download_count": 584,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
       "description": {
         "en-US": "Pico-8 emulator for nintendo switch",
@@ -3707,6 +3805,7 @@
       "author": "r4dius",
       "repository": "r4dius/system22-nx",
       "version": "0.1 beta",
+      "download_count": 175,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/System22-nx.png",
       "description": {
         "en-US": "System 22 emulator or runtime for Nintendo Switch.",
@@ -3728,6 +3827,9 @@
       "repository": "Avellea/tamatool-nx",
       "asset_pattern": "^tamatool-nx\\.zip$",
       "version": "1.0.0",
+      "size": 4059465,
+      "updated": "2024-07-11T15:04:11Z",
+      "download_count": 85,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/TamatoolNX.png",
       "description": {
         "en-US": "Tamagotchi P1 Emulator",
@@ -3761,6 +3863,8 @@
       "author": "ticohq",
       "repository": "ticohq/tico",
       "version": "0.8.2",
+      "updated": "2026-11-16T17:21:53Z",
+      "download_count": 208586,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "description": {
         "en-US": "Multiple systems emulator or runtime for Nintendo Switch.",
@@ -3782,6 +3886,9 @@
       "repository": "rsn8887/uae4all2",
       "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
       "version": "2.12",
+      "size": 4203780,
+      "updated": "2024-03-23T05:59:02Z",
+      "download_count": 24602,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/uae4all2.png",
       "description": {
         "en-US": "A fast and optimized Amiga Emulator",
@@ -3815,6 +3922,8 @@
       "author": "theheroGAC",
       "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
       "version": "1.07",
+      "updated": "2026-09-21T19:21:29Z",
+      "download_count": 540,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/UAE4ALL2-HD.png",
       "description": {
         "en-US": "Amiga emulator or runtime for Nintendo Switch.",
@@ -3836,6 +3945,9 @@
       "repository": "minkcv/vm-switch",
       "asset_pattern": "^VaporSpecSwitch\\.zip$",
       "version": "1.3",
+      "size": 5125055,
+      "updated": "2020-04-28T22:39:03Z",
+      "download_count": 566,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vapor_spec.png",
       "description": {
         "en-US": "Vapor Spec for Nintendo Switch",
@@ -3895,6 +4007,9 @@
       "repository": "RSDuck/vba-next-switch",
       "asset_pattern": "^vba-next\\.zip$",
       "version": "0.7",
+      "size": 1019360,
+      "updated": "2018-07-14T14:02:01Z",
+      "download_count": 25653,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/VBA_NEXT.png",
       "description": {
         "en-US": "VBA Next Emulator",
@@ -3953,6 +4068,8 @@
       "author": "NaGaa95",
       "repository": "NaGaa95/Vita3K-nx",
       "version": "1.5.1",
+      "updated": "2026-12-09T01:14:05Z",
+      "download_count": 32294,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "description": {
         "en-US": "PS Vita emulator or runtime for Nintendo Switch.",
@@ -3973,6 +4090,8 @@
       "author": "Thorhax",
       "repository": "Thorhax/yabasanshiro-nx",
       "version": "1.3.3",
+      "updated": "2026-11-16T22:51:02Z",
+      "download_count": 763,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro.png",
       "description": {
         "en-US": "Saturn emulator or runtime for Nintendo Switch.",
@@ -3993,6 +4112,8 @@
       "author": "1timewire1",
       "repository": "1timewire1/Yokoi_Game_-_Watch_emulator_switch",
       "version": "1.0.4",
+      "updated": "2026-09-16T23:18:42Z",
+      "download_count": 160,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Yokoi.png",
       "description": {
         "en-US": "Game & Watch emulator or runtime for Nintendo Switch.",
