@@ -453,7 +453,7 @@ jobs:
 
 
           # General-store release metadata is independent of installation approval.
-          # Retain exact selected version/download/hash/install flags until verification.
+          # Keep approved assets pinned; promote only verified standalone NRO candidates.
           class GeneralMetadataPause(Exception):
               pass
 
@@ -476,6 +476,11 @@ jobs:
               if not isinstance(version, str) or not version.strip():
                   return None
               live = [r for r in releases if not r.get('draft') and isinstance(r.get('tag_name'), str)]
+              pinned = component.get('download')
+              if isinstance(pinned, str) and pinned:
+                  hits = [r for r in live if any(a.get('browser_download_url') == pinned for a in r.get('assets', []))]
+                  if len(hits) == 1:
+                      return hits[0]
               exact = [r for r in live if r['tag_name'].strip().casefold() == version.strip().casefold()]
               if len(exact) == 1:
                   return exact[0]
@@ -491,33 +496,196 @@ jobs:
               return named[0] if len(named) == 1 else None
 
 
+          def switch2_asset(name):
+              return bool(re.search(r'(?i)(?:nx[-_ ]?2|switch[-_ ]?2|ounce)', name))
+
+
+          def direct_install_fields(component, name):
+              # Only direct binary assets use the default directory rules.
+              if not isinstance(name, str) or not name or '/' in name or '\\' in name or name in ('.', '..'):
+                  return {}
+              stem, suffix = os.path.splitext(name)
+              if not stem or stem in ('.', '..'):
+                  return {}
+              if suffix.lower() == '.nro':
+                  directory = 'switch/' + stem
+              elif suffix.lower() == '.ovl':
+                  directory = 'switch/.overlays'
+              else:
+                  return {}
+              existing = component.get('install', {})
+              if not isinstance(existing, dict):
+                  return {}
+              install = dict(existing)
+              install['extract_dir'] = directory
+              install['binary'] = directory + '/' + name
+              return {'install': install}
+
+
+          def general_asset_record(component, release):
+              pattern = component.get('asset_pattern')
+              if not isinstance(pattern, str) or not pattern:
+                  return None
+              try:
+                  matches = [a for a in release.get('assets', [])
+                             if a.get('state') == 'uploaded' and isinstance(a.get('name'), str)
+                             and not switch2_asset(a['name']) and re.fullmatch(pattern, a['name'])]
+              except re.error:
+                  return None
+              pinned_url = component.get('download')
+              if isinstance(pinned_url, str) and pinned_url:
+                  pinned_matches = [a for a in matches
+                                    if isinstance(a.get('browser_download_url'), str)
+                                    and unquote(a['browser_download_url']) == unquote(pinned_url)]
+                  if len(pinned_matches) == 1:
+                      matches = pinned_matches
+              if len(matches) != 1:
+                  return None
+              asset = matches[0]
+              name = asset['name']
+              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._+ -]{0,159}', name):
+                  return None
+              tag = release['tag_name']
+              if not isinstance(tag, str) or not tag or any(c in tag for c in '/\\?#%') or tag in ('.', '..'):
+                  return None
+              url = asset.get('browser_download_url', '')
+              parsed = urlparse(url)
+              expected = '/' + component['repository'] + '/releases/download/' + tag + '/' + name
+              if (parsed.scheme != 'https' or parsed.netloc != 'github.com' or
+                      unquote(parsed.path).casefold() != expected.casefold() or parsed.query or parsed.fragment):
+                  return None
+              if type(asset.get('size')) is not int or not 0 < asset['size'] <= 768*1024*1024:
+                  return None
+              digest = asset.get('digest')
+              digest = digest[7:].lower() if isinstance(digest, str) and re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest) else None
+              # Match the exact repository spelling used by the client parser.
+              canonical = 'https://github.com/' + component['repository'] + '/releases/download/' + tag + '/' + quote(name, safe='+')
+              return name, tag, canonical, asset['size'], digest
+
+
+          def pinned_version_equal(tag, version):
+              strip = lambda value: re.sub(r'^[vV](?=\d)', '', value) if isinstance(value, str) else ''
+              return bool(strip(tag)) and strip(tag) == strip(version)
+
+
+          def validate_nro_header(header, size):
+              if len(header) < 128 or size < 128 or header[16:20] != b'NRO0':
+                  return False
+              u32 = lambda offset: int.from_bytes(header[offset:offset+4], 'little')
+              image = u32(24)
+              if not 128 <= image <= size or u32(36) < 128:
+                  return False
+              return all(u32(pos) <= image and u32(pos+4) <= image-u32(pos) for pos in (32,40,48))
+
+
+          def download_legacy_nro_hash(url, size, fetch=None):
+              # No GitHub authorization header is sent to release-asset/CDN hosts.
+              import hashlib
+              import time
+              from urllib.request import build_opener, HTTPRedirectHandler
+              allowed = {'github.com','release-assets.githubusercontent.com','objects.githubusercontent.com','github-releases.githubusercontent.com'}
+              def safe_link(value):
+                  parsed = urlparse(value)
+                  return parsed.scheme == 'https' and parsed.netloc in allowed
+              class AssetRedirect(HTTPRedirectHandler):
+                  def redirect_request(self, req, fp, code, msg, headers, newurl):
+                      if not safe_link(newurl):
+                          raise ValueError('Untrusted asset redirect')
+                      return super().redirect_request(req, fp, code, msg, headers, newurl)
+              if not safe_link(url) or type(size) is not int or not 128 <= size <= 512*1024*1024:
+                  raise ValueError('Invalid executable download size or URL')
+              if fetch is None:
+                  opener = build_opener(AssetRedirect())
+                  fetch = lambda request: opener.open(request, timeout=30)
+              deadline = time.monotonic() + 120
+              with fetch(Request(url, headers={'User-Agent':'SphereDock-Catalog','Accept-Encoding':'identity'})) as response:
+                  if not safe_link(response.geturl()):
+                      raise ValueError('Untrusted asset response')
+                  header = response.read(128)
+                  if not validate_nro_header(header, size):
+                      raise ValueError('Invalid NRO header')
+                  digest = hashlib.sha256(header)
+                  count = len(header)
+                  while True:
+                      if time.monotonic() > deadline:
+                          raise TimeoutError('Asset verification time limit')
+                      block = response.read(1024*1024)
+                      if not block:
+                          break
+                      count += len(block)
+                      if count > size:
+                          raise ValueError('Asset exceeds API size')
+                      digest.update(block)
+                  if count != size:
+                      raise ValueError('Incomplete asset')
+                  return digest.hexdigest()
+
+
           def general_metadata_fields(component, releases, total):
               fields = {'download_count': total} if releases else {}
               release = general_release_for_version(component, releases)
               if release is None:
+                  if component.get('install_ready') is True:
+                      fields.update(install_ready=False, status='release_asset_changed_needs_review')
                   return fields, 'no unique matching release for catalog version'
               published = release.get('published_at')
               if isinstance(published, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', published):
-                  # Validate the date rather than inventing one for a mismatched tag.
                   try:
                       datetime.fromisoformat(published.replace('Z', '+00:00'))
                       fields['updated'] = published
                   except ValueError:
                       pass
-              # For browse-only entries, show size only if one explicitly configured
-              # asset matches. Never promote a candidate URL or modify install_ready.
-              if component.get('install_ready') is not True:
-                  pattern = component.get('asset_pattern')
-                  if isinstance(pattern, str) and pattern:
-                      try:
-                          matches = [a for a in release.get('assets', [])
-                                     if a.get('state') == 'uploaded' and isinstance(a.get('name'), str)
-                                     and re.fullmatch(pattern, a['name'])]
-                          if len(matches) == 1 and type(matches[0].get('size')) is int and matches[0]['size'] > 0:
-                              fields['size'] = matches[0]['size']
-                      except re.error:
-                          pass
-              return fields, 'matched release' if 'updated' in fields else 'release date unavailable'
+              record = general_asset_record(component, release)
+              ready = component.get('install_ready') is True
+              if record is None:
+                  # A missing/unmatched asset on a complete successfully retrieved release
+                  # is not a new release candidate. Never silently repoint curated installs.
+                  if ready:
+                      fields.update(install_ready=False, status='release_asset_changed_needs_review')
+                  return fields, 'no unique safe asset for pinned release'
+              name, tag, url, size, digest = record
+              old_url, old_sha = component.get('download'), component.get('sha256')
+              def same_url(a, b):
+                  return isinstance(a,str) and unquote(a) == unquote(b)
+              pinned = same_url(old_url, url)
+              if ready:
+                  if (not pinned or not pinned_version_equal(tag, component.get('version')) or
+                          (digest and old_sha != digest) or (component.get('size') and component['size'] != size)):
+                      fields.update(install_ready=False, status='release_asset_changed_needs_review')
+                      return fields, 'pinned asset changed; manual review required'
+                  fields['size'] = size
+                  return fields, 'pinned release verified; installed policy unchanged'
+              # Never replace an existing pin automatically, even when a tag is reused.
+              if old_url and not pinned:
+                  return fields, 'different asset URL; keeping existing pin'
+              if component.get('status') == 'release_asset_changed_needs_review':
+                  return fields, 'manual review required'
+              if pinned and old_sha and digest and old_sha != digest:
+                  fields['status'] = 'release_asset_changed_needs_review'
+                  return fields, 'publisher digest changed; manual review required'
+              fields.update(download=url, size=size)
+              if digest:
+                  fields['sha256'] = digest
+              # Restrict automatic readiness promotion to explicit single-binary candidates.
+              # ZIP/7z, external stores and RetroArch cores always retain manual approval gates.
+              eligible = (component.get('status') in ('pending_binary_validation','pending_release_validation')
+                          and name.lower().endswith('.nro') and pinned_version_equal(tag, component.get('version')))
+              if eligible:
+                  install = direct_install_fields(component, name)
+                  if install and not install['install'].get('archive'):
+                      fields.update(install)
+                      if digest:
+                          fields.update(install_ready=True, status='publisher_hash_verified', candidate=None)
+                      elif os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
+                          try:
+                              verified_sha = download_legacy_nro_hash(url, size)
+                              if old_sha and verified_sha != old_sha:
+                                  fields.update(install_ready=False,status='release_asset_changed_needs_review')
+                              else:
+                                  fields.update(sha256=verified_sha, install_ready=True, status='raw_binary_verified',candidate=None)
+                          except Exception as error:
+                              print(f'::warning::Legacy binary verification failed: {type(error).__name__}; remains disabled')
+              return fields, 'matched release; install approval separately checked'
 
 
           def general_release_history(repo, fetch_page):
@@ -587,7 +755,11 @@ jobs:
                       counted += 'download_count' in fields
                       sized += 'size' in fields
                       if any(component.get(k) != v for k, v in fields.items()):
-                          component.update(fields)
+                          for field, value in fields.items():
+                              if value is None:
+                                  component.pop(field, None)
+                              else:
+                                  component[field] = value
                           changed = True
                       print(f'{group}/{key}: {reason}; downloads={fields.get("download_count", "unknown")}')
               print(f'General metadata: {checked}/{len(grouped)} repositories checked; {dated} dates, {counted} download totals, {sized} asset sizes, {failed} repository failures, {missing} without GitHub repository')
@@ -690,7 +862,7 @@ jobs:
           from pathlib import Path
           path = Path('spheredock_catalog.json')
           catalog = json.loads(path.read_text(encoding='utf-8'))
-          order = ['auto_update', 'author', 'repository', 'asset_pattern', 'release_scope', 'version', 'download', 'size', 'updated', 'download_count', 'sha256', 'icon_url', 'description', 'details', 'localized_assets', 'payloads', 'warehouse', 'versions', 'install']
+          order = ['auto_update', 'author', 'repository', 'asset_pattern', 'release_scope', 'version', 'download', 'size', 'sha256', 'updated', 'download_count', 'icon_url', 'category', 'license', 'description', 'details', 'localized_assets', 'warehouse', 'payloads', 'versions', 'install_ready', 'candidate', 'status', 'install']
           for component in catalog.get('CFW', {}).values():
               if component.get('repository', '').casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere'):
                   component.pop('release_notes', None)
@@ -701,7 +873,10 @@ jobs:
                   continue
               entries = []
               for name, component in catalog[group].items():
-                  keys = order + [k for k in component if k not in order]
+                  if group not in ('CFW', 'ASAP', 'L4T', 'Firmware'):
+                      component.pop('source_url', None)
+                      component.pop('title', None)
+                  keys = order[:-1] + [k for k in component if k not in order] + ['install']
                   ordered = {k: component[k] for k in keys if k in component}
                   body = json.dumps(ordered, ensure_ascii=False, indent=2).replace('\n', '\n    ')
                   entries.append('    ' + json.dumps(name, ensure_ascii=False) + ': ' + body)
