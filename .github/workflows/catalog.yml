@@ -748,6 +748,9 @@ jobs:
                   for key, component in entries.items():
                       if not isinstance(component, dict):
                           continue
+                      download = component.get('download', '')
+                      if isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com':
+                          continue  # External pins are not GitHub release assets.
                       repo = component.get('repository')
                       if not isinstance(repo, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
                           missing += 1
@@ -783,7 +786,184 @@ jobs:
               return changed
 
 
+          def refresh_retroarch_nightly(catalog):
+              import hashlib
+              import time
+              from datetime import date, datetime, timezone
+              from html.parser import HTMLParser
+              from email.utils import parsedate_to_datetime
+              from urllib.parse import urljoin
+
+              base = 'https://buildbot.libretro.com/nightly/nintendo/switch/libnx/'
+              component = catalog.get('Emulators', {}).get('RetroArch')
+              if not isinstance(component, dict) or component.get('auto_update') is not True:
+                  return False
+
+              class Links(HTMLParser):
+                  def __init__(self):
+                      super().__init__()
+                      self.names = set()
+                  def handle_starttag(self, tag, attrs):
+                      if tag != 'a':
+                          return
+                      href = dict(attrs).get('href') or ''
+                      url = urljoin(base, href)
+                      if not url.startswith(base):
+                          return
+                      name = url[len(base):]
+                      if not re.fullmatch(r'\d{4}-\d{2}-\d{2}_RetroArch\.7z', name):
+                          return
+                      try:
+                          date.fromisoformat(name[:10])
+                      except ValueError:
+                          return
+                      self.names.add(name)
+
+              def fetch(url):
+                  response = urlopen(Request(url, headers={'User-Agent': 'ASAP-NX-Catalog', 'Accept-Encoding': 'identity'}), timeout=45)
+                  if response.geturl() != url:
+                      response.close()
+                      raise ValueError('Unexpected Buildbot redirect')
+                  return response
+
+              try:
+                  with fetch(base) as response:
+                      page = response.read(2 * 1024 * 1024 + 1)
+                  if len(page) > 2 * 1024 * 1024:
+                      raise ValueError('Buildbot listing too large')
+                  links = Links()
+                  links.feed(page.decode('utf-8'))
+                  if not links.names:
+                      raise ValueError('No dated Switch Nightly assets found')
+                  name = max(links.names)
+                  version, url = name[:10], base + name
+                  previous = str(component.get('version', ''))
+                  if re.fullmatch(r'\d{4}-\d{2}-\d{2}', previous) and version < previous:
+                      return False
+                  if component.get('download') == url and component.get('version') == version and re.fullmatch(r'[0-9a-f]{64}', str(component.get('sha256', ''))) and type(component.get('size')) is int and component['size'] > 0:
+                      print('RetroArch Nightly: unchanged ' + version)
+                      return False
+                  digest = hashlib.sha256()
+                  size = 0
+                  header = b''
+                  limit = 1024 * 1024 * 1024
+                  deadline = time.monotonic() + 600
+                  with fetch(url) as response:
+                      declared = response.headers.get('Content-Length')
+                      expected = int(declared) if declared is not None else None
+                      if expected is not None and not 32 <= expected <= limit:
+                          raise ValueError('Invalid Nightly download size')
+                      modified = response.headers.get('Last-Modified')
+                      while True:
+                          if time.monotonic() > deadline:
+                              raise TimeoutError('Nightly download budget exceeded')
+                          chunk = response.read(1024 * 1024)
+                          if not chunk:
+                              break
+                          if not header:
+                              header = chunk[:32]
+                          size += len(chunk)
+                          if size > limit:
+                              raise ValueError('Nightly download exceeds size limit')
+                          digest.update(chunk)
+                  if size < 32 or (expected is not None and size != expected) or not header.startswith(b'7z\xbc\xaf\x27\x1c'):
+                      raise ValueError('Truncated or invalid 7z download')
+                  # Validate the 7z start-header CRC and next-header bounds before publishing metadata.
+                  import struct, zlib
+                  crc, offset, length, next_crc = struct.unpack('<IQQI', header[8:32])
+                  if zlib.crc32(header[12:32]) != crc or length == 0 or 32 + offset + length > size:
+                      raise ValueError('Invalid 7z start header')
+                  updated = parsedate_to_datetime(modified).astimezone(timezone.utc).isoformat().replace('+00:00', 'Z') if modified else None
+                  fields = dict(version=version, download=url, size=size, sha256=digest.hexdigest())
+                  # A new archive requires explicit layout approval; metadata alone is not installation approval.
+                  fields.update(install_ready=False, status='external_archive_pending_validation')
+                  if updated:
+                      fields['updated'] = updated
+                  else:
+                      component.pop('updated', None)
+                  component.update(fields)
+                  print(f'RetroArch Nightly: {version}, {size} bytes, SHA256 verified locally')
+                  return True
+              except Exception as error:
+                  print(f'::warning::RetroArch Nightly unchanged: {type(error).__name__}: {error}')
+                  return False
+
+
+          def refresh_libretro_cores(catalog):
+              import hashlib, io, time, zipfile, stat
+              from datetime import timezone
+              from email.utils import parsedate_to_datetime
+              from html.parser import HTMLParser
+              from urllib.parse import urljoin
+              base = 'https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/'
+              pattern = re.compile(r'[A-Za-z0-9_-]+_libretro_libnx\.nro\.zip')
+              class Links(HTMLParser):
+                  def __init__(self):
+                      super().__init__(); self.names = set()
+                  def handle_starttag(self, tag, attrs):
+                      if tag == 'a':
+                          url = urljoin(base, dict(attrs).get('href') or '')
+                          if url.startswith(base) and pattern.fullmatch(url[len(base):]):
+                              self.names.add(url[len(base):])
+              def fetch(url, method='GET'):
+                  response = urlopen(Request(url, method=method, headers={'User-Agent':'ASAP-NX-Catalog','Accept-Encoding':'identity'}), timeout=45)
+                  if response.geturl() != url:
+                      response.close(); raise ValueError('Unexpected core redirect')
+                  return response
+              try:
+                  with fetch(base) as response: page = response.read(4*1024*1024+1)
+                  if len(page)>4*1024*1024: raise ValueError('Listing too large')
+                  links=Links(); links.feed(page.decode('utf-8'))
+                  if not links.names or len(links.names)>500: raise ValueError('Invalid core listing')
+              except Exception as error:
+                  print(f'::warning::Core listing unchanged: {error}'); return False
+              cores=catalog.setdefault('RetroArch Cores', {})
+              known={v.get('install',{}).get('binary','').split('/')[-1]+'.zip': k for k,v in cores.items()}
+              changed=False; budget=2*1024**3; deadline=time.monotonic()+720
+              # Unverified entries first so subsequent runs can finish initial provisioning.
+              for name in sorted(links.names, key=lambda n: (bool(cores.get(known.get(n,''),{}).get('sha256')), n.casefold())):
+                  if budget<=0 or time.monotonic()>deadline: break
+                  binary=name[:-4]; target='retroarch/cores/'+binary; url=base+name
+                  key=known.get(name,binary.removesuffix('_libretro_libnx.nro'))
+                  if key in cores and known.get(name)!=key: continue
+                  if key not in cores:
+                      cores[key]={'auto_update':True,'author':'Libretro contributors','asset_pattern':'^'+re.escape(name)+'$','download':url,'category':'retroarch_core','description':{'en-US':f'{key} core for RetroArch on Nintendo Switch.','ko':f'Nintendo Switch용 RetroArch {key} 코어.'},'install_ready':False,'status':'external_core_pending_validation','install':{'archive':{'include':[target]},'uninstall_allowed':True,'extract_dir':'retroarch/cores','binary':target}}
+                      changed=True
+                  entry=cores[key]
+                  if entry.get('auto_update') is not True: continue
+                  try:
+                      with fetch(url,'HEAD') as response:
+                          size=int(response.headers['Content-Length']); modified=response.headers['Last-Modified']
+                      updated=parsedate_to_datetime(modified).astimezone(timezone.utc).isoformat().replace('+00:00','Z')
+                      if entry.get('updated')==updated and entry.get('size')==size and re.fullmatch('[0-9a-f]{64}',str(entry.get('sha256',''))) and entry.get('install_ready') is True: continue
+                      if not 128<=size<=min(128*1024**2,budget): continue
+                      budget-=size
+                      with fetch(url) as response:
+                          if response.headers.get('Last-Modified')!=modified: raise ValueError('Core changed during refresh')
+                          data=response.read(size+1)
+                      if len(data)!=size: raise ValueError('Truncated core')
+                      with zipfile.ZipFile(io.BytesIO(data)) as archive:
+                          matches=[i for i in archive.infolist() if i.filename==binary]
+                          if len(matches)!=1: raise ValueError('Unexpected core layout')
+                          info=matches[0]
+                          if stat.S_ISLNK(info.external_attr>>16) or not 128<=info.file_size<=256*1024**2: raise ValueError('Unsafe core member')
+                          with archive.open(info) as stream:
+                              header=stream.read(128)
+                              if header[16:20]!=b'NRO0': raise ValueError('Invalid NRO header')
+                              while stream.read(1024*1024):
+                                  if time.monotonic()>deadline: raise TimeoutError('Core validation budget')
+                      entry.update(download=url,version=updated[:10],updated=updated,size=size,sha256=hashlib.sha256(data).hexdigest(),install_ready=True)
+                      entry.pop('status',None); changed=True
+                  except Exception as error:
+                      print(f'::warning::{key}: core unchanged: {error}')
+              return changed
+
+
           if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or os.environ.get('CATALOG_SCHEDULE') == '7 0,6,12,18 * * *':
+              if refresh_libretro_cores(catalog):
+                  changed = True
+              if refresh_retroarch_nightly(catalog):
+                  changed = True
               from datetime import datetime
               from urllib.error import HTTPError
               import time
