@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8269494,
+      "download_count": 8272060,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -104,6 +104,7 @@
         "exosphere_content": "[exosphere]\ndebugmode=1\ndebugmode_user=0\ndisable_user_exception_handlers=0\nenable_user_pmu_access=0\nenable_mem_mode=0\nblank_prodinfo_sysmmc=0\nblank_prodinfo_emummc=1\nallow_writing_to_cal_sysmmc=0\nlog_port=0\nlog_baud_rate=115200\nlog_inverted=0\n"
       }
     },
+
     "Atmosphere": {
       "auto_update": true,
       "author": "Atmosphere-NX",
@@ -113,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12436682,
+      "download_count": 12439527,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -246,6 +247,7 @@
       }
     }
   },
+
   "ASAP": {
     "DBI": {
       "auto_update": true,
@@ -256,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9320,
+      "download_count": 9417,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -317,6 +319,7 @@
         "binary": "switch/DBI/DBI.nro"
       }
     },
+
     "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, ppkantorski, ASAP-NX",
@@ -368,6 +371,7 @@
         "uninstall_allowed": true
       }
     },
+
     "emuiibo": {
       "auto_update": true,
       "author": "XorTroll, ASAP-NX",
@@ -421,6 +425,7 @@
         "uninstall_allowed": true
       }
     },
+
     "FPSLocker": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -479,6 +484,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Horizon-OC": {
       "auto_update": true,
       "author": "Horizon-OC, ASAP-NX",
@@ -531,6 +537,7 @@
         "uninstall_allowed": true
       }
     },
+
     "MissionControl": {
       "auto_update": true,
       "author": "ndeadly",
@@ -540,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 801512,
+      "download_count": 801821,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -596,6 +603,7 @@
         "uninstall_allowed": true
       }
     },
+
     "NX-FanControl": {
       "auto_update": true,
       "author": "Zathawo, ppkantorski, ASAP-NX",
@@ -648,6 +656,7 @@
         "uninstall_allowed": true
       }
     },
+
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
@@ -656,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 131794,
+      "download_count": 131926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -700,6 +709,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ovl-sysmodules": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski, ASAP-NX",
@@ -751,6 +761,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ReverseNX-RT": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -803,6 +814,7 @@
         "uninstall_allowed": true
       }
     },
+
     "SaltyNX": {
       "auto_update": true,
       "author": "shinyquagsire23, masagrator",
@@ -811,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 309293,
+      "download_count": 309561,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -855,6 +867,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Status-Monitor-Overlay": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -907,6 +920,7 @@
         "uninstall_allowed": true
       }
     },
+
     "sys-con": {
       "auto_update": true,
       "author": "cathery, o0Zz",
@@ -916,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34065,
+      "download_count": 34186,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -981,6 +995,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Ultrahand-Overlay": {
       "auto_update": true,
       "author": "ppkantorski, ASAP-NX",
@@ -1032,6 +1047,7 @@
       }
     }
   },
+
   "L4T": {
     "Android TV": {
       "auto_update": false,
@@ -1075,6 +1091,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android TV 環境。  \n以控制器操作為主的電視介面支援媒體播放及相容應用程式。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Android Tablet": {
       "auto_update": false,
       "version": "22.2-261108",
@@ -1117,6 +1134,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android 平板環境。  \n以觸控操作為主的介面支援相容的 Android 應用程式及多媒體功能。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Noble": {
       "auto_update": false,
       "version": "24.04-NOBLE",
@@ -1159,6 +1177,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 24.04 Noble Numbat LTS。  \n提供桌面環境、Linux 應用程式及開發工具。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Jammy": {
       "auto_update": false,
       "version": "22.04-JAMMY",
@@ -1201,6 +1220,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 22.04 Jammy Jellyfish LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n較早的 LTS 版本；如需更新的 Ubuntu 環境，請考慮 Noble。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Bionic": {
       "auto_update": false,
       "version": "18.04-BIONIC",
@@ -1243,6 +1263,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 18.04 Bionic Beaver LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n舊版 LTS。請確認軟體相容性及安全性更新的可用性。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Lakka": {
       "auto_update": false,
       "version": "AARCH64-6.1",
@@ -1286,6 +1307,7 @@
       }
     }
   },
+
   "Firmware": {
     "Horizon OS": {
       "auto_update": true,
@@ -2242,14 +2264,13 @@
       ]
     }
   },
+
   "Emulators": {
     "AXChip8": {
       "auto_update": false,
-      "title": "AXChip8",
       "author": "darkxex",
-      "category": "emu",
-      "source_url": "https://github.com/darkxex/AXChip8/releases",
-      "license": "n/a",
+      "repository": "darkxex/AXChip8",
+      "asset_pattern": "^AXChip8\\.nro$",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/AXChip8.png",
       "description": {
@@ -2265,9 +2286,11 @@
         "binary": "switch/AXChip8/AXChip8.nro",
         "extract_dir": "switch/AXChip8"
       },
+      "title": "AXChip8",
+      "category": "emu",
+      "source_url": "https://github.com/darkxex/AXChip8/releases",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "darkxex/AXChip8",
-      "asset_pattern": "^AXChip8\\.nro$",
       "candidate": {
         "version": "1.0",
         "download": "https://github.com/darkxex/AXChip8/releases/download/1.0/AXChip8.nro",
@@ -2277,13 +2300,11 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "CHIP8": {
       "auto_update": false,
-      "title": "CHIP8-NX",
       "author": "marice",
-      "category": "emu",
-      "source_url": "https://github.com/Marice/CHIP8-NX/releases",
-      "license": "Copyright",
+      "repository": "Marice/CHIP8-NX",
       "version": "v0.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/CHIP8.png",
       "description": {
@@ -2298,17 +2319,18 @@
         "uninstall_allowed": true,
         "binary": "switch/CHIP8-NX.nro"
       },
+      "title": "CHIP8-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Marice/CHIP8-NX/releases",
+      "license": "Copyright",
       "install_ready": false,
-      "repository": "Marice/CHIP8-NX",
       "status": "no_release_in_cache"
     },
+
     "Fake-08": {
       "auto_update": false,
-      "title": "Fake-08",
       "author": "jtothebell",
-      "category": "emu",
-      "source_url": "https://github.com/jtothebell/fake-08/releases",
-      "license": "MIT",
+      "repository": "jtothebell/fake-08",
       "version": "0.0.2.20",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "description": {
@@ -2323,17 +2345,19 @@
         "uninstall_allowed": true,
         "binary": "switch/Fake-08/FAKE-08.nro"
       },
+      "title": "Fake-08",
+      "category": "emu",
+      "source_url": "https://github.com/jtothebell/fake-08/releases",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "jtothebell/fake-08",
       "status": "no_release_in_cache"
     },
+
     "FlashNX": {
       "auto_update": false,
-      "title": "FlashNX",
       "author": "Jonathan8520",
-      "category": "emu",
-      "source_url": "https://github.com/Jonathan8520/FlashNX",
-      "license": "MIT",
+      "repository": "Jonathan8520/FlashNX",
+      "asset_pattern": "^FlashNX\\.nro$",
       "version": "2.1.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "description": {
@@ -2349,9 +2373,11 @@
         "binary": "switch/FlashNX/FlashNX.nro",
         "extract_dir": "switch/FlashNX"
       },
+      "title": "FlashNX",
+      "category": "emu",
+      "source_url": "https://github.com/Jonathan8520/FlashNX",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "Jonathan8520/FlashNX",
-      "asset_pattern": "^FlashNX\\.nro$",
       "candidate": {
         "version": "v2.1.2",
         "download": "https://github.com/Jonathan8520/FlashNX/releases/download/v2.1.2/FlashNX.nro",
@@ -2362,13 +2388,12 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "GameLad": {
       "auto_update": false,
-      "title": "GameLad",
       "author": "darkxex",
-      "category": "emu",
-      "source_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
-      "license": "MIT",
+      "repository": "darkxex/GameLad-for-Nintendo-Switch",
+      "asset_pattern": "^GameLad\\.nro$",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/GameLad.png",
       "description": {
@@ -2384,9 +2409,11 @@
         "binary": "switch/GameLad/GameLad.nro",
         "extract_dir": "switch/GameLad"
       },
+      "title": "GameLad",
+      "category": "emu",
+      "source_url": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "darkxex/GameLad-for-Nintendo-Switch",
-      "asset_pattern": "^GameLad\\.nro$",
       "candidate": {
         "version": "1.0",
         "download": "https://github.com/darkxex/GameLad-for-Nintendo-Switch/releases/download/1.0/GameLad.nro",
@@ -2396,13 +2423,12 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "Honeydew": {
       "auto_update": false,
-      "title": "Honeydew",
       "author": "FrcJules",
-      "category": "emu",
-      "source_url": "https://github.com/FrcJules/honeydew",
-      "license": "GPLv3",
+      "repository": "FrcJules/honeydew",
+      "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
       "version": "0.5.1",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Honeydew.png",
       "description": {
@@ -2417,9 +2443,11 @@
         "uninstall_allowed": true,
         "binary": "switch/Honeydew/honeydew.nro"
       },
+      "title": "Honeydew",
+      "category": "emu",
+      "source_url": "https://github.com/FrcJules/honeydew",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "FrcJules/honeydew",
-      "asset_pattern": "^Honeydew-[\\d.]+\\.zip$",
       "candidate": {
         "version": "v0.5.1",
         "download": "https://github.com/FrcJules/honeydew/releases/download/v0.5.1/Honeydew-0.5.1.zip",
@@ -2430,13 +2458,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "J2MENXX": {
       "auto_update": false,
-      "title": "J2meNXX",
       "author": "Tô Quang Thắng",
-      "category": "emu",
-      "source_url": "https://github.com/ToThangGTVT/j2me-nxx",
-      "license": "n/a",
+      "repository": "ToThangGTVT/j2me-nxx",
+      "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
       "version": "0.8.15",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "description": {
@@ -2451,9 +2478,11 @@
         "uninstall_allowed": true,
         "binary": "switch/j2me-nxx.nro"
       },
+      "title": "J2meNXX",
+      "category": "emu",
+      "source_url": "https://github.com/ToThangGTVT/j2me-nxx",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "ToThangGTVT/j2me-nxx",
-      "asset_pattern": "^j2me-nxx-v[\\d.]+\\.zip$",
       "candidate": {
         "version": "v0.8.15",
         "download": "https://github.com/ToThangGTVT/j2me-nxx/releases/download/v0.8.15/j2me-nxx-v0.8.15.zip",
@@ -2464,13 +2493,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "MAME-NX": {
       "auto_update": false,
-      "title": "MAME-NX",
       "author": "lantus",
-      "category": "emu",
-      "source_url": "https://github.com/lantus/mame-nx/releases",
-      "license": "none",
+      "repository": "lantus/mame-nx",
+      "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
       "version": "2.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MAME-NX.png",
       "description": {
@@ -2485,9 +2513,11 @@
         "uninstall_allowed": true,
         "binary": "switch/MAME-NX/mame.nro"
       },
+      "title": "MAME-NX",
+      "category": "emu",
+      "source_url": "https://github.com/lantus/mame-nx/releases",
+      "license": "none",
       "install_ready": false,
-      "repository": "lantus/mame-nx",
-      "asset_pattern": "^mame-nx_r[\\d.]+\\.zip$",
       "candidate": {
         "version": "2.3",
         "download": "https://github.com/lantus/mame-nx/releases/download/2.3/mame-nx_r2.3.zip",
@@ -2497,13 +2527,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "NooDS": {
       "auto_update": false,
-      "title": "NooDS",
       "author": "Hydr8gon",
-      "category": "emu",
-      "source_url": "https://github.com/Hydr8gon/NooDS/releases",
-      "license": "GPLv3",
+      "repository": "Hydr8gon/NooDS",
+      "asset_pattern": "^noods-switch\\.zip$",
       "version": "release",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "description": {
@@ -2518,9 +2547,11 @@
         "uninstall_allowed": true,
         "binary": "switch/noods.nro"
       },
+      "title": "NooDS",
+      "category": "emu",
+      "source_url": "https://github.com/Hydr8gon/NooDS/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Hydr8gon/NooDS",
-      "asset_pattern": "^noods-switch\\.zip$",
       "candidate": {
         "version": "release",
         "download": "https://github.com/Hydr8gon/NooDS/releases/download/release/noods-switch.zip",
@@ -2531,13 +2562,11 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "RetroNX": {
       "auto_update": false,
-      "title": "Retroarch",
       "author": "m4xw, libretro, and more",
-      "category": "emu",
-      "source_url": "https://github.com/libretro/RetroArch/releases",
-      "license": "GPLv3",
+      "repository": "libretro/RetroArch",
       "version": "1.22.1",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
       "description": {
@@ -2552,17 +2581,19 @@
         "uninstall_allowed": true,
         "binary": "switch/retroarch_switch.nro"
       },
+      "title": "Retroarch",
+      "category": "emu",
+      "source_url": "https://github.com/libretro/RetroArch/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "libretro/RetroArch",
       "status": "no_compatible_asset_in_cache"
     },
+
     "SwitchP8": {
       "auto_update": false,
-      "title": "Switch P8",
       "author": "voliva",
-      "category": "emu",
-      "source_url": "https://github.com/voliva/ps4-p8/tree/switch",
-      "license": "MIT",
+      "repository": "voliva/ps4-p8",
+      "asset_pattern": "^switch-p8\\.nro$",
       "version": "0.5.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
       "description": {
@@ -2578,9 +2609,11 @@
         "binary": "switch/SwitchP8/switch-p8.nro",
         "extract_dir": "switch/SwitchP8"
       },
+      "title": "Switch P8",
+      "category": "emu",
+      "source_url": "https://github.com/voliva/ps4-p8/tree/switch",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "voliva/ps4-p8",
-      "asset_pattern": "^switch-p8\\.nro$",
       "candidate": {
         "version": "0.5.0",
         "download": "https://github.com/voliva/ps4-p8/releases/download/0.5.0/switch-p8.nro",
@@ -2591,13 +2624,12 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "TamatoolNX": {
       "auto_update": false,
-      "title": "Tamatool-NX",
       "author": "Avellea",
-      "category": "emu",
-      "source_url": "https://github.com/Avellea/tamatool-nx",
-      "license": "GPLv2",
+      "repository": "Avellea/tamatool-nx",
+      "asset_pattern": "^tamatool-nx\\.zip$",
       "version": "1.0.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/TamatoolNX.png",
       "description": {
@@ -2612,9 +2644,11 @@
         "uninstall_allowed": true,
         "binary": "switch/tamatool-nx/tamatool-nx.nro"
       },
+      "title": "Tamatool-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Avellea/tamatool-nx",
+      "license": "GPLv2",
       "install_ready": false,
-      "repository": "Avellea/tamatool-nx",
-      "asset_pattern": "^tamatool-nx\\.zip$",
       "candidate": {
         "version": "1.0.0",
         "download": "https://github.com/Avellea/tamatool-nx/releases/download/1.0.0/tamatool-nx.zip",
@@ -2624,13 +2658,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "VBA_NEXT": {
       "auto_update": false,
-      "title": "vba-next-switch",
       "author": "RSDuck",
-      "category": "emu",
-      "source_url": "https://github.com/RSDuck/vba-next-switch",
-      "license": ".",
+      "repository": "RSDuck/vba-next-switch",
+      "asset_pattern": "^vba-next\\.zip$",
       "version": "0.7",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/VBA_NEXT.png",
       "description": {
@@ -2645,9 +2678,11 @@
         "uninstall_allowed": true,
         "binary": "switch/VBA_NEXT/vba-next.nro"
       },
+      "title": "vba-next-switch",
+      "category": "emu",
+      "source_url": "https://github.com/RSDuck/vba-next-switch",
+      "license": ".",
       "install_ready": false,
-      "repository": "RSDuck/vba-next-switch",
-      "asset_pattern": "^vba-next\\.zip$",
       "candidate": {
         "version": "0.7",
         "download": "https://github.com/RSDuck/vba-next-switch/releases/download/0.7/vba-next.zip",
@@ -2657,13 +2692,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "Vapor_spec": {
       "auto_update": false,
-      "title": "Vapor Spec",
       "author": "minkcv",
-      "category": "emu",
-      "source_url": "https://github.com/minkcv/vm-switch/releases",
-      "license": "n/a",
+      "repository": "minkcv/vm-switch",
+      "asset_pattern": "^VaporSpecSwitch\\.zip$",
       "version": "1.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vapor_spec.png",
       "description": {
@@ -2678,9 +2712,11 @@
         "uninstall_allowed": true,
         "binary": "switch/vm-switch/vm-switch.nro"
       },
+      "title": "Vapor Spec",
+      "category": "emu",
+      "source_url": "https://github.com/minkcv/vm-switch/releases",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "minkcv/vm-switch",
-      "asset_pattern": "^VaporSpecSwitch\\.zip$",
       "candidate": {
         "version": "1.3",
         "download": "https://github.com/minkcv/vm-switch/releases/download/1.3/VaporSpecSwitch.zip",
@@ -2690,13 +2726,11 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "desmume": {
       "auto_update": false,
-      "title": "DeSmuME-NX",
       "author": "Laproxi MasterFeizz",
-      "category": "emu",
-      "source_url": "https://github.com/Laproxi/DeSmuME-NX/releases",
-      "license": "GPLv2",
+      "repository": "Laproxi/DeSmuME-NX",
       "version": "0.0.3",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/desmume.png",
       "description": {
@@ -2711,17 +2745,17 @@
         "uninstall_allowed": true,
         "binary": "switch/desmume/DeSmuME-NX.nro"
       },
+      "title": "DeSmuME-NX",
+      "category": "emu",
+      "source_url": "https://github.com/Laproxi/DeSmuME-NX/releases",
+      "license": "GPLv2",
       "install_ready": false,
-      "repository": "Laproxi/DeSmuME-NX",
       "status": "no_release_in_cache"
     },
+
     "fceumm": {
       "auto_update": false,
-      "title": "FCEUMM",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/fceumm.png",
       "description": {
@@ -2736,16 +2770,17 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_fceumm.nro"
       },
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-    "gambatte": {
-      "auto_update": false,
-      "title": "Gambatte",
-      "author": "Retroarch",
+      "title": "FCEUMM",
       "category": "emu",
       "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
       "license": "none listed",
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
+
+    "gambatte": {
+      "auto_update": false,
+      "author": "Retroarch",
       "version": "beta 11_03_2018",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gambatte.png",
       "description": {
@@ -2760,16 +2795,18 @@
         "uninstall_allowed": true,
         "binary": "switch/gambatte.nro"
       },
+      "title": "Gambatte",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "gdkgba": {
       "auto_update": false,
-      "title": "gdkGBA",
       "author": "jakibaki",
-      "category": "emu",
-      "source_url": "https://github.com/jakibaki/gdkGBA",
-      "license": "n/a",
+      "repository": "jakibaki/gdkGBA",
       "version": "v9",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gdkgba.png",
       "description": {
@@ -2784,17 +2821,17 @@
         "uninstall_allowed": true,
         "binary": "switch/gdkGBA.nro"
       },
+      "title": "gdkGBA",
+      "category": "emu",
+      "source_url": "https://github.com/jakibaki/gdkGBA",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "jakibaki/gdkGBA",
       "status": "no_release_in_cache"
     },
+
     "gearboy": {
       "auto_update": false,
-      "title": "Gearboy",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/gearboy.png",
       "description": {
@@ -2809,16 +2846,17 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_gearboy.nro"
       },
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-    "genesisgx": {
-      "auto_update": false,
-      "title": "Genesis Plus GX",
-      "author": "Retroarch",
+      "title": "Gearboy",
       "category": "emu",
       "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
       "license": "none listed",
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
+
+    "genesisgx": {
+      "auto_update": false,
+      "author": "Retroarch",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/genesisgx.png",
       "description": {
@@ -2833,16 +2871,17 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_genesisgx.nro"
       },
+      "title": "Genesis Plus GX",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "jaguar": {
       "auto_update": false,
-      "title": "Virtual Jaguar",
       "author": "Natehaxx",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
-      "license": "n/a",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/jaguar.png",
       "description": {
@@ -2857,16 +2896,18 @@
         "uninstall_allowed": true,
         "binary": "switch/Jaguar/Virtual_Jaguar.nro"
       },
+      "title": "Virtual Jaguar",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/page-49",
+      "license": "n/a",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "khedgb": {
       "auto_update": false,
-      "title": "khedgb",
       "author": "jakibaki",
-      "category": "emu",
-      "source_url": "https://github.com/jakibaki/khedgb",
-      "license": "MIT",
+      "repository": "jakibaki/khedgb",
       "version": "1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/khedgb.png",
       "description": {
@@ -2881,17 +2922,19 @@
         "uninstall_allowed": true,
         "binary": "switch/khedgb.nro"
       },
+      "title": "khedgb",
+      "category": "emu",
+      "source_url": "https://github.com/jakibaki/khedgb",
+      "license": "MIT",
       "install_ready": false,
-      "repository": "jakibaki/khedgb",
       "status": "no_release_in_cache"
     },
+
     "laines": {
       "auto_update": false,
-      "title": "LaiNES",
       "author": "Kevoot",
-      "category": "emu",
-      "source_url": "https://github.com/Kevoot/LaiNESwitch",
-      "license": "BSD-2-Clause",
+      "repository": "Kevoot/LaiNESwitch",
+      "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
       "version": "1.4",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/laines.png",
       "description": {
@@ -2906,9 +2949,11 @@
         "uninstall_allowed": true,
         "binary": "switch/LaiNes/LaiNes.nro"
       },
+      "title": "LaiNES",
+      "category": "emu",
+      "source_url": "https://github.com/Kevoot/LaiNESwitch",
+      "license": "BSD-2-Clause",
       "install_ready": false,
-      "repository": "Kevoot/LaiNESwitch",
-      "asset_pattern": "^LaiNESwitch_[\\d.]+\\.7z$",
       "candidate": {
         "version": "1.4",
         "download": "https://github.com/Kevoot/LaiNESwitch/releases/download/1.4/LaiNESwitch_1.4.7z",
@@ -2918,13 +2963,12 @@
       },
       "status": "unsupported_archive_format"
     },
+
     "mGBA": {
       "auto_update": false,
-      "title": "mGBA",
       "author": "endrift",
-      "category": "emu",
-      "source_url": "https://github.com/mgba-emu/mgba/releases",
-      "license": "MPL-2.0",
+      "repository": "mgba-emu/mgba",
+      "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
       "version": "0.10.5",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "description": {
@@ -2939,9 +2983,11 @@
         "uninstall_allowed": true,
         "binary": "switch/mgba.nro"
       },
+      "title": "mGBA",
+      "category": "emu",
+      "source_url": "https://github.com/mgba-emu/mgba/releases",
+      "license": "MPL-2.0",
       "install_ready": false,
-      "repository": "mgba-emu/mgba",
-      "asset_pattern": "^mGBA-[\\d.]+-switch\\.7z$",
       "candidate": {
         "version": "0.10.5",
         "download": "https://github.com/mgba-emu/mgba/releases/download/0.10.5/mGBA-0.10.5-switch.7z",
@@ -2952,13 +2998,10 @@
       },
       "status": "unsupported_archive_format"
     },
+
     "mame2000": {
       "auto_update": false,
-      "title": "MAME 2000",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "very beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2000.png",
       "description": {
@@ -2973,16 +3016,17 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_mame2000.nro"
       },
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-    "mame2003": {
-      "auto_update": false,
-      "title": "MAME",
-      "author": "Retroarch",
+      "title": "MAME 2000",
       "category": "emu",
       "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
       "license": "none listed",
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
+
+    "mame2003": {
+      "auto_update": false,
+      "author": "Retroarch",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mame2003.png",
       "description": {
@@ -2997,16 +3041,19 @@
         "uninstall_allowed": true,
         "binary": "switch/mame2003.nro"
       },
+      "title": "MAME",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "melonDS": {
       "auto_update": false,
-      "title": "melonDS",
       "author": "ArcDelta / Gheoygos / Arisotura / RSDuck / Hydr8gon",
-      "category": "emu",
-      "source_url": "https://github.com/ArcDelta/melonDS",
-      "license": "GPLv3",
+      "repository": "ArcDelta/melonDS",
+      "asset_pattern": "^melonDS\\.nro$",
       "version": "7.2.1",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "description": {
@@ -3022,9 +3069,11 @@
         "binary": "switch/melonds/melonDS.nro",
         "extract_dir": "switch/melonds"
       },
+      "title": "melonDS",
+      "category": "emu",
+      "source_url": "https://github.com/ArcDelta/melonDS",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "ArcDelta/melonDS",
-      "asset_pattern": "^melonDS\\.nro$",
       "candidate": {
         "version": "7.2.1",
         "download": "https://github.com/ArcDelta/melonDS/releases/download/7.2.1/melonDS.nro",
@@ -3035,13 +3084,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "neopop_SDL": {
       "auto_update": false,
-      "title": "neopop-SDL",
       "author": "Nop90",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
-      "license": "N/A",
       "version": "0.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/neopop_SDL.png",
       "description": {
@@ -3056,16 +3102,19 @@
         "uninstall_allowed": true,
         "binary": "switch/neopop-SDL/neopop/neopop.nro"
       },
+      "title": "neopop-SDL",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/release-neopop-sdl-for-switch.499206/#post-7884164",
+      "license": "N/A",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "noies": {
       "auto_update": false,
-      "title": "NoiES",
       "author": "Hydr8gon",
-      "category": "emu",
-      "source_url": "https://github.com/Hydr8gon/NoiES/releases",
-      "license": "GPLv3",
+      "repository": "Hydr8gon/NoiES",
+      "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
       "version": "1.2",
       "description": {
         "en-US": "A noice NES emulator",
@@ -3079,9 +3128,11 @@
         "uninstall_allowed": true,
         "binary": "switch/noies/noies.nro"
       },
+      "title": "NoiES",
+      "category": "emu",
+      "source_url": "https://github.com/Hydr8gon/NoiES/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Hydr8gon/NoiES",
-      "asset_pattern": "^noies-v[\\d.]+-switch\\.zip$",
       "candidate": {
         "version": "v1.2",
         "download": "https://github.com/Hydr8gon/NoiES/releases/download/v1.2/noies-v1.2-switch.zip",
@@ -3091,13 +3142,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "openbor": {
       "auto_update": false,
-      "title": "OpenBor",
       "author": "cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/openbor",
-      "license": "n/a",
+      "repository": "Cpasjuste/openbor",
+      "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
       "version": "3.0.7087-2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/openbor.png",
       "description": {
@@ -3112,9 +3162,11 @@
         "uninstall_allowed": true,
         "binary": "switch/Openbor/OpenBOR.nro"
       },
+      "title": "OpenBor",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/openbor",
+      "license": "n/a",
       "install_ready": false,
-      "repository": "Cpasjuste/openbor",
-      "asset_pattern": "^OpenBOR-[\\d.]+-\\d+_switch\\.zip$",
       "candidate": {
         "version": "v3.0.7087-2",
         "download": "https://github.com/Cpasjuste/openbor/releases/download/v3.0.7087-2/OpenBOR-3.0.7087-2_switch.zip",
@@ -3124,13 +3176,12 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "pFBA": {
       "auto_update": false,
-      "title": "pFBNEO",
       "author": "cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^pfbneo\\.nro$",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pFBA.png",
       "description": {
@@ -3146,9 +3197,11 @@
         "binary": "switch/pfbneo/pfbneo.nro",
         "extract_dir": "switch/pfbneo"
       },
+      "title": "pFBNEO",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^pfbneo\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pfbneo.nro",
@@ -3159,13 +3212,12 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "pNES": {
       "auto_update": false,
-      "title": "pNES",
       "author": "Cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^pnes\\.nro$",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "description": {
@@ -3181,9 +3233,11 @@
         "binary": "switch/pnes/pnes.nro",
         "extract_dir": "switch/pnes"
       },
+      "title": "pNES",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^pnes\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/pnes.nro",
@@ -3194,13 +3248,10 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "picodrive": {
       "auto_update": false,
-      "title": "Picodrive",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "1.1.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/picodrive.png",
       "description": {
@@ -3215,16 +3266,17 @@
         "uninstall_allowed": true,
         "binary": "switch/picodrive.nro"
       },
+      "title": "Picodrive",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "ppsspp": {
       "auto_update": false,
-      "title": "PPSSPP Standalone",
       "author": "m4xw",
-      "category": "emu",
-      "source_url": "https://www.ppsspp.org/legacybuilds/",
-      "license": "GPLv2",
       "version": "1.17.x (Sept 9, 2024)",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "description": {
@@ -3239,16 +3291,19 @@
         "uninstall_allowed": true,
         "binary": "switch/ppsspp/PPSSPP_GL.nro"
       },
+      "title": "PPSSPP Standalone",
+      "category": "emu",
+      "source_url": "https://www.ppsspp.org/legacybuilds/",
+      "license": "GPLv2",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "psnes": {
       "auto_update": false,
-      "title": "pSNES",
       "author": "Cpasjuste",
-      "category": "emu",
-      "source_url": "https://github.com/Cpasjuste/pemu/releases",
-      "license": "GPLv3",
+      "repository": "Cpasjuste/pemu",
+      "asset_pattern": "^psnes\\.nro$",
       "version": "7.2",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "description": {
@@ -3264,9 +3319,11 @@
         "binary": "switch/psnes/psnes.nro",
         "extract_dir": "switch/psnes"
       },
+      "title": "pSNES",
+      "category": "emu",
+      "source_url": "https://github.com/Cpasjuste/pemu/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "Cpasjuste/pemu",
-      "asset_pattern": "^psnes\\.nro$",
       "candidate": {
         "version": "v7.2",
         "download": "https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.nro",
@@ -3277,13 +3334,11 @@
       },
       "status": "raw_candidate_needs_validation"
     },
+
     "scummvm": {
       "auto_update": false,
-      "title": "ScummVM",
       "author": "scummvm",
-      "category": "emu",
-      "source_url": "https://github.com/scummvm/scummvm/releases",
-      "license": "GPLv3",
+      "repository": "scummvm/scummvm",
       "version": "2026.3.0",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/scummvm.png",
       "description": {
@@ -3298,17 +3353,17 @@
         "uninstall_allowed": true,
         "binary": "switch/scummvm/scummvm.nro"
       },
+      "title": "ScummVM",
+      "category": "emu",
+      "source_url": "https://github.com/scummvm/scummvm/releases",
+      "license": "GPLv3",
       "install_ready": false,
-      "repository": "scummvm/scummvm",
       "status": "no_compatible_asset_in_cache"
     },
+
     "snes9x_2010": {
       "auto_update": false,
-      "title": "SNES9x_2010",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/snes9x_2010.png",
       "description": {
@@ -3323,16 +3378,17 @@
         "uninstall_allowed": true,
         "binary": "switch/retroarch_switch.nro"
       },
-      "install_ready": false,
-      "status": "no_github_repository"
-    },
-    "snes9x_2010_nx": {
-      "auto_update": false,
-      "title": "SNES9x_2010_NX",
-      "author": "Retroarch",
+      "title": "SNES9x_2010",
       "category": "emu",
       "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
       "license": "none listed",
+      "install_ready": false,
+      "status": "no_github_repository"
+    },
+
+    "snes9x_2010_nx": {
+      "auto_update": false,
+      "author": "Retroarch",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/snes9x_2010_nx.png",
       "description": {
@@ -3347,16 +3403,19 @@
         "uninstall_allowed": true,
         "binary": "switch/snes9x2010nx/snes9x2010nx.nro"
       },
+      "title": "SNES9x_2010_NX",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     },
+
     "uae4all2": {
       "auto_update": false,
-      "title": "uae4all2",
       "author": "rsn8887",
-      "category": "emu",
-      "source_url": "https://github.com/rsn8887/uae4all2/releases/",
-      "license": "GPLv2",
+      "repository": "rsn8887/uae4all2",
+      "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
       "version": "2.12",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/uae4all2.png",
       "description": {
@@ -3371,9 +3430,11 @@
         "uninstall_allowed": true,
         "binary": "switch/uae4all2/uae4all2.nro"
       },
+      "title": "uae4all2",
+      "category": "emu",
+      "source_url": "https://github.com/rsn8887/uae4all2/releases/",
+      "license": "GPLv2",
       "install_ready": false,
-      "repository": "rsn8887/uae4all2",
-      "asset_pattern": "^uae4all2_[\\d.]+_switch\\.zip$",
       "candidate": {
         "version": "2.12",
         "download": "https://github.com/rsn8887/uae4all2/releases/download/2.12/uae4all2_2.12_switch.zip",
@@ -3383,13 +3444,10 @@
       },
       "status": "zip_layout_needs_validation"
     },
+
     "vba-next": {
       "auto_update": false,
-      "title": "VBA-NEXT",
       "author": "Retroarch",
-      "category": "emu",
-      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
-      "license": "none listed",
       "version": "beta",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/vba-next.png",
       "description": {
@@ -3404,6 +3462,10 @@
         "uninstall_allowed": true,
         "binary": "switch/libretro_vbanext.nro"
       },
+      "title": "VBA-NEXT",
+      "category": "emu",
+      "source_url": "https://gbatemp.net/threads/retroarch-switch.492920/",
+      "license": "none listed",
       "install_ready": false,
       "status": "no_github_repository"
     }
