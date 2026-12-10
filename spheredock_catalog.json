@@ -3671,6 +3671,7 @@
       "repository": "scummvm/scummvm",
       "version": "2026.4.0",
       "download": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-switch.zip",
+      "sha256": "593497decdd70769668b169b25d9cdf6e947c6972c0058eefa490d6ddb70f586",
       "download_count": 0,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/scummvm.png",
       "category": "emu",
