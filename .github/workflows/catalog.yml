@@ -757,16 +757,22 @@ jobs:
                       if not isinstance(component, dict):
                           continue
                       download = component.get('download', '')
-                      if isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com':
-                          continue  # External pins are not GitHub release assets.
-                      repo = component.get('repository')
+                      external = isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com'
+                      if external:
+                          # External packages retain their actual download URL, hash and version.
+                          # Only these two official projects use GitHub release totals.
+                          repo = {'RetroArch': 'libretro/RetroArch', 'scummVM': 'scummvm/scummvm'}.get(key) if group == 'Emulators' else None
+                          if not repo:
+                              continue
+                      else:
+                          repo = component.get('repository')
                       if not isinstance(repo, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
                           missing += 1
                           continue
                       grouped.setdefault(repo.casefold(), (repo, []))[1].append((group, key, component))
               changed = False
               checked = dated = counted = sized = failed = 0
-              for repo, entries in grouped.values():
+              for repo, entries in sorted(grouped.values(), key=lambda item: item[0].casefold() not in ('libretro/retroarch', 'scummvm/scummvm')):
                   try:
                       releases, total = general_release_history(repo, fetch_page)
                       checked += 1
@@ -778,7 +784,11 @@ jobs:
                       print(f'::warning::{repo}: general metadata unchanged: {type(error).__name__}: {error}')
                       continue
                   for group, key, component in entries:
-                      fields, reason = general_metadata_fields(component, releases, total)
+                      download = component.get('download', '')
+                      if group == 'Emulators' and key in ('RetroArch', 'scummVM') and isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com':
+                          fields, reason = {'download_count': total}, 'official GitHub release totals only; external package unchanged'
+                      else:
+                          fields, reason = general_metadata_fields(component, releases, total)
                       dated += 'updated' in fields
                       counted += 'download_count' in fields
                       sized += 'size' in fields
@@ -802,8 +812,8 @@ jobs:
               count = 0
               # Only the full RetroArch Nightly 7z gets the larger allowance;
               # keep this in sync with SphereDock's staged ZIP/extraction caps.
-              max_count = 16384 if seven else 4096
-              max_total = (3584 if seven else 1536)*1024**2
+              max_count = 32768 if seven else 4096
+              max_total = (16384 if seven else 1536)*1024**2
               def member(name, size, kind):
                   nonlocal total, count
                   name = name.replace('\\', '/').removesuffix('/')
