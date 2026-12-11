@@ -154,9 +154,9 @@
       },
       "payloads": {
         "fusee": {
-          "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/fusee.bin",
-          "size": 112288,
-          "sha256": "db98505aa13e53f84db5e32f1c5be6fe14172ac2604f2a88102da685cf565f7a"
+          "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/fusee.bin",
+          "size": 112160,
+          "sha256": "e8b8d926d5b9d68719a60c2ed40de7c0d9564417b366bdabe9975c2af9956d65"
         }
       },
       "install": {
