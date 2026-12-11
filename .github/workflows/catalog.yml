@@ -833,8 +833,8 @@ jobs:
               return changed
 
 
-          def external_archive_files(path, seven=False):
-              import stat, struct, zipfile, ctypes as C, ctypes.util
+          def external_archive_files(path, seven=False, binary_digests=None):
+              import stat, struct, zipfile, hashlib, ctypes as C, ctypes.util
               files = {}
               seen = set()
               total = 0
@@ -909,15 +909,19 @@ jobs:
                           continue
                       if not is_set(e): raise ValueError('Unknown 7z member size')
                       head=b''; written=0
+                      member_hash = (hashlib.sha256() if binary_digests is not None and
+                                     name.casefold().startswith('switch/') and name.casefold().endswith('.nro') else None)
                       while True:
                           n=read(a,buf,len(buf))
                           if n<0: raise ValueError('7z decompression/CRC failure')
                           if not n: break
                           if len(head)<128: head+=(buf.raw[:min(n,128-len(head))])
+                          if member_hash is not None: member_hash.update(buf.raw[:n])
                           written+=n
                           if written>size: raise ValueError('7z member overrun')
                       if written!=size: raise ValueError('7z truncated member')
                       files[name]=(size,head)
+                      if member_hash is not None: binary_digests[name]=member_hash.hexdigest()
               finally:
                   free(a)
               print(f'RetroArch 7z: {count} members, {total} unpacked bytes')
@@ -1034,8 +1038,11 @@ jobs:
                   sha=digest.hexdigest()
                   previous=component.get('sha256') if component.get('download')==url else None
                   if previous and previous.lower()!=sha: raise ValueError('Published SHA256 mismatch')
-                  policy=external_install_policy(key,external_archive_files(package,key=='RetroArch'))
+                  binary_digests={}
+                  policy=external_install_policy(key,external_archive_files(package,key=='RetroArch',binary_digests))
               fields=dict(download=url,size=size,sha256=sha,install_ready=True,install=policy)
+              if key=='RetroArch':
+                  fields['binary_sha256']=binary_digests[policy['binary']]
               if version: fields['version']=version
               if modified: fields['updated']=parsedate_to_datetime(modified).astimezone(timezone.utc).isoformat().replace('+00:00','Z')
               component.update(fields); component.pop('status',None)
@@ -1112,6 +1119,7 @@ jobs:
                   if (component.get('download') == url and component.get('version') == version
                       and component.get('install_ready') is True
                       and re.fullmatch(r'[0-9a-f]{64}', str(component.get('sha256', '')))
+                      and re.fullmatch(r'[0-9a-f]{64}', str(component.get('binary_sha256', '')))
                       and type(component.get('size')) is int and component['size'] > 0):
                       print('RetroArch Nightly: unchanged ' + version)
                       return False
