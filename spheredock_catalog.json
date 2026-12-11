@@ -2266,7 +2266,7 @@
 
   "Emulators": {
     "ARMSX2-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/ARMSX2-nx",
       "asset_pattern": "^armsx2\\-nx\\.nro$",
@@ -2324,7 +2324,7 @@
     },
 
     "Autorun": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "danfromtico",
       "repository": "autorunhq/autorun",
       "asset_pattern": "^autorun-test-build-\\d+\\.zip$",
@@ -2385,7 +2385,7 @@
     },
 
     "AXChip8": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "darkxex",
       "repository": "darkxex/AXChip8",
       "asset_pattern": "^AXChip8\\.nro$",
@@ -2444,7 +2444,7 @@
     },
 
     "Cemu": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/Cemu-nx",
       "asset_pattern": "^cemu\\.nro$",
@@ -2502,7 +2502,7 @@
     },
 
     "CHIP8-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "marice",
       "repository": "Marice/CHIP8-NX",
       "asset_pattern": "^CHIP8-NX-v\\d+(?:\\.\\d+)+\\.zip$",
@@ -2565,7 +2565,7 @@
     },
 
     "D.Smile NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "1timewire1",
       "repository": "1timewire1/D.Smile_nx",
       "asset_pattern": "^dsmile_switch\\.nro$",
@@ -2623,7 +2623,7 @@
     },
 
     "dekopon": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/dekopon",
       "asset_pattern": "^dekopon\\.nro$",
@@ -2681,7 +2681,7 @@
     },
 
     "DeSmuME-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Laproxi MasterFeizz",
       "repository": "Laproxi/DeSmuME-NX",
       "asset_pattern": "^DeSmuME\\-NX\\.nro$",
@@ -2740,7 +2740,7 @@
     },
 
     "Dolphin": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/dolphin-nx",
       "asset_pattern": "^dolphin\\.nro$",
@@ -2798,7 +2798,7 @@
     },
 
     "DraStic DS": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/DrasticDS_nx",
       "asset_pattern": "^DrasticDS\\.nro$",
@@ -2856,7 +2856,7 @@
     },
 
     "DuckStation": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "shooterspps",
       "repository": "shooterspps/duckstation",
       "asset_pattern": "^duckstation_switch_prerelease_\\d+-[0-9a-fA-F]{7,40}-\\d{6}\\.zip$",
@@ -2918,7 +2918,7 @@
     },
 
     "DuckStation-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "JohnJames29",
       "repository": "JohnJames29/duckstation-nx",
       "asset_pattern": "^Duckstation\\-NX\\.7z$",
@@ -2980,7 +2980,7 @@
     },
 
     "FAKE-08": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "jtothebell",
       "repository": "jtothebell/fake-08",
       "asset_pattern": "^FAKE\\-08\\.nro$",
@@ -3039,7 +3039,7 @@
     },
 
     "FlashNX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Jonathan8520",
       "repository": "Jonathan8520/FlashNX",
       "asset_pattern": "^FlashNX\\.nro$",
@@ -3098,7 +3098,7 @@
     },
 
     "Flycast": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "flyinghead",
       "repository": "flyinghead/flycast",
       "asset_pattern": "^flycast-\\d+(?:\\.\\d+)+\\.nro$",
@@ -3156,7 +3156,7 @@
     },
 
     "GameLad": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "darkxex",
       "repository": "darkxex/GameLad-for-Nintendo-Switch",
       "asset_pattern": "^GameLad\\.nro$",
@@ -3276,7 +3276,7 @@
     },
 
     "Hollycast": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "nexus382",
       "repository": "nexus382/Hollycast",
       "asset_pattern": "^\\d+-Hollycast-switch-standalone\\.zip$",
@@ -3344,7 +3344,7 @@
     },
 
     "Honeydew": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "FrcJules",
       "repository": "FrcJules/honeydew",
       "asset_pattern": "^Honeydew-\\d+(?:\\.\\d+)+\\.zip$",
@@ -3407,7 +3407,7 @@
     },
 
     "J2ME": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "MiaouMeowMiaou",
       "repository": "MiaouMeowMiaou/j2me-for-switch",
       "asset_pattern": "^Switch_J2ME\\.zip$",
@@ -3471,7 +3471,7 @@
     },
 
     "J2ME-NXX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "ToThangGTVT",
       "repository": "ToThangGTVT/j2me-nxx",
       "asset_pattern": "^j2me-nxx-v\\d+(?:\\.\\d+)+\\.zip$",
@@ -3595,7 +3595,7 @@
     },
 
     "Kirikiroid2-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Erige005",
       "repository": "Erige005/Kirikiroid2-NX",
       "asset_pattern": "^Kirikiroid2\\-NX\\.nro$",
@@ -3653,7 +3653,7 @@
     },
 
     "LaiNESwitch": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Kevoot",
       "repository": "Kevoot/LaiNESwitch",
       "asset_pattern": "^LaiNESwitch_\\d+(?:\\.\\d+)+\\.7z$",
@@ -3730,7 +3730,7 @@
     },
 
     "mame-nx": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "lantus",
       "repository": "lantus/mame-nx",
       "asset_pattern": "^mame-nx_r\\d+(?:\\.\\d+)+\\.zip$",
@@ -3799,7 +3799,7 @@
     },
 
     "melonDS": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "ArcDelta / Gheoygos / Arisotura / RSDuck / Hydr8gon",
       "repository": "ArcDelta/melonDS",
       "asset_pattern": "^melonDS\\.nro$",
@@ -3858,7 +3858,7 @@
     },
 
     "mGBA": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "endrift",
       "repository": "mgba-emu/mgba",
       "asset_pattern": "^mGBA-\\d+(?:\\.\\d+)+-switch\\.7z$",
@@ -3927,7 +3927,7 @@
     },
 
     "MKXP-Z-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "eonlynx",
       "repository": "eonlynx/mkxp-z-nx",
       "asset_pattern": "^mkxp-z-Switch\\.zip$",
@@ -3989,7 +3989,7 @@
     },
 
     "Model2-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "toniisound",
       "repository": "toniisound/model2-nx",
       "asset_pattern": "^Model2-NX-switch-\\d+(?:\\.\\d+)+\\.zip$",
@@ -4111,7 +4111,7 @@
     },
 
     "NetherSX2": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/NetherSX2_nx",
       "asset_pattern": "^NetherSX2\\.nro$",
@@ -4169,7 +4169,7 @@
     },
 
     "nezumiiruka": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/nezumiiruka",
       "asset_pattern": "^nezumiiruka\\-vulkan\\.nro$",
@@ -4227,7 +4227,7 @@
     },
 
     "NoiES": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Hydr8gon",
       "repository": "Hydr8gon/NoiES",
       "asset_pattern": "^noies-v\\d+(?:\\.\\d+)+-switch\\.zip$",
@@ -4290,7 +4290,7 @@
     },
 
     "NooDS": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Hydr8gon",
       "repository": "Hydr8gon/NooDS",
       "asset_pattern": "^noods-switch\\.zip$",
@@ -4359,7 +4359,7 @@
     },
 
     "OpenBOR": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "cpasjuste",
       "repository": "Cpasjuste/openbor",
       "asset_pattern": "^OpenBOR-\\d+(?:\\.\\d+)+-\\d+_switch\\.zip$",
@@ -4423,7 +4423,7 @@
     },
 
     "pFBNEO": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "cpasjuste",
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^pfbneo\\.nro$",
@@ -4482,7 +4482,7 @@
     },
 
     "pGBA": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Cpasjuste",
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^pgba\\.nro$",
@@ -4540,7 +4540,7 @@
     },
 
     "pGEN": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Cpasjuste",
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^pgen\\.nro$",
@@ -4598,7 +4598,7 @@
     },
 
     "pNES": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Cpasjuste",
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^pnes\\.nro$",
@@ -4657,7 +4657,7 @@
     },
 
     "PPSSPP-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/ppsspp-nx",
       "asset_pattern": "^PPSSPP\\.nro$",
@@ -4715,7 +4715,7 @@
     },
 
     "PPSSPP": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "SirSamael",
       "repository": "SirSamael/ppsspp-switch-community-build",
       "asset_pattern": "^PPSSPP-Switch-\\d+(?:\\.\\d+)+\\.zip$",
@@ -4777,7 +4777,7 @@
     },
 
     "ps4-p8": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "voliva",
       "repository": "voliva/ps4-p8",
       "asset_pattern": "^switch\\-p8\\.nro$",
@@ -4836,7 +4836,7 @@
     },
 
     "pSNES": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Cpasjuste",
       "repository": "Cpasjuste/pemu",
       "asset_pattern": "^psnes\\.nro$",
@@ -4895,7 +4895,7 @@
     },
 
     "raikopon": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Raibatsu",
       "repository": "Raibatsu/raikopon",
       "asset_pattern": "^raikopon\\.nro$",
@@ -5020,7 +5020,7 @@
     },
 
     "scummVM": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "scummvm",
       "repository": "scummvm/scummvm",
       "version": "2026.4.0",
@@ -5082,7 +5082,7 @@
     },
 
     "Supermodel-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "toniisound",
       "repository": "toniisound/supermodel-nx",
       "asset_pattern": "^supermodel\\.nro$",
@@ -5140,7 +5140,7 @@
     },
 
     "System22-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "r4dius",
       "repository": "r4dius/system22-nx",
       "asset_pattern": "^system22-nx-\\d+(?:\\.\\d+)+\\.zip$",
@@ -5204,7 +5204,7 @@
     },
 
     "TamaTool-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Avellea",
       "repository": "Avellea/tamatool-nx",
       "asset_pattern": "^tamatool-nx\\.zip$",
@@ -5267,7 +5267,7 @@
     },
 
     "tico": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "ticohq",
       "repository": "ticohq/tico",
       "asset_pattern": "^tico\\.nro$",
@@ -5325,7 +5325,7 @@
     },
 
     "UAE4ALL2": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "rsn8887",
       "repository": "rsn8887/uae4all2",
       "asset_pattern": "^uae4all2_\\d+(?:\\.\\d+)+_switch\\.zip$",
@@ -5389,7 +5389,7 @@
     },
 
     "UAE4ALL2 HD": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "theheroGAC",
       "repository": "theheroGAC/UAE4ALL2-HD-SWITCH",
       "asset_pattern": "^uae4all2hd\\.nro$",
@@ -5447,7 +5447,7 @@
     },
 
     "VBA-NEXT": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "RSDuck",
       "repository": "RSDuck/vba-next-switch",
       "asset_pattern": "^vba-next\\.zip$",
@@ -5516,7 +5516,7 @@
     },
 
     "Vita3K": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "NaGaa95",
       "repository": "NaGaa95/Vita3K-nx",
       "asset_pattern": "^Vita3K\\.nro$",
@@ -5574,7 +5574,7 @@
     },
 
     "vm-switch": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "minkcv",
       "repository": "minkcv/vm-switch",
       "asset_pattern": "^VaporSpecSwitch\\.zip$",
@@ -5639,7 +5639,7 @@
     },
 
     "YabaSanshiro NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Thorhax",
       "repository": "Thorhax/yabasanshiro-nx",
       "asset_pattern": "^yabasanshiro-nx-\\d+(?:\\.\\d+)+\\.zip$",
@@ -5701,7 +5701,7 @@
     },
 
     "ARMSX2": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "PalindromicBreadLoaf",
       "repository": "PalindromicBreadLoaf/Yadokari",
       "asset_pattern": "^armsx2nx\\.nro$",
@@ -5759,7 +5759,7 @@
     },
 
     "Yokoi Game & Watch": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "1timewire1",
       "repository": "1timewire1/Yokoi_Game_-_Watch_emulator_switch",
       "asset_pattern": "^yokoi_switch\\.nro$",
@@ -15191,7 +15191,7 @@
 
   "Advanced": {
     "bitmap-printer": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "HookedBehemoth",
       "repository": "HookedBehemoth/bitmap-printer",
       "asset_pattern": "^bitmap\\-printer\\.zip$",
@@ -15220,7 +15220,7 @@
     },
 
     "BootSoundNX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "KranKRival",
       "repository": "KranKRival/BootSoundNX",
       "asset_pattern": "^BootSoundNX\\.zip$",
@@ -15266,7 +15266,7 @@
     },
 
     "DNS-MITM_Manager": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "znxDomain",
       "repository": "znxDomain/DNS-MITM_Manager",
       "asset_pattern": "^DNS\\-MITM_Manager\\.zip$",
@@ -15320,14 +15320,14 @@
         "extract_dir": "switch/",
         "archive": {
           "include": [
-            "ebooks/"
+            "switch/ebooks/"
           ]
         }
       }
     },
 
     "fastCFWswitch": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Hartie95",
       "repository": "Hartie95/fastCFWswitch",
       "asset_pattern": "^fastCFWswitch_1\\.3\\.2\\.zip$",
@@ -15356,7 +15356,7 @@
     },
 
     "hid-mitm-plus": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "PaskaPinishkes",
       "repository": "luvvyamy/hid-mitm-plus",
       "asset_pattern": "^hid_mitm_plus_v2a\\.zip$",
@@ -15390,7 +15390,7 @@
     },
 
     "mcp-server": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "FitzQ",
       "repository": "FitzQ/mcp-server",
       "asset_pattern": "^atmosphere\\.zip$",
@@ -15420,7 +15420,7 @@
     },
 
     "QuickNTP": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "nedex",
       "repository": "nedex/QuickNTP",
       "asset_pattern": "^quickntp\\-1\\.6\\.0\\.zip$",
@@ -15450,7 +15450,7 @@
     },
 
     "ShareNX-Overlay": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "HookedBehemoth",
       "repository": "HookedBehemoth/ShareNX-Overlay",
       "asset_pattern": "^ovlShareNX\\.ovl$",
@@ -15480,7 +15480,7 @@
     },
 
     "Snek": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "d3st1nyh4x",
       "repository": "d3st1nyh4x/snek",
       "asset_pattern": "^snek\\.ovl$",
@@ -15510,7 +15510,7 @@
     },
 
     "Switch Notification LED": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Mellow20ne",
       "repository": "Mellow20ne/Switch-Notification-LED",
       "asset_pattern": "^Notification_LED\\.zip$",
@@ -15535,7 +15535,7 @@
         "extract_dir": "switch/",
         "archive": {
           "include": [
-            "Notification_LED/"
+            "switch/Notification_LED/"
           ]
         }
       },
@@ -15543,7 +15543,7 @@
     },
 
     "switch-pl": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "bandithedoge & spaqin",
       "repository": "bandithedoge/switch-pl",
       "asset_pattern": "^switch\\-pl_1\\.6\\.zip$",
@@ -15573,7 +15573,7 @@
     },
 
     "SwitchPresence-Rewritten": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "SunTheCourier",
       "repository": "SunResearchInstitute/SwitchPresence-Rewritten",
       "asset_pattern": "^SwitchPresence\\-Rewritten\\-Manager\\.nro$",
@@ -15603,7 +15603,7 @@
     },
 
     "sys ftpd light": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "cathery",
       "repository": "cathery/sys-ftpd",
       "asset_pattern": "^sys\\-ftpd\\-1\\.0\\.5\\.zip$",
@@ -15632,7 +15632,7 @@
     },
 
     "sys-clk": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "RetroNX Team",
       "repository": "retronx-team/sys-clk",
       "asset_pattern": "^sys\\-clk\\-2\\.0\\.2\\.zip$",
@@ -15667,7 +15667,7 @@
     },
 
     "sys-clk-Overlay": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Sun-Research-University",
       "repository": "SunResearchInstitute/sys-clk-Overlay",
       "asset_pattern": "^sys\\-clk\\-Overlay\\.ovl$",
@@ -15697,7 +15697,7 @@
     },
 
     "sys-hidplus": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "PaskaPinishkes",
       "repository": "luvvyamy/sys-hidplus",
       "asset_pattern": "^sys\\-hidplus\\-1\\.1\\.7z$",
@@ -15760,7 +15760,7 @@
     },
 
     "sys-screenuploader": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "bakatrouble",
       "repository": "bakatrouble/sys-screenuploader",
       "asset_pattern": "^sys\\-screenuploader\\.zip$",
@@ -15790,7 +15790,7 @@
     },
 
     "sys-tune": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "HookedBehemoth",
       "repository": "HookedBehemoth/sys-tune",
       "asset_pattern": "^sys\\-tune\\-2\\.1\\.0\\-2a6c31c\\.zip$",
@@ -15820,7 +15820,7 @@
     },
 
     "SysDVR": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "exelix11",
       "repository": "exelix11/SysDVR",
       "asset_pattern": "^SysDVR\\.zip$",
@@ -15851,7 +15851,7 @@
     },
 
     "Tesla-Menu": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "WerWolv",
       "repository": "WerWolv/Tesla-Menu",
       "asset_pattern": "^ovlmenu\\.zip$",
@@ -15881,7 +15881,7 @@
     },
 
     "TKMM-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Lord Bubbles",
       "repository": "TKMM-Team/TKMM-NX",
       "asset_pattern": "^tkmm\\-nx\\.zip$",
@@ -15911,7 +15911,7 @@
     },
 
     "uLaunch": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "XorTroll",
       "repository": "XorTroll/uLaunch",
       "asset_pattern": "^uLaunch\\.zip$",
@@ -15944,7 +15944,7 @@
 
   "Legacy": {
     "AmiiSwap": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "FuryBaguette",
       "repository": "FuryBaguette/AmiiSwap",
       "asset_pattern": "^AmiiSwap\\-v1\\.0\\.zip$",
@@ -15978,7 +15978,7 @@
     },
 
     "Chocolate Doom": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "lantus",
       "repository": "lantus/chocolate-doom-nx",
       "asset_pattern": "^chocolate\\-doom\\-nx\\-v1\\.02\\.zip$",
@@ -16013,7 +16013,7 @@
     },
 
     "Homebrew SD Setup": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "noahc3",
       "repository": "noahc3/sdsetup-switch",
       "asset_pattern": "^sdsetup\\-switch\\.nro$",
@@ -16077,7 +16077,7 @@
     },
 
     "TicTacToeNX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "lorrdfarquad",
       "repository": "lorrdfarquad/TikTacToeNX",
       "asset_pattern": "^TicTacToeNx\\.nro$",
@@ -16108,7 +16108,7 @@
     },
 
     "SwitchIdent-console": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Joel16",
       "repository": "joel16/SwitchIdent",
       "asset_pattern": "^SwitchIdent_Console\\.nro$",
@@ -16141,7 +16141,7 @@
 
   "Miscellaneous": {
     "Akira": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "xlanor",
       "repository": "chiaki-ng/akira",
       "asset_pattern": "^akira\\.nro$",
@@ -16171,7 +16171,7 @@
     },
 
     "ASCII Star Wars": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "TooTallNate",
       "repository": "TooTallNate/switch-ascii-starwars",
       "asset_pattern": "^ascii\\-starwars\\.nro$",
@@ -16201,7 +16201,7 @@
     },
 
     "AuroraChat for Switch": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "3pm",
       "repository": "Unitendo/aurorachat-switch",
       "asset_pattern": "^aurorachat\\-switch\\.nro$",
@@ -16231,7 +16231,7 @@
     },
 
     "BookReader": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "DigitalVlad",
       "repository": "DigitalVlad/BookReader-for-Nintendo-Switch",
       "asset_pattern": "^BookReader_v2\\.nro$",
@@ -16261,7 +16261,7 @@
     },
 
     "Brew.js": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "XorTroll",
       "repository": "XorTroll/Brew.js",
       "asset_pattern": "^Brew\\.js\\.nro$",
@@ -16291,7 +16291,7 @@
     },
 
     "Brewser": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "natureglass",
       "repository": "natureglass/Brewser",
       "asset_pattern": "^brewser\\.nro$",
@@ -16321,7 +16321,7 @@
     },
 
     "Clock-Time": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "TRY",
       "repository": "selavyn/Clock-Time",
       "asset_pattern": "^clocktime\\.nro$",
@@ -16351,7 +16351,7 @@
     },
 
     "Do u no de wae": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "3096",
       "repository": "3096/wae",
       "asset_pattern": "^wae\\.nro$",
@@ -16414,7 +16414,7 @@
     },
 
     "Donut": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Ted Was Here",
       "repository": "tedlipper/Switch-Ascii-Donut",
       "asset_pattern": "^Donut\\.nro$",
@@ -16444,7 +16444,7 @@
     },
 
     "DVDLogo": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "simontime",
       "repository": "simontime/DVDLogo",
       "asset_pattern": "^DVDLogo\\.nro$",
@@ -16474,7 +16474,7 @@
     },
 
     "EdiZon-Overlay (Original)": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "proferabg, WerWolv",
       "repository": "proferabg/EdiZon-Overlay",
       "asset_pattern": "^ovlEdiZon\\.ovl$",
@@ -16569,7 +16569,7 @@
     },
 
     "GMCA": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "thcolin",
       "repository": "thcolin/gamepad-media-center-aggregator",
       "asset_pattern": "^GMCA\\.nro$",
@@ -16632,7 +16632,7 @@
     },
 
     "Hello Colours!": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Frankie A.",
       "repository": "OkiStuff/hello_colours",
       "asset_pattern": "^hello_colours\\.nro$",
@@ -16662,7 +16662,7 @@
     },
 
     "JoyConMouse": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "KranKRival",
       "repository": "KranKRival/JoyConMouse",
       "asset_pattern": "^JoyConMousePOC\\.zip$",
@@ -16692,7 +16692,7 @@
     },
 
     "Kirikiri - Demo": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "uyjulian",
       "repository": "uyjulian/krkrs",
       "asset_pattern": "^krkrs_demo\\.nro$",
@@ -16722,7 +16722,7 @@
     },
 
     "MTG Life Counter": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "brenzodotdev",
       "repository": "enzo-beltrami/switch-mtg-life-counter",
       "asset_pattern": "^switch\\-mtg\\-life\\-counter\\.nro$",
@@ -16785,7 +16785,7 @@
     },
 
     "NX Plaza - StreetPass": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Insektaure",
       "repository": "Insektaure/NX-Plaza",
       "asset_pattern": "^nx\\-plaza\\.zip$",
@@ -16819,7 +16819,7 @@
     },
 
     "NX-CGOL": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "tbwcjw",
       "repository": "tbwcjw/nxcgol",
       "asset_pattern": "^25\\.06\\.07_00\\.06\\.zip$",
@@ -16853,7 +16853,7 @@
     },
 
     "NX-Duco-Miner": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "tbwcjw",
       "repository": "tbwcjw/nxducominer",
       "asset_pattern": "^25\\.07\\.22_13\\.16\\.zip$",
@@ -16887,7 +16887,7 @@
     },
 
     "nx-laserplayer": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "proconsule",
       "repository": "proconsule/nx-laserplayer",
       "asset_pattern": "^nx\\-laserplayer\\-0\\.0\\.3\\.zip$",
@@ -16917,7 +16917,7 @@
     },
 
     "OpenNOW": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "OpenCloudGaming",
       "repository": "OpenCloudGaming/OpenNOW-Switch",
       "asset_pattern": "^SwitchNOW\\-0\\.0\\.12\\.nro$",
@@ -16947,7 +16947,7 @@
     },
 
     "ParticleFire-NX": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "faithvoid",
       "repository": "faithvoid/ParticleFireNX",
       "asset_pattern": "^ParticleFireNX\\.nro$",
@@ -16977,7 +16977,7 @@
     },
 
     "ShoWiFi": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "vgmoose",
       "repository": "vgmoose/ShoWiFi",
       "asset_pattern": "^ShoWiFi\\.nro$",
@@ -17007,7 +17007,7 @@
     },
 
     "switch-newpipe": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "mirusu400",
       "repository": "mirusu400/switch-newpipe",
       "asset_pattern": "^switch_newpipe\\.nro$",
@@ -17070,7 +17070,7 @@
     },
 
     "SysDVR Overlay": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Hartie95",
       "repository": "Hartie95/sysdvr-overlay",
       "asset_pattern": "^SysDVR\\-Overlay\\-1\\.0\\.15\\.zip$",
@@ -17104,7 +17104,7 @@
     },
 
     "Touch Screen": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Dontwait00",
       "repository": "0d3n3h547v/touch-screen-modified",
       "asset_pattern": "^touch\\-screen\\.nro$",
@@ -17133,7 +17133,7 @@
     },
 
     "UMSDPong": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "Kriperovich",
       "repository": "Kriperovich2/umsdpong-switch",
       "asset_pattern": "^ULTRA\\.MEGA\\.SUPER\\.DUPER\\.PONG\\.nro$",
@@ -17163,7 +17163,7 @@
     },
 
     "VR POC": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "GreenDog72",
       "repository": "GreenDog72/nx-vr",
       "asset_pattern": "^nx\\-vr\\.nro$",
@@ -17193,7 +17193,7 @@
     },
 
     "wiliwili": {
-      "auto_update": false,
+      "auto_update": true,
       "author": "xfangfang",
       "repository": "xfangfang/wiliwili",
       "asset_pattern": "^wiliwili\\-NintendoSwitch\\.zip$",
