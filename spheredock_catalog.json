@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8277691,
+      "download_count": 8277662,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773353,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12446965,
+      "download_count": 12446897,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 802392,
+      "download_count": 802391,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132182,
+      "download_count": 132179,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310261,
+      "download_count": 310259,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -917,7 +917,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34398,
+      "download_count": 34397,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -3107,7 +3107,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 981282,
+      "download_count": 981278,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3867,7 +3867,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16657640,
+      "download_count": 16657598,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -4120,7 +4120,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 43981,
+      "download_count": 43977,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4666,7 +4666,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 7931,
+      "download_count": 7930,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -5276,7 +5276,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 209758,
+      "download_count": 209752,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5525,7 +5525,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32658,
+      "download_count": 32656,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -15383,37 +15383,6 @@
         "binary": "switch/SwitchIdent_Console.nro",
         "extract_dir": "switch"
       }
-    },
-
-    "sys-ftpd": {
-      "auto_update": false,
-      "author": "jakibaki",
-      "repository": "jakibaki/sys-ftpd",
-      "version": "not listed",
-      "download": "https://switch.cdn.fortheusers.org/zips/sys-ftpd.zip",
-      "updated": "2023-08-07",
-      "download_count": 69729,
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/sys-ftpd.png",
-      "category": "legacy",
-      "license": "n/a",
-      "description": {
-        "en-US": "Background FTP server system module",
-        "ko": "백그라운드 FTP 서버 시스템 모듈"
-      },
-      "details": {
-        "en-US": "sys-ftpd is a system module that runs an FTP server in the background.\nIt allows a device on the local network to access files over FTP without keeping a dedicated file-transfer application open.\n\n## Main features\n\n- Background FTP server operation\n- File access and transfer over the local network through an FTP client\n- No separate interactive FTP application required while the module is running\n\n## Connection settings\n\n- Protocol: FTP\n- Host: Console IP address on the local network\n- Port: 5000\n- Authentication: None in the original configuration\n\n## Basic usage\n\n1. Ensure that the system module is running and the console is connected to the local network.\n2. Open an FTP client on another device connected to the same network.\n3. Connect using the console IP address and port 5000.\n4. Use the FTP client to manage accessible files and disconnect when finished.\n\n> [!WARNING]\n> The original configuration does not require authentication, and standard FTP does not encrypt file transfers.\n> Use it only on a trusted private network.\n> Do not expose the FTP port to the public internet.\n\n> [!IMPORTANT]\n> Restart the console after installation or removal to apply the module change.",
-        "ko": "sys-ftpd는 백그라운드에서 FTP 서버를 실행하는 시스템 모듈입니다.\n별도의 파일 전송용 애플리케이션을 계속 실행하지 않아도 로컬 네트워크에 연결된 다른 기기에서 FTP를 통해 파일에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 FTP 서버 실행\n- FTP 클라이언트를 통한 로컬 네트워크 파일 접근 및 전송\n- 시스템 모듈 실행 중 별도의 대화형 FTP 애플리케이션 실행 불필요\n\n## 연결 정보\n\n- 프로토콜: FTP\n- 호스트: 로컬 네트워크에 연결된 본체의 IP 주소\n- 포트: 5000\n- 인증: 원본 설정 기준 사용하지 않음\n\n## 기본 사용 방법\n\n1. 시스템 모듈이 실행 중이며 본체가 로컬 네트워크에 연결되어 있는지 확인합니다.\n2. 같은 네트워크에 연결된 다른 기기에서 FTP 클라이언트를 실행합니다.\n3. 본체의 IP 주소와 포트 5000을 입력하여 연결합니다.\n4. FTP 클라이언트에서 접근 가능한 파일을 관리하고 작업이 끝나면 연결을 종료합니다.\n\n> [!WARNING]\n> 원본 설정은 사용자 인증을 요구하지 않으며 일반 FTP는 파일 전송을 암호화하지 않습니다.\n> 신뢰할 수 있는 개인 네트워크에서만 사용하세요.\n> FTP 포트를 공용 인터넷에 노출하지 마세요.\n\n> [!IMPORTANT]\n> 설치 또는 제거 후 모듈 변경 사항을 적용하려면 본체를 재부팅하세요."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "atmosphere/contents/420000000000000E/exefs.nsp",
-        "archive": {
-          "include": [
-            "atmosphere/contents/420000000000000E/"
-          ]
-        }
-      }
     }
   },
 
@@ -15428,7 +15397,7 @@
       "size": 24559768,
       "sha256": "fce81c2ad30178b5461ef2c928d96e12a2a71cc1b6920289ffd9471cd7d883ea",
       "updated": "2026-12-10T22:11:24Z",
-      "download_count": 62394,
+      "download_count": 62384,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Akira.png",
       "category": "misc",
       "license": "Affero GPLv3",
@@ -15548,7 +15517,7 @@
       "size": 4582438,
       "sha256": "4061a6bb6b2954baa71722665aa1a5929bdb7a70185a32ab4ff1e2f35f1a1993",
       "updated": "2018-07-01T16:55:20Z",
-      "download_count": 1583,
+      "download_count": 1581,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Brewjs.png",
       "category": "misc",
       "license": "MIT",
@@ -15856,7 +15825,7 @@
       "size": 30812313,
       "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
       "updated": "2026-11-19T11:02:50Z",
-      "download_count": 33852,
+      "download_count": 33851,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/GMCA.png",
       "category": "misc",
       "license": "Apache v2",
@@ -15949,7 +15918,7 @@
       "size": 3622704,
       "sha256": "b8f9d04c52899ff8527dc745f7f877fc8fb5dacaa280a12a72b8b709089a8e3e",
       "updated": "2019-09-21T22:33:23Z",
-      "download_count": 166,
+      "download_count": 165,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/JoyConMouse.png",
       "category": "misc",
       "license": "Apache v2",
@@ -16072,7 +16041,7 @@
       "size": 4228951,
       "sha256": "328192641913f899b607e7c2e403eea0c483d6d3f099f5c7fa0fdb857949f804",
       "updated": "2026-09-27T09:46:34Z",
-      "download_count": 210,
+      "download_count": 209,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXPlazaStreetPass.png",
       "category": "misc",
       "license": "GPLv2",
@@ -16106,7 +16075,7 @@
       "size": 133439,
       "sha256": "d30946ee0515154c735edcab8ed586457db6eceb2dab59f620930173a9ac9e6e",
       "updated": "2025-06-07T04:26:55Z",
-      "download_count": 27,
+      "download_count": 26,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXCGOL.png",
       "category": "misc",
       "license": "MIT",
@@ -16140,7 +16109,7 @@
       "size": 418234,
       "sha256": "2f61cf888c7016d004e865898977286fc935314e4b5d0e4bf12786dad9f3eda4",
       "updated": "2025-07-22T17:16:47Z",
-      "download_count": 76,
+      "download_count": 75,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXDucoMiner.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16174,7 +16143,7 @@
       "size": 14052162,
       "sha256": "fdf72399b7d6b7de0caaea9bd8405a7d03af6b57d1d2b83e548ce6f0bf1f7fab",
       "updated": "2026-08-21T08:55:05Z",
-      "download_count": 409,
+      "download_count": 408,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/nxlaserplayer.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16323,7 +16292,7 @@
       "download": "https://github.com/WompaStompa/SwitchStrobe/releases/download/v0.2.1/SwitchStrobe.zip",
       "size": 240129,
       "updated": "2021-09-29T04:59:17Z",
-      "download_count": 278,
+      "download_count": 277,
       "category": "misc",
       "license": "n/a",
       "description": {
@@ -16352,7 +16321,7 @@
       "size": 142767,
       "sha256": "78ab3b3bedee1f79c12eba25f0cf2440cea169cddde942ab59839d99d12ede6c",
       "updated": "2026-02-13T00:35:34Z",
-      "download_count": 11599,
+      "download_count": 11598,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/sysdvr-overlay.png",
       "category": "misc",
       "license": "GPLv2",
@@ -16386,7 +16355,7 @@
       "size": 260293,
       "sha256": "1b5042171de8aaf5755259c79dcf1f0287544497e3059835c509a95cfa50ae6f",
       "updated": "2018-10-25T12:14:40Z",
-      "download_count": 39,
+      "download_count": 38,
       "category": "misc",
       "license": "none",
       "description": {
@@ -16475,7 +16444,7 @@
       "size": 18815897,
       "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
       "updated": "2026-04-25T07:39:58Z",
-      "download_count": 665803,
+      "download_count": 665799,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wiliwili.png",
       "category": "misc",
       "license": "GPLv3",
