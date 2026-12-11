@@ -15189,6 +15189,700 @@
     }
   },
 
+  "Advanced": {
+    "bitmap-printer": {
+      "auto_update": false,
+      "author": "HookedBehemoth",
+      "repository": "HookedBehemoth/bitmap-printer",
+      "asset_pattern": "^bitmap\\-printer\\.zip$",
+      "version": "1.3.0e",
+      "download": "https://github.com/HookedBehemoth/bitmap-printer/releases/download/v1.3.0e/bitmap-printer.zip",
+      "updated": "2024-10-09T23:03:25Z",
+      "category": "advanced",
+      "license": "n/a",
+      "description": {
+        "en-US": "Uncompressed bitmap screenshot system module",
+        "ko": "무압축 비트맵 스크린샷 시스템 모듈"
+      },
+      "details": {
+        "en-US": "Changes screenshot capture from compressed JPEG images to uncompressed RGB bitmaps.\nIt uses a background system module and firmware-specific patches.\n\n## Features\n\n- Capture button integration\n- Uncompressed BMP output\n- Timestamp-based filenames\n\n> [!WARNING]\n> The included patches must match the system firmware.",
+        "ko": "스크린샷을 압축 JPEG 대신 무압축 RGB 비트맵으로 저장합니다.\n백그라운드 시스템 모듈과 펌웨어별 패치를 사용합니다.\n\n## 주요 기능\n\n- 캡처 버튼 연동\n- 무압축 BMP 저장\n- 촬영 시간 기반 파일 이름\n\n> [!WARNING]\n> 포함된 패치는 시스템 펌웨어와 호환되어야 합니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "BootSoundNX": {
+      "auto_update": false,
+      "author": "KranKRival",
+      "repository": "KranKRival/BootSoundNX",
+      "asset_pattern": "^BootSoundNX\\.zip$",
+      "version": "1.1.0",
+      "download": "https://github.com/KranKRival/BootSoundNX/releases/download/1.1.0/BootSoundNX.zip",
+      "updated": "2019-09-18T00:04:20Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/BootSoundNX.png",
+      "category": "advanced",
+      "license": "Apache v2",
+      "description": {
+        "en-US": "Custom boot sound system module",
+        "ko": "사용자 정의 부팅음 시스템 모듈"
+      },
+      "details": {
+        "en-US": "Plays a custom sound during system startup.\nThe sound is supplied as an MP3 file and can be replaced with a preferred audio clip.\n\n## Features\n\n- Startup sound playback\n- Replaceable MP3 audio\n- Background service operation",
+        "ko": "시스템 시작 시 사용자 정의 부팅음을 재생합니다.\nMP3 형식의 사운드를 사용하며 원하는 음원으로 교체할 수 있습니다.\n\n## 주요 기능\n\n- 부팅음 재생\n- MP3 음원 교체\n- 백그라운드 서비스 동작"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "",
+        "archive": {
+          "include": [
+            "bootsoundnx/atmosphere/",
+            "bootsoundnx/config/"
+          ],
+          "rename": [
+            {
+              "from": "bootsoundnx/atmosphere/",
+              "to": "atmosphere/"
+            },
+            {
+              "from": "bootsoundnx/config/",
+              "to": "config/"
+            }
+          ]
+        }
+      }
+    },
+
+    "DNS-MITM_Manager": {
+      "auto_update": false,
+      "author": "znxDomain",
+      "repository": "znxDomain/DNS-MITM_Manager",
+      "asset_pattern": "^DNS\\-MITM_Manager\\.zip$",
+      "version": "0.2.0",
+      "download": "https://github.com/znxDomain/DNS-MITM_Manager/releases/download/0.2.0/DNS-MITM_Manager.zip",
+      "updated": "2023-03-11T02:55:24Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/DNS-MITM_Manager.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "DNS MITM hosts management overlay",
+        "ko": "DNS MITM 호스트 관리 오버레이"
+      },
+      "details": {
+        "en-US": "Provides an overlay for viewing and managing Atmosphère DNS MITM hosts entries.\nEntries can be enabled or disabled individually and the hosts files can be reloaded without restarting the system.\n\n## Features\n\n- Browse hosts files\n- Toggle individual entries\n- Reload DNS MITM configuration\n\n> [!NOTE]\n> Requires a compatible overlay loader.",
+        "ko": "Atmosphère DNS MITM의 호스트 항목을 확인하고 관리하는 오버레이입니다.\n개별 항목을 활성화하거나 비활성화하고 시스템 재부팅 없이 호스트 파일을 다시 불러올 수 있습니다.\n\n## 주요 기능\n\n- 호스트 파일 탐색\n- 개별 항목 활성화 및 비활성화\n- DNS MITM 설정 다시 불러오기\n\n> [!NOTE]\n> 호환되는 오버레이 로더가 필요합니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "Ebooks Collection": {
+      "auto_update": false,
+      "author": "Various Authors",
+      "version": "1.0",
+      "download": "https://switch.cdn.fortheusers.org/zips/ebooks.zip",
+      "updated": "2018-10-20",
+      "download_count": 18425,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/ebooks.png",
+      "category": "advanced",
+      "license": "Gutenberg/Copyleft",
+      "description": {
+        "en-US": "Collection of 62 public-domain and freely licensed ebooks",
+        "ko": "공개 도메인 및 자유 라이선스 전자책 62권 모음"
+      },
+      "details": {
+        "en-US": "A collection of electronic books by various authors.\nThe package consists of book files rather than a standalone application.\nA compatible reader is required to open the files.",
+        "ko": "여러 작가의 전자책을 모아 제공하는 자료 패키지입니다.\n독립 실행 프로그램이 아니라 전자책 파일로 구성되어 있습니다.\n파일을 열려면 호환되는 전자책 리더가 필요합니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/",
+        "archive": {
+          "include": [
+            "ebooks/"
+          ]
+        }
+      }
+    },
+
+    "fastCFWswitch": {
+      "auto_update": false,
+      "author": "Hartie95",
+      "repository": "Hartie95/fastCFWswitch",
+      "asset_pattern": "^fastCFWswitch_1\\.3\\.2\\.zip$",
+      "version": "1.3.2",
+      "download": "https://github.com/Hartie95/fastCFWswitch/releases/download/v1.3.2/fastCFWswitch_1.3.2.zip",
+      "sha256": "5b7ee900fc53feae0229946af73e8eb63df48c2a3aa061e778a2b8aeb426b2fe",
+      "updated": "2025-11-15T23:26:52Z",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Payload and boot configuration switching overlay",
+        "ko": "페이로드 및 부팅 구성 전환 오버레이"
+      },
+      "details": {
+        "en-US": "Offers quick access to configured boot targets through an overlay.\nIt supports rebooting to payloads and compatible hekate boot configurations without navigating the normal shutdown menu.\n\n## Features\n\n- Configurable boot entries\n- Payload selection\n- hekate boot configuration selection\n- Supported USB mass storage boot targets",
+        "ko": "오버레이에서 미리 설정한 부팅 대상으로 빠르게 전환할 수 있습니다.\n일반 종료 메뉴를 거치지 않고 페이로드 및 호환되는 hekate 부팅 구성으로 재부팅할 수 있습니다.\n\n## 주요 기능\n\n- 사용자 정의 부팅 항목\n- 페이로드 선택\n- hekate 부팅 구성 선택\n- 지원되는 USB 대용량 저장 장치 부팅 대상"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "hid-mitm-plus": {
+      "auto_update": false,
+      "author": "PaskaPinishkes",
+      "repository": "luvvyamy/hid-mitm-plus",
+      "asset_pattern": "^hid_mitm_plus_v2a\\.zip$",
+      "version": "PLUS-0.2-ALPHA",
+      "download": "https://github.com/luvvyamy/hid-mitm-plus/releases/download/PLUS-0.2-ALPHA/hid_mitm_plus_v2a.zip",
+      "updated": "2020-04-30T17:09:59Z",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Network controller input system module",
+        "ko": "네트워크 컨트롤러 입력 시스템 모듈"
+      },
+      "details": {
+        "en-US": "A fork of hid-mitm that accepts controller inputs sent from a PC over the network.\nIt is intended for remote play setups and supports multiple virtual controllers.\n\n## Features\n\n- Network-based controller input\n- Multiple virtual controllers\n- Companion PC-side input software\n\n> [!NOTE]\n> Network latency and controller compatibility depend on the environment.",
+        "ko": "PC에서 네트워크로 전달하는 컨트롤러 입력을 처리하는 hid-mitm 포크입니다.\n원격 플레이 환경에서 여러 가상 컨트롤러를 사용할 수 있도록 설계되었습니다.\n\n## 주요 기능\n\n- 네트워크 컨트롤러 입력\n- 여러 가상 컨트롤러\n- PC 측 입력 프로그램 연동\n\n> [!NOTE]\n> 입력 지연과 컨트롤러 호환성은 사용 환경에 따라 달라집니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "",
+        "archive": {
+          "exclude": [
+            "input_pc.py"
+          ]
+        }
+      }
+    },
+
+    "mcp-server": {
+      "auto_update": false,
+      "author": "FitzQ",
+      "repository": "FitzQ/mcp-server",
+      "asset_pattern": "^atmosphere\\.zip$",
+      "version": "1.0.0",
+      "download": "https://github.com/FitzQ/mcp-server/releases/download/1.0.0/atmosphere.zip",
+      "sha256": "5a678a62fed643e5e2176542f5dca4ed5b7736d6217391b59b1916b97b81c483",
+      "updated": "2025-08-06T17:16:25Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/mcpserver.png",
+      "category": "advanced",
+      "license": "n/a",
+      "description": {
+        "en-US": "Model Context Protocol server for console interaction",
+        "ko": "콘솔 상호작용용 Model Context Protocol 서버"
+      },
+      "details": {
+        "en-US": "Provides an MCP server that exposes controller interaction and screen capture capabilities to a compatible client.\nIt runs as a background service.\n\n## Features\n\n- Controller input integration\n- Screen frame capture\n- MCP client connectivity\n\n> [!WARNING]\n> Only expose the service to trusted clients and networks.",
+        "ko": "호환되는 클라이언트에서 컨트롤러 입력 및 화면 캡처 기능을 사용할 수 있도록 MCP 서버를 제공합니다.\n백그라운드 서비스로 실행됩니다.\n\n## 주요 기능\n\n- 컨트롤러 입력 연동\n- 화면 프레임 캡처\n- MCP 클라이언트 연결\n\n> [!WARNING]\n> 신뢰할 수 있는 클라이언트와 네트워크에서만 서비스를 사용하세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "QuickNTP": {
+      "auto_update": false,
+      "author": "nedex",
+      "repository": "nedex/QuickNTP",
+      "asset_pattern": "^quickntp\\-1\\.6\\.0\\.zip$",
+      "version": "1.6.0",
+      "download": "https://github.com/nedex/QuickNTP/releases/download/1.6.0/quickntp-1.6.0.zip",
+      "sha256": "e1ed817553d81b5ab28f8a4df9b2b6c93c6c55d2d4ea74bccc453e404511405e",
+      "updated": "2025-11-29T18:16:05Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/QuickNTP.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Network time synchronization overlay",
+        "ko": "네트워크 시간 동기화 오버레이"
+      },
+      "details": {
+        "en-US": "Synchronizes the system clock using NTP servers.\nIt is useful when the usual time synchronization service is unavailable.\n\n## Features\n\n- NTP time synchronization\n- Multiple time server options\n- Overlay-based controls\n- Optional configuration file",
+        "ko": "NTP 서버를 이용해 시스템 시간을 동기화합니다.\n일반적인 시간 동기화 서비스를 사용할 수 없는 환경에서 유용합니다.\n\n## 주요 기능\n\n- NTP 시간 동기화\n- 여러 시간 서버 지원\n- 오버레이를 통한 조작\n- 선택적 설정 파일"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "ShareNX-Overlay": {
+      "auto_update": false,
+      "author": "HookedBehemoth",
+      "repository": "HookedBehemoth/ShareNX-Overlay",
+      "asset_pattern": "^ovlShareNX\\.ovl$",
+      "version": "1.1.3",
+      "download": "https://github.com/HookedBehemoth/ShareNX-Overlay/releases/download/v1.1.3/ovlShareNX.ovl",
+      "updated": "2020-05-29T19:15:49Z",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Screenshot sharing overlay",
+        "ko": "스크린샷 공유 오버레이"
+      },
+      "details": {
+        "en-US": "Provides an overlay for sharing the most recent screenshot without leaving the current game.\nIt uses configured sharing services and requires a compatible overlay loader.\n\n## Features\n\n- Access the most recent screenshot\n- Share through a configured service\n- In-game overlay operation\n\n> [!NOTE]\n> Check the contents and destination before uploading a screenshot.",
+        "ko": "실행 중인 게임을 종료하지 않고 최근 스크린샷을 공유할 수 있는 오버레이입니다.\n설정된 공유 서비스를 사용하며 호환되는 오버레이 로더가 필요합니다.\n\n## 주요 기능\n\n- 최근 스크린샷 접근\n- 설정된 서비스를 통한 공유\n- 게임 실행 중 오버레이 사용\n\n> [!NOTE]\n> 스크린샷을 업로드하기 전에 내용과 전송 대상을 확인하세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/.overlays",
+        "binary": "switch/.overlays/ovlShareNX.ovl"
+      }
+    },
+
+    "Snek": {
+      "auto_update": false,
+      "author": "d3st1nyh4x",
+      "repository": "d3st1nyh4x/snek",
+      "asset_pattern": "^snek\\.ovl$",
+      "version": "0.8.0",
+      "download": "https://github.com/d3st1nyh4x/snek/releases/download/0.8.0/snek.ovl",
+      "updated": "2020-03-31T18:20:48Z",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Snake arcade game overlay",
+        "ko": "스네이크 아케이드 게임 오버레이"
+      },
+      "details": {
+        "en-US": "A compact Snake-style game that runs inside an overlay.\nGuide the snake to collect food and avoid collisions while improving your score.\n\n## Features\n\n- Classic Snake gameplay\n- High scores\n- Save support",
+        "ko": "오버레이에서 실행되는 소형 스네이크 게임입니다.\n뱀을 조작해 먹이를 모으고 충돌을 피하며 점수를 높일 수 있습니다.\n\n## 주요 기능\n\n- 고전 스네이크 게임 방식\n- 최고 점수 기록\n- 저장 기능"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/.overlays",
+        "binary": "switch/.overlays/snek.ovl"
+      }
+    },
+
+    "Switch Notification LED": {
+      "auto_update": false,
+      "author": "Mellow20ne",
+      "repository": "Mellow20ne/Switch-Notification-LED",
+      "asset_pattern": "^Notification_LED\\.zip$",
+      "version": "1.0",
+      "download": "https://github.com/Mellow20ne/Switch-Notification-LED/releases/download/v1.0/Notification_LED.zip",
+      "updated": "2024-12-12T01:35:54Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/SwitchNotificationLED.png",
+      "category": "advanced",
+      "license": "n/a",
+      "description": {
+        "en-US": "Controller notification LED control",
+        "ko": "컨트롤러 알림 LED 제어"
+      },
+      "details": {
+        "en-US": "Controls the notification LED on connected Joy-Con and compatible Pro Controllers.\nSelect a controller and choose a supported illumination mode.\n\n## Features\n\n- Multiple connected controllers\n- Full brightness\n- Dim brightness\n- Fading illumination",
+        "ko": "연결된 Joy-Con 및 호환 Pro 컨트롤러의 알림 LED를 제어합니다.\n컨트롤러를 선택하고 지원되는 조명 모드를 적용할 수 있습니다.\n\n## 주요 기능\n\n- 여러 연결된 컨트롤러 지원\n- 최대 밝기\n- 낮은 밝기\n- 점진적 밝기 변화"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/",
+        "archive": {
+          "include": [
+            "Notification_LED/"
+          ]
+        }
+      }
+    },
+
+    "switch-pl": {
+      "auto_update": false,
+      "author": "bandithedoge & spaqin",
+      "repository": "bandithedoge/switch-pl",
+      "asset_pattern": "^switch\\-pl_1\\.6\\.zip$",
+      "version": "1.6",
+      "download": "https://github.com/bandithedoge/switch-pl/releases/download/1.6/switch-pl_1.6.zip",
+      "updated": "2021-07-18T12:01:03Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/switch-pl.png",
+      "category": "advanced",
+      "license": "Apache v2",
+      "description": {
+        "en-US": "Polish system interface translation",
+        "ko": "시스템 인터페이스 폴란드어 번역"
+      },
+      "details": {
+        "en-US": "Provides Polish translations for supported system interface text using modified system resources.\nSome system applications and messages are not translated.\n\n> [!WARNING]\n> System resource replacements are firmware-dependent and can cause startup or menu errors if incompatible.",
+        "ko": "시스템 리소스 변경을 통해 지원되는 시스템 인터페이스 문구의 폴란드어 번역을 제공합니다.\n일부 시스템 애플리케이션과 메시지는 번역되지 않습니다.\n\n> [!WARNING]\n> 시스템 리소스 교체는 펌웨어에 의존하며 호환되지 않으면 부팅 또는 메뉴 오류가 발생할 수 있습니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "SwitchPresence-Rewritten": {
+      "auto_update": false,
+      "author": "SunTheCourier",
+      "repository": "SunResearchInstitute/SwitchPresence-Rewritten",
+      "asset_pattern": "^SwitchPresence\\-Rewritten\\-Manager\\.nro$",
+      "version": "1.8.2",
+      "download": "https://github.com/SunResearchInstitute/SwitchPresence-Rewritten/releases/download/v1.8.2/SwitchPresence-Rewritten-Manager.nro",
+      "updated": "2020-07-23T22:10:24Z",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Discord rich presence for current games",
+        "ko": "현재 실행 게임의 Discord 리치 프레즌스 연동"
+      },
+      "details": {
+        "en-US": "Displays the currently running game in Discord through a background service and a companion client.\nThe original release distributes the manager NRO and the sysmodule ZIP separately.\nBoth components must be installed and configured for full functionality.\n\n## Features\n\n- Current game presence\n- Console-side manager\n- Companion client integration",
+        "ko": "백그라운드 서비스 및 연동 클라이언트를 통해 현재 실행 중인 게임을 Discord에 표시합니다.\n원본 릴리즈는 관리자 NRO와 시스템 모듈 ZIP을 별도로 배포합니다.\n전체 기능을 사용하려면 두 구성 요소를 설치하고 설정해야 합니다.\n\n## 주요 기능\n\n- 현재 게임 상태 표시\n- 콘솔 측 관리자\n- 연동 클라이언트 지원"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/SwitchPresence-Rewritten-Manager.nro"
+      }
+    },
+
+    "sys ftpd light": {
+      "auto_update": false,
+      "author": "cathery",
+      "repository": "cathery/sys-ftpd",
+      "asset_pattern": "^sys\\-ftpd\\-1\\.0\\.5\\.zip$",
+      "version": "1.0.5",
+      "download": "https://github.com/cathery/sys-ftpd/releases/download/1.0.5/sys-ftpd-1.0.5.zip",
+      "updated": "2024-11-06T19:12:13Z",
+      "category": "advanced",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Lightweight background FTP server",
+        "ko": "경량 백그라운드 FTP 서버"
+      },
+      "details": {
+        "en-US": "A lightweight FTP server that runs as a background system module.\nIt provides network file access without keeping a foreground application open.\n\n## Features\n\n- Background FTP service\n- SD card file access\n- Configurable service behavior\n\n> [!WARNING]\n> Use only on trusted networks and configure access restrictions where supported.",
+        "ko": "백그라운드 시스템 모듈로 실행되는 경량 FTP 서버입니다.\n전면 애플리케이션을 계속 실행하지 않고도 네트워크를 통해 파일에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 FTP 서비스\n- SD 카드 파일 접근\n- 서비스 동작 설정\n\n> [!WARNING]\n> 신뢰할 수 있는 네트워크에서만 사용하고 지원되는 접근 제한을 설정하세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "sys-clk": {
+      "auto_update": false,
+      "author": "RetroNX Team",
+      "repository": "retronx-team/sys-clk",
+      "asset_pattern": "^sys\\-clk\\-2\\.0\\.2\\.zip$",
+      "version": "2.0.2",
+      "download": "https://github.com/retronx-team/sys-clk/releases/download/2.0.2/sys-clk-2.0.2.zip",
+      "sha256": "e22506d205fa0cda4c491c7d059efdba33a97fdcc910c8b50e5f8727a7925572",
+      "updated": "2026-11-29T15:05:24Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-clk.png",
+      "category": "advanced",
+      "license": "BEER WARE",
+      "description": {
+        "en-US": "Per-application CPU, GPU and memory clock management",
+        "ko": "애플리케이션별 CPU, GPU 및 메모리 클럭 관리"
+      },
+      "details": {
+        "en-US": "A background system module for setting clock frequencies according to the running application and operating mode.\nThe release includes a manager and an overlay for controlling the module.\n\n## Features\n\n- Per-application clock profiles\n- Handheld and docked profiles\n- CPU, GPU and memory frequency settings\n- Manager and overlay controls\n\n> [!WARNING]\n> Avoid running multiple clock management modules together.",
+        "ko": "실행 중인 애플리케이션과 동작 모드에 따라 클럭을 설정하는 백그라운드 시스템 모듈입니다.\n릴리즈에는 모듈 제어를 위한 관리자와 오버레이가 포함됩니다.\n\n## 주요 기능\n\n- 애플리케이션별 클럭 프로필\n- 휴대 및 독 모드 프로필\n- CPU, GPU 및 메모리 클럭 설정\n- 관리자 및 오버레이 조작\n\n> [!WARNING]\n> 여러 클럭 관리 모듈을 동시에 실행하지 마세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "",
+        "archive": {
+          "exclude": [
+            "README.md"
+          ]
+        }
+      }
+    },
+
+    "sys-clk-Overlay": {
+      "auto_update": false,
+      "author": "Sun-Research-University",
+      "repository": "SunResearchInstitute/sys-clk-Overlay",
+      "asset_pattern": "^sys\\-clk\\-Overlay\\.ovl$",
+      "version": "1.1",
+      "download": "https://github.com/SunResearchInstitute/sys-clk-Overlay/releases/download/v1.1/sys-clk-Overlay.ovl",
+      "updated": "2020-03-01T21:45:59Z",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Standalone configuration overlay for sys-clk",
+        "ko": "sys-clk용 독립 설정 오버레이"
+      },
+      "details": {
+        "en-US": "A standalone overlay for viewing and editing sys-clk clock configurations.\nIt requires a compatible sys-clk module and overlay loader.\n\n> [!WARNING]\n> This older overlay can overlap with the overlay included in newer sys-clk packages.",
+        "ko": "sys-clk의 클럭 설정을 확인하고 편집하는 독립 오버레이입니다.\n호환되는 sys-clk 모듈과 오버레이 로더가 필요합니다.\n\n> [!WARNING]\n> 이 구형 오버레이는 최신 sys-clk 패키지에 포함된 오버레이와 중복될 수 있습니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/.overlays",
+        "binary": "switch/.overlays/sys-clk-Overlay.ovl"
+      }
+    },
+
+    "sys-hidplus": {
+      "auto_update": false,
+      "author": "PaskaPinishkes",
+      "repository": "luvvyamy/sys-hidplus",
+      "asset_pattern": "^sys\\-hidplus\\-1\\.1\\.7z$",
+      "version": "1.1",
+      "download": "https://github.com/luvvyamy/sys-hidplus/releases/download/1.1/sys-hidplus-1.1.7z",
+      "updated": "2021-07-29T22:57:40Z",
+      "category": "advanced",
+      "license": "n/a",
+      "description": {
+        "en-US": "Remote gamepad input system module",
+        "ko": "원격 게임패드 입력 시스템 모듈"
+      },
+      "details": {
+        "en-US": "Receives controller inputs from a PC over the network.\nIt supports multiple emulated controllers and is designed for remote play setups.\nThe PC-side script is distributed separately from the console archive.\n\n## Features\n\n- Network input\n- Multiple virtual controllers\n- PC companion script",
+        "ko": "PC의 컨트롤러 입력을 네트워크로 수신합니다.\n원격 플레이 환경에서 여러 에뮬레이트된 컨트롤러를 지원하도록 설계되었습니다.\nPC 측 스크립트는 콘솔용 압축 파일과 별도로 배포됩니다.\n\n## 주요 기능\n\n- 네트워크 입력\n- 여러 가상 컨트롤러\n- PC 연동 스크립트"
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "sys-http": {
+      "auto_update": false,
+      "author": "zaksabeast",
+      "repository": "zaksabeast/sys-http",
+      "asset_pattern": "^sys-http\\.zip$",
+      "version": "0.1.0",
+      "updated": "2020-05-31",
+      "category": "advanced",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "HTTP interface for console information and game state",
+        "ko": "콘솔 정보 및 게임 상태용 HTTP 인터페이스"
+      },
+      "details": {
+        "en-US": "A background system module exposing console and game-state information through HTTP.\nIt is intended for compatible external applications and development integrations.\n\n> [!WARNING]\n> The service is not intended to be exposed to untrusted networks.",
+        "ko": "HTTP를 통해 콘솔 및 게임 상태 정보를 제공하는 백그라운드 시스템 모듈입니다.\n호환되는 외부 애플리케이션 및 개발 연동에 사용하도록 설계되었습니다.\n\n> [!WARNING]\n> 신뢰할 수 없는 네트워크에 서비스를 노출하지 마세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "download": "https://switch.cdn.fortheusers.org/zips/sys-http.zip",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "",
+        "archive": {
+          "include": [
+            "atmosphere/"
+          ]
+        }
+      }
+    },
+
+    "sys-screenuploader": {
+      "auto_update": false,
+      "author": "bakatrouble",
+      "repository": "bakatrouble/sys-screenuploader",
+      "asset_pattern": "^sys\\-screenuploader\\.zip$",
+      "version": "0.0.10",
+      "download": "https://github.com/bakatrouble/sys-screenuploader/releases/download/v0.0.10/sys-screenuploader.zip",
+      "updated": "2020-05-02T08:27:29Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-screenuploader.png",
+      "category": "advanced",
+      "license": "Lesser GPLv3",
+      "description": {
+        "en-US": "Automatic screenshot upload system module",
+        "ko": "자동 스크린샷 업로드 시스템 모듈"
+      },
+      "details": {
+        "en-US": "Runs in the background and uploads captured screenshots to a configured remote service.\nThe service must be set up before use.\n\n## Features\n\n- Automatic screenshot upload\n- Background operation\n- Remote service integration\n\n> [!NOTE]\n> Verify the remote server and consider screenshot privacy before enabling uploads.",
+        "ko": "백그라운드에서 캡처한 스크린샷을 설정된 원격 서비스에 업로드합니다.\n사용하기 전에 서비스를 설정해야 합니다.\n\n## 주요 기능\n\n- 자동 스크린샷 업로드\n- 백그라운드 동작\n- 원격 서비스 연동\n\n> [!NOTE]\n> 업로드를 활성화하기 전에 원격 서버와 스크린샷의 개인정보를 확인하세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "sys-tune": {
+      "auto_update": false,
+      "author": "HookedBehemoth",
+      "repository": "HookedBehemoth/sys-tune",
+      "asset_pattern": "^sys\\-tune\\-2\\.1\\.0\\-2a6c31c\\.zip$",
+      "version": "2.1.0-beta.1",
+      "download": "https://github.com/HookedBehemoth/sys-tune/releases/download/v2.1.0-beta.1/sys-tune-2.1.0-2a6c31c.zip",
+      "sha256": "d53683ba29eeb8771f5cfae546c01cda8136be9f86e09708a15f835e57734d76",
+      "updated": "2025-11-16T18:23:55Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-tune.png",
+      "category": "advanced",
+      "license": "n/a",
+      "description": {
+        "en-US": "Background music player with overlay controls",
+        "ko": "오버레이 제어 백그라운드 음악 플레이어"
+      },
+      "details": {
+        "en-US": "Plays local audio files in the background and provides playback controls through an overlay.\nIt supports common audio formats and music browsing.\n\n## Features\n\n- Background audio playback\n- MP3, FLAC and WAV support\n- Playlist management\n- Playback and volume controls\n\n> [!NOTE]\n> This version is a prerelease. Pause playback before sleep if required.",
+        "ko": "로컬 오디오 파일을 백그라운드에서 재생하고 오버레이로 재생을 제어합니다.\n일반적인 오디오 형식과 음악 탐색을 지원합니다.\n\n## 주요 기능\n\n- 백그라운드 오디오 재생\n- MP3, FLAC 및 WAV 지원\n- 재생 목록 관리\n- 재생 및 음량 제어\n\n> [!NOTE]\n> 이 버전은 프리릴리즈입니다. 필요한 경우 슬립 모드 진입 전에 재생을 일시 정지하세요."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "SysDVR": {
+      "auto_update": false,
+      "author": "exelix11",
+      "repository": "exelix11/SysDVR",
+      "asset_pattern": "^SysDVR\\.zip$",
+      "version": "6.3",
+      "download": "https://github.com/exelix11/SysDVR/releases/download/v6.3/SysDVR.zip",
+      "sha256": "d86b0d5c88b8882d52d477b6a0892bb406b5999d0bb61e2888ec5beb2428db6f",
+      "updated": "2026-02-10T20:43:54Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/SysDVR.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "USB and network game video streaming system module",
+        "ko": "USB 및 네트워크 게임 영상 스트리밍 시스템 모듈"
+      },
+      "details": {
+        "en-US": "Streams supported game video and audio to an external client over USB or the network.\nThe full console package includes configuration controls; platform-specific clients are separate downloads.\n\n## Features\n\n- USB streaming\n- Network streaming\n- Video and audio capture\n- Configuration application\n\n> [!NOTE]\n> Game capture compatibility and the required client depend on the setup.",
+        "ko": "지원되는 게임의 영상과 오디오를 USB 또는 네트워크로 외부 클라이언트에 전송합니다.\n전체 콘솔용 패키지에는 설정 기능이 포함되며 각 플랫폼의 클라이언트는 별도 다운로드입니다.\n\n## 주요 기능\n\n- USB 스트리밍\n- 네트워크 스트리밍\n- 영상 및 오디오 캡처\n- 설정 애플리케이션\n\n> [!NOTE]\n> 게임 캡처 호환성과 필요한 클라이언트는 사용 환경에 따라 다릅니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/SysDVR-conf.nro",
+        "extract_dir": ""
+      }
+    },
+
+    "Tesla-Menu": {
+      "auto_update": false,
+      "author": "WerWolv",
+      "repository": "WerWolv/Tesla-Menu",
+      "asset_pattern": "^ovlmenu\\.zip$",
+      "version": "1.2.3",
+      "download": "https://github.com/WerWolv/Tesla-Menu/releases/download/v1.2.3/ovlmenu.zip",
+      "updated": "2023-05-27T12:55:35Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/Tesla-menu.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Original Tesla overlay menu",
+        "ko": "원본 Tesla 오버레이 메뉴"
+      },
+      "details": {
+        "en-US": "The original menu used by nx-ovlloader to browse and launch installed overlays.\nIt occupies the shared ovlmenu.ovl path.\n\n> [!WARNING]\n> Installing this menu over Ultrahand replaces the active overlay menu.",
+        "ko": "nx-ovlloader에서 설치된 오버레이를 탐색하고 실행하는 원본 메뉴입니다.\n공용 ovlmenu.ovl 경로를 사용합니다.\n\n> [!WARNING]\n> Ultrahand 위에 설치하면 현재 사용 중인 오버레이 메뉴가 교체됩니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "TKMM-NX": {
+      "auto_update": false,
+      "author": "Lord Bubbles",
+      "repository": "TKMM-Team/TKMM-NX",
+      "asset_pattern": "^tkmm\\-nx\\.zip$",
+      "version": "2.2.2",
+      "download": "https://github.com/TKMM-Team/TKMM-NX/releases/download/v2.2.2/tkmm-nx.zip",
+      "sha256": "dfec73c466509f9c20f30f7eb0b1091b22e2dd4835a7abaaf16752f69fe5b9c3",
+      "updated": "2026-11-23T19:43:46Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/TKMM-NX.png",
+      "category": "advanced",
+      "license": "MIT",
+      "description": {
+        "en-US": "Linux-based Tears of the Kingdom mod manager",
+        "ko": "Linux 기반 Tears of the Kingdom 모드 관리자"
+      },
+      "details": {
+        "en-US": "A lightweight Linux environment based on Lakka for running TKMM without a separate PC.\nIt boots through hekate and stores its files on the SD card without requiring a dedicated partition.\n\n## Features\n\n- TKMM mod management\n- Separate boot environment\n- SD card-based installation\n\n> [!NOTE]\n> Uses bootloader and tkmm directories, not a normal NRO installation.",
+        "ko": "별도의 PC 없이 TKMM을 실행하도록 구성된 Lakka 기반 경량 Linux 환경입니다.\nhekate를 통해 부팅하며 전용 파티션 없이 SD 카드에 파일을 저장합니다.\n\n## 주요 기능\n\n- TKMM 모드 관리\n- 독립 부팅 환경\n- SD 카드 기반 설치\n\n> [!NOTE]\n> 일반 NRO 설치가 아니라 bootloader 및 tkmm 디렉터리를 사용합니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": ""
+      }
+    },
+
+    "uLaunch": {
+      "auto_update": false,
+      "author": "XorTroll",
+      "repository": "XorTroll/uLaunch",
+      "asset_pattern": "^uLaunch\\.zip$",
+      "version": "1.2.6",
+      "download": "https://github.com/XorTroll/uLaunch/releases/download/1.2.6/uLaunch.zip",
+      "sha256": "f17a3bbf2736611361cd957b2a94e8968d4035183dc7b0b57f6d5ee68fd5fb22",
+      "updated": "2026-11-15T18:48:37Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/uLaunch.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Open-source replacement HOME menu",
+        "ko": "오픈 소스 HOME 메뉴 대체 프로그램"
+      },
+      "details": {
+        "en-US": "Reimplements the HOME menu with a homebrew-oriented interface and customization features.\nIt includes custom system components and a management application.\n\n## Features\n\n- Launch and manage applications\n- Homebrew integration\n- Custom themes and sounds\n- Folder organization\n- User and system controls\n\n> [!WARNING]\n> The replacement system components must match the firmware.",
+        "ko": "홈브류 중심 인터페이스 및 사용자 정의 기능을 제공하는 HOME 메뉴 재구현 프로그램입니다.\n사용자 정의 시스템 구성 요소와 관리 애플리케이션을 포함합니다.\n\n## 주요 기능\n\n- 애플리케이션 실행 및 관리\n- 홈브류 연동\n- 사용자 정의 테마 및 사운드\n- 폴더 정리\n- 사용자 및 시스템 관리\n\n> [!WARNING]\n> 교체되는 시스템 구성 요소는 펌웨어와 호환되어야 합니다."
+      },
+      "install_ready": false,
+      "status": "pending_advanced_validation",
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/uManager.nro",
+        "extract_dir": ""
+      }
+    }
+  },
+
   "Legacy": {
     "AmiiSwap": {
       "auto_update": false,
