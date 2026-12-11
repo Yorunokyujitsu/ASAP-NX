@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8277041,
+      "download_count": 8277229,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773353,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12445802,
+      "download_count": 12445908,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -245,7 +245,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9538,
+      "download_count": 9540,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 802328,
+      "download_count": 802349,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132148,
+      "download_count": 132159,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310182,
+      "download_count": 310208,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -917,7 +917,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34368,
+      "download_count": 34379,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2275,7 +2275,7 @@
       "size": 134824013,
       "sha256": "d2272a2e7b659f21f455909881813c781f7c3ee34e18dec6f472155a798c3e0e",
       "updated": "2026-12-06T18:02:34Z",
-      "download_count": 525,
+      "download_count": 526,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -2333,7 +2333,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30605,
+      "download_count": 30608,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2453,7 +2453,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21578,
+      "download_count": 21583,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2632,7 +2632,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19779,
+      "download_count": 19784,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2749,7 +2749,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26585,
+      "download_count": 26590,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -2807,7 +2807,7 @@
       "size": 102651377,
       "sha256": "ff203542fcf4901b159344d49e97397cd9ab5310da38a4c8814ffb447f54a4a5",
       "updated": "2026-11-22T21:21:29Z",
-      "download_count": 16967,
+      "download_count": 16970,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "category": "emu",
       "description": {
@@ -2865,7 +2865,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2178,
+      "download_count": 2179,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -3107,7 +3107,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 980939,
+      "download_count": 981058,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3285,7 +3285,7 @@
       "size": 34731491,
       "sha256": "c5ba283208fc7094f4e99b4ccca7291334912522c66d3772a64536250df4e156",
       "updated": "2026-12-06T19:16:38Z",
-      "download_count": 7077,
+      "download_count": 7079,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3808,7 +3808,7 @@
       "size": 3252598,
       "sha256": "aa358df9261f8a7f160060fbaaf8b39c4b1d0a43cb72b608334f32c4cf8aef42",
       "updated": "2025-11-19T01:59:30Z",
-      "download_count": 4201,
+      "download_count": 4202,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3867,7 +3867,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16656290,
+      "download_count": 16656659,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -4120,7 +4120,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 43963,
+      "download_count": 43970,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4299,7 +4299,7 @@
       "size": 2714438,
       "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552",
       "updated": "2026-08-09T19:30:22Z",
-      "download_count": 7397,
+      "download_count": 7403,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4432,7 +4432,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369923,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4491,7 +4491,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369923,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "description": {
@@ -4549,7 +4549,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369923,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "description": {
@@ -4607,7 +4607,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369923,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4666,7 +4666,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 7900,
+      "download_count": 7909,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -4724,7 +4724,7 @@
       "size": 42575790,
       "sha256": "78ae639f28e371260f52dccb05dfd820bc81c8086457a251674e0185922c6297",
       "updated": "2026-08-26T05:30:08Z",
-      "download_count": 12055,
+      "download_count": 12057,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "category": "emu",
       "description": {
@@ -4786,7 +4786,7 @@
       "size": 8492978,
       "sha256": "1359eeceb7ff1d92cccb72f17c3a3ac5aeacf7eb47a19038f130966281568fb9",
       "updated": "2025-10-17T22:14:05Z",
-      "download_count": 594,
+      "download_count": 595,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
       "category": "emu",
       "license": "MIT",
@@ -4845,7 +4845,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369923,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4904,7 +4904,7 @@
       "size": 45934357,
       "sha256": "f790c1d81abf21af6d02cb5b350e254784349695688714a21846fff46eac4b33",
       "updated": "2026-08-18T10:18:59Z",
-      "download_count": 6997,
+      "download_count": 6999,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "category": "emu",
       "description": {
@@ -5275,7 +5275,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 209605,
+      "download_count": 209642,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5524,7 +5524,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32611,
+      "download_count": 32630,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -5825,6 +5825,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/2048_libretro_libnx.nro.zip",
       "size": 8116724,
       "sha256": "55be717183e96f379efe0e43c34aea93a7bbb0a4dea47e3e8289672c7ea5257a",
+      "binary_sha256": "00ff6f72a3b8729029dbf61bf11ba79f3e6370bc7fe2cee5ce42aea2b2823e5b",
       "updated": "2026-12-10T09:24:28Z",
       "category": "retroarch_core",
       "description": {
@@ -5884,6 +5885,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/81_libretro_libnx.nro.zip",
       "size": 8187415,
       "sha256": "a6aaf9b1df24a270e822ac425f132ddb33cbcb2a71dcf813870be59911481718",
+      "binary_sha256": "98177255adc2f5be163ebce4bcf7b19bb428448ae06f0cae5f2abcded2228659",
       "updated": "2026-12-10T07:28:06Z",
       "category": "retroarch_core",
       "description": {
@@ -5943,6 +5945,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/a5200_libretro_libnx.nro.zip",
       "size": 8181957,
       "sha256": "df179c5aa81975169840f6adcff13f4816d836a3dc973e13b938108ff1e40a94",
+      "binary_sha256": "ff9465fe7e5d7d3c9025695026eea0e835be47b92a12bf4c7c2ab4de0413462a",
       "updated": "2026-12-10T06:53:26Z",
       "category": "retroarch_core",
       "description": {
@@ -6002,6 +6005,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/amiarcadia_libretro_libnx.nro.zip",
       "size": 8327155,
       "sha256": "892fcf51a29308d4bc606d4d11e315913362bfbdc729fcee4158f7e4abf24084",
+      "binary_sha256": "0b801d689561a2cde37d18a8acd5e876ebfea89fdc0032684f9ad97dc1d6ebcc",
       "updated": "2026-12-10T05:57:58Z",
       "category": "retroarch_core",
       "description": {
@@ -6061,6 +6065,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/anarch_libretro_libnx.nro.zip",
       "size": 8165284,
       "sha256": "0aa43c67e0edb84cb59b46714f9219ddfecada200549035b75c1333b2357c224",
+      "binary_sha256": "ddc7086c7dd717825db50deeb275f1ebac1bb85a5ec058ca6a37d749c425588e",
       "updated": "2026-12-10T06:22:10Z",
       "category": "retroarch_core",
       "description": {
@@ -6120,6 +6125,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ardens_libretro_libnx.nro.zip",
       "size": 8406003,
       "sha256": "edc186fbbae9f42715acaf3668541313ef3b3ef63842fb9c5f6642f703ccbac2",
+      "binary_sha256": "316bf90a2896fc8b006b9421a39ae08d5e916a7d396286999dd5a29b1e5f5eba",
       "updated": "2026-12-10T06:24:40Z",
       "category": "retroarch_core",
       "description": {
@@ -6179,6 +6185,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/arduous_libretro_libnx.nro.zip",
       "size": 8299063,
       "sha256": "36779dae7f8606a652992ef29df1539256d3dab7e9c413945092f9d18e1c2da1",
+      "binary_sha256": "512ae1451de023f2379f6df5480495659de781a7efc7a90cce3d294ab5d82c5c",
       "updated": "2026-12-10T06:45:54Z",
       "category": "retroarch_core",
       "description": {
@@ -6238,6 +6245,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/atari800_libretro_libnx.nro.zip",
       "size": 8427030,
       "sha256": "7b499e513b005a66ece72855f4727860f0f4b196828111c3dff82a3d378c2bea",
+      "binary_sha256": "4d46088d305126491f0d2ac61d00a68c04b649db3cdfaeeed61ea9ed3ce7c1dc",
       "updated": "2026-12-10T09:05:24Z",
       "category": "retroarch_core",
       "description": {
@@ -6297,6 +6305,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bk_libretro_libnx.nro.zip",
       "size": 8134589,
       "sha256": "066b0c519e5255ac8d519439f0648232f927f59993995f70ef55bcebfb32afa5",
+      "binary_sha256": "d31dc38343127271f55d04eded481f7f5d95f108431a0f0152efdbdacafe948b",
       "updated": "2026-12-10T07:56:18Z",
       "category": "retroarch_core",
       "description": {
@@ -6356,6 +6365,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bluemsx_libretro_libnx.nro.zip",
       "size": 8755496,
       "sha256": "828b69c38ca2bb0ba7867140f27d05c5e2e4f39d09ca2047f0c19004b2a92a07",
+      "binary_sha256": "fae6cd17d276f4d1eac10bcd61331d04ffacf33e16773f31efd0c356373f7baf",
       "updated": "2026-12-10T08:39:58Z",
       "category": "retroarch_core",
       "description": {
@@ -6415,6 +6425,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/boom3_libretro_libnx.nro.zip",
       "size": 11141733,
       "sha256": "4eb6b10f4c3684d2f7603445734dc3330ce9a9b952de6f0894774ef7b55440ef",
+      "binary_sha256": "c96ea85dab9becff6a4a9f9896c705344195f4672860439a7c89dc885ae885ca",
       "updated": "2026-12-10T08:15:22Z",
       "category": "retroarch_core",
       "description": {
@@ -6474,6 +6485,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/boom3_xp_libretro_libnx.nro.zip",
       "size": 8886500,
       "sha256": "7ff0d89d4965f921a85094b8bc4314cb1c580393eb5742b5ea958e38cbf8eded",
+      "binary_sha256": "d8d72a76664792cc97a224c44f6c2197d9a5aaad3a3e386dbd88f8cfe3162e69",
       "updated": "2026-07-04T22:08:08Z",
       "category": "retroarch_core",
       "description": {
@@ -6533,6 +6545,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bsnes_libretro_libnx.nro.zip",
       "size": 8810204,
       "sha256": "09bd5bbc38febf8e5e55e9955e47d3b53893164852702262a447f74fd274727c",
+      "binary_sha256": "43ecf2dfcf7d936ce97d380d2855baf4c59d14916b302c332a429a63579aa995",
       "updated": "2026-12-10T07:05:44Z",
       "category": "retroarch_core",
       "description": {
@@ -6592,6 +6605,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bsnes_hd_beta_libretro_libnx.nro.zip",
       "size": 8688474,
       "sha256": "aec1efd3b6a92815ffe09973afbcac95d1d25dcac5370c3b66d1ceeb00178f6e",
+      "binary_sha256": "7d1997baeb0ab572816842276ede3d388c35ac32abc3800e87a185d9bba664cf",
       "updated": "2026-12-10T07:11:04Z",
       "category": "retroarch_core",
       "description": {
@@ -6651,6 +6665,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cannonball_libretro_libnx.nro.zip",
       "size": 8256025,
       "sha256": "d7df35d1fe6b51afccf5123f8c001ddc3fb49f4763f1b6519669d59d25b2a1ff",
+      "binary_sha256": "588fe9bc85e325223d22a98fd409b71e0c05141673e191464eae8791db5e0cd2",
       "updated": "2026-12-10T08:37:36Z",
       "category": "retroarch_core",
       "description": {
@@ -6710,6 +6725,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cap32_libretro_libnx.nro.zip",
       "size": 8462569,
       "sha256": "c9b8d6aaa170a781f87cbbc4490020715495a43d94e97ee1c72cdfcd1947c931",
+      "binary_sha256": "90927d9bb2d20311cffbf4c6b80d75d9df8b63ddedea9f60ec0c4fe593b13242",
       "updated": "2026-12-10T09:01:10Z",
       "category": "retroarch_core",
       "description": {
@@ -6769,6 +6785,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/chailove_libretro_libnx.nro.zip",
       "size": 9110465,
       "sha256": "e5ed8c81b8b75fcc98ef0b5345cfab121eb434457ed0f2810fb08267cc1dfed8",
+      "binary_sha256": "d4f49ec2aa5d47f57966961d2cc7106a5dfc22ea0250f64905579998acb5f771",
       "updated": "2026-12-10T08:17:46Z",
       "category": "retroarch_core",
       "description": {
@@ -6828,6 +6845,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/clownmdemu_libretro_libnx.nro.zip",
       "size": 8336275,
       "sha256": "a805a9968f6496a317285ea4652306842aa2e3d9a25d9981c867e09e7fe1608f",
+      "binary_sha256": "35fd6d6b36a91830ea464600eef26a7a93826243a1c50f07bd8c7351e5e1b8a9",
       "updated": "2026-12-10T06:21:00Z",
       "category": "retroarch_core",
       "description": {
@@ -6887,6 +6905,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/crocods_libretro_libnx.nro.zip",
       "size": 8310389,
       "sha256": "845ebc0317e2dcd7780c4c0da28c4de64be39865a9f1ec9dcf31ee832b1208c7",
+      "binary_sha256": "1b48538e95fe090aadcfd1ee24b1066620a9a56799f164faa049f8ac3b382987",
       "updated": "2026-12-10T08:34:34Z",
       "category": "retroarch_core",
       "description": {
@@ -6946,6 +6965,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cubspielecom_libretro_libnx.nro.zip",
       "size": 8147772,
       "sha256": "16627bc3c992915f44527dd52d593ca362d1aa83f3eb228b7c36d0d669a0de6e",
+      "binary_sha256": "21ff0a0499866abe38c9e00d29a3f44aa3cbc2699954da74096ed86f17949d86",
       "updated": "2026-12-10T05:11:26Z",
       "category": "retroarch_core",
       "description": {
@@ -7005,6 +7025,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/desmume_libretro_libnx.nro.zip",
       "size": 9065600,
       "sha256": "48c5d6aabfc6034a78c9e68b5385ce557fa02a34a3974027b7c8fd060e6e7209",
+      "binary_sha256": "814c81fe13c40a2dd0d52ee021e132caea94d09a295f750e4652b5944137c6a1",
       "updated": "2026-12-10T08:10:58Z",
       "category": "retroarch_core",
       "description": {
@@ -7064,6 +7085,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dice_libretro_libnx.nro.zip",
       "size": 8490602,
       "sha256": "4167d36a5322810b6e6dd384cb8c0296c42198f0eee0358523a87ba42789c065",
+      "binary_sha256": "4dfd4bc558481fd18242e3a44e76a48ad174ced5cea9a6144204b03f01356da2",
       "updated": "2026-12-10T06:14:30Z",
       "category": "retroarch_core",
       "description": {
@@ -7123,6 +7145,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dinothawr_libretro_libnx.nro.zip",
       "size": 8135173,
       "sha256": "1f74ba0fe5034bdc2f9b4c1034c0215e5d0ac4b73b775b851f7b5203c456b720",
+      "binary_sha256": "6165b9c13d81ddd614b92a6056c69843c240a780fee2d44780efe72b623efcfd",
       "updated": "2026-12-10T08:29:46Z",
       "category": "retroarch_core",
       "description": {
@@ -7182,6 +7205,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_core_libretro_libnx.nro.zip",
       "size": 6103733,
       "sha256": "f6fb146f681f5682c937133f9fc4930acd70715d733fb6b0df6e9766500029c1",
+      "binary_sha256": "887989ce5c88bf84c8347a1e73af7e45d36cf037e319f878fa5f7125447205b3",
       "updated": "2021-03-06T13:36:19Z",
       "category": "retroarch_core",
       "description": {
@@ -7241,6 +7265,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_pure_libretro_libnx.nro.zip",
       "size": 9538139,
       "sha256": "1f2664fc1c75205e1902cc4cb85d6ff0d22569eb49071bdcb36a584474e6eefd",
+      "binary_sha256": "98d923b9beb31ceb719e570ffb873cc3616df1ff1bb602ec27026637399c56d7",
       "updated": "2026-12-10T07:16:48Z",
       "category": "retroarch_core",
       "description": {
@@ -7300,6 +7325,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_svn_libretro_libnx.nro.zip",
       "size": 9314952,
       "sha256": "7e363b15cdbb466de7f086bff74d7c2a37163903e48932ba35235815f81a93ad",
+      "binary_sha256": "e77ca4cccd6f82776fedb5e3b0f337455ae9a38bbdbe04bc2c71da23533e706e",
       "updated": "2026-12-10T08:14:26Z",
       "category": "retroarch_core",
       "description": {
@@ -7359,6 +7385,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/DoubleCherryGB_libretro_libnx.nro.zip",
       "size": 8482641,
       "sha256": "b3ef12ffa6ee88055bad3627abce0113c7dca471be2475f5a29ba762c6e565b1",
+      "binary_sha256": "7f77d59e390ac86d74157320b80ba614702d057449c4413b477d4132ebe1b505",
       "updated": "2026-12-10T18:42:30Z",
       "category": "retroarch_core",
       "description": {
@@ -7418,6 +7445,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/easyrpg_libretro_libnx.nro.zip",
       "size": 11103156,
       "sha256": "30e1ba44d010d6cd8a702b0dc4fac8adddb308e7e514d8b643fa589f73a387dd",
+      "binary_sha256": "05691102aa52b97679d6096b7e706ef852ed05109aa0fb5494b786bc1088fac7",
       "updated": "2025-03-05T15:06:43Z",
       "category": "retroarch_core",
       "description": {
@@ -7477,6 +7505,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ecwolf_libretro_libnx.nro.zip",
       "size": 8818554,
       "sha256": "c167a8611cc233bc2d8e51121050c61a5308c9cc6605d4ecf3118cdd758fc737",
+      "binary_sha256": "2f96065e8e532d3f23af0b7f25cd16f008e1f4e47717d40ec9db95f1950a7825",
       "updated": "2026-12-10T08:49:08Z",
       "category": "retroarch_core",
       "description": {
@@ -7536,6 +7565,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha_libretro_libnx.nro.zip",
       "size": 17006571,
       "sha256": "a5dd557085b848f4e01b27f58f8e4956aec0a281a3c2f845632d64ed528ba8e4",
+      "binary_sha256": "e882cbe37efd430fa1911ec17c84deee3c152f7e5ef03689171ea251e921789f",
       "updated": "2022-10-10T02:06:45Z",
       "category": "retroarch_core",
       "description": {
@@ -7595,6 +7625,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_libretro_libnx.nro.zip",
       "size": 11477128,
       "sha256": "a95b6f1dce16eb1951a2adae7427ece0995e4319487dd0eda6f3eac302c4f642",
+      "binary_sha256": "a1a92c908990f1428e140c72917308746c3fb08fc503f0c39a5945c5632462ee",
       "updated": "2026-12-10T08:45:22Z",
       "category": "retroarch_core",
       "description": {
@@ -7654,6 +7685,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_cps1_libretro_libnx.nro.zip",
       "size": 8435444,
       "sha256": "b9ee24c7b83cb56f64d2306ab6d75e235419510f50a1c07fff5e20b9a7a4af27",
+      "binary_sha256": "8a10e8880d76efc7ee4646c7bd97fdab3527551f322ac65f7e95f599472c6b84",
       "updated": "2026-12-10T08:19:28Z",
       "category": "retroarch_core",
       "description": {
@@ -7713,6 +7745,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_cps2_libretro_libnx.nro.zip",
       "size": 8391235,
       "sha256": "fff32d8d0a15a35e7281de4f3f9dbfd884eab884207caf76f4b8fbd981b84d74",
+      "binary_sha256": "bbc0c84e6f4a1165ce9aecf543b226406a4d0d7481f449d4910cfca3cc0d9b2e",
       "updated": "2026-12-10T08:16:58Z",
       "category": "retroarch_core",
       "description": {
@@ -7772,6 +7805,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_neogeo_libretro_libnx.nro.zip",
       "size": 8490609,
       "sha256": "2a1bd304dbc9c806571229f19ae5575a81841e2e2352bd2aaf725b6f31793396",
+      "binary_sha256": "59dd0696e34377ac0f3cf01dbb55cc40c214c6a062adad918815b4f34a250061",
       "updated": "2026-12-10T07:05:50Z",
       "category": "retroarch_core",
       "description": {
@@ -7831,6 +7865,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbneo_libretro_libnx.nro.zip",
       "size": 23513017,
       "sha256": "5a1ab79e9547fcfd3dff5a452e21571284a720f3fe34b3db8a3ba97839e9d698",
+      "binary_sha256": "e9509c78e2ec0b4aae034c3b546e3cf4223c8d6b218105fdb336234b5e402165",
       "updated": "2026-12-10T22:15:38Z",
       "category": "retroarch_core",
       "description": {
@@ -7890,6 +7925,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fceumm_libretro_libnx.nro.zip",
       "size": 8551973,
       "sha256": "ee7c84062cb78ce05c12d258d219baec0295aab1973a46a25c927bda64027493",
+      "binary_sha256": "858a22dc307872d1205ae7c1c83c5f5bc19e6e2b766e3b95c5fc8250b8c50ed1",
       "updated": "2026-12-10T06:29:24Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/fceumm.png",
       "category": "retroarch_core",
@@ -7950,6 +7986,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/flycast_libretro_libnx.nro.zip",
       "size": 11855833,
       "sha256": "3407cdf849ba6d3a7a693beed4786f5b89767246f3990aa7b5c256318b00eb8d",
+      "binary_sha256": "52aefb168ef4fd903c7ad962a20f2afae2376f3214ea7be3bcd1e752636a2a39",
       "updated": "2026-12-10T07:07:04Z",
       "category": "retroarch_core",
       "description": {
@@ -8009,6 +8046,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fmsx_libretro_libnx.nro.zip",
       "size": 8197455,
       "sha256": "ef3fe26359b6199437b4150d8c87e4969dbfc1ddd42a854e250a3631eadbd653",
+      "binary_sha256": "de09f4b6b9c0a647d1de74f56659726b73b65a031f0bf280f90e66f67e095e80",
       "updated": "2026-12-10T06:57:44Z",
       "category": "retroarch_core",
       "description": {
@@ -8068,6 +8106,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/freechaf_libretro_libnx.nro.zip",
       "size": 8124806,
       "sha256": "66b52f37029aed9abbe95e9bea5555ef8850f2b904a595f1d96e16d0e39eee0d",
+      "binary_sha256": "7790691651a1558b308090290a13ff3c49a266b8cc77b09fd93f2321af1b031c",
       "updated": "2026-12-10T08:33:58Z",
       "category": "retroarch_core",
       "description": {
@@ -8127,6 +8166,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/freeintv_libretro_libnx.nro.zip",
       "size": 8579528,
       "sha256": "be7153201e4eabe5c13b15bb5252ba3ce274cf5fad9b677dcd3ce648bfac0518",
+      "binary_sha256": "7fbf60bca29bb106bef65772989486de1ef0542f06bd9ccfe0a1f8de403d8c60",
       "updated": "2026-12-10T08:32:58Z",
       "category": "retroarch_core",
       "description": {
@@ -8186,6 +8226,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/frodo_libretro_libnx.nro.zip",
       "size": 8244960,
       "sha256": "48cf35e2a9f7d7fea8dd9c137234fe672bec6efa499b95e5c8574c3999355c3c",
+      "binary_sha256": "098a250a56a6f012c9f87ec04b7860cccd5828383385b1f0d5763e8e34621e56",
       "updated": "2026-12-10T08:07:28Z",
       "category": "retroarch_core",
       "description": {
@@ -8245,6 +8286,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fuse_libretro_libnx.nro.zip",
       "size": 8642268,
       "sha256": "638a51952723260211d8f4defbfe8ff0d331e1e17c385e84f6489f8258aafd3c",
+      "binary_sha256": "2a20ded9b3638254e6405b9a3a37df9bdc4e7e0cb6a00b18c9104cb9217ab926",
       "updated": "2026-12-10T07:31:32Z",
       "category": "retroarch_core",
       "description": {
@@ -8304,6 +8346,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gam4980_libretro_libnx.nro.zip",
       "size": 8121684,
       "sha256": "8d717c1014d1b0c44467c2c3d2fb8c3640cbffe92eec963b9a4c34006461106e",
+      "binary_sha256": "789e609fbd5f5c60740e7a47b838d6cbd90412d857aece5803501d075fcc7b89",
       "updated": "2026-12-10T06:05:06Z",
       "category": "retroarch_core",
       "description": {
@@ -8363,6 +8406,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gambatte_libretro_libnx.nro.zip",
       "size": 8369969,
       "sha256": "89c713f925065df05035a393cc66c1a3262be3195eba62eb4c41fad043e8e441",
+      "binary_sha256": "15971d30239f708897ed4245c098d9d4bf5efef85cd324d0c77fceb35a9c949d",
       "updated": "2026-12-10T09:01:36Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gambatte.png",
       "category": "retroarch_core",
@@ -8423,6 +8467,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gametank_libretro_libnx.nro.zip",
       "size": 8125412,
       "sha256": "e9b50099ab91d810ca72e5466e45ff6340e964a5bcd997b8507b20bcd539e5f0",
+      "binary_sha256": "5551f02db34c8c1b86ca8a68e1e9840fe8f94ca8cd515b6bc92c8b68ceec9d2e",
       "updated": "2026-12-10T05:09:14Z",
       "category": "retroarch_core",
       "description": {
@@ -8482,6 +8527,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearboy_libretro_libnx.nro.zip",
       "size": 8429593,
       "sha256": "40d6acde33e2e5408c2034ada712159379c9002636e833480c9e1405d8779dd7",
+      "binary_sha256": "dce5193fa0d00d9558aa67082ff6a27439e26d3b372c5154c61cea5a192eb87f",
       "updated": "2026-12-10T07:26:18Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gearboy.png",
       "category": "retroarch_core",
@@ -8542,6 +8588,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearcoleco_libretro_libnx.nro.zip",
       "size": 8447983,
       "sha256": "fa082a093d3cd7bc1391cf5292e7f2d2efbf7dbe1dad45b9d77bee7dce77df2d",
+      "binary_sha256": "4bd3b0899d7c0912a2e0edcc6ba3825d2211a8bec2ccd30e4ba7046530a70499",
       "updated": "2026-12-10T07:01:40Z",
       "category": "retroarch_core",
       "description": {
@@ -8601,6 +8648,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/geargrafx_libretro_libnx.nro.zip",
       "size": 9123593,
       "sha256": "c2a4f64f7b9e38392e48717d78d295421feb97ecf36a65e04157ba10147a2d10",
+      "binary_sha256": "678c9c36257d6b50499530ed7c63b840c6007ec8d798120331c31a051af4afcb",
       "updated": "2026-12-10T06:31:42Z",
       "category": "retroarch_core",
       "description": {
@@ -8660,6 +8708,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearlynx_libretro_libnx.nro.zip",
       "size": 8510843,
       "sha256": "e51ef7ceb15bd6a5463fb25a68a80d4a5e72d68034a00239f1b2a0230c9ef3cc",
+      "binary_sha256": "9c597c0e87ed95d994c996c8fbf4a0ffcca5de2b72b8c45b32e61d8e9fe3ad4a",
       "updated": "2026-12-10T06:10:38Z",
       "category": "retroarch_core",
       "description": {
@@ -8719,6 +8768,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearsystem_libretro_libnx.nro.zip",
       "size": 8426736,
       "sha256": "824439d3f5e9c6b99324fd867653419ad85710227e8ed6b9bb4bdf75454d7061",
+      "binary_sha256": "467b625e19c8b3d078064ef8e60b399865542caa6d5c05b1ff29758c7ee4a5ce",
       "updated": "2026-12-10T21:20:28Z",
       "category": "retroarch_core",
       "description": {
@@ -8778,6 +8828,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/geartowns_libretro_libnx.nro.zip",
       "size": 9544654,
       "sha256": "d8e2b07dbd4d37a161eab74a606d9435cb128f378822b18bdb0c977c2833a8b6",
+      "binary_sha256": "5fa11625e21781ee98d3aabf801e94d2389972ba339af4c5bb59e188de5a6e01",
       "updated": "2026-12-10T21:13:12Z",
       "category": "retroarch_core",
       "description": {
@@ -8837,6 +8888,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/genesis_plus_gx_libretro_libnx.nro.zip",
       "size": 8878556,
       "sha256": "d68b0f689026d7312bf1f2c2cb6754615b913ff412c4cc631d56fb3f2bfffc6c",
+      "binary_sha256": "70632d8a20fd96851b0b681980fc145b7c60b7ff2b9197b0260f84b5d733e615",
       "updated": "2026-12-10T09:03:02Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/genesisgx.png",
       "category": "retroarch_core",
@@ -8897,6 +8949,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/genesis_plus_gx_wide_libretro_libnx.nro.zip",
       "size": 8765099,
       "sha256": "2a63a1c37588ebfd289039d96bcbb18a002241f7e3d07ce4d54f9a8e34b675e3",
+      "binary_sha256": "86c9655916401a34a5894ae2aeca7c33615eec26cf95ebbc05b6379c4578261e",
       "updated": "2026-12-10T07:16:32Z",
       "category": "retroarch_core",
       "description": {
@@ -8956,6 +9009,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gme_libretro_libnx.nro.zip",
       "size": 8270812,
       "sha256": "5359dca3957ac8fa2d7d5b4d36fe58f48bf43ed6b4c8e433465e50a088793ed6",
+      "binary_sha256": "ddaeb4ff78cd70afa81ac667239f84c23f29dd543438938c96cb7eda5852b6d3",
       "updated": "2026-12-10T08:22:32Z",
       "category": "retroarch_core",
       "description": {
@@ -9015,6 +9069,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gong_libretro_libnx.nro.zip",
       "size": 8104424,
       "sha256": "2c01caea04cb66e980ea3461d24737f6e07dd9996180a49b58ee5b97cb60637c",
+      "binary_sha256": "eae04dd78fa18f64516bc7bdfbc6963e96cf931eef5ff1f6bc851781b7591e91",
       "updated": "2026-12-10T07:02:44Z",
       "category": "retroarch_core",
       "description": {
@@ -9074,6 +9129,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gpsp_libretro_libnx.nro.zip",
       "size": 8339453,
       "sha256": "c7102153749ba2b0047ecbf575dff926c9b5b522adf3f31c7cd84d66afba8391",
+      "binary_sha256": "e7b82816a7388a7f702073e5c8de52cd324d90d4ddedd384bbcbb4d383c5ded0",
       "updated": "2026-12-10T08:46:10Z",
       "category": "retroarch_core",
       "description": {
@@ -9133,6 +9189,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gw_libretro_libnx.nro.zip",
       "size": 8261819,
       "sha256": "009f9dba07abeb49b0883674722439dca38be12076324912fda6af5853047aa1",
+      "binary_sha256": "6a56a7e9c4fb8aadb2da673be89ba78d2664ec2f742098962e72c0ee84186d43",
       "updated": "2026-12-10T07:27:10Z",
       "category": "retroarch_core",
       "description": {
@@ -9192,6 +9249,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/handy_libretro_libnx.nro.zip",
       "size": 8175358,
       "sha256": "14ea3ebe9b52ee91eb4a33a0b42280dff50982dbfe01cbf7d7731174f25c0b34",
+      "binary_sha256": "b6b62d45b5df654b29ef7031afb669e0b87babe16f3fa75b9aadb013d7cf298b",
       "updated": "2026-12-10T08:22:54Z",
       "category": "retroarch_core",
       "description": {
@@ -9251,6 +9309,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hatari_libretro_libnx.nro.zip",
       "size": 11846227,
       "sha256": "22fd41d865d0a4e30ae6783a3a0580c94ba12a13f235eb6fa1388e087aa1e28f",
+      "binary_sha256": "b2f525f4cca9e34fb2783294ebbbec191e33152f1ebf9c7b017ea4990ebc1368",
       "updated": "2026-12-10T08:48:02Z",
       "category": "retroarch_core",
       "description": {
@@ -9310,6 +9369,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hatarib_libretro_libnx.nro.zip",
       "size": 12547585,
       "sha256": "91f3e4058b179753fa6c18e4edf30a08e48a8b97ca13d266aa2165639d0c0046",
+      "binary_sha256": "5e994252441a9ba0082652b51dc79bd276114ffd631333a63abfa30fe699b213",
       "updated": "2026-12-10T06:59:36Z",
       "category": "retroarch_core",
       "description": {
@@ -9369,6 +9429,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/jaxe_libretro_libnx.nro.zip",
       "size": 8112384,
       "sha256": "7cc432b94e117abefb611abda009408e7aeaca409600a4bae61030737be55c43",
+      "binary_sha256": "e77a0def2df043a371a3d2a5a83f77104e68b223b85e6bfbf9a73d42053a8934",
       "updated": "2026-12-10T06:53:28Z",
       "category": "retroarch_core",
       "description": {
@@ -9428,6 +9489,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/jumpnbump_libretro_libnx.nro.zip",
       "size": 8144604,
       "sha256": "0417db40a203c2219cca87f644544433ffaa27c4428d89e041360a0ec5525bee",
+      "binary_sha256": "ca9d371e4099aceb762846d38c70dd11fc59c7e45acc3806256a802462960c09",
       "updated": "2026-12-10T06:46:04Z",
       "category": "retroarch_core",
       "description": {
@@ -9487,6 +9549,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/lowresnx_libretro_libnx.nro.zip",
       "size": 8158191,
       "sha256": "0f6254b4e489342c890c08aa691913dbf6740512cc8eb943620f61f3137277a1",
+      "binary_sha256": "4576489004a24335716b0aea6c9c99a8fc25ba6e4a4519085fadc1bc2dce6773",
       "updated": "2026-12-10T07:11:00Z",
       "category": "retroarch_core",
       "description": {
@@ -9546,6 +9609,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/lutro_libretro_libnx.nro.zip",
       "size": 8458171,
       "sha256": "31c4e49b60a42eee249d5eafb6424333ba085c8ee057f0ad3071e02de0ba6e2e",
+      "binary_sha256": "ac9c89ab4210c898d72bfc695f4b0560627b9b89a8307719f6189b7708fa5428",
       "updated": "2026-12-10T07:08:36Z",
       "category": "retroarch_core",
       "description": {
@@ -9605,6 +9669,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_libretro_libnx.nro.zip",
       "size": 14492786,
       "sha256": "cf90f22b8fe32c2c19d28cb1779715f4fa9434daf18d2dffe87d9ff9a4189f53",
+      "binary_sha256": "e7db94f1a8d2f03131ea110a38511395f9ceadedcab627529da4d1045ef05ef7",
       "updated": "2026-12-10T09:23:20Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2003.png",
       "category": "retroarch_core",
@@ -9665,6 +9730,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2000_libretro_libnx.nro.zip",
       "size": 10644212,
       "sha256": "f7bdd944b0710c8c5c4c0b38155af8c72c820aa97d74530b83cdaa5d2b57005c",
+      "binary_sha256": "2aa8033d42cc478a1297da22b96f8a35535bbd6030dca3df675d21648835b5c9",
       "updated": "2026-12-10T08:32:04Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2000.png",
       "category": "retroarch_core",
@@ -9725,6 +9791,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_midway_libretro_libnx.nro.zip",
       "size": 8720164,
       "sha256": "d267fbcd33be3056eaf1c78e56707c0492b6caf6abbc64c5c9699fa52fec3913",
+      "binary_sha256": "3d088b1f58c064e5a169de427d26853d1fd86ad130ea1bb046092783c176a1c2",
       "updated": "2026-12-10T07:56:30Z",
       "category": "retroarch_core",
       "description": {
@@ -9784,6 +9851,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_plus_libretro_libnx.nro.zip",
       "size": 16105033,
       "sha256": "a0694fe6887f3493c5f7dafb379f83ff1921458a506ca39fbcbb51bd93bd9563",
+      "binary_sha256": "32ff395b4155e4eb8737f38e8e7b9abd0867dcd5d56c1f5e2df110120c7a5356",
       "updated": "2026-12-10T09:48:58Z",
       "category": "retroarch_core",
       "description": {
@@ -9843,6 +9911,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_lynx_libretro_libnx.nro.zip",
       "size": 8173603,
       "sha256": "4aa2ce8c47751dfbff2a89a0b35c29df8a5563bf651a0e673178176560a44708",
+      "binary_sha256": "2f72970105f0a4abf9d2b98a0f767f9599f0ec3d411d914c78cb1df31b68aa98",
       "updated": "2026-12-10T08:12:12Z",
       "category": "retroarch_core",
       "description": {
@@ -9902,6 +9971,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_ngp_libretro_libnx.nro.zip",
       "size": 8179630,
       "sha256": "03c6ed3b533fdf1593ecfcb8989a264bccc47c897e4edf786eacac5eba21e5a6",
+      "binary_sha256": "c674895e44106abe328992e71b1c42f9e709b5f020dc0a416ef06be5627e080a",
       "updated": "2026-12-10T09:17:28Z",
       "category": "retroarch_core",
       "description": {
@@ -9961,6 +10031,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pce_libretro_libnx.nro.zip",
       "size": 8598324,
       "sha256": "f188a1965df34020ad5fa3aa1d558ae10aac4962fd1836d7d6fd5c4598a3d4ba",
+      "binary_sha256": "b7e3a586e551f975ec1800803ee6375a7aef2d15f25908b13181be470812d982",
       "updated": "2026-12-10T06:13:22Z",
       "category": "retroarch_core",
       "description": {
@@ -10020,6 +10091,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pce_fast_libretro_libnx.nro.zip",
       "size": 8541385,
       "sha256": "81add7db5f6e49b3b549ac3812cab6d2dea6b558ecc090b47720521ec51b952c",
+      "binary_sha256": "ced399ac13f1499ec72d84a156ae4e9b7d7c141e96b8127252f7f44da8b5433e",
       "updated": "2026-12-10T09:19:16Z",
       "category": "retroarch_core",
       "description": {
@@ -10079,6 +10151,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pcfx_libretro_libnx.nro.zip",
       "size": 8399521,
       "sha256": "b041431e2fd78c66d297ee5e53bcb30d3fbf2805be9031c011dfe67d0b991100",
+      "binary_sha256": "4eb7f39b499e7e8d546ff64b8dd245364d4b5bc8e9358bce29586af885e3277e",
       "updated": "2026-12-10T06:43:00Z",
       "category": "retroarch_core",
       "description": {
@@ -10138,6 +10211,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_supafaust_libretro_libnx.nro.zip",
       "size": 8663510,
       "sha256": "31c10ae2140765ecf19de6ee66a27460ea1a46d61e79ca3a987ba3d6419c1d2a",
+      "binary_sha256": "68bef7be5c1c149cc329d25e732724095195bfb444cf271347f3c543d30add3a",
       "updated": "2026-12-10T09:05:26Z",
       "category": "retroarch_core",
       "description": {
@@ -10197,6 +10271,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_supergrafx_libretro_libnx.nro.zip",
       "size": 8376758,
       "sha256": "6a63d8e3523d2c6f69081eb7ae4466ca422c5089f43cbdb9762a03964305c6b8",
+      "binary_sha256": "144313b38a1c838574ee7c50129b91ce1e99afca5a2bf64db9cefcaa5248c76a",
       "updated": "2026-12-10T09:06:18Z",
       "category": "retroarch_core",
       "description": {
@@ -10256,6 +10331,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_vb_libretro_libnx.nro.zip",
       "size": 8169790,
       "sha256": "0f52e730ffdf49d632e79b756dda76996dd9dd3a1abaede22c70c2b46ae4eb94",
+      "binary_sha256": "3b95e311c4582e8cc7f2c55bfc11af5b4021ff059c2ba371a19231313ed68fc9",
       "updated": "2026-12-10T09:11:50Z",
       "category": "retroarch_core",
       "description": {
@@ -10315,6 +10391,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_wswan_libretro_libnx.nro.zip",
       "size": 8222347,
       "sha256": "4345e0391bb585bc950a4b55a7a6de6b60d71fa2be15a28697243faaddb6cf8b",
+      "binary_sha256": "cab9d4c7b80a0108a938740d1394f5a1aab57fa9892d7c6fd58b84f5acbc4752",
       "updated": "2026-12-10T09:16:32Z",
       "category": "retroarch_core",
       "description": {
@@ -10374,6 +10451,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/melonds_libretro_libnx.nro.zip",
       "size": 8686208,
       "sha256": "1ba816c50dce0af38c4ef3a264fb02428797dcf19b5d554e80c8de1b1124f9d9",
+      "binary_sha256": "42fd189a296755a8a2317ef39573c012ee8c9c9b4270c46ec719518ca949e605",
       "updated": "2026-12-10T09:17:04Z",
       "category": "retroarch_core",
       "description": {
@@ -10433,6 +10511,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen_libretro_libnx.nro.zip",
       "size": 9209525,
       "sha256": "dc67b1b4cf37b3a0987fca68390ed1b2ff3da437ca303544fb612538fa3a6e09",
+      "binary_sha256": "a4f88c2fa3a762839b4f0b4d09637d0dcb93d4cf1fbb59c2a7c36e75163f19f8",
       "updated": "2026-12-10T09:17:18Z",
       "category": "retroarch_core",
       "description": {
@@ -10492,6 +10571,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen-s_libretro_libnx.nro.zip",
       "size": 8984434,
       "sha256": "15de00a71cf175231643216ef480a8a8036c69688b68896ab731ae44b84abdbd",
+      "binary_sha256": "e35cae8216aaec556897f6527f6c0b8e0ffc93d3105a8982717dfe8ed0e6b1c1",
       "updated": "2026-12-10T09:08:18Z",
       "category": "retroarch_core",
       "description": {
@@ -10551,6 +10631,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen2_libretro_libnx.nro.zip",
       "size": 11593292,
       "sha256": "b66eded31dd226e40915dc2dc8c5338c3da65dda5c809dab99119c6e40d96b1b",
+      "binary_sha256": "9c2f39538699641bba592a9eedf015ee04b09b6d31b3d0332f2a27eccaa24516",
       "updated": "2026-12-10T05:56:16Z",
       "category": "retroarch_core",
       "description": {
@@ -10610,6 +10691,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesens_libretro_libnx.nro.zip",
       "size": 5556588,
       "sha256": "464b07e33c36f61dae6b7e2f8b389ad172c5f76676023cb576264dad1ff65720",
+      "binary_sha256": "a39f9a3acecdce2de62ae8f57e391abbb724632a9f7d39e230a8cdd8dd092b5b",
       "updated": "2021-01-03T02:03:19Z",
       "category": "retroarch_core",
       "description": {
@@ -10669,6 +10751,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mgba_libretro_libnx.nro.zip",
       "size": 8510423,
       "sha256": "7c1f37caa0c42e4d0e065f2ea5389f963d2009b499b38ef8663a6e7c4aac3a78",
+      "binary_sha256": "a347f11db57183d4b50b2444f1d9f422bbf7d9998017c8605708cd594f213eca",
       "updated": "2026-12-10T07:49:20Z",
       "category": "retroarch_core",
       "description": {
@@ -10728,6 +10811,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/minivmac_libretro_libnx.nro.zip",
       "size": 8289231,
       "sha256": "815e60f6485a58c0943892054522465694bf4ad87610f25a3e045b1992f0ffa5",
+      "binary_sha256": "1c72213452411c1d5f198583fa354dd328732c24e9211ca9a17131ad9b8930ee",
       "updated": "2026-12-10T08:09:34Z",
       "category": "retroarch_core",
       "description": {
@@ -10787,6 +10871,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mojozork_libretro_libnx.nro.zip",
       "size": 8133643,
       "sha256": "8604ecfc889207af3902d0f84a29da049105b806499667d146081f429240fc16",
+      "binary_sha256": "7f370bd149f7fb55c24014c619f2038307f226c9d5a21b3a1d14dedef6730a19",
       "updated": "2026-12-10T06:40:04Z",
       "category": "retroarch_core",
       "description": {
@@ -10846,6 +10931,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mrboom_libretro_libnx.nro.zip",
       "size": 11529351,
       "sha256": "61aa628e91169ac203c976eb329fde1df706712414e06c608412128e3397aad3",
+      "binary_sha256": "8dcf2dcc5557517bedddfc50018ab6c8dd0bc594e8c3c7597680496be3bf3d31",
       "updated": "2026-12-10T08:39:54Z",
       "category": "retroarch_core",
       "description": {
@@ -10905,6 +10991,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mu_libretro_libnx.nro.zip",
       "size": 8230990,
       "sha256": "90f215e9b592f33b805ebffdb8e3e27828c12b62b54c8bb1886cc85ba8591deb",
+      "binary_sha256": "16b0a745df24a399eddf99fa3aa891ea6e961483555c15228a5a6055eb80f6da",
       "updated": "2026-12-10T07:41:16Z",
       "category": "retroarch_core",
       "description": {
@@ -10964,6 +11051,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mupen64plus_next_libretro_libnx.nro.zip",
       "size": 10049980,
       "sha256": "2ab3d52341bb690e585ef54d6f2100935be2fafef5ad1aab8dbc6521b48769f7",
+      "binary_sha256": "f3fda2125b5e252b7bf0027e02c2fb6568c28247cf6ee10b35813a637895b9ad",
       "updated": "2026-12-10T09:33:16Z",
       "category": "retroarch_core",
       "description": {
@@ -11023,6 +11111,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/neocd_libretro_libnx.nro.zip",
       "size": 8546736,
       "sha256": "cc4cabee906fbfc7dd4b5bb1d9f877b4efac567daa0687e4ba51d1df7338581b",
+      "binary_sha256": "edf42f1e214944e366ed482321e45933c9c9e9fd15aeea09025fc516033a54b7",
       "updated": "2026-12-10T09:04:02Z",
       "category": "retroarch_core",
       "description": {
@@ -11082,6 +11171,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nestopia_libretro_libnx.nro.zip",
       "size": 8878006,
       "sha256": "b4df9b7c6a63572f87b9bf6863d98f70a42d33868f069e7dc2229d173b8e9542",
+      "binary_sha256": "db1bd1e2594bab1ca4c320af12dde79d143abad294bcc58fbbc052d102ac692e",
       "updated": "2026-12-10T08:47:10Z",
       "category": "retroarch_core",
       "description": {
@@ -11141,6 +11231,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/np2kai_libretro_libnx.nro.zip",
       "size": 8691168,
       "sha256": "492d576a567f45f5a1ce51f0f977f6aa4eb63a8e0d19cdf254118d45f8b0f856",
+      "binary_sha256": "6334caedceaae7768fc3779123d793918dacf29e8bc48960e3f203b41f23141a",
       "updated": "2026-12-10T07:52:58Z",
       "category": "retroarch_core",
       "description": {
@@ -11200,6 +11291,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/numero_libretro_libnx.nro.zip",
       "size": 8570591,
       "sha256": "52b619d2a36b9a3292a6818ec255cfb565b90a3d76d49492e1c75181e4446bb3",
+      "binary_sha256": "b6e9bbacbf51a9615d5cc3515216f129c2e5a95143d11a1a48a3c9218cdc407e",
       "updated": "2026-12-10T06:42:22Z",
       "category": "retroarch_core",
       "description": {
@@ -11259,6 +11351,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nxengine_libretro_libnx.nro.zip",
       "size": 8277245,
       "sha256": "1a65f0d9636f6a98dd23a9feabf8d7e4aa72f4ff5f3350624049c00faba3d16d",
+      "binary_sha256": "96ed54ec39c2522ca90ba43a700dfc3d13f5135f98542938dd7546ecbe8ca052",
       "updated": "2026-12-10T08:51:24Z",
       "category": "retroarch_core",
       "description": {
@@ -11318,6 +11411,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/o2em_libretro_libnx.nro.zip",
       "size": 8194876,
       "sha256": "a7729fcf54367ff220bf0ec8056cb4a051a5b770c507a140634dba6343801ba3",
+      "binary_sha256": "dff13107dac85c33c559a2c471b4be5181e2630040e2e393cf4a1da740e55c60",
       "updated": "2026-12-10T08:52:54Z",
       "category": "retroarch_core",
       "description": {
@@ -11377,6 +11471,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/opera_libretro_libnx.nro.zip",
       "size": 8202209,
       "sha256": "9c88fd9d4b64d87ec83203954730d649bb2ab3cc784cf9f4c6387d873b90a39f",
+      "binary_sha256": "214136fa584a00387b0034bbea71dcfcadd26e71013959c126def770b4a0fcbd",
       "updated": "2026-12-10T08:28:36Z",
       "category": "retroarch_core",
       "description": {
@@ -11436,6 +11531,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/parallel_dc_libretro_libnx.nro.zip",
       "size": 9610021,
       "sha256": "4bb1925bfb0780ee16909c89fbec7388ae85b65914752331853b1f8e72b46a33",
+      "binary_sha256": "e1ad779da706db22cc369e690ee315d1e66888930beb53fc503863f80cec1d08",
       "updated": "2026-12-10T13:43:30Z",
       "category": "retroarch_core",
       "description": {
@@ -11495,6 +11591,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pcsx_rearmed_libretro_libnx.nro.zip",
       "size": 8657973,
       "sha256": "d6739ca4045e02c57a62936331cf38faa80567ff42d627a64f0d783d72ef8db4",
+      "binary_sha256": "441d1178dc182b5473b9e0f42404e45243244ecc03cb2f0efed252f56433c2ad",
       "updated": "2026-12-10T07:26:26Z",
       "category": "retroarch_core",
       "description": {
@@ -11554,6 +11651,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pd777_libretro_libnx.nro.zip",
       "size": 8132394,
       "sha256": "1fa1f7beb0390dc9503a27bfffbfb355de17aa3b470ad7b18b2f52c49468a04c",
+      "binary_sha256": "9e2c4e43668a1ebef58098c1f67c39624e0bdea693409f0e8156eb9bd29e5b6f",
       "updated": "2026-12-10T06:03:06Z",
       "category": "retroarch_core",
       "description": {
@@ -11613,6 +11711,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/picodrive_libretro_libnx.nro.zip",
       "size": 8711452,
       "sha256": "c65905d1ea137b939b47d60832b67392a0a2dc3ad8fdd88ce338d60badd416d0",
+      "binary_sha256": "91a6e7c9706a10cbb0088e5c23744b670d1c106a35341e96437dcf9359980fb4",
       "updated": "2026-12-10T06:44:58Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/picodrive.png",
       "category": "retroarch_core",
@@ -11673,6 +11772,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pocketcdg_libretro_libnx.nro.zip",
       "size": 8162494,
       "sha256": "f02557b9299eeb5c664a3d116d5fa9499f5108846bd0ad0b8bb2c7071baecb1f",
+      "binary_sha256": "cc8687ca5c625b3a0861002b6ec9f0608a282babb88dbf41bb7bda349e7555b3",
       "updated": "2026-12-10T08:53:54Z",
       "category": "retroarch_core",
       "description": {
@@ -11732,6 +11832,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pokemini_libretro_libnx.nro.zip",
       "size": 8180248,
       "sha256": "5e69e73a6b70de19c96269eda6d784fba07ef169adacdaecb61d0b46668af356",
+      "binary_sha256": "85ca57190978bfbc514dcc61690c7d3618fe631559f540692b396fff80d9839e",
       "updated": "2026-12-10T08:45:10Z",
       "category": "retroarch_core",
       "description": {
@@ -11791,6 +11892,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/potator_libretro_libnx.nro.zip",
       "size": 8122447,
       "sha256": "1727cee15b961ce29bb133c6d4f85b8a251ef8d83e237085eaec8228314c4740",
+      "binary_sha256": "058f72e7918a54ccbc3500280cbca509f20edf30d517d0c5e6639a289b57c49c",
       "updated": "2026-12-10T07:07:16Z",
       "category": "retroarch_core",
       "description": {
@@ -11850,6 +11952,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ppsspp_libretro_libnx.nro.zip",
       "size": 13634099,
       "sha256": "1bb9ef75175726632ee4336ebe7cb7649b0dcb0b7a6cca6ff385fad7e0fa8eed",
+      "binary_sha256": "77123c98c3f76cce1add60a58595b73f5a1bbd9e24729c71f79e45210b9f777f",
       "updated": "2026-12-10T22:31:56Z",
       "category": "retroarch_core",
       "description": {
@@ -11909,6 +12012,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/prboom_libretro_libnx.nro.zip",
       "size": 9024784,
       "sha256": "2fbe691f8086e3d8918c642271891a01c872d003cb7bc9c50c6dfe15d4f48b86",
+      "binary_sha256": "834c4e512a6972f73fcc752d5788eff89b0aa64d5a6b7dfe509d7d652b6df25e",
       "updated": "2026-12-10T06:00:28Z",
       "category": "retroarch_core",
       "description": {
@@ -11968,6 +12072,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/prosystem_libretro_libnx.nro.zip",
       "size": 8139881,
       "sha256": "6b85f6b523cceead9a0345643d2af5b23f8f6991a22e78b1a8c3dd760e8935c8",
+      "binary_sha256": "6a4ef45e3a06dfc0800b0a6bbbbb73d5857259afa52fe6710c4c9cc05e9cd0d0",
       "updated": "2026-12-10T08:58:16Z",
       "category": "retroarch_core",
       "description": {
@@ -12027,6 +12132,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/puae_libretro_libnx.nro.zip",
       "size": 14317833,
       "sha256": "8abc1fe54aa2a00679149e12b8db830bc8b933ecac87e654f0eb06065b52f1f5",
+      "binary_sha256": "b6050dd25e9d676d5757f9fa046d95529b4011de091e6ce1c92a4a5bbc796ae8",
       "updated": "2026-12-10T07:03:16Z",
       "category": "retroarch_core",
       "description": {
@@ -12086,6 +12192,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/puae2021_libretro_libnx.nro.zip",
       "size": 11492352,
       "sha256": "d4d707cef55e8dd68f114c729bddde55b12e814a0cb0bc4f77ebe18a17d79196",
+      "binary_sha256": "11ffceb37d18fbc4eb55197cabfa6c1158caa9a308d7cf39049f80ddb632d67b",
       "updated": "2026-12-10T06:47:34Z",
       "category": "retroarch_core",
       "description": {
@@ -12145,6 +12252,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/px68k_libretro_libnx.nro.zip",
       "size": 8636759,
       "sha256": "037929270d226657299fdbcba738e8ed2e4623c79c7e9e7cd630c141e4c76619",
+      "binary_sha256": "af4b4f7df968222cc37406711818d730338b44e7bbe4225f3c52ab2f99084b5d",
       "updated": "2026-12-10T06:39:28Z",
       "category": "retroarch_core",
       "description": {
@@ -12204,6 +12312,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/quasi88_libretro_libnx.nro.zip",
       "size": 8560053,
       "sha256": "e026424e30816458f91fc06df1566ce71980305c96ae7a643376b6388dd92f12",
+      "binary_sha256": "7b32cecc8a09203ec0ea6f4e4e26d4585d42ba8f882156845745cf42053a0e37",
       "updated": "2026-12-10T08:06:10Z",
       "category": "retroarch_core",
       "description": {
@@ -12263,6 +12372,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/quicknes_libretro_libnx.nro.zip",
       "size": 8262029,
       "sha256": "cdf71576f30954d498017a6a1cdc2f143e2029448dcd58a71c7305bdcc0662e9",
+      "binary_sha256": "70a6ee3a6b2fed789b93a55727275ed5d38d35dbe92aeffe064e8404f3063255",
       "updated": "2026-12-10T09:04:56Z",
       "category": "retroarch_core",
       "description": {
@@ -12322,6 +12432,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/race_libretro_libnx.nro.zip",
       "size": 8171128,
       "sha256": "e46db08ddffc28e84e804c048dc6cd4a211a1778438a909afddcf7ba6a249580",
+      "binary_sha256": "1f15c09091c64e22e29e1c657d2e07e6b9417daa0ab24281ccd1b88f44b5884b",
       "updated": "2026-12-10T09:13:36Z",
       "category": "retroarch_core",
       "description": {
@@ -12381,6 +12492,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/reminiscence_libretro_libnx.nro.zip",
       "size": 8317844,
       "sha256": "cf38e972ebd0d3e83c6b46401c9e3c6a0b5cd5f66775d5c04832185d848d2a96",
+      "binary_sha256": "4667cc241ef4ff08f7387285b2e0829bace2dbafc1bdb0ec57518c11ea64e18d",
       "updated": "2026-12-10T08:42:52Z",
       "category": "retroarch_core",
       "description": {
@@ -12440,6 +12552,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/retro8_libretro_libnx.nro.zip",
       "size": 8375287,
       "sha256": "391e1dc842bb20bac49456cec568593ffb506c64d9188a4193673a0449dc44a6",
+      "binary_sha256": "d77f9dff0f9388f540343a73627fe8cba50352f0a8e36fa53c08045fdfd6e074",
       "updated": "2026-12-10T07:30:04Z",
       "category": "retroarch_core",
       "description": {
@@ -12499,6 +12612,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/sameboy_libretro_libnx.nro.zip",
       "size": 8204893,
       "sha256": "5f07ab5723b7f791cad3a1e6150f129f66cdc5818e4aa54bc2deba808e1ddebb",
+      "binary_sha256": "0f29c6d35e976ed4fed48fd0a1f1ad636dfbf3df0debda5219465cd7b9ec8129",
       "updated": "2026-12-10T06:04:24Z",
       "category": "retroarch_core",
       "description": {
@@ -12558,6 +12672,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/sameduck_libretro_libnx.nro.zip",
       "size": 8141659,
       "sha256": "c276533766c13c36df522c48d9537242cdc98476383987d3ce46fb9d5b1e7996",
+      "binary_sha256": "7348d59d6069c5d189e9bad4aa7335032456f392a4bbd4afae575d503bd650cb",
       "updated": "2026-12-10T06:26:42Z",
       "category": "retroarch_core",
       "description": {
@@ -12617,6 +12732,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/scummvm_libretro_libnx.nro.zip",
       "size": 62869023,
       "sha256": "a35f2960f0720e327d30d6b3618e5623f125a622f098cb288fd18b070a7459ff",
+      "binary_sha256": "e00eed6aebe322d1371e2f72a4d5978fcc803fc1b6e9d6f9041664846ac1fc2e",
       "updated": "2026-12-10T11:08:22Z",
       "category": "retroarch_core",
       "description": {
@@ -12676,6 +12792,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/smsplus_libretro_libnx.nro.zip",
       "size": 8192092,
       "sha256": "e7c0c4c9f9e46ece230395357f38608fb0c20c35a0bfdf77919192c8471a7503",
+      "binary_sha256": "5f578ff805e3a3e5656145bfd882978728526e7531f464d3ca7f682c2e97a7c7",
       "updated": "2026-12-10T08:35:14Z",
       "category": "retroarch_core",
       "description": {
@@ -12735,6 +12852,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x_libretro_libnx.nro.zip",
       "size": 9120394,
       "sha256": "ec5905350c520c496eb4021a2ba236ee86853cc5eb128ec5e72d9100f919b0a5",
+      "binary_sha256": "d83be2931e6e996a1e0b62d29ce7feceef094a1a6470ab68b8520007598cb2f4",
       "updated": "2026-12-10T06:49:44Z",
       "category": "retroarch_core",
       "description": {
@@ -12794,6 +12912,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x2010_libretro_libnx.nro.zip",
       "size": 8803972,
       "sha256": "f427611308771d7bfb5361af0cb1446ea7ece451117ebdd0932538183fa58d28",
+      "binary_sha256": "83708d205dfc795bf51f64e207e23fb235fffd5bef7f31c18e5d48a7582d1053",
       "updated": "2026-12-10T09:42:26Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/Snes9x%202010.png",
       "category": "retroarch_core",
@@ -12854,6 +12973,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/squirreljme_libretro_libnx.nro.zip",
       "size": 8317368,
       "sha256": "850d921b64aedd4fc5890d745fc0a042f3266b52dd9dfbf5f1a7a3970150b128",
+      "binary_sha256": "f9334fb9eb5dad8d5c4236cc3c2104e948a463ad491a8de35bc655185ed401cd",
       "updated": "2026-12-09T07:45:02Z",
       "category": "retroarch_core",
       "description": {
@@ -12913,6 +13033,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella_libretro_libnx.nro.zip",
       "size": 9566008,
       "sha256": "67a0e3a4faeeac5adf6c76df58ae3221004dec5a1527b932da7a1d59db7d25f8",
+      "binary_sha256": "3334d3ef5c993b43f3a5a3a0a20eebd449e3a27da7bf2747302d2263ab5927a9",
       "updated": "2026-12-10T06:03:42Z",
       "category": "retroarch_core",
       "description": {
@@ -12972,6 +13093,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2014_libretro_libnx.nro.zip",
       "size": 8574911,
       "sha256": "9ce3a6e39175b86a90f23bdb43b64b5a88df2e21eeb19786695478611bf68b7a",
+      "binary_sha256": "926e7226ec1ed821d854a8db84deb88da968daf0a217aa1a797ccd7960d38ea4",
       "updated": "2026-12-10T09:00:46Z",
       "category": "retroarch_core",
       "description": {
@@ -13031,6 +13153,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2023_libretro_libnx.nro.zip",
       "size": 9128596,
       "sha256": "7a0ac786a971cf998f45ecce784887a294ad19df41434732f81adae54cd13f7e",
+      "binary_sha256": "36b239f728e01f3288ec863f99280164f9593224772de2e1f4c0eb79d4d7de5a",
       "updated": "2026-12-10T06:27:08Z",
       "category": "retroarch_core",
       "description": {
@@ -13090,6 +13213,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/superbroswar_libretro_libnx.nro.zip",
       "size": 9152551,
       "sha256": "d7a64b237bafc9745edc2585ded435edb18f902cac5cd0b57456008f111d8f07",
+      "binary_sha256": "8d33a0510cd5cd93a67611f4ae7e297990df5a6e636de505027ad15b425edeb1",
       "updated": "2026-12-10T06:47:22Z",
       "category": "retroarch_core",
       "description": {
@@ -13149,6 +13273,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tamalibretro_libretro_libnx.nro.zip",
       "size": 8133642,
       "sha256": "ce163de10a6996008bdfa5c0571479c45d3a57a17bc193d1304483a0b92cd8b6",
+      "binary_sha256": "1ccfe690401e6302e0885a04ce88717f2313c7e2b4af8c61418f0b7c1a66196c",
       "updated": "2026-12-10T06:13:36Z",
       "category": "retroarch_core",
       "description": {
@@ -13208,6 +13333,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tgbdual_libretro_libnx.nro.zip",
       "size": 8145146,
       "sha256": "6a5bf0c51b689eb7c0c379b2a8d6d0a98ab8d78e7f1f572fddeeb31c639db5a1",
+      "binary_sha256": "51e7c6ed5f2503e94a34dc2fda9a499e7c9a354c0bda3bb2d927c0158f8c6d23",
       "updated": "2026-12-10T09:03:54Z",
       "category": "retroarch_core",
       "description": {
@@ -13267,6 +13393,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/theodore_libretro_libnx.nro.zip",
       "size": 8952178,
       "sha256": "d7f25853384681c2e43c1301963d96fc541ee99ca91e00f38bdb2b428f15f9c8",
+      "binary_sha256": "3629efae659ca59edd06c5771365328cd7802ed976f84e7c180dfb8021daa80a",
       "updated": "2026-12-10T07:14:54Z",
       "category": "retroarch_core",
       "description": {
@@ -13326,6 +13453,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tia_libretro_libnx.nro.zip",
       "size": 8131760,
       "sha256": "d1a3eabd56b4e726596d52aa44854b15458be1dfd401188ca9a4bf5675a3686a",
+      "binary_sha256": "8ea4668d8465c85bd3574ae0a6620fdd60dea0e34055b8adbbeda81d083fc6f2",
       "updated": "2026-12-10T05:55:02Z",
       "category": "retroarch_core",
       "description": {
@@ -13385,6 +13513,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tic80_libretro_libnx.nro.zip",
       "size": 8194686,
       "sha256": "86436ede43b7ec126acb836c702b100609447d42937cc1e4eee915368adff00f",
+      "binary_sha256": "ceb83c985dd26bd35f399ab5331a580aaf4dc60b877e3be2139d26a803eae10b",
       "updated": "2026-12-10T07:47:36Z",
       "category": "retroarch_core",
       "description": {
@@ -13444,6 +13573,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tyrquake_libretro_libnx.nro.zip",
       "size": 8530669,
       "sha256": "a89d8cddbb6f571c7944010eef0bb47b5981e8c35eec55ab43f6b92d263d3272",
+      "binary_sha256": "16cda73a65bedb2ff5ac2a6f764d0ecb68ac6d6e3a0cf4c9b9057567d2a8c1be",
       "updated": "2026-12-10T06:47:20Z",
       "category": "retroarch_core",
       "description": {
@@ -13503,6 +13633,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/uw8_libretro_libnx.nro.zip",
       "size": 5211363,
       "sha256": "63d4dd6112f7c18d9e44965517d794a1a66cc1ba967d2ae47224b0f1fc43dea3",
+      "binary_sha256": "3db55d60e17f2993603cde50e747201acbb4e0d31b5fbb52e8813b784d4247df",
       "updated": "2023-04-14T18:03:53Z",
       "category": "retroarch_core",
       "description": {
@@ -13562,6 +13693,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/uzem_libretro_libnx.nro.zip",
       "size": 8123028,
       "sha256": "df204cc5029c9279d9af3ced5cfa0d6748d260ff74d6c0c61df697c2dde8385e",
+      "binary_sha256": "b8a4748c31f363457b0b90db775477099f37e2d6250a045c2ee9bab6209909db",
       "updated": "2026-12-10T08:02:58Z",
       "category": "retroarch_core",
       "description": {
@@ -13621,6 +13753,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vaporspec_libretro_libnx.nro.zip",
       "size": 8104603,
       "sha256": "093ad3cd56f94db1e3fdf90025ec40914b2a8bd1f1c8a2f0a6fbbdf7997b1aeb",
+      "binary_sha256": "397bccb9ad3f779ba5a36b09835b054d22b0b703107979ae32cd338777f29068",
       "updated": "2026-12-10T06:48:26Z",
       "category": "retroarch_core",
       "description": {
@@ -13680,6 +13813,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vba_next_libretro_libnx.nro.zip",
       "size": 8223925,
       "sha256": "d379b01bf95806f1faa6895035e3719a6ab85d26a7cdfe18a3bc0056369683a4",
+      "binary_sha256": "b3143bf43c9052c1580c02a9a3ffceb6e7af6afc200926646c010d99a6560021",
       "updated": "2026-12-10T09:11:08Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/vba-next.png",
       "category": "retroarch_core",
@@ -13740,6 +13874,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vbam_libretro_libnx.nro.zip",
       "size": 8363912,
       "sha256": "84315a4dc83e606714b88f2932bcff9b8f05ba143be71500523350ae0205e16f",
+      "binary_sha256": "971eec4f93898d73a1b646e4762cdec35662946d402ebc39849667f84a0fca03",
       "updated": "2026-12-10T06:06:02Z",
       "category": "retroarch_core",
       "description": {
@@ -13799,6 +13934,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vecx_libretro_libnx.nro.zip",
       "size": 8136254,
       "sha256": "81a150f37a168d929d6b7c76147a2618bcdd949dc79a0d9dae5c89827e98e0dd",
+      "binary_sha256": "fac3b4cd5a43a08ea71b1961d5b5ccaf234e832828f3fb7a539d4214dcfd2754",
       "updated": "2026-12-10T08:49:38Z",
       "category": "retroarch_core",
       "description": {
@@ -13858,6 +13994,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x128_libretro_libnx.nro.zip",
       "size": 9572344,
       "sha256": "4a47c93eb6a8ebe3a105227796eaa39d3171122d6e536b93188b50bb56b23498",
+      "binary_sha256": "62c0a2e5a9c4732897ecd27596c8793aa377d177b46e792d21f08d5bf26b7ebb",
       "updated": "2026-12-10T09:17:26Z",
       "category": "retroarch_core",
       "description": {
@@ -13917,6 +14054,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x64_libretro_libnx.nro.zip",
       "size": 9460545,
       "sha256": "5489d3b3e49608d522d3dfac7c6e2e826cca17b166d5651bd18cda5cd4b78a9a",
+      "binary_sha256": "66cbec59e5bd9f4c41ce24c099229f4bb1eb0ef8def9546c64c543016b2ff11b",
       "updated": "2026-12-10T09:11:18Z",
       "category": "retroarch_core",
       "description": {
@@ -13976,6 +14114,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x64sc_libretro_libnx.nro.zip",
       "size": 9443601,
       "sha256": "53840f8710f64df0848d1e0384d76c8e7b0f1e326b6eda410b7661e63602b32c",
+      "binary_sha256": "adf27a8999521fd35d9383bcd9cfed1d78bd9b22d89fd7b8cd19ec95db1ea9c5",
       "updated": "2026-12-10T09:13:58Z",
       "category": "retroarch_core",
       "description": {
@@ -14035,6 +14174,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xcbm2_libretro_libnx.nro.zip",
       "size": 6484036,
       "sha256": "5669757c9d700babad7ee283144fb016c27e41492bc0217f2cf9f552a526a0c6",
+      "binary_sha256": "00223e8f6d6a8453e150e3c50d3851d11d5f07277b3c4121b4b70fccabcf40cb",
       "updated": "2025-02-23T15:07:26Z",
       "category": "retroarch_core",
       "description": {
@@ -14094,6 +14234,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xcbm5x0_libretro_libnx.nro.zip",
       "size": 6519684,
       "sha256": "a234fcf15e3e05cf8a2cd921dcbc1c35a69e24118200c2cdfe872a189ddafd87",
+      "binary_sha256": "b7a8ee96d4e91c7421ee5a2cac704ef3d0849ee9cdc47995743e1ce559d9bb78",
       "updated": "2025-02-23T15:07:25Z",
       "category": "retroarch_core",
       "description": {
@@ -14153,6 +14294,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xpet_libretro_libnx.nro.zip",
       "size": 9161614,
       "sha256": "a8fa53446721470e43d0a71ee94ea34642bb67046bd49281c0f2bd4752610369",
+      "binary_sha256": "c8a232d9aee114c79eaf8a4f802e5018d83f0153a83c62f0ac30e29d1279688e",
       "updated": "2026-12-10T09:20:08Z",
       "category": "retroarch_core",
       "description": {
@@ -14212,6 +14354,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xplus4_libretro_libnx.nro.zip",
       "size": 9227428,
       "sha256": "ea8db01160846e8add5ca9b86cd4aef31745eda7079ed896089da5e0cac3ad0f",
+      "binary_sha256": "459077b8eed3fee8f5a15c7d07dbeb2cbefeb114ebb2abb493f04d9ecf8f37ee",
       "updated": "2026-12-10T09:22:20Z",
       "category": "retroarch_core",
       "description": {
@@ -14271,6 +14414,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xscpu64_libretro_libnx.nro.zip",
       "size": 9479312,
       "sha256": "5594ca86fad359d2519ada9de4729195b8d57263d359acc38b57be7b252f35a0",
+      "binary_sha256": "724adadfddf79949bb1df591805c3a29c45891126ea6eb4aadbd3ecce49fd92e",
       "updated": "2026-12-10T09:24:18Z",
       "category": "retroarch_core",
       "description": {
@@ -14330,6 +14474,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xvic_libretro_libnx.nro.zip",
       "size": 9218923,
       "sha256": "24b71dcc68980ba97d6a0cd7976bb541599d2ff2bf1ff8336d910fd07f16f56e",
+      "binary_sha256": "30cc2288e2eb28621e5ed0fb51ca87614d8ee5aaca3e36ddc8a45a589b645120",
       "updated": "2026-12-10T09:00:12Z",
       "category": "retroarch_core",
       "description": {
@@ -14389,6 +14534,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vircon32_libretro_libnx.nro.zip",
       "size": 8749639,
       "sha256": "775ec08bc6ef53389306831937d782c00b115a02f5801baf847d195af8771d58",
+      "binary_sha256": "39fe1371a0efade0765003997a08102604d25ce6d9d6b02868227dd31087f569",
       "updated": "2026-12-10T06:25:06Z",
       "category": "retroarch_core",
       "description": {
@@ -14448,6 +14594,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/virtualjaguar_libretro_libnx.nro.zip",
       "size": 8880437,
       "sha256": "d3514001b77873325ef605871c2171e3dc0d3597c05c8eac5fd07b9c76881397",
+      "binary_sha256": "9e2954980c41a575e6416a12b83c87c1a6528323a4ec296713a4b81749f20822",
       "updated": "2026-12-10T09:06:42Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/jaguar.png",
       "category": "retroarch_core",
@@ -14508,6 +14655,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2_libretro_libnx.nro.zip",
       "size": 8824869,
       "sha256": "9fbd0c6b2900dfb84b52a9b3614f9e3e0a26aac0b7c8ba106ca2850af33ffeff",
+      "binary_sha256": "3ed5094ea96b5903aa3503924a5a143ea3537348d5a4bd69f71ad67ed5b8a757",
       "updated": "2026-12-10T07:02:04Z",
       "category": "retroarch_core",
       "description": {
@@ -14567,6 +14715,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-rogue_libretro_libnx.nro.zip",
       "size": 8930507,
       "sha256": "00b7a113b3f835035f3a602f0610da1c3c533e5027f4dedf49ae63c7f1baa294",
+      "binary_sha256": "35ef16c56611da43f5c10ec1b93e167ea4988908774e5593ce266e09b871ca6b",
       "updated": "2026-12-10T07:10:48Z",
       "category": "retroarch_core",
       "description": {
@@ -14626,6 +14775,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-xatrix_libretro_libnx.nro.zip",
       "size": 8851892,
       "sha256": "d1dafb90d68bbe09d11beaafa62852997e8bbab56ddc01f35ac10f8978a070e5",
+      "binary_sha256": "ddc98c635724cd5f7ecaafe8304d1c5b38de47baf56e7c77508c226665aef28a",
       "updated": "2026-12-10T07:20:10Z",
       "category": "retroarch_core",
       "description": {
@@ -14685,6 +14835,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-zaero_libretro_libnx.nro.zip",
       "size": 8861627,
       "sha256": "3cd50d25df68d4bc745c0aa38455f11ff8a8c76f82fbd552daed8d0766bbd213",
+      "binary_sha256": "7e9c204b729bfa99314bfb7eec928c9bd74c8dc2d031da7ffb347f50d9d52a02",
       "updated": "2026-12-10T07:32:48Z",
       "category": "retroarch_core",
       "description": {
@@ -14744,6 +14895,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake3_libretro_libnx.nro.zip",
       "size": 8882814,
       "sha256": "32b33835799c0cb7c9d8a038d0b5a1b916c2cab00b1d0ccbeeb246f4797e38d2",
+      "binary_sha256": "f48db18f78d060b6d1e124552cd176cb1bfc864ac2f491a2c9892eed1d57c010",
       "updated": "2026-12-10T08:03:08Z",
       "category": "retroarch_core",
       "description": {
@@ -14803,6 +14955,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/wasm4_libretro_libnx.nro.zip",
       "size": 8151598,
       "sha256": "f287ec665f19b4cd8eba3edd3c535d4bbd337bdd34d2f15cb6c1aa2220da703e",
+      "binary_sha256": "bbe8f0317925f17fd0f6a45623311ec512d31f7705a3277e78ca2a5ee2536279",
       "updated": "2026-12-10T06:48:52Z",
       "category": "retroarch_core",
       "description": {
@@ -14862,6 +15015,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/x1_libretro_libnx.nro.zip",
       "size": 8197285,
       "sha256": "420ec1e0616f75002604dcf13ce0dec6b4903f09a5e9be437eb2fcad96f2066c",
+      "binary_sha256": "ffe8a91e1f796447ab7e1172692cb41a52fc234aa64e6ca3a14880a2e811f067",
       "updated": "2026-12-10T07:50:28Z",
       "category": "retroarch_core",
       "description": {
@@ -14921,6 +15075,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/xrick_libretro_libnx.nro.zip",
       "size": 8205392,
       "sha256": "b3a9d4eaade78ea8e74c596beaf3bf097dc8f3ef7ca5596e612e7c4be7e6a1ab",
+      "binary_sha256": "00407b81d02b3d678d16db438094f53a1788a1b23c2d15eaf700952389cb8f34",
       "updated": "2026-12-10T08:42:44Z",
       "category": "retroarch_core",
       "description": {
@@ -14980,6 +15135,7 @@
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/yabause_libretro_libnx.nro.zip",
       "size": 8501505,
       "sha256": "3020de7a76d3eea896e55fb48e48f37d25621c57706c5ef40e04292324f6dd28",
+      "binary_sha256": "cebeec8ac57ab1bd51e436d0f9400b9dc6ef1669f53794a52f7daf708fe3cfdf",
       "updated": "2026-12-10T07:29:04Z",
       "category": "retroarch_core",
       "description": {
