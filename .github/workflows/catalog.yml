@@ -1216,7 +1216,8 @@ jobs:
               changed=False
               for key in LEGACY_PINS:
                   component=catalog.get('Legacy',{}).get(key)
-                  if not isinstance(component,dict) or component.get('install_ready') is True: continue
+                  if not isinstance(component,dict): continue
+                  if component.get('install_ready') is True and re.fullmatch(r'[0-9a-fA-F]{64}', str(component.get('sha256',''))): continue
                   try:
                       changed=validate_legacy_archive(key,component) or changed
                   except Exception as error:
