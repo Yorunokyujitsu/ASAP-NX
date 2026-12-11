@@ -988,6 +988,7 @@ jobs:
                   if len(choices)!=1: raise ValueError('Expected exactly one app NRO under switch/')
                   binary=choices[0]; include=['switch/']
               policy={'archive':{'include':include},'uninstall_allowed':True,'binary':binary}
+              if key=='RetroArch': policy['archive']['exclude']=['retroarch/cores','retroarch/cores/']
               if base: policy['extract_dir']=base
               # Same inclusion semantics as SphereDock. Check every selected executable.
               selected=[]
@@ -995,6 +996,7 @@ jobs:
                   target=(base+'/' if base else '')+raw
                   lower=target.casefold()
                   if not any(lower.startswith(i.casefold()) if i.endswith('/') else lower==i.casefold() for i in include): continue
+                  if any(lower.startswith(i.casefold()) if i.endswith('/') else lower==i.casefold() for i in policy['archive'].get('exclude', [])): continue
                   if (lower.startswith(('switch/appstore/','switch/spheredock/','switch/.overlays/ovlmenu.')) or lower=='switch/spheredock.nro'):
                       raise ValueError('Protected target: '+target)
                   if lower.endswith(('.nro','.ovl')):
