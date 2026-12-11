@@ -15217,7 +15217,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "atmosphere/contents/4200000000000811/exefs.nsp"
       },
       "download_count": 1832,
       "size": 20749,
@@ -15250,20 +15251,21 @@
         "extract_dir": "",
         "archive": {
           "include": [
-            "bootsoundnx/atmosphere/",
+            "bootsoundnx/atmosphere/titles/",
             "bootsoundnx/config/"
           ],
           "rename": [
             {
-              "from": "bootsoundnx/atmosphere/",
-              "to": "atmosphere/"
+              "from": "bootsoundnx/atmosphere/titles/",
+              "to": "atmosphere/contents/"
             },
             {
               "from": "bootsoundnx/config/",
               "to": "config/"
             }
           ]
-        }
+        },
+        "binary": "atmosphere/contents/00FF0000000002AA/exefs.nsp"
       },
       "download_count": 3996,
       "size": 368915,
@@ -15293,44 +15295,12 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "switch/.overlays/DNS-MITM_Manager.ovl"
       },
       "download_count": 3611,
       "size": 327889,
       "sha256": "401ab90255e6168ef9fd48097d5caf6317abcd8e259e4a20632f346e65ba2576"
-    },
-
-    "Ebooks Collection": {
-      "auto_update": false,
-      "author": "Various Authors",
-      "version": "1.0",
-      "download": "https://switch.cdn.fortheusers.org/zips/ebooks.zip",
-      "updated": "2018-10-20",
-      "download_count": 18425,
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/ebooks.png",
-      "category": "advanced",
-      "license": "Gutenberg/Copyleft",
-      "description": {
-        "en-US": "Collection of 62 public-domain and freely licensed ebooks",
-        "ko": "공개 도메인 및 자유 라이선스 전자책 62권 모음"
-      },
-      "details": {
-        "en-US": "A collection of electronic books by various authors.\nThe package consists of book files rather than a standalone application.\nA compatible reader is required to open the files.",
-        "ko": "여러 작가의 전자책을 모아 제공하는 자료 패키지입니다.\n독립 실행 프로그램이 아니라 전자책 파일로 구성되어 있습니다.\n파일을 열려면 호환되는 전자책 리더가 필요합니다."
-      },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch/",
-        "archive": {
-          "include": [
-            "switch/ebooks/"
-          ]
-        }
-      },
-      "size": 71557642,
-      "sha256": "97a756698196b6050ed5a95919188df18c0e1efe33052311b0d5d6164de51e6b"
     },
 
     "fastCFWswitch": {
@@ -15356,7 +15326,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "switch/.overlays/fastCFWswitch.ovl"
       },
       "download_count": 28084,
       "size": 325755
@@ -15390,7 +15361,8 @@
           "exclude": [
             "input_pc.py"
           ]
-        }
+        },
+        "binary": "atmosphere/contents/0100000000000FAF/exefs.nsp"
       },
       "download_count": 592,
       "size": 156571,
@@ -15421,7 +15393,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "atmosphere/contents/010000000000B1C0/exefs.nsp"
       },
       "download_count": 39,
       "size": 107253
@@ -15512,7 +15485,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "switch/.overlays/QuickNTP.ovl"
       },
       "download_count": 42578,
       "size": 153413
@@ -15541,7 +15515,7 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "SaltySD/saltynx_core32.elf"
+        "binary": "atmosphere/contents/0000000000534C56/exefs.nsp"
       },
       "sha256": "b96072fc1266febce624db66dce00079106d22ebdcb9bd9876724a5a5edb22aa",
       "download_count": 310412,
@@ -15662,41 +15636,12 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": "switch/"
+        "extract_dir": "switch/",
+        "binary": "switch/Notification_LED.nro"
       },
       "download_count": 369,
       "size": 206032,
       "sha256": "626114f0e2f7569b88fa7151c149da209105c97c5f21ba19d362e8900632f1a6"
-    },
-
-    "switch-pl": {
-      "auto_update": true,
-      "author": "bandithedoge & spaqin",
-      "repository": "bandithedoge/switch-pl",
-      "asset_pattern": "^switch\\-pl_1\\.6\\.zip$",
-      "version": "1.6",
-      "download": "https://github.com/bandithedoge/switch-pl/releases/download/1.6/switch-pl_1.6.zip",
-      "updated": "2021-07-18T10:32:13Z",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/switch-pl.png",
-      "category": "advanced",
-      "license": "Apache v2",
-      "description": {
-        "en-US": "Polish system interface translation",
-        "ko": "시스템 인터페이스 폴란드어 번역"
-      },
-      "details": {
-        "en-US": "Provides Polish translations for supported system interface text using modified system resources.\nSome system applications and messages are not translated.\n\n> [!WARNING]\n> System resource replacements are firmware-dependent and can cause startup or menu errors if incompatible.",
-        "ko": "시스템 리소스 변경을 통해 지원되는 시스템 인터페이스 문구의 폴란드어 번역을 제공합니다.\n일부 시스템 애플리케이션과 메시지는 번역되지 않습니다.\n\n> [!WARNING]\n> 시스템 리소스 교체는 펌웨어에 의존하며 호환되지 않으면 부팅 또는 메뉴 오류가 발생할 수 있습니다."
-      },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": ""
-      },
-      "download_count": 1341,
-      "size": 365606,
-      "sha256": "0c8cae1a3f45b86f6821db2fd9add285b9a66ea10e4bb3831e8fd5f74aca3e1c"
     },
 
     "SwitchPresence-Rewritten": {
@@ -15751,7 +15696,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "atmosphere/contents/420000000000000E/exefs.nsp"
       },
       "download_count": 78320,
       "size": 130642,
@@ -15787,7 +15733,8 @@
           "exclude": [
             "README.md"
           ]
-        }
+        },
+        "binary": "switch/sys-clk-manager.nro"
       },
       "download_count": 311283,
       "size": 3478437
@@ -15876,7 +15823,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "atmosphere/contents/4200000000001312/exefs.nsp"
       },
       "download_count": 8829,
       "size": 46992,
@@ -15910,7 +15858,8 @@
           "include": [
             "atmosphere/"
           ]
-        }
+        },
+        "binary": "atmosphere/contents/4100000000000324/exefs.nsp"
       },
       "download_count": 3399,
       "size": 394070,
@@ -15940,7 +15889,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "atmosphere/contents/42000062616B6101/exefs.nsp"
       },
       "download_count": 4675,
       "size": 775615,
@@ -15972,7 +15922,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "atmosphere/contents/4200000000000000/exefs.nsp"
       },
       "download_count": 63868,
       "size": 345471
@@ -16032,7 +15983,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "switch/.overlays/ovlmenu.ovl"
       },
       "download_count": 776917,
       "size": 156762,
@@ -16063,7 +16015,8 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": ""
+        "extract_dir": "",
+        "binary": "bootloader/ini/TKMM.ini"
       },
       "download_count": 13696,
       "size": 322355913
@@ -16634,7 +16587,7 @@
       }
     },
 
-    "EdiZon-Overlay (Original)": {
+    "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, WerWolv",
       "repository": "proferabg/EdiZon-Overlay",
