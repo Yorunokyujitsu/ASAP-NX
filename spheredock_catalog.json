@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8278273,
+      "download_count": 8279030,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773353,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12448197,
+      "download_count": 12449656,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -245,7 +245,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9552,
+      "download_count": 9579,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.2/MissionControl-0.16.2-master-ae377e66.zip",
       "size": 205113,
       "updated": "2026-12-11T10:43:43Z",
-      "download_count": 802521,
+      "download_count": 802625,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132215,
+      "download_count": 132255,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310319,
+      "download_count": 310378,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -917,7 +917,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34415,
+      "download_count": 34431,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2275,7 +2275,7 @@
       "size": 134824013,
       "sha256": "d2272a2e7b659f21f455909881813c781f7c3ee34e18dec6f472155a798c3e0e",
       "updated": "2026-12-06T18:02:34Z",
-      "download_count": 532,
+      "download_count": 538,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -2333,7 +2333,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30613,
+      "download_count": 30639,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2453,7 +2453,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21603,
+      "download_count": 21636,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2632,7 +2632,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19799,
+      "download_count": 19828,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2749,7 +2749,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26609,
+      "download_count": 26660,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -2807,7 +2807,7 @@
       "size": 102651377,
       "sha256": "ff203542fcf4901b159344d49e97397cd9ab5310da38a4c8814ffb447f54a4a5",
       "updated": "2026-11-22T21:21:29Z",
-      "download_count": 16977,
+      "download_count": 16993,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "category": "emu",
       "description": {
@@ -2865,7 +2865,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2184,
+      "download_count": 2190,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2927,7 +2927,7 @@
       "size": 7117339,
       "sha256": "c8f37cb857315c1046ad1d22be90dff338f01b4cc24d9ba5cb5163196066183b",
       "updated": "2026-10-30T10:32:45Z",
-      "download_count": 617,
+      "download_count": 620,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2989,7 +2989,7 @@
       "size": 7990036,
       "sha256": "0ca3e7903be15acd377a8dfa440371bfbd2d106931e398bdc48deedba75b9de1",
       "updated": "2023-03-11T15:09:59Z",
-      "download_count": 37223,
+      "download_count": 37224,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "category": "emu",
       "license": "MIT",
@@ -3048,7 +3048,7 @@
       "size": 21670204,
       "sha256": "aa1015e1e28f5422e68e63f594858f647a110f664c55c7510fcc3bba3c9679d4",
       "updated": "2026-12-01T23:21:14Z",
-      "download_count": 2194,
+      "download_count": 2201,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "category": "emu",
       "license": "MIT",
@@ -3107,7 +3107,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 981294,
+      "download_count": 981777,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3285,7 +3285,7 @@
       "size": 34731491,
       "sha256": "c5ba283208fc7094f4e99b4ccca7291334912522c66d3772a64536250df4e156",
       "updated": "2026-12-06T19:16:38Z",
-      "download_count": 7091,
+      "download_count": 7108,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3604,7 +3604,7 @@
       "size": 42338934,
       "sha256": "ce3c0169610eb2d65f332e26a16d14c283f9dcf39634dc4f46c2c004860919b8",
       "updated": "2026-10-18T17:01:12Z",
-      "download_count": 733,
+      "download_count": 744,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png",
       "category": "emu",
       "description": {
@@ -3808,7 +3808,7 @@
       "size": 3252598,
       "sha256": "aa358df9261f8a7f160060fbaaf8b39c4b1d0a43cb72b608334f32c4cf8aef42",
       "updated": "2025-11-19T01:59:30Z",
-      "download_count": 4204,
+      "download_count": 4209,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3867,7 +3867,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16657710,
+      "download_count": 16660060,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -3936,7 +3936,7 @@
       "size": 12660815,
       "sha256": "67ab2b7b59ca0536e074a419acb92c2c319595d4c5141b7355354a9ba0c8667c",
       "updated": "2026-11-27T13:14:29Z",
-      "download_count": 211,
+      "download_count": 212,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png",
       "category": "emu",
       "description": {
@@ -3998,7 +3998,7 @@
       "size": 3518977,
       "sha256": "8318c063a611cd4bea596067413bd059948b373fee360a810e975882e19d389d",
       "updated": "2026-11-13T08:07:35Z",
-      "download_count": 76,
+      "download_count": 77,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png",
       "category": "emu",
       "description": {
@@ -4120,7 +4120,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 43983,
+      "download_count": 44020,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4178,7 +4178,7 @@
       "size": 38400415,
       "sha256": "f9794a60f920d6f030409b8f4af8fde0c305bf0036d6dc0c467f4f97c5249182",
       "updated": "2026-11-04T21:24:27Z",
-      "download_count": 4001,
+      "download_count": 4010,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "category": "emu",
       "description": {
@@ -4299,7 +4299,7 @@
       "size": 2714438,
       "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552",
       "updated": "2026-08-09T19:30:22Z",
-      "download_count": 7432,
+      "download_count": 7522,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4368,7 +4368,7 @@
       "size": 3896293,
       "sha256": "356ba2a2d6bd8bf94cc3cb0834f2557a8ecc559db9cea06bdbb8e35a97a6d0d7",
       "updated": "2020-05-07T08:37:20Z",
-      "download_count": 5037,
+      "download_count": 5038,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/openbor.png",
       "category": "emu",
       "license": "n/a",
@@ -4432,7 +4432,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369950,
+      "download_count": 370065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4491,7 +4491,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369950,
+      "download_count": 370065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "description": {
@@ -4549,7 +4549,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369950,
+      "download_count": 370065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "description": {
@@ -4607,7 +4607,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369950,
+      "download_count": 370065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4666,7 +4666,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 7936,
+      "download_count": 7985,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -4724,7 +4724,7 @@
       "size": 42575790,
       "sha256": "78ae639f28e371260f52dccb05dfd820bc81c8086457a251674e0185922c6297",
       "updated": "2026-08-26T05:30:08Z",
-      "download_count": 12065,
+      "download_count": 12078,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "category": "emu",
       "description": {
@@ -4786,7 +4786,7 @@
       "size": 8492978,
       "sha256": "1359eeceb7ff1d92cccb72f17c3a3ac5aeacf7eb47a19038f130966281568fb9",
       "updated": "2025-10-17T22:14:05Z",
-      "download_count": 595,
+      "download_count": 596,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
       "category": "emu",
       "license": "MIT",
@@ -4845,7 +4845,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369950,
+      "download_count": 370065,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4904,7 +4904,7 @@
       "size": 45934357,
       "sha256": "f790c1d81abf21af6d02cb5b350e254784349695688714a21846fff46eac4b33",
       "updated": "2026-08-18T10:18:59Z",
-      "download_count": 7004,
+      "download_count": 7012,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "category": "emu",
       "description": {
@@ -5213,7 +5213,7 @@
       "size": 4059465,
       "sha256": "d70e5f619d55d335f5807a508e8ab05b513b381276fcfb9a80c1b58b634e1d08",
       "updated": "2024-07-11T15:04:11Z",
-      "download_count": 89,
+      "download_count": 90,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tamatool-NX.png",
       "category": "emu",
       "license": "GPLv2",
@@ -5276,7 +5276,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 209765,
+      "download_count": 210047,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5525,7 +5525,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32662,
+      "download_count": 32750,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -5648,7 +5648,7 @@
       "size": 6071392,
       "sha256": "e1a6177830b9dc42b719611750fae70335288412923c83a5951628ce1b1b2516",
       "updated": "2026-11-16T22:51:02Z",
-      "download_count": 775,
+      "download_count": 776,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro-NX.png",
       "category": "emu",
       "description": {
@@ -5710,7 +5710,7 @@
       "size": 48965630,
       "sha256": "ef77e21d2eb61ee08226a453db88817fd59bdddc67691ee31ab0f3ebee2f4e1f",
       "updated": "2026-08-24T18:18:41Z",
-      "download_count": 7482,
+      "download_count": 7483,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -15197,7 +15197,7 @@
       "asset_pattern": "^bitmap\\-printer\\.zip$",
       "version": "1.3.0e",
       "download": "https://github.com/HookedBehemoth/bitmap-printer/releases/download/v1.3.0e/bitmap-printer.zip",
-      "updated": "2024-10-09T23:03:25Z",
+      "updated": "2024-10-09T23:04:41Z",
       "category": "advanced",
       "license": "n/a",
       "description": {
@@ -15213,7 +15213,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 1831,
+      "size": 20749,
+      "sha256": "c6fb6416f04d5af9519e4db8ebfb7f073a3dcb784f15e42fe7c6e99a07780074"
     },
 
     "BootSoundNX": {
@@ -15223,7 +15226,7 @@
       "asset_pattern": "^BootSoundNX\\.zip$",
       "version": "1.1.0",
       "download": "https://github.com/KranKRival/BootSoundNX/releases/download/1.1.0/BootSoundNX.zip",
-      "updated": "2019-09-18T00:04:20Z",
+      "updated": "2019-09-18T00:04:24Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/BootSoundNX.png",
       "category": "advanced",
       "license": "Apache v2",
@@ -15256,7 +15259,10 @@
             }
           ]
         }
-      }
+      },
+      "download_count": 3995,
+      "size": 368915,
+      "sha256": "065ce30d4caabd5a33e5d16bf8ac263159185b2f728e8be5251ff55472f81cea"
     },
 
     "DNS-MITM_Manager": {
@@ -15266,7 +15272,7 @@
       "asset_pattern": "^DNS\\-MITM_Manager\\.zip$",
       "version": "0.2.0",
       "download": "https://github.com/znxDomain/DNS-MITM_Manager/releases/download/0.2.0/DNS-MITM_Manager.zip",
-      "updated": "2023-03-11T02:55:24Z",
+      "updated": "2023-03-11T02:55:56Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/DNS-MITM_Manager.png",
       "category": "advanced",
       "license": "GPLv2",
@@ -15283,7 +15289,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 3610,
+      "size": 327889,
+      "sha256": "401ab90255e6168ef9fd48097d5caf6317abcd8e259e4a20632f346e65ba2576"
     },
 
     "Ebooks Collection": {
@@ -15325,7 +15334,7 @@
       "version": "1.3.2",
       "download": "https://github.com/Hartie95/fastCFWswitch/releases/download/v1.3.2/fastCFWswitch_1.3.2.zip",
       "sha256": "5b7ee900fc53feae0229946af73e8eb63df48c2a3aa061e778a2b8aeb426b2fe",
-      "updated": "2025-11-15T23:26:52Z",
+      "updated": "2025-11-15T23:26:44Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -15341,7 +15350,9 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 28083,
+      "size": 325755
     },
 
     "hid-mitm-plus": {
@@ -15351,7 +15362,7 @@
       "asset_pattern": "^hid_mitm_plus_v2a\\.zip$",
       "version": "PLUS-0.2-ALPHA",
       "download": "https://github.com/luvvyamy/hid-mitm-plus/releases/download/PLUS-0.2-ALPHA/hid_mitm_plus_v2a.zip",
-      "updated": "2020-04-30T17:09:59Z",
+      "updated": "2020-04-30T17:10:04Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -15372,7 +15383,10 @@
             "input_pc.py"
           ]
         }
-      }
+      },
+      "download_count": 591,
+      "size": 156571,
+      "sha256": "9fdf736644c24d8c1e26f9c41f4eb3d86ef0ac2b5f3479c3fb7a4f4f28576968"
     },
 
     "mcp-server": {
@@ -15383,7 +15397,7 @@
       "version": "1.0.0",
       "download": "https://github.com/FitzQ/mcp-server/releases/download/1.0.0/atmosphere.zip",
       "sha256": "5a678a62fed643e5e2176542f5dca4ed5b7736d6217391b59b1916b97b81c483",
-      "updated": "2025-08-06T17:16:25Z",
+      "updated": "2025-08-06T17:22:17Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/mcpserver.png",
       "category": "advanced",
       "license": "n/a",
@@ -15400,7 +15414,9 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 38,
+      "size": 107253
     },
 
     "QuickNTP": {
@@ -15411,7 +15427,7 @@
       "version": "1.6.0",
       "download": "https://github.com/nedex/QuickNTP/releases/download/1.6.0/quickntp-1.6.0.zip",
       "sha256": "e1ed817553d81b5ab28f8a4df9b2b6c93c6c55d2d4ea74bccc453e404511405e",
-      "updated": "2025-11-29T18:16:05Z",
+      "updated": "2025-11-29T18:21:21Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/QuickNTP.png",
       "category": "advanced",
       "license": "GPLv2",
@@ -15428,7 +15444,9 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 42575,
+      "size": 153413
     },
 
     "ShareNX-Overlay": {
@@ -15438,7 +15456,7 @@
       "asset_pattern": "^ovlShareNX\\.ovl$",
       "version": "1.1.3",
       "download": "https://github.com/HookedBehemoth/ShareNX-Overlay/releases/download/v1.1.3/ovlShareNX.ovl",
-      "updated": "2020-05-29T19:15:49Z",
+      "updated": "2020-05-29T19:15:54Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -15455,7 +15473,10 @@
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
         "binary": "switch/.overlays/ovlShareNX.ovl"
-      }
+      },
+      "download_count": 3482,
+      "size": 1200184,
+      "sha256": "c143051c7a22a0be16c2ef0101dc7c54ce274e1a98a1f0b824fb7dd0c9243db9"
     },
 
     "Snek": {
@@ -15465,7 +15486,7 @@
       "asset_pattern": "^snek\\.ovl$",
       "version": "0.8.0",
       "download": "https://github.com/d3st1nyh4x/snek/releases/download/0.8.0/snek.ovl",
-      "updated": "2020-03-31T18:20:48Z",
+      "updated": "2020-03-31T18:21:00Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -15482,7 +15503,10 @@
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
         "binary": "switch/.overlays/snek.ovl"
-      }
+      },
+      "download_count": 1046,
+      "size": 778296,
+      "sha256": "e81280fe02c832b5d00a8d0272ee57194c4b1272ca8c2596784e8a31d9ebedd3"
     },
 
     "Switch Notification LED": {
@@ -15514,7 +15538,8 @@
             "Notification_LED/"
           ]
         }
-      }
+      },
+      "download_count": 365
     },
 
     "switch-pl": {
@@ -15524,7 +15549,7 @@
       "asset_pattern": "^switch\\-pl_1\\.6\\.zip$",
       "version": "1.6",
       "download": "https://github.com/bandithedoge/switch-pl/releases/download/1.6/switch-pl_1.6.zip",
-      "updated": "2021-07-18T12:01:03Z",
+      "updated": "2021-07-18T10:32:13Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/switch-pl.png",
       "category": "advanced",
       "license": "Apache v2",
@@ -15541,7 +15566,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 1340,
+      "size": 365606,
+      "sha256": "0c8cae1a3f45b86f6821db2fd9add285b9a66ea10e4bb3831e8fd5f74aca3e1c"
     },
 
     "SwitchPresence-Rewritten": {
@@ -15551,7 +15579,7 @@
       "asset_pattern": "^SwitchPresence\\-Rewritten\\-Manager\\.nro$",
       "version": "1.8.2",
       "download": "https://github.com/SunResearchInstitute/SwitchPresence-Rewritten/releases/download/v1.8.2/SwitchPresence-Rewritten-Manager.nro",
-      "updated": "2020-07-23T22:10:24Z",
+      "updated": "2020-07-23T22:11:00Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -15568,7 +15596,10 @@
         "uninstall_allowed": true,
         "extract_dir": "switch",
         "binary": "switch/SwitchPresence-Rewritten-Manager.nro"
-      }
+      },
+      "download_count": 18646,
+      "size": 1109839,
+      "sha256": "702ad0c753dee3c54e8a0e8dea179c8cda6c5eed674ad1cce7fa3ae14ff2f319"
     },
 
     "sys ftpd light": {
@@ -15578,7 +15609,7 @@
       "asset_pattern": "^sys\\-ftpd\\-1\\.0\\.5\\.zip$",
       "version": "1.0.5",
       "download": "https://github.com/cathery/sys-ftpd/releases/download/1.0.5/sys-ftpd-1.0.5.zip",
-      "updated": "2024-11-06T19:12:13Z",
+      "updated": "2024-11-06T18:53:57Z",
       "category": "advanced",
       "license": "GPLv3",
       "description": {
@@ -15594,7 +15625,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 78319,
+      "size": 130642,
+      "sha256": "004e157224f105902b0952e9bdcb0872f5e23c1962985a4bc14aa62f1921febc"
     },
 
     "sys-clk": {
@@ -15605,7 +15639,7 @@
       "version": "2.0.2",
       "download": "https://github.com/retronx-team/sys-clk/releases/download/2.0.2/sys-clk-2.0.2.zip",
       "sha256": "e22506d205fa0cda4c491c7d059efdba33a97fdcc910c8b50e5f8727a7925572",
-      "updated": "2026-11-29T15:05:24Z",
+      "updated": "2026-11-29T15:05:31Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-clk.png",
       "category": "advanced",
       "license": "BEER WARE",
@@ -15627,7 +15661,9 @@
             "README.md"
           ]
         }
-      }
+      },
+      "download_count": 311249,
+      "size": 3478437
     },
 
     "sys-clk-Overlay": {
@@ -15637,7 +15673,7 @@
       "asset_pattern": "^sys\\-clk\\-Overlay\\.ovl$",
       "version": "1.1",
       "download": "https://github.com/SunResearchInstitute/sys-clk-Overlay/releases/download/v1.1/sys-clk-Overlay.ovl",
-      "updated": "2020-03-01T21:45:59Z",
+      "updated": "2020-03-01T21:47:08Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -15654,7 +15690,10 @@
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
         "binary": "switch/.overlays/sys-clk-Overlay.ovl"
-      }
+      },
+      "download_count": 27928,
+      "size": 901176,
+      "sha256": "bf47c94102bc98ddd326b6c94249abaa6c063888e2c6f324c7a6cc170fc46219"
     },
 
     "sys-hidplus": {
@@ -15664,7 +15703,7 @@
       "asset_pattern": "^sys\\-hidplus\\-1\\.1\\.7z$",
       "version": "1.1",
       "download": "https://github.com/luvvyamy/sys-hidplus/releases/download/1.1/sys-hidplus-1.1.7z",
-      "updated": "2021-07-29T22:57:40Z",
+      "updated": "2021-07-29T23:04:44Z",
       "category": "advanced",
       "license": "n/a",
       "description": {
@@ -15680,7 +15719,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 8828,
+      "size": 46992,
+      "sha256": "94da67976d63965bc3a1dfcb6b81f6ef01cd4a43a217818a8c16e25101633a85"
     },
 
     "sys-http": {
@@ -15711,7 +15753,10 @@
             "atmosphere/"
           ]
         }
-      }
+      },
+      "download_count": 3399,
+      "size": 394070,
+      "sha256": "9d18f0eb5dd0c8e2e9e193b906af1532b648a7b5f8eb426610d35eb857688774"
     },
 
     "sys-screenuploader": {
@@ -15721,7 +15766,7 @@
       "asset_pattern": "^sys\\-screenuploader\\.zip$",
       "version": "0.0.10",
       "download": "https://github.com/bakatrouble/sys-screenuploader/releases/download/v0.0.10/sys-screenuploader.zip",
-      "updated": "2020-05-02T08:27:29Z",
+      "updated": "2020-05-02T08:27:54Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-screenuploader.png",
       "category": "advanced",
       "license": "Lesser GPLv3",
@@ -15738,7 +15783,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 4674,
+      "size": 775615,
+      "sha256": "a7b9f39326f79438bcfc42eb5e9ff23b67de2af841b6906c06e086c695285965"
     },
 
     "sys-tune": {
@@ -15749,7 +15797,7 @@
       "version": "2.1.0-beta.1",
       "download": "https://github.com/HookedBehemoth/sys-tune/releases/download/v2.1.0-beta.1/sys-tune-2.1.0-2a6c31c.zip",
       "sha256": "d53683ba29eeb8771f5cfae546c01cda8136be9f86e09708a15f835e57734d76",
-      "updated": "2025-11-16T18:23:55Z",
+      "updated": "2025-11-15T16:53:03Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-tune.png",
       "category": "advanced",
       "license": "n/a",
@@ -15766,7 +15814,9 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 63865,
+      "size": 345471
     },
 
     "SysDVR": {
@@ -15777,7 +15827,7 @@
       "version": "6.3",
       "download": "https://github.com/exelix11/SysDVR/releases/download/v6.3/SysDVR.zip",
       "sha256": "d86b0d5c88b8882d52d477b6a0892bb406b5999d0bb61e2888ec5beb2428db6f",
-      "updated": "2026-02-10T20:43:54Z",
+      "updated": "2026-02-10T21:15:07Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/SysDVR.png",
       "category": "advanced",
       "license": "GPLv2",
@@ -15795,7 +15845,9 @@
         "uninstall_allowed": true,
         "binary": "switch/SysDVR-conf.nro",
         "extract_dir": ""
-      }
+      },
+      "download_count": 913642,
+      "size": 3196237
     },
 
     "Tesla-Menu": {
@@ -15805,7 +15857,7 @@
       "asset_pattern": "^ovlmenu\\.zip$",
       "version": "1.2.3",
       "download": "https://github.com/WerWolv/Tesla-Menu/releases/download/v1.2.3/ovlmenu.zip",
-      "updated": "2023-05-27T12:55:35Z",
+      "updated": "2023-05-27T12:55:49Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/Tesla-menu.png",
       "category": "advanced",
       "license": "GPLv2",
@@ -15822,7 +15874,10 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 776910,
+      "size": 156762,
+      "sha256": "d0fe6de0d0d9b197361a50c25ef8d1639437ed6276644abebea7e53eb151f769"
     },
 
     "TKMM-NX": {
@@ -15833,7 +15888,7 @@
       "version": "2.2.2",
       "download": "https://github.com/TKMM-Team/TKMM-NX/releases/download/v2.2.2/tkmm-nx.zip",
       "sha256": "dfec73c466509f9c20f30f7eb0b1091b22e2dd4835a7abaaf16752f69fe5b9c3",
-      "updated": "2026-11-23T19:43:46Z",
+      "updated": "2026-11-23T19:44:11Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/TKMM-NX.png",
       "category": "advanced",
       "license": "MIT",
@@ -15850,7 +15905,9 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": ""
-      }
+      },
+      "download_count": 13694,
+      "size": 322355913
     },
 
     "uLaunch": {
@@ -15861,7 +15918,7 @@
       "version": "1.2.6",
       "download": "https://github.com/XorTroll/uLaunch/releases/download/1.2.6/uLaunch.zip",
       "sha256": "f17a3bbf2736611361cd957b2a94e8968d4035183dc7b0b57f6d5ee68fd5fb22",
-      "updated": "2026-11-15T18:48:37Z",
+      "updated": "2026-11-15T18:55:27Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/uLaunch.png",
       "category": "advanced",
       "license": "GPLv2",
@@ -15879,7 +15936,9 @@
         "uninstall_allowed": true,
         "binary": "switch/uManager.nro",
         "extract_dir": ""
-      }
+      },
+      "download_count": 48540,
+      "size": 11196174
     }
   },
 
@@ -16058,7 +16117,7 @@
       "size": 291423,
       "sha256": "5a9b03c9dac2b7882989412c78e848286dcf719c185989c090345a26dbd571e5",
       "updated": "2018-11-03T07:06:55Z",
-      "download_count": 4864,
+      "download_count": 4865,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/switchident-console.png",
       "category": "legacy",
       "license": "GPLv3",
@@ -16091,7 +16150,7 @@
       "size": 24559768,
       "sha256": "fce81c2ad30178b5461ef2c928d96e12a2a71cc1b6920289ffd9471cd7d883ea",
       "updated": "2026-12-10T22:11:24Z",
-      "download_count": 62398,
+      "download_count": 62677,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Akira.png",
       "category": "misc",
       "license": "Affero GPLv3",
@@ -16121,7 +16180,7 @@
       "size": 6618105,
       "sha256": "a21a043bc1c99820b8290ea3ba178a8b20ca2df33a13369b070f29b84a854baf",
       "updated": "2024-11-08T20:29:15Z",
-      "download_count": 13,
+      "download_count": 14,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/ASCIIStarWars.png",
       "category": "misc",
       "license": "MIT",
@@ -16151,7 +16210,7 @@
       "size": 11027985,
       "sha256": "df3fde3fb9aa86848c746b29d572e91fb6f2f878828303ebbfed317fef223aee",
       "updated": "2026-08-18T16:35:22Z",
-      "download_count": 268,
+      "download_count": 269,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/AuroraChatforSwitch.png",
       "category": "misc",
       "license": "n/a",
@@ -16181,7 +16240,7 @@
       "size": 44311863,
       "sha256": "f6736a7c694de90fb8722f20f7fb82fcfe9bb8b1c0c353b66dfa90740944c792",
       "updated": "2026-09-19T11:46:52Z",
-      "download_count": 144,
+      "download_count": 145,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/BookReader.png",
       "category": "misc",
       "license": "Affero GPLv3",
@@ -16211,7 +16270,7 @@
       "size": 4582438,
       "sha256": "4061a6bb6b2954baa71722665aa1a5929bdb7a70185a32ab4ff1e2f35f1a1993",
       "updated": "2018-07-01T16:55:20Z",
-      "download_count": 1583,
+      "download_count": 1584,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Brewjs.png",
       "category": "misc",
       "license": "MIT",
@@ -16241,7 +16300,7 @@
       "size": 76546123,
       "sha256": "8ce31f5b7dfb617c18a705d0c5fc955b59f60d445b5a76e250a1dd98ccd04b13",
       "updated": "2026-09-15T11:44:46Z",
-      "download_count": 2571,
+      "download_count": 2573,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Brewser.png",
       "category": "misc",
       "license": "Mozilla PLv2",
@@ -16271,7 +16330,7 @@
       "size": 13585634,
       "sha256": "4d3589c9c62a4c8662ce09a02f5345d7b4ed6f065169cc5541d3892cf3aca9cb",
       "updated": "2025-02-10T22:22:37Z",
-      "download_count": 32,
+      "download_count": 33,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Clock-Time.png",
       "category": "misc",
       "license": "n/a",
@@ -16301,7 +16360,7 @@
       "size": 8609641,
       "sha256": "9ac90a5df10107318b64cd92f59eb29e1a71a135816d73df111abb32952bcd65",
       "updated": "2018-02-19T18:00:42Z",
-      "download_count": 170,
+      "download_count": 171,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wae.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16364,7 +16423,7 @@
       "size": 16059285,
       "sha256": "7e45a81b958bcc9464246b8fd98772fd22dd5cc635754daf416c0eb19b5d3ee5",
       "updated": "2025-04-09T17:53:49Z",
-      "download_count": 28,
+      "download_count": 29,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Donut.png",
       "category": "misc",
       "license": "n/a",
@@ -16394,7 +16453,7 @@
       "size": 151119,
       "sha256": "dfff0a9f6e1b61c5250d8e3ea6730d949d3a0938d9526f840fc8b5c287d066d0",
       "updated": "2019-09-15T08:13:32Z",
-      "download_count": 447,
+      "download_count": 449,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/DVDlogo.png",
       "category": "misc",
       "license": "n/a",
@@ -16424,7 +16483,7 @@
       "size": 694473,
       "sha256": "25cc90bf041b35f244863b556b9ac20511568b526c85ebc1966f7eddb57ce709",
       "updated": "2026-04-24T15:37:28Z",
-      "download_count": 284783,
+      "download_count": 284817,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/EdiZonOverlay.png",
       "category": "misc",
       "license": "GPLv2",
@@ -16519,7 +16578,7 @@
       "size": 30812313,
       "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
       "updated": "2026-11-19T11:02:50Z",
-      "download_count": 33858,
+      "download_count": 33904,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/GMCA.png",
       "category": "misc",
       "license": "Apache v2",
@@ -16582,7 +16641,7 @@
       "size": 6910467,
       "sha256": "13dde677d3ec6d6da574b29642ef3493455eb9c518b10da93e0decec5fccda25",
       "updated": "2022-03-02T01:18:47Z",
-      "download_count": 36,
+      "download_count": 37,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/HelloColours.png",
       "category": "misc",
       "license": "The Unlicense",
@@ -16612,7 +16671,7 @@
       "size": 3622704,
       "sha256": "b8f9d04c52899ff8527dc745f7f877fc8fb5dacaa280a12a72b8b709089a8e3e",
       "updated": "2019-09-21T22:33:23Z",
-      "download_count": 167,
+      "download_count": 169,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/JoyConMouse.png",
       "category": "misc",
       "license": "Apache v2",
@@ -16642,7 +16701,7 @@
       "size": 37198029,
       "sha256": "c03140939b2b2529f107d4a2179fc8ac49dc7954ab3a559fa128e318084b803e",
       "updated": "2020-04-12T21:50:50Z",
-      "download_count": 3451,
+      "download_count": 3452,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Kirikiri.png",
       "category": "misc",
       "license": "BSD v3",
@@ -16672,7 +16731,7 @@
       "size": 8997950,
       "sha256": "a1aff3213d6d332667956193f4ac4252b1b04ed49027421d8c7e5693a68c23e5",
       "updated": "2026-05-17T03:54:43Z",
-      "download_count": 12,
+      "download_count": 13,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/MTGLifeCounter.png",
       "category": "misc",
       "license": "n/a",
@@ -16735,7 +16794,7 @@
       "size": 4228951,
       "sha256": "328192641913f899b607e7c2e403eea0c483d6d3f099f5c7fa0fdb857949f804",
       "updated": "2026-09-27T09:46:34Z",
-      "download_count": 211,
+      "download_count": 213,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXPlazaStreetPass.png",
       "category": "misc",
       "license": "GPLv2",
@@ -16769,7 +16828,7 @@
       "size": 133439,
       "sha256": "d30946ee0515154c735edcab8ed586457db6eceb2dab59f620930173a9ac9e6e",
       "updated": "2025-06-07T04:26:55Z",
-      "download_count": 28,
+      "download_count": 30,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXCGOL.png",
       "category": "misc",
       "license": "MIT",
@@ -16803,7 +16862,7 @@
       "size": 418234,
       "sha256": "2f61cf888c7016d004e865898977286fc935314e4b5d0e4bf12786dad9f3eda4",
       "updated": "2025-07-22T17:16:47Z",
-      "download_count": 77,
+      "download_count": 80,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXDucoMiner.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16837,7 +16896,7 @@
       "size": 14052162,
       "sha256": "fdf72399b7d6b7de0caaea9bd8405a7d03af6b57d1d2b83e548ce6f0bf1f7fab",
       "updated": "2026-08-21T08:55:05Z",
-      "download_count": 410,
+      "download_count": 412,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/nxlaserplayer.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16867,7 +16926,7 @@
       "size": 31106728,
       "sha256": "2692572341e8ed9fa32eec12905ece74732897ad08ec4ad582e05d5a0222979a",
       "updated": "2026-10-29T20:50:29Z",
-      "download_count": 2040,
+      "download_count": 2046,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/OpenNOW.png",
       "category": "misc",
       "license": "MIT",
@@ -16897,7 +16956,7 @@
       "size": 7413275,
       "sha256": "ce3640f403315b62ed1f6f347d1c63c103f66fc904e07efbcea072ff1195300e",
       "updated": "2020-05-16T19:53:55Z",
-      "download_count": 32,
+      "download_count": 33,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/ParticleFire-NX.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16927,7 +16986,7 @@
       "size": 22322256,
       "sha256": "ca7dc69eaee5f1b7e096fdfdf61bcf5c760353a14b2a85f16156e134a9ee6180",
       "updated": "2025-12-17T04:02:51Z",
-      "download_count": 222,
+      "download_count": 223,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/ShoWiFi.png",
       "category": "misc",
       "license": "GPLv3",
@@ -16957,7 +17016,7 @@
       "size": 32678506,
       "sha256": "45d1ada00b63c1ad2ed8b6b3c4e64eb084420af6c6adf04094d1af3d7a79b9b7",
       "updated": "2026-08-19T01:39:45Z",
-      "download_count": 1866,
+      "download_count": 1871,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/switchnewpipe.png",
       "category": "misc",
       "license": "GPLv3",
@@ -17020,7 +17079,7 @@
       "size": 142767,
       "sha256": "78ab3b3bedee1f79c12eba25f0cf2440cea169cddde942ab59839d99d12ede6c",
       "updated": "2026-02-13T00:35:34Z",
-      "download_count": 11600,
+      "download_count": 11602,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/sysdvr-overlay.png",
       "category": "misc",
       "license": "GPLv2",
@@ -17054,7 +17113,7 @@
       "size": 260293,
       "sha256": "1b5042171de8aaf5755259c79dcf1f0287544497e3059835c509a95cfa50ae6f",
       "updated": "2018-10-25T12:14:40Z",
-      "download_count": 39,
+      "download_count": 40,
       "category": "misc",
       "license": "none",
       "description": {
@@ -17083,7 +17142,7 @@
       "size": 276396,
       "sha256": "b3c80b1f916493de832543996aae84fa0247b21346e5e7aa110aff8f2883ca14",
       "updated": "2025-06-07T03:27:35Z",
-      "download_count": 28,
+      "download_count": 29,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/UMSDPong.png",
       "category": "misc",
       "license": "n/a",
@@ -17113,7 +17172,7 @@
       "size": 6864653,
       "sha256": "66e2b2bd19bf9bbc77cddb5cb65cc39de349f5449d992918712eea4b8e8a521b",
       "updated": "2019-04-14T01:33:21Z",
-      "download_count": 48,
+      "download_count": 49,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/nx-vr.png",
       "category": "misc",
       "license": "none",
@@ -17143,7 +17202,7 @@
       "size": 18815897,
       "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
       "updated": "2026-04-25T07:39:58Z",
-      "download_count": 665807,
+      "download_count": 666011,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wiliwili.png",
       "category": "misc",
       "license": "GPLv3",
