@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8277339,
+      "download_count": 8277285,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773353,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12446137,
+      "download_count": 12446045,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -245,7 +245,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9544,
+      "download_count": 9541,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 802358,
+      "download_count": 802350,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132164,
+      "download_count": 132161,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310217,
+      "download_count": 310212,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -917,7 +917,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34385,
+      "download_count": 34380,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2333,7 +2333,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30611,
+      "download_count": 30608,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2453,7 +2453,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21587,
+      "download_count": 21585,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2632,7 +2632,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19787,
+      "download_count": 19785,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2865,7 +2865,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2180,
+      "download_count": 2179,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -3107,7 +3107,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 981121,
+      "download_count": 981095,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3285,7 +3285,7 @@
       "size": 34731491,
       "sha256": "c5ba283208fc7094f4e99b4ccca7291334912522c66d3772a64536250df4e156",
       "updated": "2026-12-06T19:16:38Z",
-      "download_count": 7080,
+      "download_count": 7079,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3867,7 +3867,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16656884,
+      "download_count": 16656771,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -4178,7 +4178,7 @@
       "size": 38400415,
       "sha256": "f9794a60f920d6f030409b8f4af8fde0c305bf0036d6dc0c467f4f97c5249182",
       "updated": "2026-11-04T21:24:27Z",
-      "download_count": 4001,
+      "download_count": 3999,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "category": "emu",
       "description": {
@@ -4432,7 +4432,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369927,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4491,7 +4491,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369927,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "description": {
@@ -4549,7 +4549,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369927,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "description": {
@@ -4607,7 +4607,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369927,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4845,7 +4845,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369927,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -5276,7 +5276,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 209670,
+      "download_count": 209654,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5525,7 +5525,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32638,
+      "download_count": 32635,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -9848,12 +9848,12 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_plus_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-11",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_plus_libretro_libnx.nro.zip",
-      "size": 16111671,
-      "sha256": "8186c4046b392212704da6c0dbb52bc33a90fbab9fb93012f21414886ffa3047",
-      "binary_sha256": "c893a1c0f3a5fc23bbd78a9dc57ff3ad41d51b6931e2ef6190015dc147cad672",
-      "updated": "2026-12-11T01:45:30Z",
+      "size": 16105033,
+      "sha256": "a0694fe6887f3493c5f7dafb379f83ff1921458a506ca39fbcbb51bd93bd9563",
+      "binary_sha256": "32ff395b4155e4eb8737f38e8e7b9abd0867dcd5d56c1f5e2df110120c7a5356",
+      "updated": "2026-12-10T09:48:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "MAME 2003-Plus arcade emulator · RetroArch core",
@@ -11949,12 +11949,12 @@
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ppsspp_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-11",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ppsspp_libretro_libnx.nro.zip",
-      "size": 13634110,
-      "sha256": "604285c49df9983d93b324ea7a1a8e2581e37412350433fa294f3d2b3401b51c",
-      "binary_sha256": "2e61ebc62d1c16ba969a3fe248d5c1e950682780a42bd129f63525062cbcc95e",
-      "updated": "2026-12-11T01:34:22Z",
+      "size": 13634099,
+      "sha256": "1bb9ef75175726632ee4336ebe7cb7649b0dcb0b7a6cca6ff385fad7e0fa8eed",
+      "binary_sha256": "77123c98c3f76cce1add60a58595b73f5a1bbd9e24729c71f79e45210b9f777f",
+      "updated": "2026-12-10T22:31:56Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PlayStation Portable (PSP) emulator · RetroArch core",
@@ -15198,12 +15198,9 @@
       "version": "1.0",
       "download": "https://github.com/FuryBaguette/AmiiSwap/releases/download/v1.0/AmiiSwap-v1.0.zip",
       "updated": "2019-06-05T13:13:23Z",
-      "download_count": 25213,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/Amiiswap.png",
       "category": "legacy",
       "license": "GPLv3",
-      "install_ready": false,
-      "status": "pending_release_validation",
       "description": {
         "en-US": "Graphical virtual amiibo and emuiibo manager",
         "ko": "가상 아미보 및 emuiibo 그래픽 관리 도구"
@@ -15212,9 +15209,16 @@
         "en-US": "AmiiSwap is a graphical tool for organising virtual amiibo and controlling the original emuiibo interface.\nIt lets you select an amiibo, organise entries by category and manage their images without editing the settings file manually.\n\n## Main features\n\n- Create categories and add or remove amiibo from each category\n- Select an amiibo and view information about the active entry\n- Toggle random UUID for the selected amiibo\n- Enable emulation continuously, enable it once or return to the original emuiibo button-combination mode\n- Find, place and delete game and amiibo icons in PNG or JPEG format\n- View the built-in manual and application information\n\n## Basic controls\n\n- D-pad or left stick: Navigate menus\n- Right stick: Navigate faster\n- A: Select or activate an amiibo\n- B: Go back\n- X: Add a category or toggle random UUID in the amiibo selection screen\n- Y: Manage amiibo in the selected category\n\n## Usage\n\n1. Open Amiibos from the main menu and create or select a category.\n2. Press Y to manage the category and select the amiibo to include.\n3. Select an amiibo and press A to activate it.\n4. Open Emuiibo to choose the desired emulation mode, or exit and use the original emuiibo controls.\n\n> [!NOTE]\n> This release was designed for the emuiibo interface available at the time.\n> The original catalogue states that development ended and firmware support extended through 8.1.0.\n> Compatibility with later emuiibo releases has not been verified.",
         "ko": "AmiiSwap은 가상 아미보를 분류하고 기존 emuiibo 인터페이스를 제어하는 그래픽 관리 도구입니다.\n설정 파일을 직접 편집하지 않고 아미보 선택, 카테고리 구성 및 이미지 관리를 수행할 수 있습니다.\n\n## 주요 기능\n\n- 카테고리 생성 및 카테고리별 아미보 추가·제거\n- 사용할 아미보 선택 및 현재 활성화된 아미보 정보 확인\n- 선택한 아미보의 무작위 UUID 설정 전환\n- 상시 에뮬레이션, 1회 에뮬레이션 및 기존 emuiibo 버튼 조합 방식 선택\n- PNG 및 JPEG 형식의 게임·아미보 아이콘 검색, 배치 및 삭제\n- 내장 사용 설명서 및 애플리케이션 정보 확인\n\n## 기본 조작\n\n- 방향키 또는 왼쪽 스틱: 메뉴 이동\n- 오른쪽 스틱: 빠른 메뉴 이동\n- A: 선택 또는 아미보 활성화\n- B: 뒤로 이동\n- X: 카테고리 추가 또는 아미보 선택 화면에서 무작위 UUID 전환\n- Y: 선택한 카테고리의 아미보 관리\n\n## 사용 방법\n\n1. 메인 메뉴에서 Amiibos를 열고 카테고리를 생성하거나 선택합니다.\n2. Y 버튼을 눌러 카테고리에 포함할 아미보를 관리합니다.\n3. 사용할 아미보를 선택하고 A 버튼으로 활성화합니다.\n4. Emuiibo 메뉴에서 에뮬레이션 방식을 선택하거나 종료 후 기존 emuiibo 조작 방식을 사용합니다.\n\n> [!NOTE]\n> 이 버전은 출시 당시의 emuiibo 인터페이스를 기준으로 제작되었습니다.\n> 원본 카탈로그에는 개발이 중단되었으며 펌웨어 8.1.0까지 지원한다고 명시되어 있습니다.\n> 이후 출시된 emuiibo와의 호환성은 확인되지 않았습니다."
       },
+      "install_ready": false,
+      "status": "pending_release_validation",
       "install": {
         "uninstall_allowed": true,
-        "binary": "switch/AmiiSwap/AmiiSwap.nro"
+        "binary": "switch/AmiiSwap/AmiiSwap.nro",
+        "archive": {
+          "include": [
+            "switch/"
+          ]
+        }
       }
     },
 
@@ -15226,12 +15230,9 @@
       "version": "1.02",
       "download": "https://github.com/lantus/chocolate-doom-nx/releases/download/1.02/chocolate-doom-nx-v1.02.zip",
       "updated": "2018-07-26T20:23:10Z",
-      "download_count": 1950,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/Doom.png",
       "category": "legacy",
       "license": "n/a",
-      "install_ready": false,
-      "status": "pending_release_validation",
       "description": {
         "en-US": "Classic Doom engine focused on original DOS behaviour",
         "ko": "원작 DOS 환경의 동작을 재현하는 Doom 게임 엔진"
@@ -15240,9 +15241,17 @@
         "en-US": "Chocolate Doom is a source port that aims to reproduce the behaviour and gameplay of the original DOS Doom engine as faithfully as possible.\nIts emphasis is on preserving the classic experience rather than introducing extensive modern gameplay changes.\n\n## Main features\n\n- Faithful recreation of the original Doom engine\n- Loading compatible WAD game data\n- Support for the classic Doom experience using original game resources\n\nThe upstream Chocolate Doom project also includes ports of Heretic, Hexen and Strife.\nTheir inclusion in this particular release is not confirmed by the original catalogue.\n\n## Game data setup\n\n1. Prepare a compatible Doom WAD file from a legally obtained copy of the game.\n2. Place the WAD file in `sdmc:/switch/Doom/`.\n3. Launch Chocolate Doom after placing the required game data.\n\n> [!IMPORTANT]\n> The engine is not a replacement for the original game data.\n> A compatible WAD file is required; for example, `doom.wad`, `doom1.wad` or `doom2.wad`.\n\n> [!NOTE]\n> The original catalogue lists firmware support through 8.1.0 for this release.",
         "ko": "Chocolate Doom은 원작 DOS 버전 Doom 엔진의 동작과 게임 플레이를 최대한 충실하게 재현하는 소스 포트입니다.\n대규모 현대적 기능 추가보다는 원작의 게임 경험을 보존하는 데 중점을 둡니다.\n\n## 주요 기능\n\n- 원작 Doom 엔진의 동작 재현\n- 호환되는 WAD 게임 데이터 불러오기\n- 원본 게임 리소스를 이용한 고전 Doom 플레이\n\n상위 프로젝트인 Chocolate Doom은 Heretic, Hexen 및 Strife의 포트도 포함합니다.\n다만 이 릴리즈에 해당 포트가 모두 포함되는지는 원본 카탈로그에서 확인되지 않습니다.\n\n## 게임 데이터 준비\n\n1. 정식으로 확보한 게임에서 호환되는 Doom WAD 파일을 준비합니다.\n2. WAD 파일을 `sdmc:/switch/Doom/` 폴더에 배치합니다.\n3. 필요한 게임 데이터를 배치한 후 Chocolate Doom을 실행합니다.\n\n> [!IMPORTANT]\n> 게임 엔진만으로 원본 게임 데이터를 대체할 수 없습니다.\n> `doom.wad`, `doom1.wad`, `doom2.wad` 등의 호환되는 WAD 파일이 필요합니다.\n\n> [!NOTE]\n> 원본 카탈로그에는 이 릴리즈의 지원 펌웨어가 8.1.0 이하로 명시되어 있습니다."
       },
+      "install_ready": false,
+      "status": "pending_release_validation",
       "install": {
         "uninstall_allowed": true,
-        "binary": "switch/Doom/doom.nro"
+        "binary": "switch/Doom/doom.nro",
+        "extract_dir": "switch",
+        "archive": {
+          "include": [
+            "switch/Doom/"
+          ]
+        }
       }
     },
 
@@ -15254,12 +15263,9 @@
       "version": "0.3-alpha",
       "download": "https://github.com/noahc3/sdsetup-switch/releases/download/v0.3-alpha/sdsetup-switch.nro",
       "updated": "2019-01-04T01:37:19Z",
-      "download_count": 29858,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/Homebrew_SD_Setup.png",
       "category": "legacy",
       "license": "Mozilla PLv2",
-      "install_ready": false,
-      "status": "pending_binary_validation",
       "description": {
         "en-US": "Client for browsing and downloading SDSetup packages",
         "ko": "SDSetup 패키지 검색 및 다운로드 도구"
@@ -15268,6 +15274,8 @@
         "en-US": "Homebrew SD Setup is a client for the SDSetup package service.\nIt was designed to let users browse and obtain homebrew and custom firmware packages directly, without using a PC or removing the SD card.\n\n## Main features\n\n- Browse packages provided by the SDSetup service\n- View package version numbers\n- Download selected packages through the original service\n- Display package icons on the download progress screen\n- Navigate using touch controls or a controller-operated cursor\n- Check for application updates using the built-in updater\n\n## Changes in 0.3-alpha\n\n- Added the built-in application updater\n- Added package version numbers and download progress icons\n- Corrected deletion of the downloaded `sdsetup.zip` file\n- Added a return to the HOME menu after downloading as a workaround for an issue when launching another homebrew application\n\n> [!WARNING]\n> The original developer described this alpha release as buggy and not officially supported.\n> Its package downloads and automatic updates depend on the original online service.\n> Current service availability and compatibility have not been verified.",
         "ko": "Homebrew SD Setup은 SDSetup 패키지 서비스를 이용하는 클라이언트입니다.\nPC를 사용하거나 SD 카드를 분리하지 않고 홈브류 및 커스텀 펌웨어 패키지를 탐색하고 다운로드할 수 있도록 제작되었습니다.\n\n## 주요 기능\n\n- SDSetup 서비스에서 제공하는 패키지 탐색\n- 패키지별 버전 번호 확인\n- 원본 서비스를 통한 선택한 패키지 다운로드\n- 다운로드 진행 화면의 패키지 아이콘 표시\n- 터치 및 컨트롤러 커서를 이용한 조작\n- 내장 업데이트 기능을 통한 애플리케이션 업데이트 확인\n\n## 0.3-alpha 변경 사항\n\n- 애플리케이션 자체 업데이트 기능 추가\n- 패키지 버전 번호 및 다운로드 진행 화면 아이콘 추가\n- 다운로드한 `sdsetup.zip` 파일의 삭제 문제 수정\n- 다운로드 후 다른 홈브류 실행 시 발생하는 멈춤 현상을 우회하기 위해 HOME 메뉴로 돌아가는 처리 추가\n\n> [!WARNING]\n> 원본 개발자는 이 알파 버전에 버그가 있으며 공식 지원 대상이 아니라고 명시했습니다.\n> 패키지 다운로드 및 자동 업데이트는 기존 온라인 서비스에 의존합니다.\n> 현재 서비스 운영 여부와 호환성은 확인되지 않았습니다."
       },
+      "install_ready": false,
+      "status": "pending_binary_validation",
       "install": {
         "uninstall_allowed": true,
         "binary": "switch/sdsetup-switch.nro",
@@ -15279,13 +15287,12 @@
       "auto_update": false,
       "author": "Jan200101",
       "version": "0.9.6",
+      "download": "https://switch.cdn.fortheusers.org/zips/NXBlood.zip",
       "updated": "2020-05-17",
       "download_count": 3832,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/NXBlood.png",
       "category": "legacy",
       "license": "n/a",
-      "install_ready": false,
-      "status": "pending_release_validation",
       "description": {
         "en-US": "NBlood source port for the classic 1997 game Blood",
         "ko": "1997년 출시된 고전 게임 Blood의 NBlood 소스 포트"
@@ -15294,9 +15301,17 @@
         "en-US": "NXBlood is a port of NBlood, a source port of the 1997 first-person shooter Blood.\nIt uses the original game resources and supports controller, keyboard and mouse input.\n\n## Main features\n\n- Blood gameplay through the NBlood engine\n- Adjustable sensitivity for both analogue sticks\n- OPL3 music playback\n- Keyboard and mouse support\n- Custom controller mappings through `nblood.cfg`\n\n## Required game data\n\nPlace the following files from a compatible copy of Blood in `sdmc:/nblood/`.\n\n- BLOOD.INI\n- BLOOD.RFF\n- BLOOD000.DEM through BLOOD003.DEM\n- GUI.RFF\n- SOUNDS.RFF\n- SURFACE.DAT\n- TILES000.ART through TILES017.ART\n- VOXEL.DAT\n\n## Default controls\n\n- Left stick: Move\n- Right stick: Look around\n- Right stick press: Crouch\n- A: Use or interact\n- B: Jump\n- Y: Use item\n- ZR / ZL: Primary / alternate fire\n- R / L: Switch weapons\n- D-pad left / right: Switch items\n- D-pad down: Toggle map mode\n- Minus: View map\n\n> [!NOTE]\n> Controller mappings cannot be changed in the original in-game interface.\n> Edit `sdmc:/nblood/nblood.cfg` to change them.\n> MIDI playback requires additional files according to the original release notes.\n> The original catalogue reports that the developer removed the source repository from public view.",
         "ko": "NXBlood는 1997년에 출시된 1인칭 슈팅 게임 Blood의 소스 포트인 NBlood를 이식한 게임 엔진입니다.\n원본 게임 리소스를 사용하며 컨트롤러, 키보드 및 마우스 입력을 지원합니다.\n\n## 주요 기능\n\n- NBlood 엔진을 통한 Blood 플레이\n- 양쪽 아날로그 스틱의 감도 조절\n- OPL3 음악 재생\n- 키보드 및 마우스 입력 지원\n- `nblood.cfg`를 통한 컨트롤러 설정 변경\n\n## 필요한 게임 데이터\n\n호환되는 Blood 게임에서 다음 파일을 준비하여 `sdmc:/nblood/` 폴더에 배치합니다.\n\n- BLOOD.INI\n- BLOOD.RFF\n- BLOOD000.DEM ~ BLOOD003.DEM\n- GUI.RFF\n- SOUNDS.RFF\n- SURFACE.DAT\n- TILES000.ART ~ TILES017.ART\n- VOXEL.DAT\n\n## 기본 조작\n\n- 왼쪽 스틱: 이동\n- 오른쪽 스틱: 시점 조작\n- 오른쪽 스틱 누르기: 앉기\n- A: 사용 및 상호작용\n- B: 점프\n- Y: 아이템 사용\n- ZR / ZL: 기본 / 보조 공격\n- R / L: 무기 전환\n- 방향키 좌 / 우: 아이템 전환\n- 방향키 아래: 지도 모드 전환\n- −: 지도 보기\n\n> [!NOTE]\n> 기존 게임 내 인터페이스에서는 컨트롤러 버튼 설정을 변경할 수 없습니다.\n> `sdmc:/nblood/nblood.cfg` 파일을 편집하여 변경할 수 있습니다.\n> 원본 릴리즈 설명에 따르면 MIDI 재생에는 추가 파일이 필요합니다.\n> 원본 카탈로그에는 개발자가 소스 저장소를 비공개로 전환했다고 기록되어 있습니다."
       },
+      "install_ready": false,
+      "status": "pending_archive_validation",
       "install": {
         "uninstall_allowed": true,
-        "binary": "switch/NXBlood/nblood.nro"
+        "binary": "switch/NXBlood/nblood.nro",
+        "archive": {
+          "include": [
+            "switch/NXBlood/",
+            "nblood/"
+          ]
+        }
       }
     },
 
@@ -15308,12 +15323,9 @@
       "version": "1.0",
       "download": "https://github.com/lorrdfarquad/TikTacToeNX/releases/download/1.0/TicTacToeNx.nro",
       "updated": "2018-11-07T20:37:53Z",
-      "download_count": 3349,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/TicTacToeNX.png",
       "category": "legacy",
       "license": "none",
-      "install_ready": false,
-      "status": "pending_binary_validation",
       "description": {
         "en-US": "Classic three-by-three tic-tac-toe board game",
         "ko": "3×3 보드에서 즐기는 고전 틱택토 게임"
@@ -15322,6 +15334,8 @@
         "en-US": "TicTacToeNX is a port of the classic tic-tac-toe board game.\nThe aim is to complete a straight line of three matching marks on a three-by-three board before the opposing side does.\n\n## Game rules\n\n1. The two sides use X and O marks.\n2. Each turn consists of placing one mark in an empty square.\n3. Completing a horizontal, vertical or diagonal line of three matching marks wins the round.\n4. If all nine squares are filled without a winning line, the round ends in a draw.\n\n## Gameplay\n\n- A compact three-by-three board\n- Turn-based placement of X and O marks\n- Eight possible winning lines: three rows, three columns and two diagonals\n\n> [!NOTE]\n> The original catalogue identifies version 1.0 as the initial release and lists firmware support through 8.1.0.\n> Specific button mappings and opponent modes are not documented in the original catalogue.",
         "ko": "TicTacToeNX는 고전 보드 게임인 틱택토를 이식한 게임입니다.\n3×3 보드에서 상대보다 먼저 같은 표시 세 개를 한 줄로 연결하는 것이 목표입니다.\n\n## 게임 규칙\n\n1. 양쪽은 각각 X와 O 표시를 사용합니다.\n2. 자신의 차례에 비어 있는 칸 하나를 선택하여 표시를 배치합니다.\n3. 가로, 세로 또는 대각선으로 같은 표시 세 개를 연결하면 승리합니다.\n4. 승리 조건을 만족하지 못한 채 아홉 칸이 모두 채워지면 무승부로 종료됩니다.\n\n## 게임 구성\n\n- 3×3 크기의 간단한 보드\n- X와 O를 번갈아 배치하는 턴제 방식\n- 가로 3개, 세로 3개, 대각선 2개로 구성된 총 8개의 승리 조건\n\n> [!NOTE]\n> 원본 카탈로그에는 버전 1.0이 최초 릴리즈이며 펌웨어 8.1.0까지 지원한다고 명시되어 있습니다.\n> 구체적인 버튼 배치와 상대 선택 방식은 원본 카탈로그에 기록되어 있지 않습니다."
       },
+      "install_ready": false,
+      "status": "pending_binary_validation",
       "install": {
         "uninstall_allowed": true,
         "binary": "switch/TicTacToeNx.nro",
@@ -15333,25 +15347,27 @@
       "auto_update": false,
       "author": "Joel16",
       "repository": "joel16/SwitchIdent",
-      "version": "0.5",
-      "updated": "2023-06-25",
-      "download_count": 9140,
+      "asset_pattern": "^SwitchIdent_Console\\.nro$",
+      "version": "0.2",
+      "download": "https://github.com/joel16/SwitchIdent/releases/download/0.2/SwitchIdent_Console.nro",
+      "updated": "2018-11-03T07:01:31Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/switchident-console.png",
       "category": "legacy",
       "license": "GPLv3",
-      "install_ready": false,
-      "status": "pending_release_validation",
       "description": {
         "en-US": "Text-based hardware and system information utility",
         "ko": "텍스트 기반 하드웨어 및 시스템 정보 확인 도구"
       },
       "details": {
-        "en-US": "SwitchIdent-console is the original text-based edition of SwitchIdent, a device identification and system information utility.\nIt presents hardware and system status information in a console interface rather than the later graphical interface.\n\n## System information\n\n- Device identification information\n- System region\n- Docking status\n\n## Battery and power information\n\n- Battery percentage and charging status\n- Connected charger type\n- Whether battery charging is enabled\n- Whether sufficient power is being supplied\n\n## Wireless information\n\n- Wireless RSSI signal strength\n- Wireless signal quality as a percentage\n\nValues such as battery percentage, charging status and docking state are refreshed while the application is running.\n\n> [!NOTE]\n> The original catalogue states that the console edition is no longer maintained.\n> The application named SwitchIdent is the separate graphical edition and was designated for future updates.",
-        "ko": "SwitchIdent-console은 기기 식별 정보와 시스템 상태를 확인하는 SwitchIdent의 기존 텍스트 인터페이스 버전입니다.\n이후 출시된 그래픽 인터페이스 버전과 달리 콘솔 화면을 통해 하드웨어 및 시스템 정보를 표시합니다.\n\n## 시스템 정보\n\n- 기기 식별 정보\n- 시스템 지역 정보\n- 독 연결 상태\n\n## 배터리 및 전원 정보\n\n- 배터리 잔량 및 충전 상태\n- 연결된 충전기 유형\n- 배터리 충전 활성화 여부\n- 충분한 전력이 공급되는지 여부\n\n## 무선 통신 정보\n\n- 무선 신호 세기(RSSI)\n- 무선 신호 품질의 백분율 표시\n\n배터리 잔량, 충전 상태 및 독 연결 상태처럼 변화하는 값은 애플리케이션 실행 중 갱신됩니다.\n\n> [!NOTE]\n> 원본 카탈로그에는 콘솔 버전의 유지 관리가 종료되었다고 명시되어 있습니다.\n> SwitchIdent라는 이름의 애플리케이션은 별도의 그래픽 인터페이스 버전이며 이후 업데이트 대상으로 지정되었습니다."
+        "en-US": "SwitchIdent-console is the original text-based edition of SwitchIdent, a device identification and system information utility.\nIt presents hardware and system status information in a console interface rather than the later graphical interface.\n\n## System information\n\n- Device identification information\n- System region\n- Docking status\n\n## Battery and power information\n\n- Battery percentage and charging status\n- Connected charger type\n- Whether battery charging is enabled\n- Whether sufficient power is being supplied\n\n## Wireless information\n\n- Wireless RSSI signal strength\n- Wireless signal quality as a percentage\n\nValues such as battery percentage, charging status and docking state are refreshed while the application is running.\n\n> [!NOTE]\n> The original catalogue states that the console edition is no longer maintained.\n> The application named SwitchIdent is the separate graphical edition and was designated for future updates.\n\n> [!NOTE]\n> Version 0.2 is the last release providing the separate console binary. Version 0.3 discontinued the console edition.",
+        "ko": "SwitchIdent-console은 기기 식별 정보와 시스템 상태를 확인하는 SwitchIdent의 기존 텍스트 인터페이스 버전입니다.\n이후 출시된 그래픽 인터페이스 버전과 달리 콘솔 화면을 통해 하드웨어 및 시스템 정보를 표시합니다.\n\n## 시스템 정보\n\n- 기기 식별 정보\n- 시스템 지역 정보\n- 독 연결 상태\n\n## 배터리 및 전원 정보\n\n- 배터리 잔량 및 충전 상태\n- 연결된 충전기 유형\n- 배터리 충전 활성화 여부\n- 충분한 전력이 공급되는지 여부\n\n## 무선 통신 정보\n\n- 무선 신호 세기(RSSI)\n- 무선 신호 품질의 백분율 표시\n\n배터리 잔량, 충전 상태 및 독 연결 상태처럼 변화하는 값은 애플리케이션 실행 중 갱신됩니다.\n\n> [!NOTE]\n> 원본 카탈로그에는 콘솔 버전의 유지 관리가 종료되었다고 명시되어 있습니다.\n> SwitchIdent라는 이름의 애플리케이션은 별도의 그래픽 인터페이스 버전이며 이후 업데이트 대상으로 지정되었습니다.\n\n> [!NOTE]\n> 별도의 콘솔 바이너리가 제공된 마지막 릴리즈는 0.2입니다. 0.3부터 콘솔 버전 지원이 중단되었습니다."
       },
+      "install_ready": false,
+      "status": "pending_binary_validation",
       "install": {
         "uninstall_allowed": true,
-        "binary": "switch/switchident-console/SwitchIdent_Console.nro"
+        "binary": "switch/SwitchIdent_Console.nro",
+        "extract_dir": "switch"
       }
     },
 
@@ -15360,23 +15376,30 @@
       "author": "jakibaki",
       "repository": "jakibaki/sys-ftpd",
       "version": "not listed",
+      "download": "https://switch.cdn.fortheusers.org/zips/sys-ftpd.zip",
       "updated": "2023-08-07",
       "download_count": 69729,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/sys-ftpd.png",
       "category": "legacy",
       "license": "n/a",
-      "install_ready": false,
-      "status": "pending_system_module_policy",
       "description": {
         "en-US": "Background FTP server system module",
         "ko": "백그라운드 FTP 서버 시스템 모듈"
       },
       "details": {
-        "en-US": "sys-ftpd is a system module that runs an FTP server in the background.\nIt allows a device on the local network to access files over FTP without keeping a dedicated file-transfer application open.\n\n## Main features\n\n- Background FTP server operation\n- File access and transfer over the local network through an FTP client\n- No separate interactive FTP application required while the module is running\n\n## Connection settings\n\n- Protocol: FTP\n- Host: Console IP address on the local network\n- Port: 5000\n- Authentication: None in the original configuration\n\n## Basic usage\n\n1. Ensure that the system module is running and the console is connected to the local network.\n2. Open an FTP client on another device connected to the same network.\n3. Connect using the console IP address and port 5000.\n4. Use the FTP client to manage accessible files and disconnect when finished.\n\n> [!WARNING]\n> The original configuration does not require authentication, and standard FTP does not encrypt file transfers.\n> Use it only on a trusted private network.\n> Do not expose the FTP port to the public internet.",
-        "ko": "sys-ftpd는 백그라운드에서 FTP 서버를 실행하는 시스템 모듈입니다.\n별도의 파일 전송용 애플리케이션을 계속 실행하지 않아도 로컬 네트워크에 연결된 다른 기기에서 FTP를 통해 파일에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 FTP 서버 실행\n- FTP 클라이언트를 통한 로컬 네트워크 파일 접근 및 전송\n- 시스템 모듈 실행 중 별도의 대화형 FTP 애플리케이션 실행 불필요\n\n## 연결 정보\n\n- 프로토콜: FTP\n- 호스트: 로컬 네트워크에 연결된 본체의 IP 주소\n- 포트: 5000\n- 인증: 원본 설정 기준 사용하지 않음\n\n## 기본 사용 방법\n\n1. 시스템 모듈이 실행 중이며 본체가 로컬 네트워크에 연결되어 있는지 확인합니다.\n2. 같은 네트워크에 연결된 다른 기기에서 FTP 클라이언트를 실행합니다.\n3. 본체의 IP 주소와 포트 5000을 입력하여 연결합니다.\n4. FTP 클라이언트에서 접근 가능한 파일을 관리하고 작업이 끝나면 연결을 종료합니다.\n\n> [!WARNING]\n> 원본 설정은 사용자 인증을 요구하지 않으며 일반 FTP는 파일 전송을 암호화하지 않습니다.\n> 신뢰할 수 있는 개인 네트워크에서만 사용하세요.\n> FTP 포트를 공용 인터넷에 노출하지 마세요."
+        "en-US": "sys-ftpd is a system module that runs an FTP server in the background.\nIt allows a device on the local network to access files over FTP without keeping a dedicated file-transfer application open.\n\n## Main features\n\n- Background FTP server operation\n- File access and transfer over the local network through an FTP client\n- No separate interactive FTP application required while the module is running\n\n## Connection settings\n\n- Protocol: FTP\n- Host: Console IP address on the local network\n- Port: 5000\n- Authentication: None in the original configuration\n\n## Basic usage\n\n1. Ensure that the system module is running and the console is connected to the local network.\n2. Open an FTP client on another device connected to the same network.\n3. Connect using the console IP address and port 5000.\n4. Use the FTP client to manage accessible files and disconnect when finished.\n\n> [!WARNING]\n> The original configuration does not require authentication, and standard FTP does not encrypt file transfers.\n> Use it only on a trusted private network.\n> Do not expose the FTP port to the public internet.\n\n> [!IMPORTANT]\n> Restart the console after installation or removal to apply the module change.",
+        "ko": "sys-ftpd는 백그라운드에서 FTP 서버를 실행하는 시스템 모듈입니다.\n별도의 파일 전송용 애플리케이션을 계속 실행하지 않아도 로컬 네트워크에 연결된 다른 기기에서 FTP를 통해 파일에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 FTP 서버 실행\n- FTP 클라이언트를 통한 로컬 네트워크 파일 접근 및 전송\n- 시스템 모듈 실행 중 별도의 대화형 FTP 애플리케이션 실행 불필요\n\n## 연결 정보\n\n- 프로토콜: FTP\n- 호스트: 로컬 네트워크에 연결된 본체의 IP 주소\n- 포트: 5000\n- 인증: 원본 설정 기준 사용하지 않음\n\n## 기본 사용 방법\n\n1. 시스템 모듈이 실행 중이며 본체가 로컬 네트워크에 연결되어 있는지 확인합니다.\n2. 같은 네트워크에 연결된 다른 기기에서 FTP 클라이언트를 실행합니다.\n3. 본체의 IP 주소와 포트 5000을 입력하여 연결합니다.\n4. FTP 클라이언트에서 접근 가능한 파일을 관리하고 작업이 끝나면 연결을 종료합니다.\n\n> [!WARNING]\n> 원본 설정은 사용자 인증을 요구하지 않으며 일반 FTP는 파일 전송을 암호화하지 않습니다.\n> 신뢰할 수 있는 개인 네트워크에서만 사용하세요.\n> FTP 포트를 공용 인터넷에 노출하지 마세요.\n\n> [!IMPORTANT]\n> 설치 또는 제거 후 모듈 변경 사항을 적용하려면 본체를 재부팅하세요."
       },
+      "install_ready": false,
+      "status": "pending_archive_validation",
       "install": {
-        "uninstall_allowed": true
+        "uninstall_allowed": true,
+        "binary": "atmosphere/contents/420000000000000E/exefs.nsp",
+        "archive": {
+          "include": [
+            "atmosphere/contents/420000000000000E/"
+          ]
+        }
       }
     }
   }
