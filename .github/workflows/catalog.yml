@@ -739,7 +739,7 @@ jobs:
                       fields.update(install_ready=False, status='release_asset_changed_needs_review')
                       return fields, 'pinned asset changed; manual review required'
                   fields['size'] = size
-                  if component.get('category') == 'misc' and not old_sha and digest:
+                  if component.get('category') == 'misc' and not old_sha and digest and not is_switchstrobe_release(component):
                       fields['sha256'] = digest
                   return fields, 'pinned release verified; installed policy unchanged'
               # Never replace an existing pin automatically, even when a tag is reused.
@@ -912,7 +912,7 @@ jobs:
               return changed
 
 
-          def external_archive_files(path, seven=False, binary_digests=None):
+          def external_archive_files(path, seven=False, binary_digests=None, client_zip=False):
               import stat, struct, zipfile, hashlib, ctypes as C, ctypes.util
               files = {}
               seen = set()
@@ -948,6 +948,11 @@ jobs:
                           if mode and mode!=kind: raise ValueError('Non-regular ZIP member')
                           name=member(i.filename,i.file_size,kind)
                           if i.is_dir(): continue
+                          # The client uses minizip for ZIP: only Store and Deflate are safe.
+                          if i.flag_bits & 1:
+                              raise ValueError('Encrypted ZIP member: '+repr(name))
+                          if client_zip and i.compress_type not in (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED):
+                              raise NotImplementedError(f'ZIP method {i.compress_type} not supported by SphereDock: {name!r}')
                           with z.open(i) as f:
                               head=f.read(128)
                               while f.read(1024*1024): pass
@@ -1129,42 +1134,12 @@ jobs:
               return True
 
 
-          LEGACY_PINS = {'NXBlood': ('NXBlood', 'a790932a72aff96538db19e951f899f6', '0.9.6', 'switch/NXBlood/nblood.nro'), 'sys-ftpd': ('sys-ftpd', '2c25c7c4226391448b94c9fdac342cdb', 'not listed', 'none')}
+          LEGACY_PINS = {'NXBlood': ('NXBlood', 'a790932a72aff96538db19e951f899f6', '0.9.6', 'switch/NXBlood/nblood.nro')}
           LEGACY_CDN = 'https://switch.cdn.fortheusers.org/zips/'
-          LEGACY_MODULE = 'atmosphere/contents/420000000000000E/'
 
 
           def legacy_archive_policy(key, files):
               _, _, _, published = LEGACY_PINS[key]
-              if key == 'sys-ftpd':
-                  # Only this title ID may be written. Older archives may use titles/.
-                  # Do not install other CFW distributions or system components.
-                  targets, renames, include = {}, [], []
-                  old = 'atmosphere/titles/420000000000000e/'
-                  modern = LEGACY_MODULE.casefold()
-                  for raw, info in files.items():
-                      low = raw.casefold()
-                      if low.startswith(old) or low.startswith(modern):
-                          prefix = old if low.startswith(old) else modern
-                          target = LEGACY_MODULE + raw[len(prefix):]
-                      elif low.startswith('config/sys-ftpd/') or low == 'config/sys-ftpd.ini':
-                          target = raw
-                      else:
-                          continue
-                      if target.casefold() in targets:
-                          raise ValueError('Duplicate sys-ftpd target: '+target)
-                      targets[target.casefold()] = info
-                      include.append(raw)
-                      if raw != target:
-                          renames.append({'from':raw,'to':target})
-                  binary=LEGACY_MODULE+'exefs.nsp'
-                  primary=targets.get(binary.casefold())
-                  if not primary or primary[0]<16 or primary[1][:4]!=b'PFS0':
-                      raise ValueError('Missing or invalid sys-ftpd exefs.nsp')
-                  if len(include)>128 or len(renames)>128: raise ValueError('Too many sys-ftpd install rules')
-                  archive={'include':include}
-                  if renames: archive['rename']=renames
-                  return {'archive':archive,'uninstall_allowed':True,'binary':binary}
               primary=[p for p in files if p.casefold()==published.casefold()]
               if len(primary)!=1 or not external_nro_valid(files[primary[0]]):
                   raise ValueError('Missing or invalid published NRO: '+published)
@@ -1432,7 +1407,66 @@ jobs:
               return install
 
 
-          def verify_misc_approved_asset(component, fetch=None):
+          def is_switchstrobe_release(component):
+              return (component.get('repository') == 'WompaStompa/SwitchStrobe'
+                      and component.get('version') == '0.2.1'
+                      and component.get('download') == 'https://github.com/WompaStompa/SwitchStrobe/releases/download/v0.2.1/SwitchStrobe.zip')
+
+
+          def switchstrobe_archive_policy(component, files):
+              # Use the original release layout, not the repackaged HB App Store path.
+              import copy
+              install = copy.deepcopy(component['install'])
+              if install.get('extract_dir') != 'switch':
+                  raise ValueError('SwitchStrobe must extract into switch/')
+              def packaging_metadata(name):
+                  parts = name.casefold().split('/')
+                  return ('__macosx' in parts or parts[-1] in ('.ds_store', 'thumbs.db', 'desktop.ini')
+                          or parts[-1].startswith('._'))
+              # Only skip OS-generated archive metadata; retain every application file.
+              selected = {name: info for name, info in files.items() if not packaging_metadata(name)}
+              ignored = sorted(set(files) - set(selected))
+              print('SwitchStrobe ZIP members: ' + repr(list(files)))
+              if ignored:
+                  print('SwitchStrobe packaging metadata excluded: ' + repr(ignored))
+              matches = [name for name in selected if name.rsplit('/', 1)[-1].casefold() == 'switchstrobe.nro']
+              if len(matches) != 1:
+                  raise ValueError('SwitchStrobe.nro not uniquely found: ' + repr(matches))
+              for name, info in selected.items():
+                  target = 'switch/' + name
+                  low = target.casefold()
+                  if low.startswith(('switch/appstore/', 'switch/spheredock/', 'switch/.overlays/ovlmenu.')) or low == 'switch/spheredock.nro':
+                      raise ValueError('Protected target: ' + target)
+                  if low.endswith(('.nro', '.ovl')) and (switch2_asset(name.rsplit('/',1)[-1]) or not external_nro_valid(info)):
+                      raise ValueError('Invalid executable: ' + name)
+              if ignored:
+                  if len(selected) > 128:
+                      raise ValueError('SwitchStrobe archive include limit')
+                  install['archive'] = {'include': ['switch/' + name for name in selected]}
+              else:
+                  install.pop('archive', None)
+              install['binary'] = 'switch/' + matches[0]
+              return install
+
+
+          SWITCHSTROBE_CDN = 'https://switch.cdn.fortheusers.org/zips/switchstrobe.zip'
+          SWITCHSTROBE_CDN_MD5 = '622b29d274f97085cdef4e5742e33090'
+
+          def switchstrobe_cdn_candidate(component):
+              import copy
+              candidate = copy.deepcopy(component)
+              candidate['download'] = SWITCHSTROBE_CDN
+              candidate['asset_pattern'] = '^switchstrobe\\.zip$'
+              candidate.pop('size', None)
+              candidate.pop('sha256', None)
+              # The CDN archive already contains switch/; do not prepend it twice.
+              candidate['install'] = {'uninstall_allowed': True,
+                                      'binary': 'switch/switchstrobe/SwitchStrobe.nro',
+                                      'archive': {'include': ['switch/']}}
+              return candidate
+
+
+          def verify_misc_approved_asset(component, fetch=None, expected_md5=None):
               import hashlib, tempfile, time
               from urllib.request import build_opener, HTTPRedirectHandler
               url = component['download']
@@ -1469,7 +1503,7 @@ jobs:
               if fetch is None:
                   opener = build_opener(Redirect())
                   fetch = lambda request: opener.open(request, timeout=30)
-              digest = hashlib.sha256(); count = 0; deadline = time.monotonic() + 180
+              digest = hashlib.sha256(); old_digest = hashlib.md5() if expected_md5 else None; count = 0; deadline = time.monotonic() + 180
               with tempfile.TemporaryDirectory() as tmp:
                   package = Path(tmp) / ('package' + ext)
                   with fetch(Request(url, headers={'User-Agent':'SphereDock-Catalog','Accept-Encoding':'identity'})) as response, package.open('wb') as output:
@@ -1481,13 +1515,19 @@ jobs:
                           count += len(data)
                           if count > 512*1024**2: raise ValueError('Miscellaneous asset too large')
                           output.write(data); digest.update(data)
+                          if old_digest is not None: old_digest.update(data)
+                  if old_digest is not None and old_digest.hexdigest() != expected_md5:
+                      raise ValueError('Archived SwitchStrobe CDN MD5 mismatch')
                   if not count or (component.get('size') and count != component['size']):
                       raise ValueError('Asset size mismatch')
                   sha = digest.hexdigest()
                   if component.get('sha256') and component['sha256'].lower() != sha:
                       raise ValueError('Pinned SHA-256 mismatch')
                   if ext == '.zip':
-                      install = misc_approved_archive_policy(component, external_archive_files(package))
+                      files = external_archive_files(package, client_zip=(is_switchstrobe_release(component) or url == SWITCHSTROBE_CDN))
+                      install = (switchstrobe_archive_policy(component, files)
+                                 if is_switchstrobe_release(component)
+                                 else misc_approved_archive_policy(component, files))
                   else:
                       with package.open('rb') as stream: header = stream.read(128)
                       if not validate_nro_header(header, count): raise ValueError('Invalid miscellaneous executable')
@@ -1497,16 +1537,34 @@ jobs:
               return {'size':count, 'sha256':sha, 'install':install}
 
 
-          def refresh_misc_approved_hashes(catalog):
+          def refresh_misc_approved_hashes(catalog, only=None):
               changed = False
               manual = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
               for key, component in catalog.get('Miscellaneous', {}).items():
+                  if only is not None and key != only: continue
                   if not isinstance(component, dict) or component.get('install_ready') is not True or component.get('category') != 'misc': continue
                   has_hash = bool(re.fullmatch(r'[0-9a-fA-F]{64}', str(component.get('sha256', ''))))
                   # Manual runs also verify the approved ZIP layout against the actual asset.
                   if has_hash and not (manual and component.get('download', '').lower().endswith('.zip')): continue
                   try:
-                      fields = verify_misc_approved_asset(component)
+                      candidate = component
+                      if is_switchstrobe_release(component) and not has_hash:
+                          release = fetch_release_json(component['repository'], '/tags/v0.2.1')
+                          assets = [asset for asset in release.get('assets', []) if asset.get('name') == 'SwitchStrobe.zip' and asset.get('browser_download_url') == component['download']]
+                          if len(assets) != 1 or type(assets[0].get('size')) is not int or assets[0]['size'] <= 0:
+                              raise ValueError('Pinned SwitchStrobe asset not uniquely identified')
+                          candidate = dict(component, size=assets[0]['size'])
+                          print(f'SwitchStrobe pinned ZIP size: {candidate["size"]}; old catalog size: {component.get("size")}')
+                      try:
+                          fields = verify_misc_approved_asset(candidate, expected_md5=(SWITCHSTROBE_CDN_MD5 if candidate.get('download') == SWITCHSTROBE_CDN else None))
+                      except NotImplementedError as error:
+                          if not is_switchstrobe_release(candidate): raise
+                          print(f'SwitchStrobe upstream ZIP incompatible: {error}; checking pinned CDN 0.2.1 package')
+                          fallback = switchstrobe_cdn_candidate(candidate)
+                          fields = verify_misc_approved_asset(fallback, expected_md5=SWITCHSTROBE_CDN_MD5)
+                          if fields['install']['binary'].casefold() != fallback['install']['binary'].casefold():
+                              raise ValueError('Unexpected CDN SwitchStrobe executable path')
+                          fields.update(download=fallback['download'], asset_pattern=fallback['asset_pattern'])
                       if any(component.get(k) != v for k, v in fields.items()):
                           component.update(fields); changed = True
                       print(f'Miscellaneous/{key}: verified {fields["size"]} bytes; {fields["install"]["binary"]}')
@@ -1569,6 +1627,11 @@ jobs:
               if refresh_general_metadata(catalog, fetch_general_page):
                   changed = True
           else:
+              # Retry this single unresolved package during ordinary runs, not just the 6-hour refresh.
+              strobe = catalog.get('Miscellaneous', {}).get('SwitchStrobe', {})
+              if is_switchstrobe_release(strobe) and not strobe.get('sha256'):
+                  if refresh_misc_approved_hashes(catalog, only='SwitchStrobe'):
+                      changed = True
               print('General metadata: skipped (6-hour schedule)')
 
 
