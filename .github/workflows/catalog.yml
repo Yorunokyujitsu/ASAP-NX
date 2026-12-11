@@ -519,9 +519,10 @@ jobs:
               if not stem or stem in ('.', '..'):
                   return {}
               if suffix.lower() == '.nro':
-                  # Flycast uses a stable data/install directory across versioned NRO assets.
-                  directory = ('switch/flycast' if str(component.get('repository', '')).lower() == 'flyinghead/flycast'
-                               else 'switch/' + stem)
+                  # PPSSPP variants intentionally share the community ZIP's binary path.
+                  # All other standalone NROs use the root of switch/.
+                  directory = ('switch/PPSSPP' if str(component.get('repository', '')).casefold() == 'nagaa95/ppsspp-nx'
+                               else 'switch')
               elif suffix.lower() == '.ovl':
                   directory = 'switch/.overlays'
               else:
