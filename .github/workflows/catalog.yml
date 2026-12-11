@@ -646,6 +646,66 @@ jobs:
                   return digest.hexdigest()
 
 
+          def legacy_upstream_zip_policy(component, files):
+              repo = component.get('repository', '').casefold()
+              if repo == 'furybaguette/amiiswap':
+                  source, primary, base = 'switch/', 'switch/amiiswap/amiiswap.nro', ''
+              elif repo == 'lantus/chocolate-doom-nx':
+                  source, primary, base = 'doom/', 'doom/doom.nro', 'switch'
+              else:
+                  raise ValueError('Unexpected upstream ZIP')
+              matches = [p for p, info in files.items() if (p.casefold() == primary or (repo == 'furybaguette/amiiswap' and p.casefold().startswith(source) and p.rsplit('/',1)[-1].casefold() == 'amiiswap.nro')) and external_nro_valid(info)]
+              if len(matches) != 1:
+                  raise ValueError('Expected primary NRO in requested directory')
+              for path, info in files.items():
+                  if not path.casefold().startswith(source): continue
+                  target = (base + '/' if base else '') + path
+                  low = target.casefold()
+                  if low.startswith(('switch/appstore/','switch/spheredock/','switch/.overlays/')) or low == 'switch/spheredock.nro':
+                      raise ValueError('Protected output path')
+                  if low.endswith(('.nro','.ovl')) and (switch2_asset(path.rsplit('/',1)[-1]) or not external_nro_valid(info)):
+                      raise ValueError('Invalid executable')
+              policy = {'archive':{'include':[(base + '/' if base else '') + source]}, 'uninstall_allowed':True,
+                        'binary':(base + '/' if base else '') + matches[0]}
+              if base: policy['extract_dir'] = base
+              return policy
+
+
+          def verify_legacy_upstream_zip(component, url, size, expected_digest, fetch=None):
+              import hashlib, tempfile, time
+              from urllib.request import build_opener, HTTPRedirectHandler
+              allowed = {'github.com','release-assets.githubusercontent.com','objects.githubusercontent.com','github-releases.githubusercontent.com'}
+              def safe(value):
+                  p = urlparse(value)
+                  return p.scheme == 'https' and p.netloc in allowed
+              class AssetRedirect(HTTPRedirectHandler):
+                  def redirect_request(self, req, fp, code, msg, headers, newurl):
+                      if not safe(newurl): raise ValueError('Untrusted upstream redirect')
+                      return super().redirect_request(req, fp, code, msg, headers, newurl)
+              if not safe(url) or not 128 <= size <= 64*1024**2:
+                  raise ValueError('Invalid ZIP URL or size')
+              if fetch is None:
+                  opener = build_opener(AssetRedirect())
+                  fetch = lambda req: opener.open(req, timeout=30)
+              digest = hashlib.sha256(); count = 0; deadline = time.monotonic()+120
+              with tempfile.TemporaryDirectory() as tmp:
+                  package = Path(tmp)/'release.zip'
+                  with fetch(Request(url, headers={'User-Agent':'ASAP-NX-Catalog','Accept-Encoding':'identity'})) as response, package.open('wb') as f:
+                      if not safe(response.geturl()): raise ValueError('Unexpected response host')
+                      while True:
+                          if time.monotonic()>deadline: raise TimeoutError('ZIP verification budget')
+                          block=response.read(1024*1024)
+                          if not block: break
+                          count+=len(block)
+                          if count>size: raise ValueError('ZIP exceeds release asset size')
+                          digest.update(block); f.write(block)
+                  if count!=size: raise ValueError('Incomplete release asset')
+                  actual=digest.hexdigest()
+                  if expected_digest and actual!=expected_digest: raise ValueError('SHA256 mismatch')
+                  policy=legacy_upstream_zip_policy(component,external_archive_files(package))
+              return actual,policy
+
+
           def general_metadata_fields(component, releases, total):
               fields = {'download_count': total} if releases else {}
               release = general_release_for_version(component, releases)
@@ -691,6 +751,15 @@ jobs:
               fields.update(download=url, size=size)
               if digest:
                   fields['sha256'] = digest
+              if (component.get('category') == 'legacy' and component.get('status') == 'pending_release_validation'
+                      and component.get('repository','').casefold() in ('furybaguette/amiiswap','lantus/chocolate-doom-nx')
+                      and name.lower().endswith('.zip') and pinned and pinned_version_equal(tag,component.get('version'))):
+                  try:
+                      verified_sha,policy=verify_legacy_upstream_zip(component,url,size,digest or old_sha)
+                      fields.update(sha256=verified_sha, install=policy, install_ready=True, status=None, candidate=None)
+                  except Exception as error:
+                      print(f'::warning::Legacy upstream ZIP verification failed: {type(error).__name__}: {error}')
+                  return fields, 'upstream ZIP verification'
               # Restrict automatic readiness promotion to explicit single-binary candidates.
               # ZIP/7z, external stores and RetroArch cores always retain manual approval gates.
               eligible = (component.get('category') != 'retroarch_core'
@@ -700,12 +769,12 @@ jobs:
                   install = direct_install_fields(component, name)
                   if install and not install['install'].get('archive'):
                       fields.update(install)
-                      if digest:
+                      if digest and component.get('category') != 'legacy':
                           fields.update(install_ready=True, status='publisher_hash_verified', candidate=None)
-                      elif os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
+                      elif component.get('category') == 'legacy' or os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
                           try:
                               verified_sha = download_legacy_nro_hash(url, size)
-                              if old_sha and verified_sha != old_sha:
+                              if (digest and verified_sha != digest) or (old_sha and verified_sha != old_sha):
                                   fields.update(install_ready=False,status='release_asset_changed_needs_review')
                               else:
                                   fields.update(sha256=verified_sha, install_ready=True, status='raw_binary_verified',candidate=None)
@@ -761,8 +830,10 @@ jobs:
                   if not isinstance(packages, list):
                       raise ValueError('Invalid HB App Store packages')
                   changed = False
-                  for key, package_id in (('RetroArch', 'RetroNX'), ('scummVM', 'scummvm')):
-                      component = catalog.get('Emulators', {}).get(key)
+                  sources = [('Emulators','RetroArch','RetroNX'), ('Emulators','scummVM','scummvm')]
+                  sources += [('Legacy', key, pin[0]) for key, pin in LEGACY_PINS.items()]
+                  for group, key, package_id in sources:
+                      component = catalog.get(group, {}).get(key)
                       if not isinstance(component, dict):
                           continue
                       matches = [p for p in packages if isinstance(p, dict) and p.get('name') == package_id]
@@ -791,6 +862,8 @@ jobs:
                       continue
                   for key, component in entries.items():
                       if not isinstance(component, dict):
+                          continue
+                      if group == 'Legacy' and component.get('status') == 'upstream_binary_unavailable':
                           continue
                       download = component.get('download', '')
                       external = isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com'
@@ -1051,6 +1124,107 @@ jobs:
               return True
 
 
+          LEGACY_PINS = {'NXBlood': ('NXBlood', 'a790932a72aff96538db19e951f899f6', '0.9.6', 'switch/NXBlood/nblood.nro'), 'sys-ftpd': ('sys-ftpd', '2c25c7c4226391448b94c9fdac342cdb', 'not listed', 'none')}
+          LEGACY_CDN = 'https://switch.cdn.fortheusers.org/zips/'
+          LEGACY_MODULE = 'atmosphere/contents/420000000000000E/'
+
+
+          def legacy_archive_policy(key, files):
+              _, _, _, published = LEGACY_PINS[key]
+              if key == 'sys-ftpd':
+                  # Only this title ID may be written. Older archives may use titles/.
+                  # Do not install other CFW distributions or system components.
+                  targets, renames, include = {}, [], []
+                  old = 'atmosphere/titles/420000000000000e/'
+                  modern = LEGACY_MODULE.casefold()
+                  for raw, info in files.items():
+                      low = raw.casefold()
+                      if low.startswith(old) or low.startswith(modern):
+                          prefix = old if low.startswith(old) else modern
+                          target = LEGACY_MODULE + raw[len(prefix):]
+                      elif low.startswith('config/sys-ftpd/') or low == 'config/sys-ftpd.ini':
+                          target = raw
+                      else:
+                          continue
+                      if target.casefold() in targets:
+                          raise ValueError('Duplicate sys-ftpd target: '+target)
+                      targets[target.casefold()] = info
+                      include.append(raw)
+                      if raw != target:
+                          renames.append({'from':raw,'to':target})
+                  binary=LEGACY_MODULE+'exefs.nsp'
+                  primary=targets.get(binary.casefold())
+                  if not primary or primary[0]<16 or primary[1][:4]!=b'PFS0':
+                      raise ValueError('Missing or invalid sys-ftpd exefs.nsp')
+                  if len(include)>128 or len(renames)>128: raise ValueError('Too many sys-ftpd install rules')
+                  archive={'include':include}
+                  if renames: archive['rename']=renames
+                  return {'archive':archive,'uninstall_allowed':True,'binary':binary}
+              primary=[p for p in files if p.casefold()==published.casefold()]
+              if len(primary)!=1 or not external_nro_valid(files[primary[0]]):
+                  raise ValueError('Missing or invalid published NRO: '+published)
+              binary=primary[0]
+              directory=binary.rsplit('/',1)[0]+'/'
+              include=[]
+              for raw, info in files.items():
+                  lower=raw.casefold()
+                  if not (lower.startswith(directory.casefold()) or (key=='NXBlood' and lower.startswith('nblood/'))):
+                      continue
+                  if lower.startswith(('switch/appstore/','switch/spheredock/','switch/.overlays/')) or lower=='switch/spheredock.nro':
+                      raise ValueError('Protected target: '+raw)
+                  if lower.endswith(('.nro','.ovl')) and (switch2_asset(raw.rsplit('/',1)[-1]) or not external_nro_valid(info)):
+                      raise ValueError('Invalid executable: '+raw)
+                  include.append(raw)
+              if binary not in include: raise ValueError('Primary NRO not selected')
+              # Keep the verified package's directory structure, even for
+              # archives with more than 128 files (the client policy limit).
+              prefixes=[directory]
+              if key=='NXBlood' and any(p.casefold().startswith('nblood/') for p in include): prefixes.append('nblood/')
+              return {'archive':{'include':prefixes},'uninstall_allowed':True,'binary':binary}
+
+
+          def validate_legacy_archive(key, component, fetch=None):
+              import hashlib, tempfile, time
+              package, md5, version, _ = LEGACY_PINS[key]
+              url=LEGACY_CDN+package+'.zip'
+              if component.get('download')!=url or component.get('version','').removeprefix('v')!=version.removeprefix('v'):
+                  raise ValueError('Historical package identity changed')
+              sha=hashlib.sha256(); old=hashlib.md5(); size=0; deadline=time.monotonic()+120
+              with tempfile.TemporaryDirectory() as tmp:
+                  archive=Path(tmp)/'package.zip'
+                  request=Request(url,headers={'User-Agent':'ASAP-NX-Catalog','Accept-Encoding':'identity'})
+                  with (fetch(request) if fetch else urlopen(request,timeout=30)) as response, archive.open('wb') as f:
+                      if response.geturl()!=url: raise ValueError('Unexpected archived package redirect')
+                      while True:
+                          if time.monotonic()>deadline: raise TimeoutError('Legacy download budget')
+                          b=response.read(1024*1024)
+                          if not b: break
+                          size+=len(b)
+                          if size>64*1024**2: raise ValueError('Legacy archive exceeds size limit')
+                          sha.update(b); old.update(b); f.write(b)
+                  if old.hexdigest()!=md5: raise ValueError('Original repo.json MD5 mismatch')
+                  digest=sha.hexdigest()
+                  if component.get('sha256') and component['sha256']!=digest: raise ValueError('Pinned SHA256 mismatch')
+                  policy=legacy_archive_policy(key,external_archive_files(archive))
+              component.update(size=size,sha256=digest,install_ready=True,install=policy)
+              component.pop('status',None)
+              print(f'Legacy/{key}: verified {size} bytes, SHA256 {digest}, {policy["binary"]}')
+              return True
+
+
+          def refresh_legacy_archives(catalog):
+              changed=False
+              for key in LEGACY_PINS:
+                  component=catalog.get('Legacy',{}).get(key)
+                  if not isinstance(component,dict) or component.get('install_ready') is True: continue
+                  try:
+                      changed=validate_legacy_archive(key,component) or changed
+                  except Exception as error:
+                      print(f'::warning::Legacy/{key}: retained unverified: {type(error).__name__}: {error}')
+              return changed
+
+
+
           def refresh_external_emulators(catalog):
               changed=False
               for key in ('scummVM','gdkGBA','khedgb','neopop-SDL'):
@@ -1209,6 +1383,8 @@ jobs:
 
 
           if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or os.environ.get('CATALOG_SCHEDULE') == '7 0,6,12,18 * * *':
+              if refresh_legacy_archives(catalog):
+                  changed = True
               if refresh_retroarch_nightly(catalog):
                   changed = True
               if refresh_external_emulators(catalog):
