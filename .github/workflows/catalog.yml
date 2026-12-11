@@ -721,7 +721,7 @@ jobs:
               return unquote(a) == unquote(b)
 
 
-          def update_general_release(entry, releases, total, deadline):
+          def update_general_release(entry, releases, total, deadline, label):
               changed = apply_fields(entry, {'download_count': total})
               old_url = entry.get('download', '')
               auto = entry.get('auto_update') is True
@@ -742,7 +742,28 @@ jobs:
               else:
                   matches = pinned
               if len(matches) != 1:
-                  print('::warning::No unique matching asset; existing release retained')
+                  if auto:
+                      scope_info = f'scope={scope}, pattern={entry["asset_pattern"]}'
+                      if matches:
+                          reason = 'Multiple matching assets: ' + ', '.join(
+                              f'{r["tag_name"]}/{a["name"]}' for r, a in matches[:12])
+                      else:
+                          other = [(r, a) for r in releases for a in r.get('assets', [])
+                                   if a.get('state') == 'uploaded' and pattern.fullmatch(a['name'])]
+                          if other:
+                              reason = 'Matching assets excluded by scope or Switch 2 filter: ' + ', '.join(
+                                  f'{r["tag_name"]}/{a["name"]} '
+                                  f'(prerelease={bool(r.get("prerelease"))}, switch2={switch2_asset(a["name"])})'
+                                  for r, a in other[:8])
+                          else:
+                              candidates = [f'{r["tag_name"]}/{a["name"]}'
+                                            for r in eligible[:3] for a in r.get('assets', [])
+                                            if a.get('state') == 'uploaded']
+                              reason = 'No matching asset; recent eligible assets: ' + (', '.join(candidates[:12]) or '(none)')
+                  else:
+                      scope_info = 'pinned release'
+                      reason = f'{len(matches)} exact URL matches for {old_url}'
+                  print(f'::warning::{label}: {reason}; {scope_info}; existing release retained')
                   if not auto and not pinned and entry.get('install_ready') is True:
                       changed |= apply_fields(entry, dict(install_ready=False, status='release_asset_changed_needs_review'))
                   return changed
@@ -754,7 +775,7 @@ jobs:
               old_sha = entry.get('sha256', '')
               publisher = metadata.get('sha256')
               if same and ((entry.get('size') and entry['size'] != size) or (publisher and old_sha and publisher != old_sha.lower())):
-                  print('::warning::Pinned asset content changed; manual review required')
+                  print(f'::warning::{label}: Pinned asset content changed; manual review required')
                   return changed | apply_fields(entry, dict(install_ready=False, status='release_asset_changed_needs_review'))
               if entry.get('status') == 'release_asset_changed_needs_review':
                   return changed
@@ -878,7 +899,7 @@ jobs:
                   for group, key, entry in entries:
                       before = dict(entry)
                       try:
-                          changed |= update_general_release(entry, releases, total, deadline)
+                          changed |= update_general_release(entry, releases, total, deadline, f'{group}/{key}')
                       except Exception as error:
                           print(f'::warning::{group}/{key}: {error}')
                       changed |= before != entry
