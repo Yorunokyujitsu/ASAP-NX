@@ -15534,12 +15534,7 @@
       "status": "pending_advanced_validation",
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": "switch/",
-        "archive": {
-          "include": [
-            "switch/Notification_LED/"
-          ]
-        }
+        "extract_dir": "switch/"
       },
       "download_count": 366,
       "size": 206032,
