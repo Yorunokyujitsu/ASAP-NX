@@ -15189,1052 +15189,6 @@
     }
   },
 
-  "Miscellaneous": {
-    "Akira": {
-      "auto_update": false,
-      "author": "xlanor",
-      "repository": "chiaki-ng/akira",
-      "asset_pattern": "^akira\\.nro$",
-      "version": "1.0.8",
-      "download": "https://github.com/chiaki-ng/akira/releases/download/v1.0.8/akira.nro",
-      "size": 24559768,
-      "sha256": "fce81c2ad30178b5461ef2c928d96e12a2a71cc1b6920289ffd9471cd7d883ea",
-      "updated": "2026-12-10T22:11:24Z",
-      "download_count": 62356,
-      "category": "misc",
-      "license": "Affero GPLv3",
-      "description": {
-        "en-US": "PlayStation Remote Play client based on chiaki-ng",
-        "ko": "chiaki-ng 기반 PlayStation 리모트 플레이 클라이언트"
-      },
-      "details": {
-        "en-US": "Akira provides a graphical interface to chiaki-ng for PlayStation Remote Play.\nIt streams gameplay from a compatible PS4 or PS5 over a network and sends controller input back to the console.\n\n## Main features\n\n- Console registration and remote play sessions\n- Network streaming and controller input\n- Configuration and diagnostics for connection problems\n\n## Requirements\n\n- A compatible PlayStation console with Remote Play enabled\n- A stable network connection\n- Follow the upstream registration and connection guide.",
-        "ko": "Akira는 chiaki-ng를 기반으로 PlayStation 리모트 플레이를 제공하는 그래픽 클라이언트입니다.\n네트워크를 통해 호환되는 PS4 또는 PS5의 게임 화면을 스트리밍하고 컨트롤러 입력을 전달합니다.\n\n## 주요 기능\n\n- 콘솔 등록 및 리모트 플레이 세션 연결\n- 네트워크 스트리밍 및 컨트롤러 입력\n- 연결 설정 및 문제 진단\n\n## 요구 사항\n\n- 리모트 플레이가 활성화된 호환 PlayStation 콘솔\n- 안정적인 네트워크 연결\n- 원본 프로젝트의 등록 및 연결 안내를 참고하세요."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/akira.nro"
-      }
-    },
-
-    "ASCII Star Wars": {
-      "auto_update": false,
-      "author": "TooTallNate",
-      "repository": "TooTallNate/switch-ascii-starwars",
-      "asset_pattern": "^ascii\\-starwars\\.nro$",
-      "version": "1.0.0",
-      "download": "https://github.com/TooTallNate/switch-ascii-starwars/releases/download/v1.0.0/ascii-starwars.nro",
-      "size": 6618105,
-      "sha256": "a21a043bc1c99820b8290ea3ba178a8b20ca2df33a13369b070f29b84a854baf",
-      "updated": "2024-11-08T20:29:15Z",
-      "download_count": 12,
-      "category": "misc",
-      "license": "MIT",
-      "description": {
-        "en-US": "ASCII Star Wars animation viewer",
-        "ko": "ASCII 스타워즈 애니메이션 뷰어"
-      },
-      "details": {
-        "en-US": "Displays the classic ASCII rendition of Star Wars as a text animation.\nThe application is a demonstration of the nx.js JavaScript runtime.\n\n## Usage\n\n- Connect to the internet before launching.\n- Watch the text-based animation in the viewer.\n\n> [!NOTE]\n> Playback depends on the availability of the remote animation service.",
-        "ko": "스타워즈를 문자로 표현한 고전 ASCII 애니메이션을 표시합니다.\nnx.js 자바스크립트 런타임의 데모 애플리케이션입니다.\n\n## 사용 방법\n\n- 실행하기 전에 인터넷에 연결합니다.\n- 화면에 표시되는 문자 애니메이션을 감상합니다.\n\n> [!NOTE]\n> 원격 애니메이션 서비스의 운영 상태에 따라 재생 가능 여부가 달라집니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/ascii-starwars.nro"
-      }
-    },
-
-    "AuroraChat for Switch": {
-      "auto_update": false,
-      "author": "3pm",
-      "repository": "Unitendo/aurorachat-switch",
-      "asset_pattern": "^aurorachat\\-switch\\.nro$",
-      "version": "26.8.18",
-      "download": "https://github.com/Unitendo/aurorachat-switch/releases/download/v26.8.18/aurorachat-switch.nro",
-      "size": 11027985,
-      "sha256": "df3fde3fb9aa86848c746b29d572e91fb6f2f878828303ebbfed317fef223aee",
-      "updated": "2026-08-18T16:35:22Z",
-      "download_count": 268,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Cross-platform real-time chat client",
-        "ko": "크로스 플랫폼 실시간 채팅 클라이언트"
-      },
-      "details": {
-        "en-US": "AuroraChat connects to the AuroraChat service shared with other supported platforms.\n\n## Main features\n\n- Account creation and sign-in\n- Chat room selection and live messages\n- Automatically scrolling chat view\n- Touch controls and redesigned interface in recent versions\n\n> [!NOTE]\n> An internet connection and the online service are required.\n> Messages are moderated under the project’s code of conduct.",
-        "ko": "AuroraChat은 여러 지원 플랫폼에서 함께 사용하는 AuroraChat 채팅 서비스에 연결합니다.\n\n## 주요 기능\n\n- 계정 생성 및 로그인\n- 채팅방 선택 및 실시간 메시지\n- 자동 스크롤 채팅 화면\n- 최근 버전의 터치 조작 및 개선된 인터페이스\n\n> [!NOTE]\n> 인터넷 연결과 온라인 서비스가 필요합니다.\n> 메시지는 프로젝트의 이용 규칙에 따라 관리됩니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/aurorachat-switch.nro"
-      }
-    },
-
-    "BookReader": {
-      "auto_update": false,
-      "author": "DigitalVlad",
-      "repository": "DigitalVlad/BookReader-for-Nintendo-Switch",
-      "asset_pattern": "^BookReader_v2\\.nro$",
-      "version": "0.2.0",
-      "download": "https://github.com/DigitalVlad/BookReader-for-Nintendo-Switch/releases/download/v0.2.0/BookReader_v2.nro",
-      "size": 44311863,
-      "sha256": "f6736a7c694de90fb8722f20f7fb82fcfe9bb8b1c0c353b66dfa90740944c792",
-      "updated": "2026-09-19T11:46:52Z",
-      "download_count": 144,
-      "category": "misc",
-      "license": "Affero GPLv3",
-      "description": {
-        "en-US": "Offline ebook, PDF and comic reader",
-        "ko": "오프라인 전자책, PDF 및 만화 뷰어"
-      },
-      "details": {
-        "en-US": "BookReader opens locally stored ebooks and comics without an internet connection.\n\n## Supported formats\n\n- PDF, EPUB, TXT, FB2\n- HTML, HTM, CBZ, Markdown\n\n## Main features\n\n- Controller and touchscreen navigation\n- Portrait and landscape modes\n- PDF zoom and pan, EPUB chapter navigation\n- Reading progress, favourites and recent books\n- Light, Sepia and Dark themes and persistent settings",
-        "ko": "BookReader는 인터넷 연결 없이 저장된 전자책과 만화 파일을 읽을 수 있는 뷰어입니다.\n\n## 지원 형식\n\n- PDF, EPUB, TXT, FB2\n- HTML, HTM, CBZ, Markdown\n\n## 주요 기능\n\n- 컨트롤러 및 터치 화면 조작\n- 세로 및 가로 화면 모드\n- PDF 확대 및 이동, EPUB 챕터 탐색\n- 읽기 진행 기록, 즐겨찾기 및 최근 문서\n- 밝음, 세피아, 어두움 테마 및 설정 저장"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/BookReader_v2.nro"
-      }
-    },
-
-    "Brew.js": {
-      "auto_update": false,
-      "author": "XorTroll",
-      "repository": "XorTroll/Brew.js",
-      "asset_pattern": "^Brew\\.js\\.nro$",
-      "version": "1.0",
-      "download": "https://github.com/XorTroll/Brew.js/releases/download/1.0/Brew.js.nro",
-      "size": 4582438,
-      "sha256": "4061a6bb6b2954baa71722665aa1a5929bdb7a70185a32ab4ff1e2f35f1a1993",
-      "updated": "2018-07-01T16:55:20Z",
-      "download_count": 1581,
-      "category": "misc",
-      "license": "MIT",
-      "description": {
-        "en-US": "JavaScript homebrew interpreter and development runtime",
-        "ko": "자바스크립트 홈브류 인터프리터 및 개발 런타임"
-      },
-      "details": {
-        "en-US": "Brew.js is a JavaScript runtime for homebrew projects.\nIt provides a graphical project selector and a high-level API for developing applications.\n\n## Main features\n\n- JavaScript modules loaded with require\n- SDL2 graphics and audio, including MP3, OGG, FLAC and WAV\n- Partial Node-style fs, os, path and process APIs\n- Project folders identified by package.json\n\n## Controls\n\n- D-pad or stick: Select a project\n- A or touch: Open a project\n- L or R: Help\n- Plus or Minus: Exit\n\n> [!NOTE]\n> Examples.zip contains separate sample projects and is not the interpreter.",
-        "ko": "Brew.js는 홈브류 프로젝트를 실행하는 자바스크립트 런타임입니다.\n그래픽 프로젝트 선택 화면과 애플리케이션 개발용 고수준 API를 제공합니다.\n\n## 주요 기능\n\n- require를 통한 자바스크립트 모듈 로드\n- SDL2 그래픽 및 MP3, OGG, FLAC, WAV 오디오 지원\n- Node 방식의 fs, os, path, process API 일부 지원\n- package.json을 이용한 프로젝트 폴더 인식\n\n## 조작 방법\n\n- 방향키 또는 스틱: 프로젝트 선택\n- A 또는 터치: 프로젝트 실행\n- L 또는 R: 도움말\n- + 또는 -: 종료\n\n> [!NOTE]\n> Examples.zip은 별도의 예제 프로젝트 모음이며 인터프리터가 아닙니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/Brew.js.nro"
-      }
-    },
-
-    "Brewser": {
-      "auto_update": false,
-      "author": "natureglass",
-      "repository": "natureglass/Brewser",
-      "asset_pattern": "^brewser\\.nro$",
-      "version": "0.1.1.31",
-      "download": "https://github.com/natureglass/Brewser/releases/download/v0.1.1.31/brewser.nro",
-      "size": 76546123,
-      "sha256": "8ce31f5b7dfb617c18a705d0c5fc955b59f60d445b5a76e250a1dd98ccd04b13",
-      "updated": "2026-09-15T11:44:46Z",
-      "download_count": 2571,
-      "category": "misc",
-      "license": "Mozilla PLv2",
-      "description": {
-        "en-US": "Web application runtime with hardware API support",
-        "ko": "하드웨어 API를 지원하는 웹 애플리케이션 런타임"
-      },
-      "details": {
-        "en-US": "Brewser runs web applications using a native V8, Skia and WebGL runtime.\nIts application catalogue includes interactive visualisations, music controllers and home automation interfaces.\n\n## Main features\n\n- WebGL and JavaScript application support\n- Web MIDI, WebSerial, WebUSB and WebBluetooth APIs\n- Custom wallpapers, styles, cursors and keyboards\n- Signed application updates\n\n> [!NOTE]\n> The original project specifies Atmosphère 1.10 or later as its supported environment.",
-        "ko": "Brewser는 V8, Skia 및 WebGL 기반의 네이티브 런타임으로 웹 애플리케이션을 실행합니다.\n앱 카탈로그에는 인터랙티브 시각화, 음악 제어 및 홈 자동화 인터페이스 등이 포함됩니다.\n\n## 주요 기능\n\n- WebGL 및 자바스크립트 애플리케이션 지원\n- Web MIDI, WebSerial, WebUSB 및 WebBluetooth API\n- 배경, 스타일, 커서 및 키보드 사용자 정의\n- 서명된 애플리케이션 업데이트\n\n> [!NOTE]\n> 원본 프로젝트는 Atmosphère 1.10 이상을 지원 환경으로 명시합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/brewser.nro"
-      }
-    },
-
-    "Clock-Time": {
-      "auto_update": false,
-      "author": "TRY",
-      "repository": "selavyn/Clock-Time",
-      "asset_pattern": "^clocktime\\.nro$",
-      "version": "wowie",
-      "download": "https://github.com/selavyn/Clock-Time/releases/download/wowie/clocktime.nro",
-      "size": 13585634,
-      "sha256": "4d3589c9c62a4c8662ce09a02f5345d7b4ed6f065169cc5541d3892cf3aca9cb",
-      "updated": "2025-02-10T22:22:37Z",
-      "download_count": 31,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Simple clock with light and dark display modes",
-        "ko": "밝은 화면과 어두운 화면을 지원하는 시계"
-      },
-      "details": {
-        "en-US": "A minimal clock created with LÖVE.\nIt provides a simple time display with two colour modes.\n\n## Controls\n\n- Tap the screen to switch between light and dark modes.\n- Press Plus to exit.\n\n> [!NOTE]\n> The original instructions recommend application mode instead of applet mode.",
-        "ko": "LÖVE로 제작된 간단한 시계입니다.\n두 가지 색상 모드로 시간을 표시합니다.\n\n## 조작 방법\n\n- 화면을 터치하여 밝은 모드와 어두운 모드를 전환합니다.\n- Plus 버튼을 눌러 종료합니다.\n\n> [!NOTE]\n> 원본 사용 안내에서는 애플릿 모드가 아닌 풀 메모리 모드를 권장합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/clocktime.nro"
-      }
-    },
-
-    "Do u no de wae": {
-      "auto_update": false,
-      "author": "3096",
-      "repository": "3096/wae",
-      "asset_pattern": "^wae\\.nro$",
-      "version": "0.1",
-      "download": "https://github.com/3096/wae/releases/download/0.1/wae.nro",
-      "size": 8609641,
-      "sha256": "9ac90a5df10107318b64cd92f59eb29e1a71a135816d73df111abb32952bcd65",
-      "updated": "2018-02-19T18:00:42Z",
-      "download_count": 169,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "Interactive meme image demonstration",
-        "ko": "인터랙티브 밈 이미지 데모"
-      },
-      "details": {
-        "en-US": "A small meme-themed program that demonstrates image display.\nThe original release notes indicate that audio was not yet working.\n\n## Controls\n\n- A: Display the meme interaction\n- Plus: Exit",
-        "ko": "밈을 주제로 이미지 표시 기능을 시연하는 작은 프로그램입니다.\n원본 릴리즈 설명에 따르면 오디오 기능은 구현되지 않은 상태입니다.\n\n## 조작 방법\n\n- A: 밈 상호작용 표시\n- Plus: 종료"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/wae.nro"
-      }
-    },
-
-    "Dokkaebi Hack": {
-      "auto_update": false,
-      "author": "NicholeMattera",
-      "version": "2.0.0",
-      "download": "https://switch.cdn.fortheusers.org/zips/DokkaebiHack.zip",
-      "size": 3294609,
-      "sha256": "4267faceae6a3b7803e7410ccb7f4f3c1100f32e0536d99f552f54e265c3ec83",
-      "updated": "2020-07-13",
-      "download_count": 3241,
-      "category": "misc",
-      "license": "GPLv2",
-      "description": {
-        "en-US": "SDL animation proof of concept",
-        "ko": "SDL 기반 애니메이션 데모"
-      },
-      "details": {
-        "en-US": "Dokkaebi Hack is an animated SDL demonstration.\nIt was created as a proof of concept rather than a full game.\n\n## Controls\n\n- Watch the animation after launching.\n- The original release notes describe A as the exit control.",
-        "ko": "Dokkaebi Hack은 SDL을 이용한 애니메이션 데모입니다.\n완성된 게임이 아닌 기술 시연을 목적으로 제작되었습니다.\n\n## 조작 방법\n\n- 실행 후 애니메이션을 감상합니다.\n- 원본 릴리즈 설명에서는 A 버튼으로 종료한다고 안내합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/DokkaebiHack/DokkaebiHack.nro",
-        "archive": {
-          "include": [
-            "switch/",
-            "config/"
-          ]
-        }
-      }
-    },
-
-    "Donut": {
-      "auto_update": false,
-      "author": "Ted Was Here",
-      "repository": "tedlipper/Switch-Ascii-Donut",
-      "asset_pattern": "^Donut\\.nro$",
-      "version": "1.0",
-      "download": "https://github.com/tedlipper/Switch-Ascii-Donut/releases/download/v1.0/Donut.nro",
-      "size": 16059285,
-      "sha256": "7e45a81b958bcc9464246b8fd98772fd22dd5cc635754daf416c0eb19b5d3ee5",
-      "updated": "2025-04-09T17:53:49Z",
-      "download_count": 27,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Rotating ASCII donut animation",
-        "ko": "회전하는 ASCII 도넛 애니메이션"
-      },
-      "details": {
-        "en-US": "Displays a rotating donut using ASCII characters.\nThe effect represents a three-dimensional torus in a text-based display.\n\n## Usage\n\n- Launch the application to view the animation.\n- This is a visual demonstration rather than an interactive game.",
-        "ko": "ASCII 문자로 회전하는 도넛을 표시합니다.\n3차원 원환체를 문자 기반 화면에 표현하는 시각 효과입니다.\n\n## 사용 방법\n\n- 앱을 실행하여 애니메이션을 감상합니다.\n- 조작 중심의 게임이 아닌 시각 효과 데모입니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/Donut.nro"
-      }
-    },
-
-    "DVDLogo": {
-      "auto_update": false,
-      "author": "simontime",
-      "repository": "simontime/DVDLogo",
-      "asset_pattern": "^DVDLogo\\.nro$",
-      "version": "1.2",
-      "download": "https://github.com/simontime/DVDLogo/releases/download/v1.2/DVDLogo.nro",
-      "size": 151119,
-      "sha256": "dfff0a9f6e1b61c5250d8e3ea6730d949d3a0938d9526f840fc8b5c287d066d0",
-      "updated": "2019-09-15T08:13:32Z",
-      "download_count": 446,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Bouncing DVD logo screensaver",
-        "ko": "움직이는 DVD 로고 화면 보호기"
-      },
-      "details": {
-        "en-US": "Recreates the classic bouncing DVD logo screensaver.\nThe logo moves across the screen and changes direction at the edges.\n\n## Controls\n\n- A: Toggle movement speed\n- Touchscreen: Move the logo",
-        "ko": "고전적인 DVD 로고 화면 보호기를 재현합니다.\n로고가 화면을 이동하며 가장자리에 닿으면 방향을 바꿉니다.\n\n## 조작 방법\n\n- A: 이동 속도 전환\n- 터치 화면: 로고 위치 이동"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/DVDLogo.nro"
-      }
-    },
-
-    "EdiZon-Overlay (Original)": {
-      "auto_update": false,
-      "author": "proferabg, WerWolv",
-      "repository": "proferabg/EdiZon-Overlay",
-      "asset_pattern": "^ovlEdiZon\\.ovl$",
-      "version": "1.0.15",
-      "download": "https://github.com/proferabg/EdiZon-Overlay/releases/download/v1.0.15/ovlEdiZon.ovl",
-      "size": 694473,
-      "sha256": "25cc90bf041b35f244863b556b9ac20511568b526c85ebc1966f7eddb57ce709",
-      "updated": "2026-04-24T15:37:28Z",
-      "download_count": 284781,
-      "category": "misc",
-      "license": "GPLv2",
-      "description": {
-        "en-US": "In-game cheat and system information overlay",
-        "ko": "게임 내 치트 및 시스템 정보 오버레이"
-      },
-      "details": {
-        "en-US": "The original EdiZon-Overlay lets users manage available cheats while a game is running.\nIt also displays selected hardware and network information.\n\n## Main features\n\n- Enable or disable available cheats\n- View temperatures and clock speeds\n- View local IP address and wireless signal information\n\n> [!NOTE]\n> A compatible overlay loader and menu are required.\n> This is the upstream edition, separate from the ASAP fork.",
-        "ko": "원본 EdiZon-Overlay는 게임 실행 중 사용 가능한 치트를 관리합니다.\n일부 하드웨어 및 네트워크 정보도 표시합니다.\n\n## 주요 기능\n\n- 사용 가능한 치트 활성화 및 비활성화\n- 온도 및 클럭 속도 확인\n- 로컬 IP 주소 및 무선 신호 정보 확인\n\n> [!NOTE]\n> 호환되는 오버레이 로더와 메뉴가 필요합니다.\n> ASAP 포크와 별개의 원본 배포판입니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch/.overlays",
-        "binary": "switch/.overlays/ovlEdiZon.ovl"
-      }
-    },
-
-    "FizzBuzz_NX": {
-      "auto_update": false,
-      "author": "Foxofgrey",
-      "version": "1.0",
-      "download": "https://switch.cdn.fortheusers.org/zips/FizzBuzz_NX.zip",
-      "size": 266010,
-      "sha256": "05d4ff35d5a90255ddb4231ed56de33015cce7e46f3606785836263eb72132b0",
-      "updated": "2018-07-21",
-      "download_count": 627,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "C++ terminal programming demonstration",
-        "ko": "C++ 터미널 프로그래밍 데모"
-      },
-      "details": {
-        "en-US": "A small example demonstrating C++ terminal output with devkitA64.\nIt illustrates the FizzBuzz programming exercise, which replaces certain numbers with words according to divisibility.\n\n## Purpose\n\n- Demonstrate basic console output.\n- Provide a simple example for homebrew development.",
-        "ko": "devkitA64를 이용한 C++ 터미널 출력 예제입니다.\n수의 배수 조건에 따라 숫자를 단어로 치환하는 FizzBuzz 프로그래밍 문제를 시연합니다.\n\n## 용도\n\n- 기본 콘솔 출력 시연\n- 홈브류 개발을 위한 간단한 예제"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/FizzBuzz_NX.nro",
-        "archive": {
-          "include": [
-            "switch/",
-            "config/"
-          ]
-        }
-      }
-    },
-
-    "Flavortown": {
-      "auto_update": false,
-      "author": "AlphonseElric",
-      "version": "n/a",
-      "download": "https://switch.cdn.fortheusers.org/zips/flavortown.zip",
-      "size": 1935321,
-      "sha256": "436e6e53c9738654ceed069ea1c095880daa03c57cc2f7ad45aab8b947301019",
-      "updated": "2018-07-16",
-      "download_count": 2481,
-      "category": "misc",
-      "license": ".",
-      "description": {
-        "en-US": "SDL image and sound proof of concept",
-        "ko": "SDL 이미지 및 사운드 기술 데모"
-      },
-      "details": {
-        "en-US": "Flavortown is a small SDL proof of concept.\nIt demonstrates loading and displaying an image while playing a sound.\n\n## Purpose\n\n- Test basic image rendering and audio playback.\n- Serve as a simple homebrew development example.",
-        "ko": "Flavortown은 작은 SDL 기술 데모입니다.\n이미지를 불러와 표시하고 사운드를 재생하는 기능을 시연합니다.\n\n## 용도\n\n- 기본 이미지 렌더링 및 오디오 재생 테스트\n- 간단한 홈브류 개발 예제로 활용"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/Flavortown/Flavortown.nro",
-        "archive": {
-          "include": [
-            "switch/"
-          ]
-        }
-      }
-    },
-
-    "GMCA": {
-      "auto_update": false,
-      "author": "thcolin",
-      "repository": "thcolin/gamepad-media-center-aggregator",
-      "asset_pattern": "^GMCA\\.nro$",
-      "version": "1.5.0",
-      "download": "https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA.nro",
-      "size": 30812313,
-      "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
-      "updated": "2026-11-19T11:02:50Z",
-      "download_count": 33851,
-      "category": "misc",
-      "license": "Apache v2",
-      "description": {
-        "en-US": "Controller-oriented multi-server media client",
-        "ko": "컨트롤러 중심의 멀티 미디어 서버 클라이언트"
-      },
-      "details": {
-        "en-US": "GMCA (Gamepad Media Center Aggregator) evolved from the pleNx Plex client.\nIt offers a common controller-oriented interface for multiple media server backends.\n\n## Main features\n\n- Connect to Plex, Jellyfin, Emby or Stremio.\n- Browse media using a unified interface.\n- Migrate existing pleNx data according to the upstream project.\n\n> [!NOTE]\n> A compatible media server or service is required.\n> This is an independent third-party client.",
-        "ko": "GMCA(Gamepad Media Center Aggregator)는 pleNx Plex 클라이언트에서 발전한 프로젝트입니다.\n여러 미디어 서버를 컨트롤러 중심의 공통 인터페이스로 이용할 수 있습니다.\n\n## 주요 기능\n\n- Plex, Jellyfin, Emby 또는 Stremio 연결\n- 통합 인터페이스에서 미디어 탐색\n- 원본 프로젝트가 지원하는 기존 pleNx 데이터 이전\n\n> [!NOTE]\n> 호환 미디어 서버 또는 서비스가 필요합니다.\n> 독립적인 서드파티 클라이언트입니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/GMCA.nro"
-      }
-    },
-
-    "HB App Store Survey": {
-      "auto_update": false,
-      "author": "4TU Team",
-      "version": "1.0.1",
-      "download": "https://switch.cdn.fortheusers.org/zips/appstore_survey.zip",
-      "size": 81990,
-      "sha256": "ba881b34c4b7b494a0765c8e7de03cd51088cb7848edb304a60b6f6e0cba122e",
-      "updated": "2020-07-27",
-      "download_count": 1970,
-      "category": "misc",
-      "license": "MIT",
-      "description": {
-        "en-US": "Homebrew App Store feedback survey launcher",
-        "ko": "Homebrew App Store 이용자 설문 실행 도구"
-      },
-      "details": {
-        "en-US": "This small application opens the original Homebrew App Store feedback survey in a web view.\nIt was distributed to collect user feedback about the service.\n\n## Usage\n\n- Launch the application with an internet connection.\n- Complete the survey if the original page is still available.\n- Exit and remove the application when finished.",
-        "ko": "기존 Homebrew App Store 이용자 설문 페이지를 웹 화면으로 여는 작은 앱입니다.\n서비스에 대한 사용자 의견을 수집하기 위해 배포되었습니다.\n\n## 사용 방법\n\n- 인터넷에 연결한 상태에서 실행합니다.\n- 원본 설문 페이지가 운영 중이라면 설문을 작성합니다.\n- 완료 후 종료하고 필요에 따라 앱을 제거합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/appstore_survey/HBAS-Survey.nro",
-        "archive": {
-          "include": [
-            "switch/",
-            "config/"
-          ]
-        }
-      }
-    },
-
-    "Hello Colours!": {
-      "auto_update": false,
-      "author": "Frankie A.",
-      "repository": "OkiStuff/hello_colours",
-      "asset_pattern": "^hello_colours\\.nro$",
-      "version": "1.0.1",
-      "download": "https://github.com/OkiStuff/hello_colours/releases/download/1.0.1/hello_colours.nro",
-      "size": 6910467,
-      "sha256": "13dde677d3ec6d6da574b29642ef3493455eb9c518b10da93e0decec5fccda25",
-      "updated": "2022-03-02T01:18:47Z",
-      "download_count": 35,
-      "category": "misc",
-      "license": "The Unlicense",
-      "description": {
-        "en-US": "Eleven-colour display test",
-        "ko": "11가지 색상 화면 테스트"
-      },
-      "details": {
-        "en-US": "Hello Colours is an SDL display test that cycles through eleven colours.\nIt can be used to observe basic screen rendering in the homebrew environment.\n\n## Controls\n\n- B: Switch to the next colour\n- Plus: Exit",
-        "ko": "Hello Colours는 11가지 색상을 순서대로 표시하는 SDL 화면 테스트입니다.\n홈브류 환경에서 기본 화면 렌더링을 확인할 수 있습니다.\n\n## 조작 방법\n\n- B: 다음 색상으로 변경\n- Plus: 종료"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/hello_colours.nro"
-      }
-    },
-
-    "JoyConMouse": {
-      "auto_update": false,
-      "author": "KranKRival",
-      "repository": "KranKRival/JoyConMouse",
-      "asset_pattern": "^JoyConMousePOC\\.zip$",
-      "version": "0.0.0",
-      "download": "https://github.com/KranKRival/JoyConMouse/releases/download/0.0.0/JoyConMousePOC.zip",
-      "size": 3622704,
-      "sha256": "b8f9d04c52899ff8527dc745f7f877fc8fb5dacaa280a12a72b8b709089a8e3e",
-      "updated": "2019-09-21T22:33:23Z",
-      "download_count": 164,
-      "category": "misc",
-      "license": "Apache v2",
-      "description": {
-        "en-US": "SDL2 analogue-stick mouse cursor demonstration",
-        "ko": "SDL2 아날로그 스틱 마우스 커서 데모"
-      },
-      "details": {
-        "en-US": "JoyConMouse is a proof of concept that uses SDL2 to implement a mouse cursor controlled by a Joy-Con.\n\n## Main features\n\n- Move a pointer with the left analogue stick.\n- Test pointer interaction with the demonstrated button input.\n\n> [!NOTE]\n> This is an application-level input demonstration, not a system-wide mouse driver.",
-        "ko": "JoyConMouse는 SDL2를 이용하여 Joy-Con으로 조작하는 마우스 커서를 구현한 기술 데모입니다.\n\n## 주요 기능\n\n- 왼쪽 아날로그 스틱으로 포인터 이동\n- 데모의 버튼 입력으로 포인터 상호작용 확인\n\n> [!NOTE]\n> 앱 내부에서 동작하는 입력 시연이며 시스템 전체에 적용되는 마우스 드라이버가 아닙니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/JoyConMousePOC/JoyCon_Mouse_POC.nro",
-        "extract_dir": "switch"
-      }
-    },
-
-    "Kirikiri - Demo": {
-      "auto_update": false,
-      "author": "uyjulian",
-      "repository": "uyjulian/krkrs",
-      "asset_pattern": "^krkrs_demo\\.nro$",
-      "version": "1.1.0",
-      "download": "https://github.com/uyjulian/krkrs/releases/download/v1.1.0/krkrs_demo.nro",
-      "size": 37198029,
-      "sha256": "c03140939b2b2529f107d4a2179fc8ac49dc7954ab3a559fa128e318084b803e",
-      "updated": "2020-04-12T21:50:50Z",
-      "download_count": 3450,
-      "category": "misc",
-      "license": "BSD v3",
-      "description": {
-        "en-US": "Kirikiri game engine demonstration",
-        "ko": "Kirikiri 게임 엔진 데모"
-      },
-      "details": {
-        "en-US": "This is a demonstration build of the Kirikiri game development engine.\nIt shows the functionality of the port and serves as an example for developers.\n\n## Usage\n\n- Launch the included demo to observe the engine.\n- Developers can obtain the separate SDK package from the upstream releases.\n\n> [!NOTE]\n> The demo is distinct from the development SDK and does not guarantee compatibility with every Kirikiri game.",
-        "ko": "Kirikiri 게임 개발 엔진의 시연용 빌드입니다.\n포트의 기능을 확인할 수 있으며 개발자용 예제로 활용할 수 있습니다.\n\n## 사용 방법\n\n- 포함된 데모를 실행하여 엔진의 동작을 확인합니다.\n- 개발자는 원본 릴리즈에서 별도의 SDK를 받을 수 있습니다.\n\n> [!NOTE]\n> 데모는 개발용 SDK와 구분되며 모든 Kirikiri 게임의 호환성을 보장하지 않습니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/krkrs_demo.nro"
-      }
-    },
-
-    "MTG Life Counter": {
-      "auto_update": false,
-      "author": "brenzodotdev",
-      "repository": "enzo-beltrami/switch-mtg-life-counter",
-      "asset_pattern": "^switch\\-mtg\\-life\\-counter\\.nro$",
-      "version": "1.0.0",
-      "download": "https://github.com/enzo-beltrami/switch-mtg-life-counter/releases/download/v1.0.0/switch-mtg-life-counter.nro",
-      "size": 8997950,
-      "sha256": "a1aff3213d6d332667956193f4ac4252b1b04ed49027421d8c7e5693a68c23e5",
-      "updated": "2026-05-17T03:54:43Z",
-      "download_count": 12,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Magic: The Gathering Commander life counter",
-        "ko": "매직: 더 개더링 커맨더 생명점 계산기"
-      },
-      "details": {
-        "en-US": "A touch-operated life counter for Commander games.\nIt is designed for tabletop or handheld use during a physical card game.\n\n## Main features\n\n- Track life for up to six players.\n- Track commander damage for each player.\n- Tap the right half of a tile to add life and the left half to subtract life.\n- Display the amount of each change.\n- Keep the screen active during play.",
-        "ko": "커맨더 게임을 위한 터치 방식 생명점 계산기입니다.\n실제 카드 게임을 진행할 때 테이블 모드 또는 휴대 모드에서 사용할 수 있습니다.\n\n## 주요 기능\n\n- 최대 6명의 생명점 기록\n- 플레이어별 커맨더 피해량 기록\n- 타일 오른쪽 터치로 생명점 증가, 왼쪽 터치로 감소\n- 증감 수치 표시\n- 게임 중 화면 활성 상태 유지"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/switch-mtg-life-counter.nro"
-      }
-    },
-
-    "NX Bad Apple": {
-      "auto_update": false,
-      "author": "Meayua",
-      "version": "Main",
-      "download": "https://switch.cdn.fortheusers.org/zips/NXBadApple.zip",
-      "size": 9747283,
-      "sha256": "682f425de5042a02a437b80189991921200b19211eb40c8351ae0303eae0b6ee",
-      "updated": "2026-02-28",
-      "download_count": 405,
-      "category": "misc",
-      "license": "MIT",
-      "description": {
-        "en-US": "Bad Apple visual demonstration",
-        "ko": "Bad Apple 영상 데모"
-      },
-      "details": {
-        "en-US": "A homebrew demonstration of the Bad Apple animation.\nIt is intended for viewing the visual sequence rather than editing or playing arbitrary media files.\n\n## Usage\n\n- Launch the application to view the demonstration.\n\n> [!NOTE]\n> The animation contains rapid changes in black and white imagery.",
-        "ko": "Bad Apple 애니메이션을 재현한 홈브류 데모입니다.\n일반 미디어 파일의 재생이나 편집보다 해당 영상의 시각적 재현에 초점을 맞춥니다.\n\n## 사용 방법\n\n- 앱을 실행하여 데모를 감상합니다.\n\n> [!NOTE]\n> 흑백 화면이 빠르게 변하는 장면이 포함됩니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/NXBadApple/Bad-Apple.nro",
-        "archive": {
-          "include": [
-            "switch/",
-            "config/"
-          ]
-        }
-      }
-    },
-
-    "NX Plaza - StreetPass": {
-      "auto_update": false,
-      "author": "Insektaure",
-      "repository": "Insektaure/NX-Plaza",
-      "asset_pattern": "^nx\\-plaza\\.zip$",
-      "version": "0.12.0",
-      "download": "https://github.com/Insektaure/NX-Plaza/releases/download/0.12.0/nx-plaza.zip",
-      "size": 4228951,
-      "sha256": "328192641913f899b607e7c2e403eea0c483d6d3f099f5c7fa0fdb857949f804",
-      "updated": "2026-09-27T09:46:34Z",
-      "download_count": 208,
-      "category": "misc",
-      "license": "GPLv2",
-      "description": {
-        "en-US": "Online StreetPass-style social plaza",
-        "ko": "온라인 StreetPass 방식 소셜 광장"
-      },
-      "details": {
-        "en-US": "NX Plaza recreates the idea of exchanging small profile cards with other users over a network.\n\n## Main features\n\n- Personal profile cards with greeting, theme and selected items\n- Custom Mii-style character creation\n- Plaza encounter history, radar and collection\n- Trade and block controls\n- Optional recently played title sharing\n\n> [!NOTE]\n> Network availability and the selected connection reach determine encounters.",
-        "ko": "NX Plaza는 네트워크를 통해 다른 사용자와 작은 프로필 카드를 교환하는 StreetPass 방식의 소셜 기능을 구현합니다.\n\n## 주요 기능\n\n- 인사말, 테마 및 선택한 아이템이 포함된 프로필 카드\n- Mii 방식 캐릭터 제작\n- 광장 만남 기록, 레이더 및 컬렉션\n- 교환 및 사용자 차단\n- 선택적 최근 플레이 타이틀 공유\n\n> [!NOTE]\n> 네트워크 상태 및 설정한 연결 범위에 따라 만남이 이루어집니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/nx-plaza/nx-plaza.nro",
-        "archive": {
-          "include": [
-            "switch/"
-          ]
-        }
-      }
-    },
-
-    "NX-CGOL": {
-      "auto_update": false,
-      "author": "tbwcjw",
-      "repository": "tbwcjw/nxcgol",
-      "asset_pattern": "^25\\.06\\.07_00\\.06\\.zip$",
-      "version": "25.06.07_00.06",
-      "download": "https://github.com/tbwcjw/nxcgol/releases/download/25.06.07_00.06/25.06.07_00.06.zip",
-      "size": 133439,
-      "sha256": "d30946ee0515154c735edcab8ed586457db6eceb2dab59f620930173a9ac9e6e",
-      "updated": "2025-06-07T04:26:55Z",
-      "download_count": 25,
-      "category": "misc",
-      "license": "MIT",
-      "description": {
-        "en-US": "Conway's Game of Life cellular automaton simulator",
-        "ko": "콘웨이의 생명 게임 셀룰러 오토마톤 시뮬레이터"
-      },
-      "details": {
-        "en-US": "NX-CGOL implements Conway’s Game of Life.\nCells on a grid live, die or appear according to their neighbours, producing patterns that evolve over successive generations.\n\n## Main features\n\n- Cellular automaton simulation\n- Adjustable simulation speed and configuration\n- Automatic restart after stagnation when enabled",
-        "ko": "NX-CGOL은 콘웨이의 생명 게임을 구현한 시뮬레이터입니다.\n격자의 각 셀이 주변 셀에 따라 생존, 소멸 또는 생성되며 세대가 지나면서 다양한 패턴을 형성합니다.\n\n## 주요 기능\n\n- 셀룰러 오토마톤 시뮬레이션\n- 시뮬레이션 속도 및 설정 조정\n- 활성화된 경우 정체 후 자동 재시작"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/nxcgol/application.nro",
-        "archive": {
-          "include": [
-            "switch/"
-          ]
-        }
-      }
-    },
-
-    "NX-Duco-Miner": {
-      "auto_update": false,
-      "author": "tbwcjw",
-      "repository": "tbwcjw/nxducominer",
-      "asset_pattern": "^25\\.07\\.22_13\\.16\\.zip$",
-      "version": "25.07.22_13.16",
-      "download": "https://github.com/tbwcjw/nxducominer/releases/download/25.07.22_13.16/25.07.22_13.16.zip",
-      "size": 418234,
-      "sha256": "2f61cf888c7016d004e865898977286fc935314e4b5d0e4bf12786dad9f3eda4",
-      "updated": "2025-07-22T17:16:47Z",
-      "download_count": 74,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "Duino-Coin CPU mining client",
-        "ko": "Duino-Coin CPU 채굴 클라이언트"
-      },
-      "details": {
-        "en-US": "NX-Duco-Miner is a SHA-1 based client for Duino-Coin (DUCO).\nIt performs mining jobs using multiple threads and communicates with the project’s mining infrastructure.\n\n## Main features\n\n- Multithreaded mining and automatic node selection\n- CPU boost option\n- Wallet IoT integration and web dashboard\n\n> [!CAUTION]\n> Continuous mining increases CPU load, heat and power consumption.\n> Network access and a compatible account are required.",
-        "ko": "NX-Duco-Miner는 Duino-Coin(DUCO)을 위한 SHA-1 기반 채굴 클라이언트입니다.\n여러 스레드에서 채굴 작업을 수행하고 프로젝트의 채굴 인프라와 통신합니다.\n\n## 주요 기능\n\n- 멀티스레드 채굴 및 자동 노드 선택\n- CPU 부스트 옵션\n- 지갑 IoT 연동 및 웹 대시보드\n\n> [!CAUTION]\n> 지속적인 채굴은 CPU 부하, 발열 및 전력 소비를 증가시킵니다.\n> 네트워크 연결 및 호환 계정이 필요합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/nxducominer/application.nro",
-        "archive": {
-          "include": [
-            "switch/"
-          ]
-        }
-      }
-    },
-
-    "nx-laserplayer": {
-      "auto_update": false,
-      "author": "proconsule",
-      "repository": "proconsule/nx-laserplayer",
-      "asset_pattern": "^nx\\-laserplayer\\-0\\.0\\.3\\.zip$",
-      "version": "0.0.3",
-      "download": "https://github.com/proconsule/nx-laserplayer/releases/download/0.0.3/nx-laserplayer-0.0.3.zip",
-      "size": 14052162,
-      "sha256": "fdf72399b7d6b7de0caaea9bd8405a7d03af6b57d1d2b83e548ce6f0bf1f7fab",
-      "updated": "2026-08-21T08:55:05Z",
-      "download_count": 407,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "USB optical disc video player",
-        "ko": "USB 광학 디스크 영상 플레이어"
-      },
-      "details": {
-        "en-US": "nx-laserplayer plays supported video formats from an external USB optical drive.\nIt uses libusbdvd and mpv for disc access and playback.\n\n## Main features\n\n- DVD Video, Blu-ray, VCD and SVCD playback where supported\n- Hardware decoding for MPEG-2, H.264 and H.265\n- Audio and subtitle selection\n\n## Requirements\n\n- Compatible USB optical drive and adequate power supply\n- Compatible disc formats; not all Blu-ray discs are supported.",
-        "ko": "nx-laserplayer는 외장 USB 광학 드라이브에서 지원되는 영상 디스크를 재생합니다.\n디스크 접근과 재생에 libusbdvd 및 mpv를 사용합니다.\n\n## 주요 기능\n\n- 지원되는 DVD Video, Blu-ray, VCD 및 SVCD 재생\n- MPEG-2, H.264 및 H.265 하드웨어 디코딩\n- 오디오 및 자막 선택\n\n## 요구 사항\n\n- 호환 USB 광학 드라이브 및 충분한 전원 공급\n- 호환 디스크 형식이 필요하며 모든 Blu-ray 디스크를 지원하지는 않습니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/nx-laserplayer/nx-laserplayer.nro",
-        "extract_dir": "switch"
-      }
-    },
-
-    "OpenNOW": {
-      "auto_update": false,
-      "author": "OpenCloudGaming",
-      "repository": "OpenCloudGaming/OpenNOW-Switch",
-      "asset_pattern": "^SwitchNOW\\-0\\.0\\.12\\.nro$",
-      "version": "0.0.12",
-      "download": "https://github.com/OpenCloudGaming/OpenNOW-Switch/releases/download/v0.0.12/SwitchNOW-0.0.12.nro",
-      "size": 31106728,
-      "sha256": "2692572341e8ed9fa32eec12905ece74732897ad08ec4ad582e05d5a0222979a",
-      "updated": "2026-10-29T20:50:29Z",
-      "download_count": 2040,
-      "category": "misc",
-      "license": "MIT",
-      "description": {
-        "en-US": "Unofficial GeForce NOW cloud gaming client",
-        "ko": "비공식 GeForce NOW 클라우드 게임 클라이언트"
-      },
-      "details": {
-        "en-US": "OpenNOW is an independent client for GeForce NOW.\nIt allows signing in, browsing the game catalogue and launching supported cloud gaming sessions.\n\n## Main features\n\n- Game search, filters and cloud session launch\n- Configurable resolution, bitrate, frame rate, region and decoding settings\n- Controller, touch and inline keyboard input\n- Live stream and network statistics, session recovery\n\n## Requirements\n\n- GeForce NOW account and stable internet connection\n- Full memory mode is recommended by the upstream project.\n\n> [!NOTE]\n> This client is not affiliated with NVIDIA.",
-        "ko": "OpenNOW는 GeForce NOW를 이용하는 독립 클라이언트입니다.\n계정 로그인, 게임 카탈로그 탐색 및 지원 클라우드 게임 세션 실행을 제공합니다.\n\n## 주요 기능\n\n- 게임 검색, 필터 및 클라우드 세션 실행\n- 해상도, 비트레이트, 프레임률, 서버 지역 및 디코딩 설정\n- 컨트롤러, 터치 및 인라인 키보드 입력\n- 실시간 스트림 및 네트워크 통계, 세션 복구\n\n## 요구 사항\n\n- GeForce NOW 계정 및 안정적인 인터넷 연결\n- 원본 프로젝트에서는 풀 메모리 모드를 권장합니다.\n\n> [!NOTE]\n> NVIDIA와 제휴한 공식 클라이언트가 아닙니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/SwitchNOW-0.0.12.nro"
-      }
-    },
-
-    "ParticleFire-NX": {
-      "auto_update": false,
-      "author": "faithvoid",
-      "repository": "faithvoid/ParticleFireNX",
-      "asset_pattern": "^ParticleFireNX\\.nro$",
-      "version": "1.0",
-      "download": "https://github.com/faithvoid/ParticleFireNX/releases/download/1.0/ParticleFireNX.nro",
-      "size": 7413275,
-      "sha256": "ce3640f403315b62ed1f6f347d1c63c103f66fc904e07efbcea072ff1195300e",
-      "updated": "2020-05-16T19:53:55Z",
-      "download_count": 31,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "Animated particle fire screensaver",
-        "ko": "파티클 불꽃 애니메이션 화면 보호기"
-      },
-      "details": {
-        "en-US": "A proof-of-concept port of particlefire-revision by sorhanp.\nIt renders an animated particle effect suitable for use as a visual demonstration or screensaver.\n\n## Usage\n\n- Launch the app to watch the particle animation.",
-        "ko": "sorhanp의 particlefire-revision을 이식한 기술 데모입니다.\n파티클 애니메이션 효과를 표현하며 화면 보호기나 시각 효과 시연으로 활용할 수 있습니다.\n\n## 사용 방법\n\n- 앱을 실행하여 파티클 애니메이션을 감상합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/ParticleFireNX.nro"
-      }
-    },
-
-    "ShoWiFi": {
-      "auto_update": false,
-      "author": "vgmoose",
-      "repository": "vgmoose/ShoWiFi",
-      "asset_pattern": "^ShoWiFi\\.nro$",
-      "version": "1.2",
-      "download": "https://github.com/vgmoose/ShoWiFi/releases/download/v1.2/ShoWiFi.nro",
-      "size": 22322256,
-      "sha256": "ca7dc69eaee5f1b7e096fdfdf61bcf5c760353a14b2a85f16156e134a9ee6180",
-      "updated": "2025-12-17T04:02:51Z",
-      "download_count": 222,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "Current Wi-Fi network information viewer",
-        "ko": "현재 Wi-Fi 네트워크 정보 확인 도구"
-      },
-      "details": {
-        "en-US": "ShoWiFi displays information about the currently connected Wi-Fi network, including its SSID and saved password where available.\n\n## Usage\n\n- Connect to the network before launching.\n- View the network name and connection information.\n\n> [!CAUTION]\n> The display may contain a private Wi-Fi password.\n> Avoid sharing screenshots or showing this screen to unauthorised people.",
-        "ko": "ShoWiFi는 현재 연결된 Wi-Fi 네트워크의 SSID 및 확인 가능한 저장 비밀번호를 표시합니다.\n\n## 사용 방법\n\n- 실행 전에 네트워크에 연결합니다.\n- 네트워크 이름과 연결 정보를 확인합니다.\n\n> [!CAUTION]\n> 화면에 개인 Wi-Fi 비밀번호가 표시될 수 있습니다.\n> 스크린샷을 공유하거나 권한이 없는 사람에게 화면을 보여 주지 마세요."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/ShoWiFi.nro"
-      }
-    },
-
-    "switch-newpipe": {
-      "auto_update": false,
-      "author": "mirusu400",
-      "repository": "mirusu400/switch-newpipe",
-      "asset_pattern": "^switch_newpipe\\.nro$",
-      "version": "0.0.5",
-      "download": "https://github.com/mirusu400/switch-newpipe/releases/download/v0.0.5/switch_newpipe.nro",
-      "size": 32678506,
-      "sha256": "45d1ada00b63c1ad2ed8b6b3c4e64eb084420af6c6adf04094d1af3d7a79b9b7",
-      "updated": "2026-08-19T01:39:45Z",
-      "download_count": 1866,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "Open-source YouTube viewing client",
-        "ko": "오픈 소스 YouTube 영상 시청 클라이언트"
-      },
-      "details": {
-        "en-US": "switch-newpipe is a third-party YouTube client inspired by NewPipe.\nIt is designed to offer video viewing without requiring a Google account.\n\n## Usage\n\n- Connect to the internet.\n- Browse and play supported videos using the application interface.\n\n> [!NOTE]\n> Service changes may affect playback and availability.",
-        "ko": "switch-newpipe는 NewPipe에서 영감을 받은 서드파티 YouTube 클라이언트입니다.\nGoogle 계정 없이 영상을 시청할 수 있도록 제작되었습니다.\n\n## 사용 방법\n\n- 인터넷에 연결합니다.\n- 앱의 인터페이스에서 지원되는 영상을 탐색하고 재생합니다.\n\n> [!NOTE]\n> 서비스 변경에 따라 재생 및 이용 가능 여부가 달라질 수 있습니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/switch_newpipe.nro"
-      }
-    },
-
-    "SwitchStrobe": {
-      "auto_update": false,
-      "author": "WompaStompa",
-      "repository": "WompaStompa/SwitchStrobe",
-      "asset_pattern": "^SwitchStrobe\\.zip$",
-      "version": "0.2.1",
-      "download": "https://github.com/WompaStompa/SwitchStrobe/releases/download/v0.2.1/SwitchStrobe.zip",
-      "size": 240129,
-      "updated": "2021-09-29T04:59:17Z",
-      "download_count": 276,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Adjustable two-colour flashing screen demo",
-        "ko": "두 색상 점멸 속도를 조정하는 화면 데모"
-      },
-      "details": {
-        "en-US": "SwitchStrobe alternates the display between two selected colours.\nThe original application supports predefined colours and a custom colour list.\n\n## Main features\n\n- Select two colours and adjust the frame interval between changes.\n- Adjust brightness in the predefined colour mode.\n- Define custom colours using the accompanying text file.\n\n> [!WARNING]\n> This application intentionally produces flashing lights.\n> Do not use it if sensitive to flashing images or at risk of photosensitive seizures.",
-        "ko": "SwitchStrobe는 선택한 두 가지 색상을 번갈아 표시합니다.\n기본 색상과 사용자 정의 색상 목록을 지원합니다.\n\n## 주요 기능\n\n- 두 색상 선택 및 전환 프레임 간격 조정\n- 기본 색상 모드에서 밝기 조정\n- 제공되는 텍스트 파일을 이용한 사용자 정의 색상 설정\n\n> [!WARNING]\n> 의도적으로 화면을 점멸시키는 앱입니다.\n> 점멸 화면에 민감하거나 광과민성 발작 위험이 있는 경우 사용하지 마세요."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/switchstrobe/SwitchStrobe.nro",
-        "extract_dir": "switch"
-      }
-    },
-
-    "SysDVR Overlay": {
-      "auto_update": false,
-      "author": "Hartie95",
-      "repository": "Hartie95/sysdvr-overlay",
-      "asset_pattern": "^SysDVR\\-Overlay\\-1\\.0\\.15\\.zip$",
-      "version": "1.0.15",
-      "download": "https://github.com/Hartie95/sysdvr-overlay/releases/download/v1.0.15/SysDVR-Overlay-1.0.15.zip",
-      "size": 142767,
-      "sha256": "78ab3b3bedee1f79c12eba25f0cf2440cea169cddde942ab59839d99d12ede6c",
-      "updated": "2026-02-13T00:35:34Z",
-      "download_count": 11596,
-      "category": "misc",
-      "license": "GPLv2",
-      "description": {
-        "en-US": "SysDVR streaming mode control overlay",
-        "ko": "SysDVR 스트리밍 모드 제어 오버레이"
-      },
-      "details": {
-        "en-US": "This overlay displays and changes the current mode of SysDVR.\nIt provides a small in-game control interface rather than implementing video streaming itself.\n\n## Requirements\n\n- SysDVR system module\n- Compatible overlay loader and menu\n\n## Usage\n\n- Open the overlay menu and select SysDVR Overlay.\n- View or change the active streaming mode.",
-        "ko": "SysDVR의 현재 모드를 표시하고 변경하는 오버레이입니다.\n영상 스트리밍 자체를 구현하는 것이 아니라 게임 내에서 모드를 제어할 수 있는 작은 인터페이스를 제공합니다.\n\n## 요구 사항\n\n- SysDVR 시스템 모듈\n- 호환 오버레이 로더 및 메뉴\n\n## 사용 방법\n\n- 오버레이 메뉴에서 SysDVR Overlay를 선택합니다.\n- 현재 스트리밍 모드를 확인하거나 변경합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/.overlays/sysdvr-overlay.ovl",
-        "archive": {
-          "include": [
-            "switch/"
-          ]
-        }
-      }
-    },
-
-    "Touch Screen": {
-      "auto_update": false,
-      "author": "Dontwait00",
-      "repository": "0d3n3h547v/touch-screen-modified",
-      "asset_pattern": "^touch\\-screen\\.nro$",
-      "version": "1.0",
-      "download": "https://github.com/0d3n3h547v/touch-screen-modified/releases/download/1.0/touch-screen.nro",
-      "size": 260293,
-      "sha256": "1b5042171de8aaf5755259c79dcf1f0287544497e3059835c509a95cfa50ae6f",
-      "updated": "2018-10-25T12:14:40Z",
-      "download_count": 37,
-      "category": "misc",
-      "license": "none",
-      "description": {
-        "en-US": "Touchscreen input demonstration with row and column support",
-        "ko": "행과 열을 지원하는 터치 화면 입력 데모"
-      },
-      "details": {
-        "en-US": "A modified version of the switchbrew touchscreen example.\nIt adds row and column support to the basic touch input demonstration.\n\n## Usage\n\n- Touch different areas of the display.\n- Observe how the example processes touchscreen input.",
-        "ko": "switchbrew의 터치 화면 예제를 수정한 데모입니다.\n기본 터치 입력 시연에 행 및 열 처리를 추가했습니다.\n\n## 사용 방법\n\n- 화면의 다양한 영역을 터치합니다.\n- 예제가 터치 입력을 처리하는 동작을 확인합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/touch-screen.nro"
-      }
-    },
-
-    "UMSDPong": {
-      "auto_update": false,
-      "author": "Kriperovich",
-      "repository": "Kriperovich2/umsdpong-switch",
-      "asset_pattern": "^ULTRA\\.MEGA\\.SUPER\\.DUPER\\.PONG\\.nro$",
-      "version": "release",
-      "download": "https://github.com/Kriperovich2/umsdpong-switch/releases/download/release/ULTRA.MEGA.SUPER.DUPER.PONG.nro",
-      "size": 276396,
-      "sha256": "b3c80b1f916493de832543996aae84fa0247b21346e5e7aa110aff8f2883ca14",
-      "updated": "2025-06-07T03:27:35Z",
-      "download_count": 28,
-      "category": "misc",
-      "license": "n/a",
-      "description": {
-        "en-US": "Classic ASCII Pong game",
-        "ko": "고전 ASCII Pong 게임"
-      },
-      "details": {
-        "en-US": "Ultra Mega Super Duper Pong is a text-based Pong implementation.\nThe player controls a paddle and returns a moving ball in the classic arcade style.\n\n## Gameplay\n\n- Move the paddle to intercept the ball.\n- Keep the ball in play and attempt to score against the opponent.",
-        "ko": "Ultra Mega Super Duper Pong은 문자 기반 Pong 구현입니다.\n패들을 움직여 이동하는 공을 받아치는 고전 아케이드 방식의 게임입니다.\n\n## 게임 방법\n\n- 패들을 이동하여 공을 받아칩니다.\n- 공을 계속 받아치며 상대에게 득점을 시도합니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/ULTRA.MEGA.SUPER.DUPER.PONG.nro"
-      }
-    },
-
-    "VR POC": {
-      "auto_update": false,
-      "author": "GreenDog72",
-      "repository": "GreenDog72/nx-vr",
-      "asset_pattern": "^nx\\-vr\\.nro$",
-      "version": "0.0.1",
-      "download": "https://github.com/GreenDog72/nx-vr/releases/download/0.0.1/nx-vr.nro",
-      "size": 6864653,
-      "sha256": "66e2b2bd19bf9bbc77cddb5cb65cc39de349f5449d992918712eea4b8e8a521b",
-      "updated": "2019-04-14T01:33:21Z",
-      "download_count": 47,
-      "category": "misc",
-      "license": "none",
-      "description": {
-        "en-US": "Experimental virtual reality concept demo",
-        "ko": "실험용 가상 현실 콘셉트 데모"
-      },
-      "details": {
-        "en-US": "VR POC is an early experiment exploring virtual reality presentation.\nIt was released as a proof of concept and remains a demonstration rather than a complete VR platform.\n\n> [!NOTE]\n> The original release is a prerelease; functionality is limited.",
-        "ko": "VR POC는 가상 현실 화면 표현을 실험하는 초기 데모입니다.\n기술 시연으로 공개되었으며 완성된 VR 플랫폼은 아닙니다.\n\n> [!NOTE]\n> 원본 릴리즈는 프리릴리즈이며 기능이 제한적입니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch",
-        "binary": "switch/nx-vr.nro"
-      }
-    },
-
-    "wiliwili": {
-      "auto_update": false,
-      "author": "xfangfang",
-      "repository": "xfangfang/wiliwili",
-      "asset_pattern": "^wiliwili\\-NintendoSwitch\\.zip$",
-      "version": "1.6.0",
-      "download": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-NintendoSwitch.zip",
-      "size": 18815897,
-      "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
-      "updated": "2026-04-25T07:39:58Z",
-      "download_count": 665770,
-      "category": "misc",
-      "license": "GPLv3",
-      "description": {
-        "en-US": "Unofficial Bilibili video client",
-        "ko": "비공식 Bilibili 영상 클라이언트"
-      },
-      "details": {
-        "en-US": "wiliwili is an independent third-party client for the Bilibili video platform.\nIt provides a controller-oriented interface for browsing and watching videos.\n\n## Usage\n\n- Connect to the internet and open the client.\n- Browse and play available videos.\n\n> [!NOTE]\n> Chinese is the default language in the original application.\n> Content availability can vary by region and service restrictions.",
-        "ko": "wiliwili는 Bilibili 영상 플랫폼의 독립적인 서드파티 클라이언트입니다.\n컨트롤러 중심의 인터페이스에서 영상을 탐색하고 시청할 수 있습니다.\n\n## 사용 방법\n\n- 인터넷에 연결하고 클라이언트를 실행합니다.\n- 이용 가능한 영상을 탐색하고 재생합니다.\n\n> [!NOTE]\n> 원본 앱의 기본 언어는 중국어입니다.\n> 지역 및 서비스 제한에 따라 이용 가능한 콘텐츠가 달라질 수 있습니다."
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "binary": "switch/wiliwili/wiliwili.nro",
-        "extract_dir": "switch"
-      }
-    }
-  },
-
   "Legacy": {
     "AmiiSwap": {
       "auto_update": false,
@@ -16459,6 +15413,1083 @@
             "atmosphere/contents/420000000000000E/"
           ]
         }
+      }
+    }
+  },
+
+  "Miscellaneous": {
+    "Akira": {
+      "auto_update": false,
+      "author": "xlanor",
+      "repository": "chiaki-ng/akira",
+      "asset_pattern": "^akira\\.nro$",
+      "version": "1.0.8",
+      "download": "https://github.com/chiaki-ng/akira/releases/download/v1.0.8/akira.nro",
+      "size": 24559768,
+      "sha256": "fce81c2ad30178b5461ef2c928d96e12a2a71cc1b6920289ffd9471cd7d883ea",
+      "updated": "2026-12-10T22:11:24Z",
+      "download_count": 62356,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Akira.png",
+      "category": "misc",
+      "license": "Affero GPLv3",
+      "description": {
+        "en-US": "PlayStation Remote Play client based on chiaki-ng",
+        "ko": "chiaki-ng 기반 PlayStation 리모트 플레이 클라이언트"
+      },
+      "details": {
+        "en-US": "Akira provides a graphical interface to chiaki-ng for PlayStation Remote Play.\nIt streams gameplay from a compatible PS4 or PS5 over a network and sends controller input back to the console.\n\n## Main features\n\n- Console registration and remote play sessions\n- Network streaming and controller input\n- Configuration and diagnostics for connection problems\n\n## Requirements\n\n- A compatible PlayStation console with Remote Play enabled\n- A stable network connection\n- Follow the upstream registration and connection guide.",
+        "ko": "Akira는 chiaki-ng를 기반으로 PlayStation 리모트 플레이를 제공하는 그래픽 클라이언트입니다.\n네트워크를 통해 호환되는 PS4 또는 PS5의 게임 화면을 스트리밍하고 컨트롤러 입력을 전달합니다.\n\n## 주요 기능\n\n- 콘솔 등록 및 리모트 플레이 세션 연결\n- 네트워크 스트리밍 및 컨트롤러 입력\n- 연결 설정 및 문제 진단\n\n## 요구 사항\n\n- 리모트 플레이가 활성화된 호환 PlayStation 콘솔\n- 안정적인 네트워크 연결\n- 원본 프로젝트의 등록 및 연결 안내를 참고하세요."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/akira.nro"
+      }
+    },
+
+    "ASCII Star Wars": {
+      "auto_update": false,
+      "author": "TooTallNate",
+      "repository": "TooTallNate/switch-ascii-starwars",
+      "asset_pattern": "^ascii\\-starwars\\.nro$",
+      "version": "1.0.0",
+      "download": "https://github.com/TooTallNate/switch-ascii-starwars/releases/download/v1.0.0/ascii-starwars.nro",
+      "size": 6618105,
+      "sha256": "a21a043bc1c99820b8290ea3ba178a8b20ca2df33a13369b070f29b84a854baf",
+      "updated": "2024-11-08T20:29:15Z",
+      "download_count": 12,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/ASCIIStarWars.png",
+      "category": "misc",
+      "license": "MIT",
+      "description": {
+        "en-US": "ASCII Star Wars animation viewer",
+        "ko": "ASCII 스타워즈 애니메이션 뷰어"
+      },
+      "details": {
+        "en-US": "Displays the classic ASCII rendition of Star Wars as a text animation.\nThe application is a demonstration of the nx.js JavaScript runtime.\n\n## Usage\n\n- Connect to the internet before launching.\n- Watch the text-based animation in the viewer.\n\n> [!NOTE]\n> Playback depends on the availability of the remote animation service.",
+        "ko": "스타워즈를 문자로 표현한 고전 ASCII 애니메이션을 표시합니다.\nnx.js 자바스크립트 런타임의 데모 애플리케이션입니다.\n\n## 사용 방법\n\n- 실행하기 전에 인터넷에 연결합니다.\n- 화면에 표시되는 문자 애니메이션을 감상합니다.\n\n> [!NOTE]\n> 원격 애니메이션 서비스의 운영 상태에 따라 재생 가능 여부가 달라집니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/ascii-starwars.nro"
+      }
+    },
+
+    "AuroraChat for Switch": {
+      "auto_update": false,
+      "author": "3pm",
+      "repository": "Unitendo/aurorachat-switch",
+      "asset_pattern": "^aurorachat\\-switch\\.nro$",
+      "version": "26.8.18",
+      "download": "https://github.com/Unitendo/aurorachat-switch/releases/download/v26.8.18/aurorachat-switch.nro",
+      "size": 11027985,
+      "sha256": "df3fde3fb9aa86848c746b29d572e91fb6f2f878828303ebbfed317fef223aee",
+      "updated": "2026-08-18T16:35:22Z",
+      "download_count": 268,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/AuroraChatforSwitch.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Cross-platform real-time chat client",
+        "ko": "크로스 플랫폼 실시간 채팅 클라이언트"
+      },
+      "details": {
+        "en-US": "AuroraChat connects to the AuroraChat service shared with other supported platforms.\n\n## Main features\n\n- Account creation and sign-in\n- Chat room selection and live messages\n- Automatically scrolling chat view\n- Touch controls and redesigned interface in recent versions\n\n> [!NOTE]\n> An internet connection and the online service are required.\n> Messages are moderated under the project’s code of conduct.",
+        "ko": "AuroraChat은 여러 지원 플랫폼에서 함께 사용하는 AuroraChat 채팅 서비스에 연결합니다.\n\n## 주요 기능\n\n- 계정 생성 및 로그인\n- 채팅방 선택 및 실시간 메시지\n- 자동 스크롤 채팅 화면\n- 최근 버전의 터치 조작 및 개선된 인터페이스\n\n> [!NOTE]\n> 인터넷 연결과 온라인 서비스가 필요합니다.\n> 메시지는 프로젝트의 이용 규칙에 따라 관리됩니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/aurorachat-switch.nro"
+      }
+    },
+
+    "BookReader": {
+      "auto_update": false,
+      "author": "DigitalVlad",
+      "repository": "DigitalVlad/BookReader-for-Nintendo-Switch",
+      "asset_pattern": "^BookReader_v2\\.nro$",
+      "version": "0.2.0",
+      "download": "https://github.com/DigitalVlad/BookReader-for-Nintendo-Switch/releases/download/v0.2.0/BookReader_v2.nro",
+      "size": 44311863,
+      "sha256": "f6736a7c694de90fb8722f20f7fb82fcfe9bb8b1c0c353b66dfa90740944c792",
+      "updated": "2026-09-19T11:46:52Z",
+      "download_count": 144,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/BookReader.png",
+      "category": "misc",
+      "license": "Affero GPLv3",
+      "description": {
+        "en-US": "Offline ebook, PDF and comic reader",
+        "ko": "오프라인 전자책, PDF 및 만화 뷰어"
+      },
+      "details": {
+        "en-US": "BookReader opens locally stored ebooks and comics without an internet connection.\n\n## Supported formats\n\n- PDF, EPUB, TXT, FB2\n- HTML, HTM, CBZ, Markdown\n\n## Main features\n\n- Controller and touchscreen navigation\n- Portrait and landscape modes\n- PDF zoom and pan, EPUB chapter navigation\n- Reading progress, favourites and recent books\n- Light, Sepia and Dark themes and persistent settings",
+        "ko": "BookReader는 인터넷 연결 없이 저장된 전자책과 만화 파일을 읽을 수 있는 뷰어입니다.\n\n## 지원 형식\n\n- PDF, EPUB, TXT, FB2\n- HTML, HTM, CBZ, Markdown\n\n## 주요 기능\n\n- 컨트롤러 및 터치 화면 조작\n- 세로 및 가로 화면 모드\n- PDF 확대 및 이동, EPUB 챕터 탐색\n- 읽기 진행 기록, 즐겨찾기 및 최근 문서\n- 밝음, 세피아, 어두움 테마 및 설정 저장"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/BookReader_v2.nro"
+      }
+    },
+
+    "Brew.js": {
+      "auto_update": false,
+      "author": "XorTroll",
+      "repository": "XorTroll/Brew.js",
+      "asset_pattern": "^Brew\\.js\\.nro$",
+      "version": "1.0",
+      "download": "https://github.com/XorTroll/Brew.js/releases/download/1.0/Brew.js.nro",
+      "size": 4582438,
+      "sha256": "4061a6bb6b2954baa71722665aa1a5929bdb7a70185a32ab4ff1e2f35f1a1993",
+      "updated": "2018-07-01T16:55:20Z",
+      "download_count": 1581,
+      "category": "misc",
+      "license": "MIT",
+      "description": {
+        "en-US": "JavaScript homebrew interpreter and development runtime",
+        "ko": "자바스크립트 홈브류 인터프리터 및 개발 런타임"
+      },
+      "details": {
+        "en-US": "Brew.js is a JavaScript runtime for homebrew projects.\nIt provides a graphical project selector and a high-level API for developing applications.\n\n## Main features\n\n- JavaScript modules loaded with require\n- SDL2 graphics and audio, including MP3, OGG, FLAC and WAV\n- Partial Node-style fs, os, path and process APIs\n- Project folders identified by package.json\n\n## Controls\n\n- D-pad or stick: Select a project\n- A or touch: Open a project\n- L or R: Help\n- Plus or Minus: Exit\n\n> [!NOTE]\n> Examples.zip contains separate sample projects and is not the interpreter.",
+        "ko": "Brew.js는 홈브류 프로젝트를 실행하는 자바스크립트 런타임입니다.\n그래픽 프로젝트 선택 화면과 애플리케이션 개발용 고수준 API를 제공합니다.\n\n## 주요 기능\n\n- require를 통한 자바스크립트 모듈 로드\n- SDL2 그래픽 및 MP3, OGG, FLAC, WAV 오디오 지원\n- Node 방식의 fs, os, path, process API 일부 지원\n- package.json을 이용한 프로젝트 폴더 인식\n\n## 조작 방법\n\n- 방향키 또는 스틱: 프로젝트 선택\n- A 또는 터치: 프로젝트 실행\n- L 또는 R: 도움말\n- + 또는 -: 종료\n\n> [!NOTE]\n> Examples.zip은 별도의 예제 프로젝트 모음이며 인터프리터가 아닙니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/Brew.js.nro"
+      }
+    },
+
+    "Brewser": {
+      "auto_update": false,
+      "author": "natureglass",
+      "repository": "natureglass/Brewser",
+      "asset_pattern": "^brewser\\.nro$",
+      "version": "0.1.1.31",
+      "download": "https://github.com/natureglass/Brewser/releases/download/v0.1.1.31/brewser.nro",
+      "size": 76546123,
+      "sha256": "8ce31f5b7dfb617c18a705d0c5fc955b59f60d445b5a76e250a1dd98ccd04b13",
+      "updated": "2026-09-15T11:44:46Z",
+      "download_count": 2571,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Brewser.png",
+      "category": "misc",
+      "license": "Mozilla PLv2",
+      "description": {
+        "en-US": "Web application runtime with hardware API support",
+        "ko": "하드웨어 API를 지원하는 웹 애플리케이션 런타임"
+      },
+      "details": {
+        "en-US": "Brewser runs web applications using a native V8, Skia and WebGL runtime.\nIts application catalogue includes interactive visualisations, music controllers and home automation interfaces.\n\n## Main features\n\n- WebGL and JavaScript application support\n- Web MIDI, WebSerial, WebUSB and WebBluetooth APIs\n- Custom wallpapers, styles, cursors and keyboards\n- Signed application updates\n\n> [!NOTE]\n> The original project specifies Atmosphère 1.10 or later as its supported environment.",
+        "ko": "Brewser는 V8, Skia 및 WebGL 기반의 네이티브 런타임으로 웹 애플리케이션을 실행합니다.\n앱 카탈로그에는 인터랙티브 시각화, 음악 제어 및 홈 자동화 인터페이스 등이 포함됩니다.\n\n## 주요 기능\n\n- WebGL 및 자바스크립트 애플리케이션 지원\n- Web MIDI, WebSerial, WebUSB 및 WebBluetooth API\n- 배경, 스타일, 커서 및 키보드 사용자 정의\n- 서명된 애플리케이션 업데이트\n\n> [!NOTE]\n> 원본 프로젝트는 Atmosphère 1.10 이상을 지원 환경으로 명시합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/brewser.nro"
+      }
+    },
+
+    "Clock-Time": {
+      "auto_update": false,
+      "author": "TRY",
+      "repository": "selavyn/Clock-Time",
+      "asset_pattern": "^clocktime\\.nro$",
+      "version": "wowie",
+      "download": "https://github.com/selavyn/Clock-Time/releases/download/wowie/clocktime.nro",
+      "size": 13585634,
+      "sha256": "4d3589c9c62a4c8662ce09a02f5345d7b4ed6f065169cc5541d3892cf3aca9cb",
+      "updated": "2025-02-10T22:22:37Z",
+      "download_count": 31,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Clock-Time.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Simple clock with light and dark display modes",
+        "ko": "밝은 화면과 어두운 화면을 지원하는 시계"
+      },
+      "details": {
+        "en-US": "A minimal clock created with LÖVE.\nIt provides a simple time display with two colour modes.\n\n## Controls\n\n- Tap the screen to switch between light and dark modes.\n- Press Plus to exit.\n\n> [!NOTE]\n> The original instructions recommend application mode instead of applet mode.",
+        "ko": "LÖVE로 제작된 간단한 시계입니다.\n두 가지 색상 모드로 시간을 표시합니다.\n\n## 조작 방법\n\n- 화면을 터치하여 밝은 모드와 어두운 모드를 전환합니다.\n- Plus 버튼을 눌러 종료합니다.\n\n> [!NOTE]\n> 원본 사용 안내에서는 애플릿 모드가 아닌 풀 메모리 모드를 권장합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/clocktime.nro"
+      }
+    },
+
+    "Do u no de wae": {
+      "auto_update": false,
+      "author": "3096",
+      "repository": "3096/wae",
+      "asset_pattern": "^wae\\.nro$",
+      "version": "0.1",
+      "download": "https://github.com/3096/wae/releases/download/0.1/wae.nro",
+      "size": 8609641,
+      "sha256": "9ac90a5df10107318b64cd92f59eb29e1a71a135816d73df111abb32952bcd65",
+      "updated": "2018-02-19T18:00:42Z",
+      "download_count": 169,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wae.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Interactive meme image demonstration",
+        "ko": "인터랙티브 밈 이미지 데모"
+      },
+      "details": {
+        "en-US": "A small meme-themed program that demonstrates image display.\nThe original release notes indicate that audio was not yet working.\n\n## Controls\n\n- A: Display the meme interaction\n- Plus: Exit",
+        "ko": "밈을 주제로 이미지 표시 기능을 시연하는 작은 프로그램입니다.\n원본 릴리즈 설명에 따르면 오디오 기능은 구현되지 않은 상태입니다.\n\n## 조작 방법\n\n- A: 밈 상호작용 표시\n- Plus: 종료"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/wae.nro"
+      }
+    },
+
+    "Dokkaebi Hack": {
+      "auto_update": false,
+      "author": "NicholeMattera",
+      "version": "2.0.0",
+      "download": "https://switch.cdn.fortheusers.org/zips/DokkaebiHack.zip",
+      "size": 3294609,
+      "sha256": "4267faceae6a3b7803e7410ccb7f4f3c1100f32e0536d99f552f54e265c3ec83",
+      "updated": "2020-07-13",
+      "download_count": 3241,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/DokkaebiHack.png",
+      "category": "misc",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "SDL animation proof of concept",
+        "ko": "SDL 기반 애니메이션 데모"
+      },
+      "details": {
+        "en-US": "Dokkaebi Hack is an animated SDL demonstration.\nIt was created as a proof of concept rather than a full game.\n\n## Controls\n\n- Watch the animation after launching.\n- The original release notes describe A as the exit control.",
+        "ko": "Dokkaebi Hack은 SDL을 이용한 애니메이션 데모입니다.\n완성된 게임이 아닌 기술 시연을 목적으로 제작되었습니다.\n\n## 조작 방법\n\n- 실행 후 애니메이션을 감상합니다.\n- 원본 릴리즈 설명에서는 A 버튼으로 종료한다고 안내합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/DokkaebiHack/DokkaebiHack.nro",
+        "archive": {
+          "include": [
+            "switch/",
+            "config/"
+          ]
+        }
+      }
+    },
+
+    "Donut": {
+      "auto_update": false,
+      "author": "Ted Was Here",
+      "repository": "tedlipper/Switch-Ascii-Donut",
+      "asset_pattern": "^Donut\\.nro$",
+      "version": "1.0",
+      "download": "https://github.com/tedlipper/Switch-Ascii-Donut/releases/download/v1.0/Donut.nro",
+      "size": 16059285,
+      "sha256": "7e45a81b958bcc9464246b8fd98772fd22dd5cc635754daf416c0eb19b5d3ee5",
+      "updated": "2025-04-09T17:53:49Z",
+      "download_count": 27,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Donut.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Rotating ASCII donut animation",
+        "ko": "회전하는 ASCII 도넛 애니메이션"
+      },
+      "details": {
+        "en-US": "Displays a rotating donut using ASCII characters.\nThe effect represents a three-dimensional torus in a text-based display.\n\n## Usage\n\n- Launch the application to view the animation.\n- This is a visual demonstration rather than an interactive game.",
+        "ko": "ASCII 문자로 회전하는 도넛을 표시합니다.\n3차원 원환체를 문자 기반 화면에 표현하는 시각 효과입니다.\n\n## 사용 방법\n\n- 앱을 실행하여 애니메이션을 감상합니다.\n- 조작 중심의 게임이 아닌 시각 효과 데모입니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/Donut.nro"
+      }
+    },
+
+    "DVDLogo": {
+      "auto_update": false,
+      "author": "simontime",
+      "repository": "simontime/DVDLogo",
+      "asset_pattern": "^DVDLogo\\.nro$",
+      "version": "1.2",
+      "download": "https://github.com/simontime/DVDLogo/releases/download/v1.2/DVDLogo.nro",
+      "size": 151119,
+      "sha256": "dfff0a9f6e1b61c5250d8e3ea6730d949d3a0938d9526f840fc8b5c287d066d0",
+      "updated": "2019-09-15T08:13:32Z",
+      "download_count": 446,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/DVDlogo.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Bouncing DVD logo screensaver",
+        "ko": "움직이는 DVD 로고 화면 보호기"
+      },
+      "details": {
+        "en-US": "Recreates the classic bouncing DVD logo screensaver.\nThe logo moves across the screen and changes direction at the edges.\n\n## Controls\n\n- A: Toggle movement speed\n- Touchscreen: Move the logo",
+        "ko": "고전적인 DVD 로고 화면 보호기를 재현합니다.\n로고가 화면을 이동하며 가장자리에 닿으면 방향을 바꿉니다.\n\n## 조작 방법\n\n- A: 이동 속도 전환\n- 터치 화면: 로고 위치 이동"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/DVDLogo.nro"
+      }
+    },
+
+    "EdiZon-Overlay (Original)": {
+      "auto_update": false,
+      "author": "proferabg, WerWolv",
+      "repository": "proferabg/EdiZon-Overlay",
+      "asset_pattern": "^ovlEdiZon\\.ovl$",
+      "version": "1.0.15",
+      "download": "https://github.com/proferabg/EdiZon-Overlay/releases/download/v1.0.15/ovlEdiZon.ovl",
+      "size": 694473,
+      "sha256": "25cc90bf041b35f244863b556b9ac20511568b526c85ebc1966f7eddb57ce709",
+      "updated": "2026-04-24T15:37:28Z",
+      "download_count": 284781,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/EdiZonOverlay.png",
+      "category": "misc",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "In-game cheat and system information overlay",
+        "ko": "게임 내 치트 및 시스템 정보 오버레이"
+      },
+      "details": {
+        "en-US": "The original EdiZon-Overlay lets users manage available cheats while a game is running.\nIt also displays selected hardware and network information.\n\n## Main features\n\n- Enable or disable available cheats\n- View temperatures and clock speeds\n- View local IP address and wireless signal information\n\n> [!NOTE]\n> A compatible overlay loader and menu are required.\n> This is the upstream edition, separate from the ASAP fork.",
+        "ko": "원본 EdiZon-Overlay는 게임 실행 중 사용 가능한 치트를 관리합니다.\n일부 하드웨어 및 네트워크 정보도 표시합니다.\n\n## 주요 기능\n\n- 사용 가능한 치트 활성화 및 비활성화\n- 온도 및 클럭 속도 확인\n- 로컬 IP 주소 및 무선 신호 정보 확인\n\n> [!NOTE]\n> 호환되는 오버레이 로더와 메뉴가 필요합니다.\n> ASAP 포크와 별개의 원본 배포판입니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/.overlays",
+        "binary": "switch/.overlays/ovlEdiZon.ovl"
+      }
+    },
+
+    "FizzBuzz_NX": {
+      "auto_update": false,
+      "author": "Foxofgrey",
+      "version": "1.0",
+      "download": "https://switch.cdn.fortheusers.org/zips/FizzBuzz_NX.zip",
+      "size": 266010,
+      "sha256": "05d4ff35d5a90255ddb4231ed56de33015cce7e46f3606785836263eb72132b0",
+      "updated": "2018-07-21",
+      "download_count": 627,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/FizzBuzz_NX.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "C++ terminal programming demonstration",
+        "ko": "C++ 터미널 프로그래밍 데모"
+      },
+      "details": {
+        "en-US": "A small example demonstrating C++ terminal output with devkitA64.\nIt illustrates the FizzBuzz programming exercise, which replaces certain numbers with words according to divisibility.\n\n## Purpose\n\n- Demonstrate basic console output.\n- Provide a simple example for homebrew development.",
+        "ko": "devkitA64를 이용한 C++ 터미널 출력 예제입니다.\n수의 배수 조건에 따라 숫자를 단어로 치환하는 FizzBuzz 프로그래밍 문제를 시연합니다.\n\n## 용도\n\n- 기본 콘솔 출력 시연\n- 홈브류 개발을 위한 간단한 예제"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/FizzBuzz_NX.nro",
+        "archive": {
+          "include": [
+            "switch/",
+            "config/"
+          ]
+        }
+      }
+    },
+
+    "Flavortown": {
+      "auto_update": false,
+      "author": "AlphonseElric",
+      "version": "n/a",
+      "download": "https://switch.cdn.fortheusers.org/zips/flavortown.zip",
+      "size": 1935321,
+      "sha256": "436e6e53c9738654ceed069ea1c095880daa03c57cc2f7ad45aab8b947301019",
+      "updated": "2018-07-16",
+      "download_count": 2481,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/flavortown.png",
+      "category": "misc",
+      "license": ".",
+      "description": {
+        "en-US": "SDL image and sound proof of concept",
+        "ko": "SDL 이미지 및 사운드 기술 데모"
+      },
+      "details": {
+        "en-US": "Flavortown is a small SDL proof of concept.\nIt demonstrates loading and displaying an image while playing a sound.\n\n## Purpose\n\n- Test basic image rendering and audio playback.\n- Serve as a simple homebrew development example.",
+        "ko": "Flavortown은 작은 SDL 기술 데모입니다.\n이미지를 불러와 표시하고 사운드를 재생하는 기능을 시연합니다.\n\n## 용도\n\n- 기본 이미지 렌더링 및 오디오 재생 테스트\n- 간단한 홈브류 개발 예제로 활용"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/Flavortown/Flavortown.nro",
+        "archive": {
+          "include": [
+            "switch/"
+          ]
+        }
+      }
+    },
+
+    "GMCA": {
+      "auto_update": false,
+      "author": "thcolin",
+      "repository": "thcolin/gamepad-media-center-aggregator",
+      "asset_pattern": "^GMCA\\.nro$",
+      "version": "1.5.0",
+      "download": "https://github.com/thcolin/gamepad-media-center-aggregator/releases/download/v1.5.0/GMCA.nro",
+      "size": 30812313,
+      "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
+      "updated": "2026-11-19T11:02:50Z",
+      "download_count": 33851,
+      "category": "misc",
+      "license": "Apache v2",
+      "description": {
+        "en-US": "Controller-oriented multi-server media client",
+        "ko": "컨트롤러 중심의 멀티 미디어 서버 클라이언트"
+      },
+      "details": {
+        "en-US": "GMCA (Gamepad Media Center Aggregator) evolved from the pleNx Plex client.\nIt offers a common controller-oriented interface for multiple media server backends.\n\n## Main features\n\n- Connect to Plex, Jellyfin, Emby or Stremio.\n- Browse media using a unified interface.\n- Migrate existing pleNx data according to the upstream project.\n\n> [!NOTE]\n> A compatible media server or service is required.\n> This is an independent third-party client.",
+        "ko": "GMCA(Gamepad Media Center Aggregator)는 pleNx Plex 클라이언트에서 발전한 프로젝트입니다.\n여러 미디어 서버를 컨트롤러 중심의 공통 인터페이스로 이용할 수 있습니다.\n\n## 주요 기능\n\n- Plex, Jellyfin, Emby 또는 Stremio 연결\n- 통합 인터페이스에서 미디어 탐색\n- 원본 프로젝트가 지원하는 기존 pleNx 데이터 이전\n\n> [!NOTE]\n> 호환 미디어 서버 또는 서비스가 필요합니다.\n> 독립적인 서드파티 클라이언트입니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/GMCA.nro"
+      }
+    },
+
+    "HB App Store Survey": {
+      "auto_update": false,
+      "author": "4TU Team",
+      "version": "1.0.1",
+      "download": "https://switch.cdn.fortheusers.org/zips/appstore_survey.zip",
+      "size": 81990,
+      "sha256": "ba881b34c4b7b494a0765c8e7de03cd51088cb7848edb304a60b6f6e0cba122e",
+      "updated": "2020-07-27",
+      "download_count": 1970,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/appstore_survey.png",
+      "category": "misc",
+      "license": "MIT",
+      "description": {
+        "en-US": "Homebrew App Store feedback survey launcher",
+        "ko": "Homebrew App Store 이용자 설문 실행 도구"
+      },
+      "details": {
+        "en-US": "This small application opens the original Homebrew App Store feedback survey in a web view.\nIt was distributed to collect user feedback about the service.\n\n## Usage\n\n- Launch the application with an internet connection.\n- Complete the survey if the original page is still available.\n- Exit and remove the application when finished.",
+        "ko": "기존 Homebrew App Store 이용자 설문 페이지를 웹 화면으로 여는 작은 앱입니다.\n서비스에 대한 사용자 의견을 수집하기 위해 배포되었습니다.\n\n## 사용 방법\n\n- 인터넷에 연결한 상태에서 실행합니다.\n- 원본 설문 페이지가 운영 중이라면 설문을 작성합니다.\n- 완료 후 종료하고 필요에 따라 앱을 제거합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/appstore_survey/HBAS-Survey.nro",
+        "archive": {
+          "include": [
+            "switch/",
+            "config/"
+          ]
+        }
+      }
+    },
+
+    "Hello Colours!": {
+      "auto_update": false,
+      "author": "Frankie A.",
+      "repository": "OkiStuff/hello_colours",
+      "asset_pattern": "^hello_colours\\.nro$",
+      "version": "1.0.1",
+      "download": "https://github.com/OkiStuff/hello_colours/releases/download/1.0.1/hello_colours.nro",
+      "size": 6910467,
+      "sha256": "13dde677d3ec6d6da574b29642ef3493455eb9c518b10da93e0decec5fccda25",
+      "updated": "2022-03-02T01:18:47Z",
+      "download_count": 35,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/HelloColours.png",
+      "category": "misc",
+      "license": "The Unlicense",
+      "description": {
+        "en-US": "Eleven-colour display test",
+        "ko": "11가지 색상 화면 테스트"
+      },
+      "details": {
+        "en-US": "Hello Colours is an SDL display test that cycles through eleven colours.\nIt can be used to observe basic screen rendering in the homebrew environment.\n\n## Controls\n\n- B: Switch to the next colour\n- Plus: Exit",
+        "ko": "Hello Colours는 11가지 색상을 순서대로 표시하는 SDL 화면 테스트입니다.\n홈브류 환경에서 기본 화면 렌더링을 확인할 수 있습니다.\n\n## 조작 방법\n\n- B: 다음 색상으로 변경\n- Plus: 종료"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/hello_colours.nro"
+      }
+    },
+
+    "JoyConMouse": {
+      "auto_update": false,
+      "author": "KranKRival",
+      "repository": "KranKRival/JoyConMouse",
+      "asset_pattern": "^JoyConMousePOC\\.zip$",
+      "version": "0.0.0",
+      "download": "https://github.com/KranKRival/JoyConMouse/releases/download/0.0.0/JoyConMousePOC.zip",
+      "size": 3622704,
+      "sha256": "b8f9d04c52899ff8527dc745f7f877fc8fb5dacaa280a12a72b8b709089a8e3e",
+      "updated": "2019-09-21T22:33:23Z",
+      "download_count": 164,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/JoyConMouse.png",
+      "category": "misc",
+      "license": "Apache v2",
+      "description": {
+        "en-US": "SDL2 analogue-stick mouse cursor demonstration",
+        "ko": "SDL2 아날로그 스틱 마우스 커서 데모"
+      },
+      "details": {
+        "en-US": "JoyConMouse is a proof of concept that uses SDL2 to implement a mouse cursor controlled by a Joy-Con.\n\n## Main features\n\n- Move a pointer with the left analogue stick.\n- Test pointer interaction with the demonstrated button input.\n\n> [!NOTE]\n> This is an application-level input demonstration, not a system-wide mouse driver.",
+        "ko": "JoyConMouse는 SDL2를 이용하여 Joy-Con으로 조작하는 마우스 커서를 구현한 기술 데모입니다.\n\n## 주요 기능\n\n- 왼쪽 아날로그 스틱으로 포인터 이동\n- 데모의 버튼 입력으로 포인터 상호작용 확인\n\n> [!NOTE]\n> 앱 내부에서 동작하는 입력 시연이며 시스템 전체에 적용되는 마우스 드라이버가 아닙니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/JoyConMousePOC/JoyCon_Mouse_POC.nro",
+        "extract_dir": "switch"
+      }
+    },
+
+    "Kirikiri - Demo": {
+      "auto_update": false,
+      "author": "uyjulian",
+      "repository": "uyjulian/krkrs",
+      "asset_pattern": "^krkrs_demo\\.nro$",
+      "version": "1.1.0",
+      "download": "https://github.com/uyjulian/krkrs/releases/download/v1.1.0/krkrs_demo.nro",
+      "size": 37198029,
+      "sha256": "c03140939b2b2529f107d4a2179fc8ac49dc7954ab3a559fa128e318084b803e",
+      "updated": "2020-04-12T21:50:50Z",
+      "download_count": 3450,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Kirikiri.png",
+      "category": "misc",
+      "license": "BSD v3",
+      "description": {
+        "en-US": "Kirikiri game engine demonstration",
+        "ko": "Kirikiri 게임 엔진 데모"
+      },
+      "details": {
+        "en-US": "This is a demonstration build of the Kirikiri game development engine.\nIt shows the functionality of the port and serves as an example for developers.\n\n## Usage\n\n- Launch the included demo to observe the engine.\n- Developers can obtain the separate SDK package from the upstream releases.\n\n> [!NOTE]\n> The demo is distinct from the development SDK and does not guarantee compatibility with every Kirikiri game.",
+        "ko": "Kirikiri 게임 개발 엔진의 시연용 빌드입니다.\n포트의 기능을 확인할 수 있으며 개발자용 예제로 활용할 수 있습니다.\n\n## 사용 방법\n\n- 포함된 데모를 실행하여 엔진의 동작을 확인합니다.\n- 개발자는 원본 릴리즈에서 별도의 SDK를 받을 수 있습니다.\n\n> [!NOTE]\n> 데모는 개발용 SDK와 구분되며 모든 Kirikiri 게임의 호환성을 보장하지 않습니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/krkrs_demo.nro"
+      }
+    },
+
+    "MTG Life Counter": {
+      "auto_update": false,
+      "author": "brenzodotdev",
+      "repository": "enzo-beltrami/switch-mtg-life-counter",
+      "asset_pattern": "^switch\\-mtg\\-life\\-counter\\.nro$",
+      "version": "1.0.0",
+      "download": "https://github.com/enzo-beltrami/switch-mtg-life-counter/releases/download/v1.0.0/switch-mtg-life-counter.nro",
+      "size": 8997950,
+      "sha256": "a1aff3213d6d332667956193f4ac4252b1b04ed49027421d8c7e5693a68c23e5",
+      "updated": "2026-05-17T03:54:43Z",
+      "download_count": 12,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/MTGLifeCounter.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Magic: The Gathering Commander life counter",
+        "ko": "매직: 더 개더링 커맨더 생명점 계산기"
+      },
+      "details": {
+        "en-US": "A touch-operated life counter for Commander games.\nIt is designed for tabletop or handheld use during a physical card game.\n\n## Main features\n\n- Track life for up to six players.\n- Track commander damage for each player.\n- Tap the right half of a tile to add life and the left half to subtract life.\n- Display the amount of each change.\n- Keep the screen active during play.",
+        "ko": "커맨더 게임을 위한 터치 방식 생명점 계산기입니다.\n실제 카드 게임을 진행할 때 테이블 모드 또는 휴대 모드에서 사용할 수 있습니다.\n\n## 주요 기능\n\n- 최대 6명의 생명점 기록\n- 플레이어별 커맨더 피해량 기록\n- 타일 오른쪽 터치로 생명점 증가, 왼쪽 터치로 감소\n- 증감 수치 표시\n- 게임 중 화면 활성 상태 유지"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/switch-mtg-life-counter.nro"
+      }
+    },
+
+    "NX Bad Apple": {
+      "auto_update": false,
+      "author": "Meayua",
+      "version": "Main",
+      "download": "https://switch.cdn.fortheusers.org/zips/NXBadApple.zip",
+      "size": 9747283,
+      "sha256": "682f425de5042a02a437b80189991921200b19211eb40c8351ae0303eae0b6ee",
+      "updated": "2026-02-28",
+      "download_count": 405,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXBadApple.png",
+      "category": "misc",
+      "license": "MIT",
+      "description": {
+        "en-US": "Bad Apple visual demonstration",
+        "ko": "Bad Apple 영상 데모"
+      },
+      "details": {
+        "en-US": "A homebrew demonstration of the Bad Apple animation.\nIt is intended for viewing the visual sequence rather than editing or playing arbitrary media files.\n\n## Usage\n\n- Launch the application to view the demonstration.\n\n> [!NOTE]\n> The animation contains rapid changes in black and white imagery.",
+        "ko": "Bad Apple 애니메이션을 재현한 홈브류 데모입니다.\n일반 미디어 파일의 재생이나 편집보다 해당 영상의 시각적 재현에 초점을 맞춥니다.\n\n## 사용 방법\n\n- 앱을 실행하여 데모를 감상합니다.\n\n> [!NOTE]\n> 흑백 화면이 빠르게 변하는 장면이 포함됩니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/NXBadApple/Bad-Apple.nro",
+        "archive": {
+          "include": [
+            "switch/",
+            "config/"
+          ]
+        }
+      }
+    },
+
+    "NX Plaza - StreetPass": {
+      "auto_update": false,
+      "author": "Insektaure",
+      "repository": "Insektaure/NX-Plaza",
+      "asset_pattern": "^nx\\-plaza\\.zip$",
+      "version": "0.12.0",
+      "download": "https://github.com/Insektaure/NX-Plaza/releases/download/0.12.0/nx-plaza.zip",
+      "size": 4228951,
+      "sha256": "328192641913f899b607e7c2e403eea0c483d6d3f099f5c7fa0fdb857949f804",
+      "updated": "2026-09-27T09:46:34Z",
+      "download_count": 208,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXPlazaStreetPass.png",
+      "category": "misc",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Online StreetPass-style social plaza",
+        "ko": "온라인 StreetPass 방식 소셜 광장"
+      },
+      "details": {
+        "en-US": "NX Plaza recreates the idea of exchanging small profile cards with other users over a network.\n\n## Main features\n\n- Personal profile cards with greeting, theme and selected items\n- Custom Mii-style character creation\n- Plaza encounter history, radar and collection\n- Trade and block controls\n- Optional recently played title sharing\n\n> [!NOTE]\n> Network availability and the selected connection reach determine encounters.",
+        "ko": "NX Plaza는 네트워크를 통해 다른 사용자와 작은 프로필 카드를 교환하는 StreetPass 방식의 소셜 기능을 구현합니다.\n\n## 주요 기능\n\n- 인사말, 테마 및 선택한 아이템이 포함된 프로필 카드\n- Mii 방식 캐릭터 제작\n- 광장 만남 기록, 레이더 및 컬렉션\n- 교환 및 사용자 차단\n- 선택적 최근 플레이 타이틀 공유\n\n> [!NOTE]\n> 네트워크 상태 및 설정한 연결 범위에 따라 만남이 이루어집니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/nx-plaza/nx-plaza.nro",
+        "archive": {
+          "include": [
+            "switch/"
+          ]
+        }
+      }
+    },
+
+    "NX-CGOL": {
+      "auto_update": false,
+      "author": "tbwcjw",
+      "repository": "tbwcjw/nxcgol",
+      "asset_pattern": "^25\\.06\\.07_00\\.06\\.zip$",
+      "version": "25.06.07_00.06",
+      "download": "https://github.com/tbwcjw/nxcgol/releases/download/25.06.07_00.06/25.06.07_00.06.zip",
+      "size": 133439,
+      "sha256": "d30946ee0515154c735edcab8ed586457db6eceb2dab59f620930173a9ac9e6e",
+      "updated": "2025-06-07T04:26:55Z",
+      "download_count": 25,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXCGOL.png",
+      "category": "misc",
+      "license": "MIT",
+      "description": {
+        "en-US": "Conway's Game of Life cellular automaton simulator",
+        "ko": "콘웨이의 생명 게임 셀룰러 오토마톤 시뮬레이터"
+      },
+      "details": {
+        "en-US": "NX-CGOL implements Conway’s Game of Life.\nCells on a grid live, die or appear according to their neighbours, producing patterns that evolve over successive generations.\n\n## Main features\n\n- Cellular automaton simulation\n- Adjustable simulation speed and configuration\n- Automatic restart after stagnation when enabled",
+        "ko": "NX-CGOL은 콘웨이의 생명 게임을 구현한 시뮬레이터입니다.\n격자의 각 셀이 주변 셀에 따라 생존, 소멸 또는 생성되며 세대가 지나면서 다양한 패턴을 형성합니다.\n\n## 주요 기능\n\n- 셀룰러 오토마톤 시뮬레이션\n- 시뮬레이션 속도 및 설정 조정\n- 활성화된 경우 정체 후 자동 재시작"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/nxcgol/application.nro",
+        "archive": {
+          "include": [
+            "switch/"
+          ]
+        }
+      }
+    },
+
+    "NX-Duco-Miner": {
+      "auto_update": false,
+      "author": "tbwcjw",
+      "repository": "tbwcjw/nxducominer",
+      "asset_pattern": "^25\\.07\\.22_13\\.16\\.zip$",
+      "version": "25.07.22_13.16",
+      "download": "https://github.com/tbwcjw/nxducominer/releases/download/25.07.22_13.16/25.07.22_13.16.zip",
+      "size": 418234,
+      "sha256": "2f61cf888c7016d004e865898977286fc935314e4b5d0e4bf12786dad9f3eda4",
+      "updated": "2025-07-22T17:16:47Z",
+      "download_count": 74,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/NXDucoMiner.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Duino-Coin CPU mining client",
+        "ko": "Duino-Coin CPU 채굴 클라이언트"
+      },
+      "details": {
+        "en-US": "NX-Duco-Miner is a SHA-1 based client for Duino-Coin (DUCO).\nIt performs mining jobs using multiple threads and communicates with the project’s mining infrastructure.\n\n## Main features\n\n- Multithreaded mining and automatic node selection\n- CPU boost option\n- Wallet IoT integration and web dashboard\n\n> [!CAUTION]\n> Continuous mining increases CPU load, heat and power consumption.\n> Network access and a compatible account are required.",
+        "ko": "NX-Duco-Miner는 Duino-Coin(DUCO)을 위한 SHA-1 기반 채굴 클라이언트입니다.\n여러 스레드에서 채굴 작업을 수행하고 프로젝트의 채굴 인프라와 통신합니다.\n\n## 주요 기능\n\n- 멀티스레드 채굴 및 자동 노드 선택\n- CPU 부스트 옵션\n- 지갑 IoT 연동 및 웹 대시보드\n\n> [!CAUTION]\n> 지속적인 채굴은 CPU 부하, 발열 및 전력 소비를 증가시킵니다.\n> 네트워크 연결 및 호환 계정이 필요합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/nxducominer/application.nro",
+        "archive": {
+          "include": [
+            "switch/"
+          ]
+        }
+      }
+    },
+
+    "nx-laserplayer": {
+      "auto_update": false,
+      "author": "proconsule",
+      "repository": "proconsule/nx-laserplayer",
+      "asset_pattern": "^nx\\-laserplayer\\-0\\.0\\.3\\.zip$",
+      "version": "0.0.3",
+      "download": "https://github.com/proconsule/nx-laserplayer/releases/download/0.0.3/nx-laserplayer-0.0.3.zip",
+      "size": 14052162,
+      "sha256": "fdf72399b7d6b7de0caaea9bd8405a7d03af6b57d1d2b83e548ce6f0bf1f7fab",
+      "updated": "2026-08-21T08:55:05Z",
+      "download_count": 407,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/nxlaserplayer.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "USB optical disc video player",
+        "ko": "USB 광학 디스크 영상 플레이어"
+      },
+      "details": {
+        "en-US": "nx-laserplayer plays supported video formats from an external USB optical drive.\nIt uses libusbdvd and mpv for disc access and playback.\n\n## Main features\n\n- DVD Video, Blu-ray, VCD and SVCD playback where supported\n- Hardware decoding for MPEG-2, H.264 and H.265\n- Audio and subtitle selection\n\n## Requirements\n\n- Compatible USB optical drive and adequate power supply\n- Compatible disc formats; not all Blu-ray discs are supported.",
+        "ko": "nx-laserplayer는 외장 USB 광학 드라이브에서 지원되는 영상 디스크를 재생합니다.\n디스크 접근과 재생에 libusbdvd 및 mpv를 사용합니다.\n\n## 주요 기능\n\n- 지원되는 DVD Video, Blu-ray, VCD 및 SVCD 재생\n- MPEG-2, H.264 및 H.265 하드웨어 디코딩\n- 오디오 및 자막 선택\n\n## 요구 사항\n\n- 호환 USB 광학 드라이브 및 충분한 전원 공급\n- 호환 디스크 형식이 필요하며 모든 Blu-ray 디스크를 지원하지는 않습니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/nx-laserplayer/nx-laserplayer.nro",
+        "extract_dir": "switch"
+      }
+    },
+
+    "OpenNOW": {
+      "auto_update": false,
+      "author": "OpenCloudGaming",
+      "repository": "OpenCloudGaming/OpenNOW-Switch",
+      "asset_pattern": "^SwitchNOW\\-0\\.0\\.12\\.nro$",
+      "version": "0.0.12",
+      "download": "https://github.com/OpenCloudGaming/OpenNOW-Switch/releases/download/v0.0.12/SwitchNOW-0.0.12.nro",
+      "size": 31106728,
+      "sha256": "2692572341e8ed9fa32eec12905ece74732897ad08ec4ad582e05d5a0222979a",
+      "updated": "2026-10-29T20:50:29Z",
+      "download_count": 2040,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/OpenNOW.png",
+      "category": "misc",
+      "license": "MIT",
+      "description": {
+        "en-US": "Unofficial GeForce NOW cloud gaming client",
+        "ko": "비공식 GeForce NOW 클라우드 게임 클라이언트"
+      },
+      "details": {
+        "en-US": "OpenNOW is an independent client for GeForce NOW.\nIt allows signing in, browsing the game catalogue and launching supported cloud gaming sessions.\n\n## Main features\n\n- Game search, filters and cloud session launch\n- Configurable resolution, bitrate, frame rate, region and decoding settings\n- Controller, touch and inline keyboard input\n- Live stream and network statistics, session recovery\n\n## Requirements\n\n- GeForce NOW account and stable internet connection\n- Full memory mode is recommended by the upstream project.\n\n> [!NOTE]\n> This client is not affiliated with NVIDIA.",
+        "ko": "OpenNOW는 GeForce NOW를 이용하는 독립 클라이언트입니다.\n계정 로그인, 게임 카탈로그 탐색 및 지원 클라우드 게임 세션 실행을 제공합니다.\n\n## 주요 기능\n\n- 게임 검색, 필터 및 클라우드 세션 실행\n- 해상도, 비트레이트, 프레임률, 서버 지역 및 디코딩 설정\n- 컨트롤러, 터치 및 인라인 키보드 입력\n- 실시간 스트림 및 네트워크 통계, 세션 복구\n\n## 요구 사항\n\n- GeForce NOW 계정 및 안정적인 인터넷 연결\n- 원본 프로젝트에서는 풀 메모리 모드를 권장합니다.\n\n> [!NOTE]\n> NVIDIA와 제휴한 공식 클라이언트가 아닙니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/SwitchNOW-0.0.12.nro"
+      }
+    },
+
+    "ParticleFire-NX": {
+      "auto_update": false,
+      "author": "faithvoid",
+      "repository": "faithvoid/ParticleFireNX",
+      "asset_pattern": "^ParticleFireNX\\.nro$",
+      "version": "1.0",
+      "download": "https://github.com/faithvoid/ParticleFireNX/releases/download/1.0/ParticleFireNX.nro",
+      "size": 7413275,
+      "sha256": "ce3640f403315b62ed1f6f347d1c63c103f66fc904e07efbcea072ff1195300e",
+      "updated": "2020-05-16T19:53:55Z",
+      "download_count": 31,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/ParticleFire-NX.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Animated particle fire screensaver",
+        "ko": "파티클 불꽃 애니메이션 화면 보호기"
+      },
+      "details": {
+        "en-US": "A proof-of-concept port of particlefire-revision by sorhanp.\nIt renders an animated particle effect suitable for use as a visual demonstration or screensaver.\n\n## Usage\n\n- Launch the app to watch the particle animation.",
+        "ko": "sorhanp의 particlefire-revision을 이식한 기술 데모입니다.\n파티클 애니메이션 효과를 표현하며 화면 보호기나 시각 효과 시연으로 활용할 수 있습니다.\n\n## 사용 방법\n\n- 앱을 실행하여 파티클 애니메이션을 감상합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/ParticleFireNX.nro"
+      }
+    },
+
+    "ShoWiFi": {
+      "auto_update": false,
+      "author": "vgmoose",
+      "repository": "vgmoose/ShoWiFi",
+      "asset_pattern": "^ShoWiFi\\.nro$",
+      "version": "1.2",
+      "download": "https://github.com/vgmoose/ShoWiFi/releases/download/v1.2/ShoWiFi.nro",
+      "size": 22322256,
+      "sha256": "ca7dc69eaee5f1b7e096fdfdf61bcf5c760353a14b2a85f16156e134a9ee6180",
+      "updated": "2025-12-17T04:02:51Z",
+      "download_count": 222,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/ShoWiFi.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Current Wi-Fi network information viewer",
+        "ko": "현재 Wi-Fi 네트워크 정보 확인 도구"
+      },
+      "details": {
+        "en-US": "ShoWiFi displays information about the currently connected Wi-Fi network, including its SSID and saved password where available.\n\n## Usage\n\n- Connect to the network before launching.\n- View the network name and connection information.\n\n> [!CAUTION]\n> The display may contain a private Wi-Fi password.\n> Avoid sharing screenshots or showing this screen to unauthorised people.",
+        "ko": "ShoWiFi는 현재 연결된 Wi-Fi 네트워크의 SSID 및 확인 가능한 저장 비밀번호를 표시합니다.\n\n## 사용 방법\n\n- 실행 전에 네트워크에 연결합니다.\n- 네트워크 이름과 연결 정보를 확인합니다.\n\n> [!CAUTION]\n> 화면에 개인 Wi-Fi 비밀번호가 표시될 수 있습니다.\n> 스크린샷을 공유하거나 권한이 없는 사람에게 화면을 보여 주지 마세요."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/ShoWiFi.nro"
+      }
+    },
+
+    "switch-newpipe": {
+      "auto_update": false,
+      "author": "mirusu400",
+      "repository": "mirusu400/switch-newpipe",
+      "asset_pattern": "^switch_newpipe\\.nro$",
+      "version": "0.0.5",
+      "download": "https://github.com/mirusu400/switch-newpipe/releases/download/v0.0.5/switch_newpipe.nro",
+      "size": 32678506,
+      "sha256": "45d1ada00b63c1ad2ed8b6b3c4e64eb084420af6c6adf04094d1af3d7a79b9b7",
+      "updated": "2026-08-19T01:39:45Z",
+      "download_count": 1866,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/switchnewpipe.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Open-source YouTube viewing client",
+        "ko": "오픈 소스 YouTube 영상 시청 클라이언트"
+      },
+      "details": {
+        "en-US": "switch-newpipe is a third-party YouTube client inspired by NewPipe.\nIt is designed to offer video viewing without requiring a Google account.\n\n## Usage\n\n- Connect to the internet.\n- Browse and play supported videos using the application interface.\n\n> [!NOTE]\n> Service changes may affect playback and availability.",
+        "ko": "switch-newpipe는 NewPipe에서 영감을 받은 서드파티 YouTube 클라이언트입니다.\nGoogle 계정 없이 영상을 시청할 수 있도록 제작되었습니다.\n\n## 사용 방법\n\n- 인터넷에 연결합니다.\n- 앱의 인터페이스에서 지원되는 영상을 탐색하고 재생합니다.\n\n> [!NOTE]\n> 서비스 변경에 따라 재생 및 이용 가능 여부가 달라질 수 있습니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/switch_newpipe.nro"
+      }
+    },
+
+    "SwitchStrobe": {
+      "auto_update": false,
+      "author": "WompaStompa",
+      "repository": "WompaStompa/SwitchStrobe",
+      "asset_pattern": "^SwitchStrobe\\.zip$",
+      "version": "0.2.1",
+      "download": "https://github.com/WompaStompa/SwitchStrobe/releases/download/v0.2.1/SwitchStrobe.zip",
+      "size": 240129,
+      "updated": "2021-09-29T04:59:17Z",
+      "download_count": 276,
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Adjustable two-colour flashing screen demo",
+        "ko": "두 색상 점멸 속도를 조정하는 화면 데모"
+      },
+      "details": {
+        "en-US": "SwitchStrobe alternates the display between two selected colours.\nThe original application supports predefined colours and a custom colour list.\n\n## Main features\n\n- Select two colours and adjust the frame interval between changes.\n- Adjust brightness in the predefined colour mode.\n- Define custom colours using the accompanying text file.\n\n> [!WARNING]\n> This application intentionally produces flashing lights.\n> Do not use it if sensitive to flashing images or at risk of photosensitive seizures.",
+        "ko": "SwitchStrobe는 선택한 두 가지 색상을 번갈아 표시합니다.\n기본 색상과 사용자 정의 색상 목록을 지원합니다.\n\n## 주요 기능\n\n- 두 색상 선택 및 전환 프레임 간격 조정\n- 기본 색상 모드에서 밝기 조정\n- 제공되는 텍스트 파일을 이용한 사용자 정의 색상 설정\n\n> [!WARNING]\n> 의도적으로 화면을 점멸시키는 앱입니다.\n> 점멸 화면에 민감하거나 광과민성 발작 위험이 있는 경우 사용하지 마세요."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/switchstrobe/SwitchStrobe.nro",
+        "extract_dir": "switch"
+      }
+    },
+
+    "SysDVR Overlay": {
+      "auto_update": false,
+      "author": "Hartie95",
+      "repository": "Hartie95/sysdvr-overlay",
+      "asset_pattern": "^SysDVR\\-Overlay\\-1\\.0\\.15\\.zip$",
+      "version": "1.0.15",
+      "download": "https://github.com/Hartie95/sysdvr-overlay/releases/download/v1.0.15/SysDVR-Overlay-1.0.15.zip",
+      "size": 142767,
+      "sha256": "78ab3b3bedee1f79c12eba25f0cf2440cea169cddde942ab59839d99d12ede6c",
+      "updated": "2026-02-13T00:35:34Z",
+      "download_count": 11596,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/sysdvr-overlay.png",
+      "category": "misc",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "SysDVR streaming mode control overlay",
+        "ko": "SysDVR 스트리밍 모드 제어 오버레이"
+      },
+      "details": {
+        "en-US": "This overlay displays and changes the current mode of SysDVR.\nIt provides a small in-game control interface rather than implementing video streaming itself.\n\n## Requirements\n\n- SysDVR system module\n- Compatible overlay loader and menu\n\n## Usage\n\n- Open the overlay menu and select SysDVR Overlay.\n- View or change the active streaming mode.",
+        "ko": "SysDVR의 현재 모드를 표시하고 변경하는 오버레이입니다.\n영상 스트리밍 자체를 구현하는 것이 아니라 게임 내에서 모드를 제어할 수 있는 작은 인터페이스를 제공합니다.\n\n## 요구 사항\n\n- SysDVR 시스템 모듈\n- 호환 오버레이 로더 및 메뉴\n\n## 사용 방법\n\n- 오버레이 메뉴에서 SysDVR Overlay를 선택합니다.\n- 현재 스트리밍 모드를 확인하거나 변경합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/.overlays/sysdvr-overlay.ovl",
+        "archive": {
+          "include": [
+            "switch/"
+          ]
+        }
+      }
+    },
+
+    "Touch Screen": {
+      "auto_update": false,
+      "author": "Dontwait00",
+      "repository": "0d3n3h547v/touch-screen-modified",
+      "asset_pattern": "^touch\\-screen\\.nro$",
+      "version": "1.0",
+      "download": "https://github.com/0d3n3h547v/touch-screen-modified/releases/download/1.0/touch-screen.nro",
+      "size": 260293,
+      "sha256": "1b5042171de8aaf5755259c79dcf1f0287544497e3059835c509a95cfa50ae6f",
+      "updated": "2018-10-25T12:14:40Z",
+      "download_count": 37,
+      "category": "misc",
+      "license": "none",
+      "description": {
+        "en-US": "Touchscreen input demonstration with row and column support",
+        "ko": "행과 열을 지원하는 터치 화면 입력 데모"
+      },
+      "details": {
+        "en-US": "A modified version of the switchbrew touchscreen example.\nIt adds row and column support to the basic touch input demonstration.\n\n## Usage\n\n- Touch different areas of the display.\n- Observe how the example processes touchscreen input.",
+        "ko": "switchbrew의 터치 화면 예제를 수정한 데모입니다.\n기본 터치 입력 시연에 행 및 열 처리를 추가했습니다.\n\n## 사용 방법\n\n- 화면의 다양한 영역을 터치합니다.\n- 예제가 터치 입력을 처리하는 동작을 확인합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/touch-screen.nro"
+      }
+    },
+
+    "UMSDPong": {
+      "auto_update": false,
+      "author": "Kriperovich",
+      "repository": "Kriperovich2/umsdpong-switch",
+      "asset_pattern": "^ULTRA\\.MEGA\\.SUPER\\.DUPER\\.PONG\\.nro$",
+      "version": "release",
+      "download": "https://github.com/Kriperovich2/umsdpong-switch/releases/download/release/ULTRA.MEGA.SUPER.DUPER.PONG.nro",
+      "size": 276396,
+      "sha256": "b3c80b1f916493de832543996aae84fa0247b21346e5e7aa110aff8f2883ca14",
+      "updated": "2025-06-07T03:27:35Z",
+      "download_count": 28,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/UMSDPong.png",
+      "category": "misc",
+      "license": "n/a",
+      "description": {
+        "en-US": "Classic ASCII Pong game",
+        "ko": "고전 ASCII Pong 게임"
+      },
+      "details": {
+        "en-US": "Ultra Mega Super Duper Pong is a text-based Pong implementation.\nThe player controls a paddle and returns a moving ball in the classic arcade style.\n\n## Gameplay\n\n- Move the paddle to intercept the ball.\n- Keep the ball in play and attempt to score against the opponent.",
+        "ko": "Ultra Mega Super Duper Pong은 문자 기반 Pong 구현입니다.\n패들을 움직여 이동하는 공을 받아치는 고전 아케이드 방식의 게임입니다.\n\n## 게임 방법\n\n- 패들을 이동하여 공을 받아칩니다.\n- 공을 계속 받아치며 상대에게 득점을 시도합니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/ULTRA.MEGA.SUPER.DUPER.PONG.nro"
+      }
+    },
+
+    "VR POC": {
+      "auto_update": false,
+      "author": "GreenDog72",
+      "repository": "GreenDog72/nx-vr",
+      "asset_pattern": "^nx\\-vr\\.nro$",
+      "version": "0.0.1",
+      "download": "https://github.com/GreenDog72/nx-vr/releases/download/0.0.1/nx-vr.nro",
+      "size": 6864653,
+      "sha256": "66e2b2bd19bf9bbc77cddb5cb65cc39de349f5449d992918712eea4b8e8a521b",
+      "updated": "2019-04-14T01:33:21Z",
+      "download_count": 47,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/nx-vr.png",
+      "category": "misc",
+      "license": "none",
+      "description": {
+        "en-US": "Experimental virtual reality concept demo",
+        "ko": "실험용 가상 현실 콘셉트 데모"
+      },
+      "details": {
+        "en-US": "VR POC is an early experiment exploring virtual reality presentation.\nIt was released as a proof of concept and remains a demonstration rather than a complete VR platform.\n\n> [!NOTE]\n> The original release is a prerelease; functionality is limited.",
+        "ko": "VR POC는 가상 현실 화면 표현을 실험하는 초기 데모입니다.\n기술 시연으로 공개되었으며 완성된 VR 플랫폼은 아닙니다.\n\n> [!NOTE]\n> 원본 릴리즈는 프리릴리즈이며 기능이 제한적입니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch",
+        "binary": "switch/nx-vr.nro"
+      }
+    },
+
+    "wiliwili": {
+      "auto_update": false,
+      "author": "xfangfang",
+      "repository": "xfangfang/wiliwili",
+      "asset_pattern": "^wiliwili\\-NintendoSwitch\\.zip$",
+      "version": "1.6.0",
+      "download": "https://github.com/xfangfang/wiliwili/releases/download/v1.6.0/wiliwili-NintendoSwitch.zip",
+      "size": 18815897,
+      "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
+      "updated": "2026-04-25T07:39:58Z",
+      "download_count": 665770,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wiliwili.png",
+      "category": "misc",
+      "license": "GPLv3",
+      "description": {
+        "en-US": "Unofficial Bilibili video client",
+        "ko": "비공식 Bilibili 영상 클라이언트"
+      },
+      "details": {
+        "en-US": "wiliwili is an independent third-party client for the Bilibili video platform.\nIt provides a controller-oriented interface for browsing and watching videos.\n\n## Usage\n\n- Connect to the internet and open the client.\n- Browse and play available videos.\n\n> [!NOTE]\n> Chinese is the default language in the original application.\n> Content availability can vary by region and service restrictions.",
+        "ko": "wiliwili는 Bilibili 영상 플랫폼의 독립적인 서드파티 클라이언트입니다.\n컨트롤러 중심의 인터페이스에서 영상을 탐색하고 시청할 수 있습니다.\n\n## 사용 방법\n\n- 인터넷에 연결하고 클라이언트를 실행합니다.\n- 이용 가능한 영상을 탐색하고 재생합니다.\n\n> [!NOTE]\n> 원본 앱의 기본 언어는 중국어입니다.\n> 지역 및 서비스 제한에 따라 이용 가능한 콘텐츠가 달라질 수 있습니다."
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "binary": "switch/wiliwili/wiliwili.nro",
+        "extract_dir": "switch"
       }
     }
   }
