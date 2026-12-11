@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8276282,
+      "download_count": 8276753,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -104,6 +104,7 @@
         "exosphere_content": "[exosphere]\ndebugmode=1\ndebugmode_user=0\ndisable_user_exception_handlers=0\nenable_user_pmu_access=0\nenable_mem_mode=0\nblank_prodinfo_sysmmc=0\nblank_prodinfo_emummc=1\nallow_writing_to_cal_sysmmc=0\nlog_port=0\nlog_baud_rate=115200\nlog_inverted=0\n"
       }
     },
+
     "Atmosphere": {
       "auto_update": true,
       "author": "Atmosphere-NX",
@@ -113,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4772937,
       "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12444242,
+      "download_count": 12444771,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -246,6 +247,7 @@
       }
     }
   },
+
   "ASAP": {
     "DBI": {
       "auto_update": true,
@@ -256,7 +258,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9510,
+      "download_count": 9527,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -317,6 +319,7 @@
         "binary": "switch/DBI/DBI.nro"
       }
     },
+
     "EdiZon-Overlay": {
       "auto_update": true,
       "author": "proferabg, ppkantorski, ASAP-NX",
@@ -368,6 +371,7 @@
         "uninstall_allowed": true
       }
     },
+
     "emuiibo": {
       "auto_update": true,
       "author": "XorTroll, ASAP-NX",
@@ -421,6 +425,7 @@
         "uninstall_allowed": true
       }
     },
+
     "FPSLocker": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -479,6 +484,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Horizon-OC": {
       "auto_update": true,
       "author": "Horizon-OC, ASAP-NX",
@@ -487,7 +493,7 @@
       "download": "https://github.com/Yorunokyujitsu/Horizon-OC/releases/latest/download/horizon-oc.zip",
       "size": 7957576,
       "updated": "2026-10-16T07:18:17Z",
-      "download_count": 4,
+      "download_count": 5,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Horizon-OC.png",
       "description": {
         "en-US": "Advanced overclocking and system performance control tool",
@@ -531,6 +537,7 @@
         "uninstall_allowed": true
       }
     },
+
     "MissionControl": {
       "auto_update": true,
       "author": "ndeadly",
@@ -540,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 802219,
+      "download_count": 802292,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -596,6 +603,7 @@
         "uninstall_allowed": true
       }
     },
+
     "NX-FanControl": {
       "auto_update": true,
       "author": "Zathawo, ppkantorski, ASAP-NX",
@@ -648,6 +656,7 @@
         "uninstall_allowed": true
       }
     },
+
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
@@ -656,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132113,
+      "download_count": 132134,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -700,6 +709,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ovl-sysmodules": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski, ASAP-NX",
@@ -751,6 +761,7 @@
         "uninstall_allowed": true
       }
     },
+
     "ReverseNX-RT": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -803,6 +814,7 @@
         "uninstall_allowed": true
       }
     },
+
     "SaltyNX": {
       "auto_update": true,
       "author": "shinyquagsire23, masagrator",
@@ -811,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310120,
+      "download_count": 310159,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -855,6 +867,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Status-Monitor-Overlay": {
       "auto_update": true,
       "author": "masagrator, ppkantorski, ASAP-NX",
@@ -907,6 +920,7 @@
         "uninstall_allowed": true
       }
     },
+
     "sys-con": {
       "auto_update": true,
       "author": "cathery, o0Zz",
@@ -916,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34331,
+      "download_count": 34352,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -981,6 +995,7 @@
         "uninstall_allowed": true
       }
     },
+
     "Ultrahand-Overlay": {
       "auto_update": true,
       "author": "ppkantorski, ASAP-NX",
@@ -1032,6 +1047,7 @@
       }
     }
   },
+
   "L4T": {
     "Android TV": {
       "auto_update": false,
@@ -1075,6 +1091,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android TV 環境。  \n以控制器操作為主的電視介面支援媒體播放及相容應用程式。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Android Tablet": {
       "auto_update": false,
       "version": "22.2-261108",
@@ -1117,6 +1134,7 @@
         "zh-tw": "基於 LineageOS 22.2 的 Android 平板環境。  \n以觸控操作為主的介面支援相容的 Android 應用程式及多媒體功能。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Noble": {
       "auto_update": false,
       "version": "24.04-NOBLE",
@@ -1159,6 +1177,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 24.04 Noble Numbat LTS。  \n提供桌面環境、Linux 應用程式及開發工具。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Jammy": {
       "auto_update": false,
       "version": "22.04-JAMMY",
@@ -1201,6 +1220,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 22.04 Jammy Jellyfish LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n較早的 LTS 版本；如需更新的 Ubuntu 環境，請考慮 Noble。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Ubuntu Bionic": {
       "auto_update": false,
       "version": "18.04-BIONIC",
@@ -1243,6 +1263,7 @@
         "zh-tw": "基於 Linux for Tegra（L4T）的 Ubuntu 18.04 Bionic Beaver LTS。  \n提供桌面環境、Linux 應用程式及開發工具。  \n舊版 LTS。請確認軟體相容性及安全性更新的可用性。\n\n> [!CAUTION]\n> 建立或變更分割區可能會清除 SD 卡中的現有資料。\n> 請先備份重要資料。\n\n## 安裝與啟動\n\nSphereDock 將安裝檔案解壓縮至 SD 卡根目錄（sdmc:/）。  \n僅解壓縮並不能完成系統安裝。請在 Hekate 中準備專用分割區，並依照所選系統的安裝流程操作。\n\n> [!IMPORTANT]\n> 請預留足夠的下載及解壓縮空間。\n> FAT32 無法儲存大小為 4 GiB 或以上的單一檔案。\n> 請確認裝置及安裝套件的相容性。"
       }
     },
+
     "Lakka": {
       "auto_update": false,
       "version": "AARCH64-6.1",
@@ -1286,6 +1307,7 @@
       }
     }
   },
+
   "Firmware": {
     "Horizon OS": {
       "auto_update": true,
@@ -2254,6 +2276,7 @@
       ]
     }
   },
+
   "Emulators": {
     "ARMSX2-NX": {
       "auto_update": false,
@@ -2265,7 +2288,7 @@
       "size": 134824013,
       "sha256": "d2272a2e7b659f21f455909881813c781f7c3ee34e18dec6f472155a798c3e0e",
       "updated": "2026-12-06T18:02:34Z",
-      "download_count": 488,
+      "download_count": 523,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -2312,6 +2335,7 @@
         "binary": "switch/armsx2-nx/armsx2-nx.nro"
       }
     },
+
     "Autorun": {
       "auto_update": false,
       "author": "danfromtico",
@@ -2322,7 +2346,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30516,
+      "download_count": 30597,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2372,6 +2396,7 @@
         "binary": "switch/wine/wine-nx-runtime.nro"
       }
     },
+
     "AXChip8": {
       "auto_update": false,
       "author": "darkxex",
@@ -2430,6 +2455,7 @@
         "binary": "switch/AXChip8/AXChip8.nro"
       }
     },
+
     "Cemu": {
       "auto_update": false,
       "author": "NaGaa95",
@@ -2440,7 +2466,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21474,
+      "download_count": 21574,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2487,6 +2513,7 @@
         "binary": "switch/cemu/cemu.nro"
       }
     },
+
     "CHIP8-NX": {
       "auto_update": false,
       "author": "marice",
@@ -2549,6 +2576,7 @@
         "binary": "switch/CHIP8-NX.nro"
       }
     },
+
     "D.Smile NX": {
       "auto_update": false,
       "author": "1timewire1",
@@ -2606,6 +2634,7 @@
         "binary": "switch/dsmile_switch/dsmile_switch.nro"
       }
     },
+
     "dekopon": {
       "auto_update": false,
       "author": "PalindromicBreadLoaf",
@@ -2616,7 +2645,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19705,
+      "download_count": 19770,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2663,6 +2692,7 @@
         "binary": "switch/dekopon/dekopon.nro"
       }
     },
+
     "DeSmuME-NX": {
       "auto_update": false,
       "author": "Laproxi MasterFeizz",
@@ -2721,6 +2751,7 @@
         "binary": "switch/DeSmuME-NX/DeSmuME-NX.nro"
       }
     },
+
     "Dolphin": {
       "auto_update": false,
       "author": "NaGaa95",
@@ -2731,7 +2762,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26423,
+      "download_count": 26571,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -2778,6 +2809,7 @@
         "binary": "switch/dolphin/dolphin.nro"
       }
     },
+
     "DraStic DS": {
       "auto_update": false,
       "author": "NaGaa95",
@@ -2788,7 +2820,7 @@
       "size": 102651377,
       "sha256": "ff203542fcf4901b159344d49e97397cd9ab5310da38a4c8814ffb447f54a4a5",
       "updated": "2026-11-22T21:21:29Z",
-      "download_count": 16894,
+      "download_count": 16960,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "category": "emu",
       "description": {
@@ -2835,6 +2867,7 @@
         "binary": "switch/DrasticDS/DrasticDS.nro"
       }
     },
+
     "DuckStation": {
       "auto_update": false,
       "author": "shooterspps",
@@ -2845,7 +2878,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2162,
+      "download_count": 2176,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2896,6 +2929,7 @@
         "binary": "switch/duckstation/duckstation.nro"
       }
     },
+
     "DuckStation-NX": {
       "auto_update": false,
       "author": "JohnJames29",
@@ -2906,7 +2940,7 @@
       "size": 7117339,
       "sha256": "c8f37cb857315c1046ad1d22be90dff338f01b4cc24d9ba5cb5163196066183b",
       "updated": "2026-10-30T10:32:45Z",
-      "download_count": 615,
+      "download_count": 616,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2957,6 +2991,7 @@
         "binary": "switch/duckstation/duckstation.nro"
       }
     },
+
     "FAKE-08": {
       "auto_update": false,
       "author": "jtothebell",
@@ -2967,7 +3002,7 @@
       "size": 7990036,
       "sha256": "0ca3e7903be15acd377a8dfa440371bfbd2d106931e398bdc48deedba75b9de1",
       "updated": "2023-03-11T15:09:59Z",
-      "download_count": 37216,
+      "download_count": 37221,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "category": "emu",
       "license": "MIT",
@@ -3015,6 +3050,7 @@
         "binary": "switch/FAKE-08/FAKE-08.nro"
       }
     },
+
     "FlashNX": {
       "auto_update": false,
       "author": "Jonathan8520",
@@ -3025,7 +3061,7 @@
       "size": 21670204,
       "sha256": "aa1015e1e28f5422e68e63f594858f647a110f664c55c7510fcc3bba3c9679d4",
       "updated": "2026-12-01T23:21:14Z",
-      "download_count": 2184,
+      "download_count": 2189,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "category": "emu",
       "license": "MIT",
@@ -3073,6 +3109,7 @@
         "binary": "switch/FlashNX/FlashNX.nro"
       }
     },
+
     "Flycast": {
       "auto_update": false,
       "author": "flyinghead",
@@ -3083,7 +3120,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 979723,
+      "download_count": 980806,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3130,6 +3167,7 @@
         "binary": "switch/flycast/flycast-2.7.nro"
       }
     },
+
     "GameLad": {
       "auto_update": false,
       "author": "darkxex",
@@ -3188,6 +3226,7 @@
         "binary": "switch/GameLad/GameLad.nro"
       }
     },
+
     "gdkGBA": {
       "auto_update": false,
       "author": "jakibaki",
@@ -3248,6 +3287,7 @@
         "binary": "switch/gdkGBA.nro"
       }
     },
+
     "Hollycast": {
       "auto_update": false,
       "author": "nexus382",
@@ -3258,7 +3298,7 @@
       "size": 34731491,
       "sha256": "c5ba283208fc7094f4e99b4ccca7291334912522c66d3772a64536250df4e156",
       "updated": "2026-12-06T19:16:38Z",
-      "download_count": 7021,
+      "download_count": 7074,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3315,6 +3355,7 @@
         "binary": "switch/Hollycast/Hollycast.nro"
       }
     },
+
     "Honeydew": {
       "auto_update": false,
       "author": "FrcJules",
@@ -3377,6 +3418,7 @@
         "binary": "switch/Honeydew/honeydew.nro"
       }
     },
+
     "J2ME": {
       "auto_update": false,
       "author": "MiaouMeowMiaou",
@@ -3387,7 +3429,7 @@
       "size": 47907661,
       "sha256": "f29db995e2dab6c97b62abb0cf05b1c86f948ed96606e235a5d736e5a87d3ff4",
       "updated": "2026-09-02T20:59:22Z",
-      "download_count": 245,
+      "download_count": 246,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "category": "emu",
       "description": {
@@ -3440,6 +3482,7 @@
         "binary": "switch/switch-j2me-runner.nro"
       }
     },
+
     "J2ME-NXX": {
       "auto_update": false,
       "author": "ToThangGTVT",
@@ -3450,7 +3493,7 @@
       "size": 10978488,
       "sha256": "d886f0fb8de9f2b54565f175b4a7200481a51ab41d69b5ae3c5069d5ae3a44a7",
       "updated": "2026-11-20T15:40:16Z",
-      "download_count": 861,
+      "download_count": 865,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/J2MENXX.png",
       "category": "emu",
       "license": "n/a",
@@ -3502,6 +3545,7 @@
         "binary": "switch/j2me-nxx.nro"
       }
     },
+
     "khedgb": {
       "auto_update": false,
       "author": "jakibaki",
@@ -3562,6 +3606,7 @@
         "binary": "switch/khedgb.nro"
       }
     },
+
     "Kirikiroid2-NX": {
       "auto_update": false,
       "author": "Erige005",
@@ -3572,7 +3617,7 @@
       "size": 42338934,
       "sha256": "ce3c0169610eb2d65f332e26a16d14c283f9dcf39634dc4f46c2c004860919b8",
       "updated": "2026-10-18T17:01:12Z",
-      "download_count": 727,
+      "download_count": 729,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Kirikiroid2-NX.png",
       "category": "emu",
       "description": {
@@ -3619,6 +3664,7 @@
         "binary": "switch/Kirikiroid2-NX/Kirikiroid2-NX.nro"
       }
     },
+
     "LaiNESwitch": {
       "auto_update": false,
       "author": "Kevoot",
@@ -3695,6 +3741,7 @@
         "binary": "switch/LaiNes/LaiNes.nro"
       }
     },
+
     "mame-nx": {
       "auto_update": false,
       "author": "lantus",
@@ -3705,7 +3752,7 @@
       "size": 11448397,
       "sha256": "194ea321dbdf4019890166ce019df80dc92640b1a5eca7fb873e572f5ec5cbd9",
       "updated": "2020-04-17T15:25:27Z",
-      "download_count": 24386,
+      "download_count": 24389,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MAME-NX.png",
       "category": "emu",
       "license": "none",
@@ -3763,6 +3810,7 @@
         "binary": "switch/mame/mame.nro"
       }
     },
+
     "melonDS": {
       "auto_update": false,
       "author": "ArcDelta / Gheoygos / Arisotura / RSDuck / Hydr8gon",
@@ -3773,7 +3821,7 @@
       "size": 3252598,
       "sha256": "aa358df9261f8a7f160060fbaaf8b39c4b1d0a43cb72b608334f32c4cf8aef42",
       "updated": "2025-11-19T01:59:30Z",
-      "download_count": 4199,
+      "download_count": 4201,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3821,6 +3869,7 @@
         "binary": "switch/melonDS/melonDS.nro"
       }
     },
+
     "mGBA": {
       "auto_update": false,
       "author": "endrift",
@@ -3831,7 +3880,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16650491,
+      "download_count": 16655724,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -3889,6 +3938,7 @@
         "binary": "switch/mGBA/mgba.nro"
       }
     },
+
     "MKXP-Z-NX": {
       "auto_update": false,
       "author": "eonlynx",
@@ -3899,7 +3949,7 @@
       "size": 12660815,
       "sha256": "67ab2b7b59ca0536e074a419acb92c2c319595d4c5141b7355354a9ba0c8667c",
       "updated": "2026-11-27T13:14:29Z",
-      "download_count": 205,
+      "download_count": 210,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png",
       "category": "emu",
       "description": {
@@ -3950,6 +4000,7 @@
         "binary": "switch/mkxp-z.nro"
       }
     },
+
     "Model2-NX": {
       "auto_update": false,
       "author": "toniisound",
@@ -3960,7 +4011,7 @@
       "size": 3518977,
       "sha256": "8318c063a611cd4bea596067413bd059948b373fee360a810e975882e19d389d",
       "updated": "2026-11-13T08:07:35Z",
-      "download_count": 74,
+      "download_count": 76,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Model2-NX.png",
       "category": "emu",
       "description": {
@@ -4011,6 +4062,7 @@
         "binary": "switch/Model2-NX/Model2-NX.nro"
       }
     },
+
     "neopop-SDL": {
       "auto_update": false,
       "author": "Nop90",
@@ -4070,6 +4122,7 @@
         "binary": "switch/neopop-SDL/neopop/neopop.nro"
       }
     },
+
     "NetherSX2": {
       "auto_update": false,
       "author": "NaGaa95",
@@ -4080,7 +4133,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 43854,
+      "download_count": 43952,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4127,6 +4180,7 @@
         "binary": "switch/NetherSX2/NetherSX2.nro"
       }
     },
+
     "nezumiiruka": {
       "auto_update": false,
       "author": "PalindromicBreadLoaf",
@@ -4137,7 +4191,7 @@
       "size": 38400415,
       "sha256": "f9794a60f920d6f030409b8f4af8fde0c305bf0036d6dc0c467f4f97c5249182",
       "updated": "2026-11-04T21:24:27Z",
-      "download_count": 3959,
+      "download_count": 3995,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "category": "emu",
       "description": {
@@ -4184,6 +4238,7 @@
         "binary": "switch/nezumiiruka-vulkan/nezumiiruka-vulkan.nro"
       }
     },
+
     "NoiES": {
       "auto_update": false,
       "author": "Hydr8gon",
@@ -4246,6 +4301,7 @@
         "binary": "switch/noies/noies.nro"
       }
     },
+
     "NooDS": {
       "auto_update": false,
       "author": "Hydr8gon",
@@ -4256,7 +4312,7 @@
       "size": 2714438,
       "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552",
       "updated": "2026-08-09T19:30:22Z",
-      "download_count": 7280,
+      "download_count": 7387,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4314,6 +4370,7 @@
         "binary": "switch/noods/noods.nro"
       }
     },
+
     "OpenBOR": {
       "auto_update": false,
       "author": "cpasjuste",
@@ -4377,6 +4434,7 @@
         "binary": "switch/OpenBOR/OpenBOR.nro"
       }
     },
+
     "pFBNEO": {
       "auto_update": false,
       "author": "cpasjuste",
@@ -4387,7 +4445,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369727,
+      "download_count": 369907,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4435,6 +4493,7 @@
         "binary": "switch/pfbneo/pfbneo.nro"
       }
     },
+
     "pGBA": {
       "auto_update": false,
       "author": "Cpasjuste",
@@ -4445,16 +4504,9 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369727,
+      "download_count": 369907,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
-      "install_ready": true,
-      "status": "publisher_hash_verified",
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch/pgba",
-        "binary": "switch/pgba/pgba.nro"
-      },
       "description": {
         "en-US": "Game Boy Advance emulator",
         "en-GB": "Game Boy Advance emulator",
@@ -4490,8 +4542,16 @@
         "ru": "## Поддерживаемые материалы\n\n- Эмулятор Game Boy Advance (pEMU)\n- Загрузите совместимые файлы игр или программ. При необходимости добавьте BIOS или прошивку.\n\n## Установка и использование\n\n- Установите через SphereDock и запустите из меню homebrew.\n- Папка установки: `sdmc:/switch/pgba/`\n\n## Совместимость\n\nФорматы, функции и производительность зависят от сборки и содержимого. Успешная установка не гарантирует совместимость игр.\n\n> [!NOTE]\n> SphereDock не предоставляет ROM, BIOS или данные коммерческих игр.",
         "zh-cn": "## 支持的内容\n\n- Game Boy Advance 模拟器 (pEMU)\n- 载入兼容的游戏或程序文件。如有需要，请准备 BIOS 或固件。\n\n## 安装与使用\n\n- 通过 SphereDock 安装后，从自制软件菜单启动。\n- 安装目录: `sdmc:/switch/pgba/`\n\n## 兼容性\n\n支持的格式、功能和性能取决于构建版本及内容。安装成功并不保证所有游戏均可运行。\n\n> [!NOTE]\n> SphereDock 不提供 ROM、BIOS 或商业游戏数据。",
         "zh-tw": "## 支援的內容\n\n- Game Boy Advance 模擬器 (pEMU)\n- 載入相容的遊戲或程式檔案。如有需要，請準備 BIOS 或韌體。\n\n## 安裝與使用\n\n- 透過 SphereDock 安裝後，從自製軟體選單啟動。\n- 安裝目錄: `sdmc:/switch/pgba/`\n\n## 相容性\n\n支援格式、功能與效能取決於建置版本及內容。安裝成功並不代表所有遊戲皆可執行。\n\n> [!NOTE]\n> SphereDock 不提供 ROM、BIOS 或商業遊戲資料。"
+      },
+      "install_ready": true,
+      "status": "publisher_hash_verified",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/pgba",
+        "binary": "switch/pgba/pgba.nro"
       }
     },
+
     "pGEN": {
       "auto_update": false,
       "author": "Cpasjuste",
@@ -4502,16 +4562,9 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369727,
+      "download_count": 369907,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
-      "install_ready": true,
-      "status": "publisher_hash_verified",
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "switch/pgen",
-        "binary": "switch/pgen/pgen.nro"
-      },
       "description": {
         "en-US": "Mega Drive / Genesis emulator",
         "en-GB": "Mega Drive / Genesis emulator",
@@ -4547,8 +4600,16 @@
         "ru": "## Поддерживаемые материалы\n\n- Эмулятор Mega Drive / Genesis (pEMU)\n- Загрузите совместимые файлы игр или программ. При необходимости добавьте BIOS или прошивку.\n\n## Установка и использование\n\n- Установите через SphereDock и запустите из меню homebrew.\n- Папка установки: `sdmc:/switch/pgen/`\n\n## Совместимость\n\nФорматы, функции и производительность зависят от сборки и содержимого. Успешная установка не гарантирует совместимость игр.\n\n> [!NOTE]\n> SphereDock не предоставляет ROM, BIOS или данные коммерческих игр.",
         "zh-cn": "## 支持的内容\n\n- Mega Drive / Genesis 模拟器 (pEMU)\n- 载入兼容的游戏或程序文件。如有需要，请准备 BIOS 或固件。\n\n## 安装与使用\n\n- 通过 SphereDock 安装后，从自制软件菜单启动。\n- 安装目录: `sdmc:/switch/pgen/`\n\n## 兼容性\n\n支持的格式、功能和性能取决于构建版本及内容。安装成功并不保证所有游戏均可运行。\n\n> [!NOTE]\n> SphereDock 不提供 ROM、BIOS 或商业游戏数据。",
         "zh-tw": "## 支援的內容\n\n- Mega Drive / Genesis 模擬器 (pEMU)\n- 載入相容的遊戲或程式檔案。如有需要，請準備 BIOS 或韌體。\n\n## 安裝與使用\n\n- 透過 SphereDock 安裝後，從自製軟體選單啟動。\n- 安裝目錄: `sdmc:/switch/pgen/`\n\n## 相容性\n\n支援格式、功能與效能取決於建置版本及內容。安裝成功並不代表所有遊戲皆可執行。\n\n> [!NOTE]\n> SphereDock 不提供 ROM、BIOS 或商業遊戲資料。"
+      },
+      "install_ready": true,
+      "status": "publisher_hash_verified",
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "switch/pgen",
+        "binary": "switch/pgen/pgen.nro"
       }
     },
+
     "pNES": {
       "auto_update": false,
       "author": "Cpasjuste",
@@ -4559,7 +4620,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369727,
+      "download_count": 369907,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4607,6 +4668,7 @@
         "binary": "switch/pnes/pnes.nro"
       }
     },
+
     "PPSSPP-NX": {
       "auto_update": false,
       "author": "NaGaa95",
@@ -4617,7 +4679,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 7790,
+      "download_count": 7894,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -4664,6 +4726,7 @@
         "binary": "switch/PPSSPP/PPSSPP.nro"
       }
     },
+
     "PPSSPP": {
       "auto_update": false,
       "author": "SirSamael",
@@ -4674,7 +4737,7 @@
       "size": 42575790,
       "sha256": "78ae639f28e371260f52dccb05dfd820bc81c8086457a251674e0185922c6297",
       "updated": "2026-08-26T05:30:08Z",
-      "download_count": 12011,
+      "download_count": 12052,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "category": "emu",
       "description": {
@@ -4725,6 +4788,7 @@
         "binary": "switch/ppsspp/PPSSPP.nro"
       }
     },
+
     "ps4-p8": {
       "auto_update": false,
       "author": "voliva",
@@ -4735,7 +4799,7 @@
       "size": 8492978,
       "sha256": "1359eeceb7ff1d92cccb72f17c3a3ac5aeacf7eb47a19038f130966281568fb9",
       "updated": "2025-10-17T22:14:05Z",
-      "download_count": 586,
+      "download_count": 592,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/SwitchP8.png",
       "category": "emu",
       "license": "MIT",
@@ -4783,6 +4847,7 @@
         "binary": "switch/switch-p8/switch-p8.nro"
       }
     },
+
     "pSNES": {
       "auto_update": false,
       "author": "Cpasjuste",
@@ -4793,7 +4858,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369727,
+      "download_count": 369907,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4841,6 +4906,7 @@
         "binary": "switch/psnes/psnes.nro"
       }
     },
+
     "raikopon": {
       "auto_update": false,
       "author": "Raibatsu",
@@ -4851,7 +4917,7 @@
       "size": 45934357,
       "sha256": "f790c1d81abf21af6d02cb5b350e254784349695688714a21846fff46eac4b33",
       "updated": "2026-08-18T10:18:59Z",
-      "download_count": 6982,
+      "download_count": 6995,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "category": "emu",
       "description": {
@@ -4898,15 +4964,16 @@
         "binary": "switch/raikopon/raikopon.nro"
       }
     },
+
     "RetroArch": {
       "auto_update": true,
       "author": "m4xw, libretro, and more",
       "asset_pattern": "^\\d{4}-\\d{2}-\\d{2}_RetroArch\\.7z$",
-      "version": "2026-12-09",
-      "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/2026-12-09_RetroArch.7z",
-      "size": 366256844,
-      "sha256": "8b4360cacc6469671016d5a0dba60972858583554c19c6c94dc39367f4d9b888",
-      "updated": "2026-12-09T23:18:42Z",
+      "version": "2026-12-11",
+      "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/2026-12-11_RetroArch.7z",
+      "size": 366677999,
+      "sha256": "3b290aab735b4df3e78024e08bfcb2981740aeb5b7b6576cd53d3c40cc4e4a99",
+      "updated": "2026-12-11T01:15:02Z",
       "download_count": 958005,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/RetroNX.png",
       "category": "emu",
@@ -4963,6 +5030,7 @@
         "binary": "switch/retroarch_switch.nro"
       }
     },
+
     "scummVM": {
       "auto_update": false,
       "author": "scummvm",
@@ -5024,6 +5092,7 @@
         "extract_dir": "switch"
       }
     },
+
     "Supermodel-NX": {
       "auto_update": false,
       "author": "toniisound",
@@ -5034,7 +5103,7 @@
       "size": 10808600,
       "sha256": "c610e594e59b9de9799b08ee21e4a50ddb7cb5ecbd7ed89ddc4e0ff75fcda1ff",
       "updated": "2026-12-04T08:23:09Z",
-      "download_count": 636,
+      "download_count": 641,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Supermodel-NX.png",
       "category": "emu",
       "description": {
@@ -5081,6 +5150,7 @@
         "binary": "switch/supermodel/supermodel.nro"
       }
     },
+
     "System22-NX": {
       "auto_update": false,
       "author": "r4dius",
@@ -5144,6 +5214,7 @@
         "binary": "switch/system22-nx/system22-nx.nro"
       }
     },
+
     "TamaTool-NX": {
       "auto_update": false,
       "author": "Avellea",
@@ -5206,6 +5277,7 @@
         "binary": "switch/tamatool-nx/tamatool-nx.nro"
       }
     },
+
     "tico": {
       "auto_update": false,
       "author": "ticohq",
@@ -5216,7 +5288,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 208946,
+      "download_count": 209548,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5263,6 +5335,7 @@
         "binary": "switch/tico/tico.nro"
       }
     },
+
     "UAE4ALL2": {
       "auto_update": false,
       "author": "rsn8887",
@@ -5273,7 +5346,7 @@
       "size": 4203780,
       "sha256": "3498fbfc46b3665d34dde831632235e3b9775dd0096c2fb457bb12633a16e2b1",
       "updated": "2024-03-23T05:59:02Z",
-      "download_count": 24606,
+      "download_count": 24607,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/uae4all2.png",
       "category": "emu",
       "license": "GPLv2",
@@ -5326,6 +5399,7 @@
         "binary": "switch/uae4all2/uae4all2.nro"
       }
     },
+
     "UAE4ALL2 HD": {
       "auto_update": false,
       "author": "theheroGAC",
@@ -5336,7 +5410,7 @@
       "size": 18094280,
       "sha256": "d558c99d7223533e7bdb76a9d6a64573e8ae0423f8787ce9c2c62e9d1daa8b4f",
       "updated": "2026-09-21T19:21:29Z",
-      "download_count": 542,
+      "download_count": 543,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/UAE4ALL2-HD.png",
       "category": "emu",
       "description": {
@@ -5383,6 +5457,7 @@
         "binary": "switch/uae4all2hd/uae4all2hd.nro"
       }
     },
+
     "VBA-NEXT": {
       "auto_update": false,
       "author": "RSDuck",
@@ -5451,6 +5526,7 @@
         "binary": "switch/vba-next/vba-next.nro"
       }
     },
+
     "Vita3K": {
       "auto_update": false,
       "author": "NaGaa95",
@@ -5461,7 +5537,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32424,
+      "download_count": 32597,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -5508,6 +5584,7 @@
         "binary": "switch/Vita3K/Vita3K.nro"
       }
     },
+
     "vm-switch": {
       "auto_update": false,
       "author": "minkcv",
@@ -5572,6 +5649,7 @@
         "binary": "switch/VaporSpecSwitch/vm-switch.nro"
       }
     },
+
     "YabaSanshiro NX": {
       "auto_update": false,
       "author": "Thorhax",
@@ -5582,7 +5660,7 @@
       "size": 6071392,
       "sha256": "e1a6177830b9dc42b719611750fae70335288412923c83a5951628ce1b1b2516",
       "updated": "2026-11-16T22:51:02Z",
-      "download_count": 766,
+      "download_count": 775,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro-NX.png",
       "category": "emu",
       "description": {
@@ -5633,6 +5711,7 @@
         "binary": "switch/yabasanshiro/yabasanshiro.nro"
       }
     },
+
     "ARMSX2": {
       "auto_update": false,
       "author": "PalindromicBreadLoaf",
@@ -5643,7 +5722,7 @@
       "size": 48965630,
       "sha256": "ef77e21d2eb61ee08226a453db88817fd59bdddc67691ee31ab0f3ebee2f4e1f",
       "updated": "2026-08-24T18:18:41Z",
-      "download_count": 7476,
+      "download_count": 7482,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -5690,6 +5769,7 @@
         "binary": "switch/armsx2nx/armsx2nx.nro"
       }
     },
+
     "Yokoi Game & Watch": {
       "auto_update": false,
       "author": "1timewire1",
@@ -5748,16 +5828,17 @@
       }
     }
   },
+
   "RetroArch Cores": {
     "2048": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^2048_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/2048_libretro_libnx.nro.zip",
-      "size": 8104889,
-      "sha256": "779d8f939b57da95841053ad15f18184f2d2b42bbf8d6d3320141010a97b3594",
-      "updated": "2026-12-09T09:16:18Z",
+      "size": 8116724,
+      "sha256": "55be717183e96f379efe0e43c34aea93a7bbb0a4dea47e3e8289672c7ea5257a",
+      "updated": "2026-12-10T09:24:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "2048 game · RetroArch core",
@@ -5807,15 +5888,16 @@
         "binary": "retroarch/cores/2048_libretro_libnx.nro"
       }
     },
+
     "81": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^81_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/81_libretro_libnx.nro.zip",
-      "size": 8181695,
-      "sha256": "6e63fc1810bdf569d3ef7d8f96336b35c7c654212116f91a3228bab1ed5af315",
-      "updated": "2026-12-09T07:25:36Z",
+      "size": 8187415,
+      "sha256": "a6aaf9b1df24a270e822ac425f132ddb33cbcb2a71dcf813870be59911481718",
+      "updated": "2026-12-10T07:28:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Sinclair ZX81 emulator · RetroArch core",
@@ -5865,15 +5947,16 @@
         "binary": "retroarch/cores/81_libretro_libnx.nro"
       }
     },
+
     "a5200": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^a5200_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/a5200_libretro_libnx.nro.zip",
-      "size": 8176699,
-      "sha256": "d6b933a4e3ab95562566deb7b2e35aee93b2b5fe7743c68a165ae812dc9f8512",
-      "updated": "2026-12-09T06:56:42Z",
+      "size": 8181957,
+      "sha256": "df179c5aa81975169840f6adcff13f4816d836a3dc973e13b938108ff1e40a94",
+      "updated": "2026-12-10T06:53:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 5200 emulator · RetroArch core",
@@ -5923,15 +6006,16 @@
         "binary": "retroarch/cores/a5200_libretro_libnx.nro"
       }
     },
+
     "amiarcadia": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^amiarcadia_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/amiarcadia_libretro_libnx.nro.zip",
-      "size": 8321187,
-      "sha256": "ed1ffde8e9b348d3d9b31c9f940b707af428122ffedd1685be2fe0e096c9247f",
-      "updated": "2026-12-09T06:07:04Z",
+      "size": 8327155,
+      "sha256": "892fcf51a29308d4bc606d4d11e315913362bfbdc729fcee4158f7e4abf24084",
+      "updated": "2026-12-10T05:57:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Emerson Arcadia 2001 emulator · RetroArch core",
@@ -5981,15 +6065,16 @@
         "binary": "retroarch/cores/amiarcadia_libretro_libnx.nro"
       }
     },
+
     "anarch": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^anarch_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/anarch_libretro_libnx.nro.zip",
-      "size": 8161782,
-      "sha256": "dd53276c0354cb8b827406646a494f3ebcf3892cc410ed3bf108d8eedd15bfde",
-      "updated": "2026-12-09T06:31:30Z",
+      "size": 8165284,
+      "sha256": "0aa43c67e0edb84cb59b46714f9219ddfecada200549035b75c1333b2357c224",
+      "updated": "2026-12-10T06:22:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Anarch game · RetroArch core",
@@ -6039,15 +6124,16 @@
         "binary": "retroarch/cores/anarch_libretro_libnx.nro"
       }
     },
+
     "ardens": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ardens_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ardens_libretro_libnx.nro.zip",
-      "size": 8393822,
-      "sha256": "4ac8f7aeb8873a32634fd6b2cea21c02041b712257792ef8de3eb796d9a98a79",
-      "updated": "2026-12-09T06:34:06Z",
+      "size": 8406003,
+      "sha256": "edc186fbbae9f42715acaf3668541313ef3b3ef63842fb9c5f6642f703ccbac2",
+      "updated": "2026-12-10T06:24:40Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Arduboy / Arduboy FX emulator · RetroArch core",
@@ -6097,15 +6183,16 @@
         "binary": "retroarch/cores/ardens_libretro_libnx.nro"
       }
     },
+
     "arduous": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^arduous_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/arduous_libretro_libnx.nro.zip",
-      "size": 8291851,
-      "sha256": "3b4633ae1b26d3201b38dbb9cc8c85396ba5393432612bfe0ce960c395491225",
-      "updated": "2026-12-09T06:49:30Z",
+      "size": 8299063,
+      "sha256": "36779dae7f8606a652992ef29df1539256d3dab7e9c413945092f9d18e1c2da1",
+      "updated": "2026-12-10T06:45:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Arduboy emulator · RetroArch core",
@@ -6155,15 +6242,16 @@
         "binary": "retroarch/cores/arduous_libretro_libnx.nro"
       }
     },
+
     "atari800": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^atari800_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/atari800_libretro_libnx.nro.zip",
-      "size": 8421111,
-      "sha256": "7445bade8657c0d19576b7b65d37828e34f31c35ebe3ee34b449cacb8a5d1314",
-      "updated": "2026-12-09T09:01:56Z",
+      "size": 8427030,
+      "sha256": "7b499e513b005a66ece72855f4727860f0f4b196828111c3dff82a3d378c2bea",
+      "updated": "2026-12-10T09:05:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 8-bit / Atari 5200 emulator · RetroArch core",
@@ -6213,15 +6301,16 @@
         "binary": "retroarch/cores/atari800_libretro_libnx.nro"
       }
     },
+
     "bk": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bk_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bk_libretro_libnx.nro.zip",
-      "size": 8128565,
-      "sha256": "d01f9ecdd823c34def8e743114682d695365721b504dbc2bc28a19f6ff1688b8",
-      "updated": "2026-12-09T07:50:16Z",
+      "size": 8134589,
+      "sha256": "066b0c519e5255ac8d519439f0648232f927f59993995f70ef55bcebfb32afa5",
+      "updated": "2026-12-10T07:56:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Elektronika BK emulator · RetroArch core",
@@ -6271,15 +6360,16 @@
         "binary": "retroarch/cores/bk_libretro_libnx.nro"
       }
     },
+
     "bluemsx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bluemsx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bluemsx_libretro_libnx.nro.zip",
-      "size": 8744642,
-      "sha256": "5ca45c71a2e3a5802c5a4a4ce97bcc525118ca78c317a712b0822e2d6c487dac",
-      "updated": "2026-12-09T08:39:28Z",
+      "size": 8755496,
+      "sha256": "828b69c38ca2bb0ba7867140f27d05c5e2e4f39d09ca2047f0c19004b2a92a07",
+      "updated": "2026-12-10T08:39:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "MSX / MSX2 / ColecoVision emulator · RetroArch core",
@@ -6329,15 +6419,16 @@
         "binary": "retroarch/cores/bluemsx_libretro_libnx.nro"
       }
     },
+
     "boom3": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^boom3_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/boom3_libretro_libnx.nro.zip",
-      "size": 11135067,
-      "sha256": "4f5a32d698807305719db7f891414405fc24ed983b01fde5a5a8a4dba792e646",
-      "updated": "2026-12-09T08:11:22Z",
+      "size": 11141733,
+      "sha256": "4eb6b10f4c3684d2f7603445734dc3330ce9a9b952de6f0894774ef7b55440ef",
+      "updated": "2026-12-10T08:15:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Doom 3 runtime · RetroArch core",
@@ -6387,6 +6478,7 @@
         "binary": "retroarch/cores/boom3_libretro_libnx.nro"
       }
     },
+
     "boom3_xp": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -6445,15 +6537,16 @@
         "binary": "retroarch/cores/boom3_xp_libretro_libnx.nro"
       }
     },
+
     "bsnes": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bsnes_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bsnes_libretro_libnx.nro.zip",
-      "size": 8800641,
-      "sha256": "4ce1be8517d76c0d5444554ec8f119ebba7950ca05f999f6b8544862d3d97650",
-      "updated": "2026-12-09T07:05:30Z",
+      "size": 8810204,
+      "sha256": "09bd5bbc38febf8e5e55e9955e47d3b53893164852702262a447f74fd274727c",
+      "updated": "2026-12-10T07:05:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "SNES / Super Famicom emulator · RetroArch core",
@@ -6503,15 +6596,16 @@
         "binary": "retroarch/cores/bsnes_libretro_libnx.nro"
       }
     },
+
     "bsnes_hd_beta": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^bsnes_hd_beta_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/bsnes_hd_beta_libretro_libnx.nro.zip",
-      "size": 8683999,
-      "sha256": "2ea9ae9b68898c0af151e9624a6302c363ea35096db6c5e0bad3d83e61cc4a4d",
-      "updated": "2026-12-09T07:11:30Z",
+      "size": 8688474,
+      "sha256": "aec1efd3b6a92815ffe09973afbcac95d1d25dcac5370c3b66d1ceeb00178f6e",
+      "updated": "2026-12-10T07:11:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "SNES / Super Famicom emulator · RetroArch core",
@@ -6561,15 +6655,16 @@
         "binary": "retroarch/cores/bsnes_hd_beta_libretro_libnx.nro"
       }
     },
+
     "cannonball": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^cannonball_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cannonball_libretro_libnx.nro.zip",
-      "size": 8245208,
-      "sha256": "f97cd07f60809ad8ebf0384988768f68191a113d617268227b90c5c22bd528ed",
-      "updated": "2026-12-09T08:38:08Z",
+      "size": 8256025,
+      "sha256": "d7df35d1fe6b51afccf5123f8c001ddc3fb49f4763f1b6519669d59d25b2a1ff",
+      "updated": "2026-12-10T08:37:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "OutRun runtime · RetroArch core",
@@ -6619,15 +6714,16 @@
         "binary": "retroarch/cores/cannonball_libretro_libnx.nro"
       }
     },
+
     "cap32": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^cap32_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cap32_libretro_libnx.nro.zip",
-      "size": 8455087,
-      "sha256": "5a9699a6bca0dba03cda21583bb1753681550814e3cda63d1c1f134164f57cff",
-      "updated": "2026-12-09T20:04:40Z",
+      "size": 8462569,
+      "sha256": "c9b8d6aaa170a781f87cbbc4490020715495a43d94e97ee1c72cdfcd1947c931",
+      "updated": "2026-12-10T09:01:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Amstrad CPC emulator · RetroArch core",
@@ -6677,15 +6773,16 @@
         "binary": "retroarch/cores/cap32_libretro_libnx.nro"
       }
     },
+
     "chailove": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^chailove_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/chailove_libretro_libnx.nro.zip",
-      "size": 9102905,
-      "sha256": "db8da42e00c83991db9e68353838346e6fa729661d882edfc0350119a5d8a34e",
-      "updated": "2026-12-09T08:10:54Z",
+      "size": 9110465,
+      "sha256": "e5ed8c81b8b75fcc98ef0b5345cfab121eb434457ed0f2810fb08267cc1dfed8",
+      "updated": "2026-12-10T08:17:46Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ChaiLove runtime · RetroArch core",
@@ -6735,15 +6832,16 @@
         "binary": "retroarch/cores/chailove_libretro_libnx.nro"
       }
     },
+
     "clownmdemu": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^clownmdemu_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/clownmdemu_libretro_libnx.nro.zip",
-      "size": 8330572,
-      "sha256": "1111439f3376ad3ef1b10be4c2e1c4b321476ec2162a211da4b40af97d3a9578",
-      "updated": "2026-12-09T06:33:20Z",
+      "size": 8336275,
+      "sha256": "a805a9968f6496a317285ea4652306842aa2e3d9a25d9981c867e09e7fe1608f",
+      "updated": "2026-12-10T06:21:00Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Mega Drive / Genesis emulator · RetroArch core",
@@ -6793,15 +6891,16 @@
         "binary": "retroarch/cores/clownmdemu_libretro_libnx.nro"
       }
     },
+
     "crocods": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^crocods_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/crocods_libretro_libnx.nro.zip",
-      "size": 8303970,
-      "sha256": "acefbfff8ee3458de95eb336193359fcada74b5d690fedf1f4f3a7f32b427299",
-      "updated": "2026-12-09T08:34:32Z",
+      "size": 8310389,
+      "sha256": "845ebc0317e2dcd7780c4c0da28c4de64be39865a9f1ec9dcf31ee832b1208c7",
+      "updated": "2026-12-10T08:34:34Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Amstrad CPC emulator · RetroArch core",
@@ -6851,15 +6950,16 @@
         "binary": "retroarch/cores/crocods_libretro_libnx.nro"
       }
     },
+
     "cubspielecom": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^cubspielecom_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/cubspielecom_libretro_libnx.nro.zip",
-      "size": 8142478,
-      "sha256": "7bcca428cb794136e9c8eaea18140d6c8ce5ea66eee667e9f77f2e5042e32d65",
-      "updated": "2026-12-09T05:11:20Z",
+      "size": 8147772,
+      "sha256": "16627bc3c992915f44527dd52d593ca362d1aa83f3eb228b7c36d0d669a0de6e",
+      "updated": "2026-12-10T05:11:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Tiger Game.com emulator · RetroArch core",
@@ -6909,15 +7009,16 @@
         "binary": "retroarch/cores/cubspielecom_libretro_libnx.nro"
       }
     },
+
     "desmume": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^desmume_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/desmume_libretro_libnx.nro.zip",
-      "size": 9061566,
-      "sha256": "10cdea6f83fa176c96567f621a9aad6a22538b03659bcf1920deae04b909827e",
-      "updated": "2026-12-09T08:07:42Z",
+      "size": 9065600,
+      "sha256": "48c5d6aabfc6034a78c9e68b5385ce557fa02a34a3974027b7c8fd060e6e7209",
+      "updated": "2026-12-10T08:10:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Nintendo DS emulator · RetroArch core",
@@ -6967,15 +7068,16 @@
         "binary": "retroarch/cores/desmume_libretro_libnx.nro"
       }
     },
+
     "dice": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dice_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dice_libretro_libnx.nro.zip",
-      "size": 8476913,
-      "sha256": "cc82372b94c5f8a0a28555dbd17a37f543d208e5d00c42d5e8334f0cf303545a",
-      "updated": "2026-12-09T06:26:30Z",
+      "size": 8490602,
+      "sha256": "4167d36a5322810b6e6dd384cb8c0296c42198f0eee0358523a87ba42789c065",
+      "updated": "2026-12-10T06:14:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Discrete logic arcade games arcade emulator · RetroArch core",
@@ -7025,15 +7127,16 @@
         "binary": "retroarch/cores/dice_libretro_libnx.nro"
       }
     },
+
     "dinothawr": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dinothawr_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dinothawr_libretro_libnx.nro.zip",
-      "size": 8129608,
-      "sha256": "ab3675a0f112f07629bc4f13c82adc5e3714d76de0adf171b8fa3f8961b53eaf",
-      "updated": "2026-12-09T08:28:48Z",
+      "size": 8135173,
+      "sha256": "1f74ba0fe5034bdc2f9b4c1034c0215e5d0ac4b73b775b851f7b5203c456b720",
+      "updated": "2026-12-10T08:29:46Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Dinothawr game · RetroArch core",
@@ -7083,6 +7186,7 @@
         "binary": "retroarch/cores/dinothawr_libretro_libnx.nro"
       }
     },
+
     "dosbox_core": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -7141,15 +7245,16 @@
         "binary": "retroarch/cores/dosbox_core_libretro_libnx.nro"
       }
     },
+
     "dosbox_pure": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dosbox_pure_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_pure_libretro_libnx.nro.zip",
-      "size": 9525832,
-      "sha256": "9d8aaf7c3a8d77f7932ff4a4632894c1d53d459c4a926e17c831f4ad699cf881",
-      "updated": "2026-12-09T07:16:20Z",
+      "size": 9538139,
+      "sha256": "1f2664fc1c75205e1902cc4cb85d6ff0d22569eb49071bdcb36a584474e6eefd",
+      "updated": "2026-12-10T07:16:48Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "MS-DOS emulator · RetroArch core",
@@ -7199,15 +7304,16 @@
         "binary": "retroarch/cores/dosbox_pure_libretro_libnx.nro"
       }
     },
+
     "dosbox_svn": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^dosbox_svn_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/dosbox_svn_libretro_libnx.nro.zip",
-      "size": 9302046,
-      "sha256": "7b6f423aa0d8bb882bcd4fc436a43d39bab820b790047c6c713b7db66cce19ad",
-      "updated": "2026-12-09T08:15:42Z",
+      "size": 9314952,
+      "sha256": "7e363b15cdbb466de7f086bff74d7c2a37163903e48932ba35235815f81a93ad",
+      "updated": "2026-12-10T08:14:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "MS-DOS emulator · RetroArch core",
@@ -7257,15 +7363,16 @@
         "binary": "retroarch/cores/dosbox_svn_libretro_libnx.nro"
       }
     },
+
     "DoubleCherryGB": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^DoubleCherryGB_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/DoubleCherryGB_libretro_libnx.nro.zip",
-      "size": 8468756,
-      "sha256": "1eaeef48d6780b5cbdc7c1a7e7f7cea9183ec467e86bc3a2f4165b96435feb93",
-      "updated": "2026-12-09T06:36:26Z",
+      "size": 8482641,
+      "sha256": "b3ef12ffa6ee88055bad3627abce0113c7dca471be2475f5a29ba762c6e565b1",
+      "updated": "2026-12-10T18:42:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game Boy / Game Boy Color emulator · RetroArch core",
@@ -7315,6 +7422,7 @@
         "binary": "retroarch/cores/DoubleCherryGB_libretro_libnx.nro"
       }
     },
+
     "easyrpg": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -7373,15 +7481,16 @@
         "binary": "retroarch/cores/easyrpg_libretro_libnx.nro"
       }
     },
+
     "ecwolf": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ecwolf_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ecwolf_libretro_libnx.nro.zip",
-      "size": 8806910,
-      "sha256": "a62aeac9165eb232ce807c4efe62f810a3b6d296a8e9dce7248c4fa46d74d489",
-      "updated": "2026-12-09T08:44:22Z",
+      "size": 8818554,
+      "sha256": "c167a8611cc233bc2d8e51121050c61a5308c9cc6605d4ecf3118cdd758fc737",
+      "updated": "2026-12-10T08:49:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Wolfenstein 3D / Spear of Destiny runtime · RetroArch core",
@@ -7431,6 +7540,7 @@
         "binary": "retroarch/cores/ecwolf_libretro_libnx.nro"
       }
     },
+
     "fbalpha": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -7489,15 +7599,16 @@
         "binary": "retroarch/cores/fbalpha_libretro_libnx.nro"
       }
     },
+
     "fbalpha2012": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_libretro_libnx.nro.zip",
-      "size": 11471791,
-      "sha256": "c92225e5ce729121ad4ec9bc3f32648feb506a3431138d4800bfd18d5363ea1c",
-      "updated": "2026-12-09T08:29:54Z",
+      "size": 11477128,
+      "sha256": "a95b6f1dce16eb1951a2adae7427ece0995e4319487dd0eda6f3eac302c4f642",
+      "updated": "2026-12-10T08:45:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "FinalBurn Alpha 2012 arcade emulator · RetroArch core",
@@ -7547,15 +7658,16 @@
         "binary": "retroarch/cores/fbalpha2012_libretro_libnx.nro"
       }
     },
+
     "fbalpha2012_cps1": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_cps1_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_cps1_libretro_libnx.nro.zip",
-      "size": 8428692,
-      "sha256": "75c1229745c08280d13021b255524caf34897d1832df7874967813645ed3440c",
-      "updated": "2026-12-09T08:21:48Z",
+      "size": 8435444,
+      "sha256": "b9ee24c7b83cb56f64d2306ab6d75e235419510f50a1c07fff5e20b9a7a4af27",
+      "updated": "2026-12-10T08:19:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Capcom CPS-1 arcade emulator · RetroArch core",
@@ -7605,15 +7717,16 @@
         "binary": "retroarch/cores/fbalpha2012_cps1_libretro_libnx.nro"
       }
     },
+
     "fbalpha2012_cps2": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_cps2_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_cps2_libretro_libnx.nro.zip",
-      "size": 8379827,
-      "sha256": "2d3a5cd6cadd9ede74d57fcdd9f7d19b9919fc52044d2db09ee6ef45a3a36909",
-      "updated": "2026-12-09T08:14:18Z",
+      "size": 8391235,
+      "sha256": "fff32d8d0a15a35e7281de4f3f9dbfd884eab884207caf76f4b8fbd981b84d74",
+      "updated": "2026-12-10T08:16:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Capcom CPS-2 arcade emulator · RetroArch core",
@@ -7663,15 +7776,16 @@
         "binary": "retroarch/cores/fbalpha2012_cps2_libretro_libnx.nro"
       }
     },
+
     "fbalpha2012_neogeo": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbalpha2012_neogeo_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbalpha2012_neogeo_libretro_libnx.nro.zip",
-      "size": 8485779,
-      "sha256": "636fdbadab76414d901b715eae1dfd0476a04d84ad6b50bc122486c7a949e6e9",
-      "updated": "2026-12-09T07:06:58Z",
+      "size": 8490609,
+      "sha256": "2a1bd304dbc9c806571229f19ae5575a81841e2e2352bd2aaf725b6f31793396",
+      "updated": "2026-12-10T07:05:50Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "SNK Neo Geo arcade emulator · RetroArch core",
@@ -7721,15 +7835,16 @@
         "binary": "retroarch/cores/fbalpha2012_neogeo_libretro_libnx.nro"
       }
     },
+
     "fbneo": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fbneo_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fbneo_libretro_libnx.nro.zip",
-      "size": 23489484,
-      "sha256": "5620f25747fa111c0d499c42ccdd81c2c4c222cc3f23d16ab36f6531459c83c0",
-      "updated": "2026-12-09T08:35:52Z",
+      "size": 23513017,
+      "sha256": "5a1ab79e9547fcfd3dff5a452e21571284a720f3fe34b3db8a3ba97839e9d698",
+      "updated": "2026-12-10T22:15:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "FinalBurn Neo arcade emulator · RetroArch core",
@@ -7779,15 +7894,16 @@
         "binary": "retroarch/cores/fbneo_libretro_libnx.nro"
       }
     },
+
     "FCEUMM": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fceumm_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fceumm_libretro_libnx.nro.zip",
-      "size": 8550184,
-      "sha256": "dfecca89bb3e07244453ead6d186991d637716746e0308524afdbbd27daf57bb",
-      "updated": "2026-12-09T06:35:22Z",
+      "size": 8551973,
+      "sha256": "ee7c84062cb78ce05c12d258d219baec0295aab1973a46a25c927bda64027493",
+      "updated": "2026-12-10T06:29:24Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/fceumm.png",
       "category": "retroarch_core",
       "description": {
@@ -7838,15 +7954,16 @@
         "binary": "retroarch/cores/fceumm_libretro_libnx.nro"
       }
     },
+
     "flycast": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^flycast_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/flycast_libretro_libnx.nro.zip",
-      "size": 11851027,
-      "sha256": "48e382a1afef00fd425fd832dfc2b148e687fd5772b08edf2f693f64e6c08144",
-      "updated": "2026-12-09T07:29:04Z",
+      "size": 11855833,
+      "sha256": "3407cdf849ba6d3a7a693beed4786f5b89767246f3990aa7b5c256318b00eb8d",
+      "updated": "2026-12-10T07:07:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Dreamcast / NAOMI / Atomiswave emulator · RetroArch core",
@@ -7896,15 +8013,16 @@
         "binary": "retroarch/cores/flycast_libretro_libnx.nro"
       }
     },
+
     "fmsx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fmsx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fmsx_libretro_libnx.nro.zip",
-      "size": 8187462,
-      "sha256": "056b0bd3e0eda2ec841142d4a6bc2f9bcfba4a137d8157255bd34139144070b9",
-      "updated": "2026-12-09T06:58:50Z",
+      "size": 8197455,
+      "sha256": "ef3fe26359b6199437b4150d8c87e4969dbfc1ddd42a854e250a3631eadbd653",
+      "updated": "2026-12-10T06:57:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "MSX / MSX2 emulator · RetroArch core",
@@ -7954,15 +8072,16 @@
         "binary": "retroarch/cores/fmsx_libretro_libnx.nro"
       }
     },
+
     "freechaf": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^freechaf_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/freechaf_libretro_libnx.nro.zip",
-      "size": 8115000,
-      "sha256": "48fa8cb725297dda4683c7b49abc823a554df0180c1ce8c53bd06112276e4926",
-      "updated": "2026-12-09T08:33:12Z",
+      "size": 8124806,
+      "sha256": "66b52f37029aed9abbe95e9bea5555ef8850f2b904a595f1d96e16d0e39eee0d",
+      "updated": "2026-12-10T08:33:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Fairchild Channel F emulator · RetroArch core",
@@ -8012,15 +8131,16 @@
         "binary": "retroarch/cores/freechaf_libretro_libnx.nro"
       }
     },
+
     "freeintv": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^freeintv_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/freeintv_libretro_libnx.nro.zip",
-      "size": 8575452,
-      "sha256": "79141535f44056175a353a977e196a6b9c2f86a60e0501ef857421a02d97e334",
-      "updated": "2026-12-09T08:31:32Z",
+      "size": 8579528,
+      "sha256": "be7153201e4eabe5c13b15bb5252ba3ce274cf5fad9b677dcd3ce648bfac0518",
+      "updated": "2026-12-10T08:32:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Mattel Intellivision emulator · RetroArch core",
@@ -8070,15 +8190,16 @@
         "binary": "retroarch/cores/freeintv_libretro_libnx.nro"
       }
     },
+
     "frodo": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^frodo_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/frodo_libretro_libnx.nro.zip",
-      "size": 8234082,
-      "sha256": "ca140810169d4468dadd8034c2608b6c328b0973e9c7a299edbad8fd6781a472",
-      "updated": "2026-12-09T08:04:20Z",
+      "size": 8244960,
+      "sha256": "48cf35e2a9f7d7fea8dd9c137234fe672bec6efa499b95e5c8574c3999355c3c",
+      "updated": "2026-12-10T08:07:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore 64 emulator · RetroArch core",
@@ -8128,15 +8249,16 @@
         "binary": "retroarch/cores/frodo_libretro_libnx.nro"
       }
     },
+
     "fuse": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^fuse_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/fuse_libretro_libnx.nro.zip",
-      "size": 8633371,
-      "sha256": "c89e7e942294467e1a5f2ee76d6b399cea400a259351b41d1daac8b4bbc3ee13",
-      "updated": "2026-12-09T07:30:56Z",
+      "size": 8642268,
+      "sha256": "638a51952723260211d8f4defbfe8ff0d331e1e17c385e84f6489f8258aafd3c",
+      "updated": "2026-12-10T07:31:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ZX Spectrum emulator · RetroArch core",
@@ -8186,15 +8308,16 @@
         "binary": "retroarch/cores/fuse_libretro_libnx.nro"
       }
     },
+
     "gam4980": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gam4980_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gam4980_libretro_libnx.nro.zip",
-      "size": 8111953,
-      "sha256": "c3b39e7d4d80dc0e0c5f07e3ed199455633f5718c4b6f72453853f0d00dcc23b",
-      "updated": "2026-12-09T06:20:58Z",
+      "size": 8121684,
+      "sha256": "8d717c1014d1b0c44467c2c3d2fb8c3640cbffe92eec963b9a4c34006461106e",
+      "updated": "2026-12-10T06:05:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "BBK Longman A4980 / 4988 / 5980 emulator · RetroArch core",
@@ -8244,15 +8367,16 @@
         "binary": "retroarch/cores/gam4980_libretro_libnx.nro"
       }
     },
+
     "Gambatte": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gambatte_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gambatte_libretro_libnx.nro.zip",
-      "size": 8367384,
-      "sha256": "d65cf6e6eb8e98d82082b9bd70db18c48e17b1d85237267c7899db98514f76a7",
-      "updated": "2026-12-09T08:59:20Z",
+      "size": 8369969,
+      "sha256": "89c713f925065df05035a393cc66c1a3262be3195eba62eb4c41fad043e8e441",
+      "updated": "2026-12-10T09:01:36Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gambatte.png",
       "category": "retroarch_core",
       "description": {
@@ -8303,15 +8427,16 @@
         "binary": "retroarch/cores/gambatte_libretro_libnx.nro"
       }
     },
+
     "gametank": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gametank_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gametank_libretro_libnx.nro.zip",
-      "size": 8120445,
-      "sha256": "6c0a765aa8d5f2e0382091a4a632bcae8504ca924117957fe4a4d52a6ca862c6",
-      "updated": "2026-12-09T05:09:10Z",
+      "size": 8125412,
+      "sha256": "e9b50099ab91d810ca72e5466e45ff6340e964a5bcd997b8507b20bcd539e5f0",
+      "updated": "2026-12-10T05:09:14Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "GameTank emulator · RetroArch core",
@@ -8361,15 +8486,16 @@
         "binary": "retroarch/cores/gametank_libretro_libnx.nro"
       }
     },
+
     "Gearboy": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearboy_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearboy_libretro_libnx.nro.zip",
-      "size": 8423231,
-      "sha256": "02ae8fc36e854d563e9841b6f1b1d7fcfafd868fe7874810f2168c044dbe1b80",
-      "updated": "2026-12-09T07:23:22Z",
+      "size": 8429593,
+      "sha256": "40d6acde33e2e5408c2034ada712159379c9002636e833480c9e1405d8779dd7",
+      "updated": "2026-12-10T07:26:18Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/gearboy.png",
       "category": "retroarch_core",
       "description": {
@@ -8420,15 +8546,16 @@
         "binary": "retroarch/cores/gearboy_libretro_libnx.nro"
       }
     },
+
     "gearcoleco": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearcoleco_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearcoleco_libretro_libnx.nro.zip",
-      "size": 8440886,
-      "sha256": "ad267d41380df6c5964e82508b75f3063a71f3dc362a96e5a7cc0712175f1ec7",
-      "updated": "2026-12-09T07:01:16Z",
+      "size": 8447983,
+      "sha256": "fa082a093d3cd7bc1391cf5292e7f2d2efbf7dbe1dad45b9d77bee7dce77df2d",
+      "updated": "2026-12-10T07:01:40Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ColecoVision emulator · RetroArch core",
@@ -8478,15 +8605,16 @@
         "binary": "retroarch/cores/gearcoleco_libretro_libnx.nro"
       }
     },
+
     "geargrafx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^geargrafx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/geargrafx_libretro_libnx.nro.zip",
-      "size": 9117522,
-      "sha256": "8b6e574cc8f04eb5b7d89358510b54f1887a64a22a2ad0cd49ff9f3af1f24903",
-      "updated": "2026-12-09T06:43:28Z",
+      "size": 9123593,
+      "sha256": "c2a4f64f7b9e38392e48717d78d295421feb97ecf36a65e04157ba10147a2d10",
+      "updated": "2026-12-10T06:31:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PC Engine / TurboGrafx-16 emulator · RetroArch core",
@@ -8536,15 +8664,16 @@
         "binary": "retroarch/cores/geargrafx_libretro_libnx.nro"
       }
     },
+
     "gearlynx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearlynx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearlynx_libretro_libnx.nro.zip",
-      "size": 8507178,
-      "sha256": "85efbc84bd5df13f02a48535dde28d7e74a2a93923d7fa82c60d84fc7c4d55ba",
-      "updated": "2026-12-09T06:25:16Z",
+      "size": 8510843,
+      "sha256": "e51ef7ceb15bd6a5463fb25a68a80d4a5e72d68034a00239f1b2a0230c9ef3cc",
+      "updated": "2026-12-10T06:10:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari Lynx emulator · RetroArch core",
@@ -8594,15 +8723,16 @@
         "binary": "retroarch/cores/gearlynx_libretro_libnx.nro"
       }
     },
+
     "gearsystem": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gearsystem_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gearsystem_libretro_libnx.nro.zip",
-      "size": 8414789,
-      "sha256": "45b6d82ab7207121201ef010e718ce41a55bbfbffe715c4dfbea0ff25d2a2893",
-      "updated": "2026-12-09T07:19:32Z",
+      "size": 8426736,
+      "sha256": "824439d3f5e9c6b99324fd867653419ad85710227e8ed6b9bb4bdf75454d7061",
+      "updated": "2026-12-10T21:20:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Master System / Game Gear / SG-1000 emulator · RetroArch core",
@@ -8652,15 +8782,16 @@
         "binary": "retroarch/cores/gearsystem_libretro_libnx.nro"
       }
     },
+
     "geartowns": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^geartowns_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/geartowns_libretro_libnx.nro.zip",
-      "size": 9537422,
-      "sha256": "01453127a0751233ed8d2e08febf458cfa09315069266c8d82c2a7ca625416b2",
-      "updated": "2026-12-09T05:45:14Z",
+      "size": 9544654,
+      "sha256": "d8e2b07dbd4d37a161eab74a606d9435cb128f378822b18bdb0c977c2833a8b6",
+      "updated": "2026-12-10T21:13:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Fujitsu FM Towns emulator · RetroArch core",
@@ -8710,15 +8841,16 @@
         "binary": "retroarch/cores/geartowns_libretro_libnx.nro"
       }
     },
+
     "Genesis Plus GX": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^genesis_plus_gx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/genesis_plus_gx_libretro_libnx.nro.zip",
-      "size": 8869562,
-      "sha256": "9e7ca939d56dd00053cc92f6f3cc04b31c192ec260272bf6cd107d2087fccb76",
-      "updated": "2026-12-09T09:02:56Z",
+      "size": 8878556,
+      "sha256": "d68b0f689026d7312bf1f2c2cb6754615b913ff412c4cc631d56fb3f2bfffc6c",
+      "updated": "2026-12-10T09:03:02Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/genesisgx.png",
       "category": "retroarch_core",
       "description": {
@@ -8769,15 +8901,16 @@
         "binary": "retroarch/cores/genesis_plus_gx_libretro_libnx.nro"
       }
     },
+
     "genesis_plus_gx_wide": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^genesis_plus_gx_wide_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/genesis_plus_gx_wide_libretro_libnx.nro.zip",
-      "size": 8754289,
-      "sha256": "da774ea2ca00bad365e2a502457ff8952dc45fe46d560a27ca0b89122c0d8296",
-      "updated": "2026-12-09T07:14:28Z",
+      "size": 8765099,
+      "sha256": "2a63a1c37588ebfd289039d96bcbb18a002241f7e3d07ce4d54f9a8e34b675e3",
+      "updated": "2026-12-10T07:16:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Mega Drive / Genesis emulator · RetroArch core",
@@ -8827,15 +8960,16 @@
         "binary": "retroarch/cores/genesis_plus_gx_wide_libretro_libnx.nro"
       }
     },
+
     "gme": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gme_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gme_libretro_libnx.nro.zip",
-      "size": 8265386,
-      "sha256": "90f0f9b1c71448688913f9168a719659576a153c0e645810b31657e51adde34c",
-      "updated": "2026-12-09T08:20:46Z",
+      "size": 8270812,
+      "sha256": "5359dca3957ac8fa2d7d5b4d36fe58f48bf43ed6b4c8e433465e50a088793ed6",
+      "updated": "2026-12-10T08:22:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NSF / SPC / GBS media player · RetroArch core",
@@ -8885,15 +9019,16 @@
         "binary": "retroarch/cores/gme_libretro_libnx.nro"
       }
     },
+
     "gong": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gong_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gong_libretro_libnx.nro.zip",
-      "size": 8099660,
-      "sha256": "445af9d6e8b976b53fb4ef53d4bb13a7825d048969ed522c67844b8da8bf686d",
-      "updated": "2026-12-09T07:02:02Z",
+      "size": 8104424,
+      "sha256": "2c01caea04cb66e980ea3461d24737f6e07dd9996180a49b58ee5b97cb60637c",
+      "updated": "2026-12-10T07:02:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Gong (Pong) game · RetroArch core",
@@ -8943,15 +9078,16 @@
         "binary": "retroarch/cores/gong_libretro_libnx.nro"
       }
     },
+
     "gpsp": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gpsp_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gpsp_libretro_libnx.nro.zip",
-      "size": 8328152,
-      "sha256": "bb89c359fa6cdc856c51f2efdb65e3ba838732eb32557bb747ce8842ece7d834",
-      "updated": "2026-12-09T08:40:46Z",
+      "size": 8339453,
+      "sha256": "c7102153749ba2b0047ecbf575dff926c9b5b522adf3f31c7cd84d66afba8391",
+      "updated": "2026-12-10T08:46:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game Boy Advance emulator · RetroArch core",
@@ -9001,15 +9137,16 @@
         "binary": "retroarch/cores/gpsp_libretro_libnx.nro"
       }
     },
+
     "gw": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^gw_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/gw_libretro_libnx.nro.zip",
-      "size": 8256320,
-      "sha256": "d01082a42587a09763f5b7909d390669b068d83c602b13f8faf0b4cbc8af2457",
-      "updated": "2026-12-09T07:19:52Z",
+      "size": 8261819,
+      "sha256": "009f9dba07abeb49b0883674722439dca38be12076324912fda6af5853047aa1",
+      "updated": "2026-12-10T07:27:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game & Watch emulator · RetroArch core",
@@ -9059,15 +9196,16 @@
         "binary": "retroarch/cores/gw_libretro_libnx.nro"
       }
     },
+
     "handy": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^handy_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/handy_libretro_libnx.nro.zip",
-      "size": 8169931,
-      "sha256": "e275f994abb946a243916ad27234c6fa80850a9ef6188a74f9d064ca05fe8f34",
-      "updated": "2026-12-09T08:20:38Z",
+      "size": 8175358,
+      "sha256": "14ea3ebe9b52ee91eb4a33a0b42280dff50982dbfe01cbf7d7731174f25c0b34",
+      "updated": "2026-12-10T08:22:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari Lynx emulator · RetroArch core",
@@ -9117,15 +9255,16 @@
         "binary": "retroarch/cores/handy_libretro_libnx.nro"
       }
     },
+
     "hatari": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^hatari_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hatari_libretro_libnx.nro.zip",
-      "size": 11835853,
-      "sha256": "74bdb0d0d71cf9012ff271ca9f39076a3d997cc1a80e318918b30e5593dafaa0",
-      "updated": "2026-12-09T08:40:10Z",
+      "size": 11846227,
+      "sha256": "22fd41d865d0a4e30ae6783a3a0580c94ba12a13f235eb6fa1388e087aa1e28f",
+      "updated": "2026-12-10T08:48:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari ST emulator · RetroArch core",
@@ -9175,15 +9314,16 @@
         "binary": "retroarch/cores/hatari_libretro_libnx.nro"
       }
     },
+
     "hatarib": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^hatarib_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/hatarib_libretro_libnx.nro.zip",
-      "size": 12539053,
-      "sha256": "b86ec4685d49faead7c2982d8dfdb48e4a481876325f15aadc6e80f865120a61",
-      "updated": "2026-12-09T06:51:18Z",
+      "size": 12547585,
+      "sha256": "91f3e4058b179753fa6c18e4edf30a08e48a8b97ca13d266aa2165639d0c0046",
+      "updated": "2026-12-10T06:59:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari ST emulator · RetroArch core",
@@ -9233,15 +9373,16 @@
         "binary": "retroarch/cores/hatarib_libretro_libnx.nro"
       }
     },
+
     "jaxe": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^jaxe_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/jaxe_libretro_libnx.nro.zip",
-      "size": 8102716,
-      "sha256": "773db8d944bc2daefee38de9f7b05d9fd94a327c99750f6ee0a487ee0258780b",
-      "updated": "2026-12-09T06:57:26Z",
+      "size": 8112384,
+      "sha256": "7cc432b94e117abefb611abda009408e7aeaca409600a4bae61030737be55c43",
+      "updated": "2026-12-10T06:53:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "CHIP-8 / S-CHIP / XO-CHIP emulator · RetroArch core",
@@ -9291,15 +9432,16 @@
         "binary": "retroarch/cores/jaxe_libretro_libnx.nro"
       }
     },
+
     "jumpnbump": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^jumpnbump_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/jumpnbump_libretro_libnx.nro.zip",
-      "size": 8138728,
-      "sha256": "270b249174bec05102edaad07eff03d9b169cdbb593bb9067b15dc68c017732b",
-      "updated": "2026-12-09T06:52:28Z",
+      "size": 8144604,
+      "sha256": "0417db40a203c2219cca87f644544433ffaa27c4428d89e041360a0ec5525bee",
+      "updated": "2026-12-10T06:46:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Jump 'n Bump game · RetroArch core",
@@ -9349,15 +9491,16 @@
         "binary": "retroarch/cores/jumpnbump_libretro_libnx.nro"
       }
     },
+
     "lowresnx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^lowresnx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/lowresnx_libretro_libnx.nro.zip",
-      "size": 8151137,
-      "sha256": "ff7f29cd6391897ac8c4e409fba50e6cc91b89a9b7093709117c9d9392b1ce87",
-      "updated": "2026-12-09T07:11:38Z",
+      "size": 8158191,
+      "sha256": "0f6254b4e489342c890c08aa691913dbf6740512cc8eb943620f61f3137277a1",
+      "updated": "2026-12-10T07:11:00Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "LowRes NX runtime · RetroArch core",
@@ -9407,15 +9550,16 @@
         "binary": "retroarch/cores/lowresnx_libretro_libnx.nro"
       }
     },
+
     "lutro": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^lutro_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/lutro_libretro_libnx.nro.zip",
-      "size": 8446416,
-      "sha256": "a5e33d880280cd74ac7d9626cf0afda3681d9be325ca35b5e1692b811fa1a8d1",
-      "updated": "2026-12-09T07:07:52Z",
+      "size": 8458171,
+      "sha256": "31c4e49b60a42eee249d5eafb6424333ba085c8ee057f0ad3071e02de0ba6e2e",
+      "updated": "2026-12-10T07:08:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Lutro (Lua) runtime · RetroArch core",
@@ -9465,15 +9609,16 @@
         "binary": "retroarch/cores/lutro_libretro_libnx.nro"
       }
     },
+
     "MAME": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_libretro_libnx.nro.zip",
-      "size": 14482659,
-      "sha256": "684042bd720dd86fd220bf0fc674988dc7043c9ac9a0f42744bc0fad0a55a867",
-      "updated": "2026-12-09T09:23:16Z",
+      "size": 14492786,
+      "sha256": "cf90f22b8fe32c2c19d28cb1779715f4fa9434daf18d2dffe87d9ff9a4189f53",
+      "updated": "2026-12-10T09:23:20Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2003.png",
       "category": "retroarch_core",
       "description": {
@@ -9524,15 +9669,16 @@
         "binary": "retroarch/cores/mame2003_libretro_libnx.nro"
       }
     },
+
     "MAME 2000": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2000_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2000_libretro_libnx.nro.zip",
-      "size": 10633678,
-      "sha256": "0c20f20ba2ac53c980a4094f1ff9b358cf6ab2f8204cc4bfb8db5c8df5cb5294",
-      "updated": "2026-12-09T08:37:50Z",
+      "size": 10644212,
+      "sha256": "f7bdd944b0710c8c5c4c0b38155af8c72c820aa97d74530b83cdaa5d2b57005c",
+      "updated": "2026-12-10T08:32:04Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/mame2000.png",
       "category": "retroarch_core",
       "description": {
@@ -9583,15 +9729,16 @@
         "binary": "retroarch/cores/mame2000_libretro_libnx.nro"
       }
     },
+
     "mame2003_midway": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_midway_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_midway_libretro_libnx.nro.zip",
-      "size": 8715227,
-      "sha256": "83fb5dd6cf85615a6c465741e12b31fa4efed29c3d04c73117b343011fddfcf6",
-      "updated": "2026-12-09T07:54:22Z",
+      "size": 8720164,
+      "sha256": "d267fbcd33be3056eaf1c78e56707c0492b6caf6abbc64c5c9699fa52fec3913",
+      "updated": "2026-12-10T07:56:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Midway arcade games arcade emulator · RetroArch core",
@@ -9641,15 +9788,16 @@
         "binary": "retroarch/cores/mame2003_midway_libretro_libnx.nro"
       }
     },
+
     "mame2003_plus": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mame2003_plus_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mame2003_plus_libretro_libnx.nro.zip",
-      "size": 16102114,
-      "sha256": "a04245dcc63d096722374a41807c2b03720b16df097df4564effc1c045c58702",
-      "updated": "2026-12-09T22:43:12Z",
+      "size": 16105033,
+      "sha256": "a0694fe6887f3493c5f7dafb379f83ff1921458a506ca39fbcbb51bd93bd9563",
+      "updated": "2026-12-10T09:48:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "MAME 2003-Plus arcade emulator · RetroArch core",
@@ -9699,15 +9847,16 @@
         "binary": "retroarch/cores/mame2003_plus_libretro_libnx.nro"
       }
     },
+
     "mednafen_lynx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_lynx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_lynx_libretro_libnx.nro.zip",
-      "size": 8165724,
-      "sha256": "60dcf604576ee5d0fcc99c3e87b580e042c9e4c1fa5c9dfd30401db859b827a5",
-      "updated": "2026-12-09T08:09:56Z",
+      "size": 8173603,
+      "sha256": "4aa2ce8c47751dfbff2a89a0b35c29df8a5563bf651a0e673178176560a44708",
+      "updated": "2026-12-10T08:12:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari Lynx emulator · RetroArch core",
@@ -9757,15 +9906,16 @@
         "binary": "retroarch/cores/mednafen_lynx_libretro_libnx.nro"
       }
     },
+
     "mednafen_ngp": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_ngp_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_ngp_libretro_libnx.nro.zip",
-      "size": 8166702,
-      "sha256": "d84a75a549ab06a3306d972036745566cd652989e54fd67da9d264c57e23fe7c",
-      "updated": "2026-12-09T09:10:58Z",
+      "size": 8179630,
+      "sha256": "03c6ed3b533fdf1593ecfcb8989a264bccc47c897e4edf786eacac5eba21e5a6",
+      "updated": "2026-12-10T09:17:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Neo Geo Pocket / Color emulator · RetroArch core",
@@ -9815,15 +9965,16 @@
         "binary": "retroarch/cores/mednafen_ngp_libretro_libnx.nro"
       }
     },
+
     "mednafen_pce": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_pce_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pce_libretro_libnx.nro.zip",
-      "size": 8589870,
-      "sha256": "8a24a431eabf197b677d30b4e7651c59970fa55624e460b8c4a088e318e82258",
-      "updated": "2026-12-09T06:25:30Z",
+      "size": 8598324,
+      "sha256": "f188a1965df34020ad5fa3aa1d558ae10aac4962fd1836d7d6fd5c4598a3d4ba",
+      "updated": "2026-12-10T06:13:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PC Engine / TurboGrafx-16 / SuperGrafx emulator · RetroArch core",
@@ -9873,15 +10024,16 @@
         "binary": "retroarch/cores/mednafen_pce_libretro_libnx.nro"
       }
     },
+
     "mednafen_pce_fast": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_pce_fast_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pce_fast_libretro_libnx.nro.zip",
-      "size": 8528549,
-      "sha256": "42c297567eec0cc4bae6e61b3a0f518ce89b43ba6465257da94cd5c756fea417",
-      "updated": "2026-12-09T09:13:12Z",
+      "size": 8541385,
+      "sha256": "81add7db5f6e49b3b549ac3812cab6d2dea6b558ecc090b47720521ec51b952c",
+      "updated": "2026-12-10T09:19:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PC Engine / TurboGrafx-16 emulator · RetroArch core",
@@ -9931,15 +10083,16 @@
         "binary": "retroarch/cores/mednafen_pce_fast_libretro_libnx.nro"
       }
     },
+
     "mednafen_pcfx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_pcfx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_pcfx_libretro_libnx.nro.zip",
-      "size": 8391273,
-      "sha256": "5d44874ec57498ff795fb733e039e77b327ced07a7f5a0080709e7115fbb1183",
-      "updated": "2026-12-09T06:48:12Z",
+      "size": 8399521,
+      "sha256": "b041431e2fd78c66d297ee5e53bcb30d3fbf2805be9031c011dfe67d0b991100",
+      "updated": "2026-12-10T06:43:00Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NEC PC-FX emulator · RetroArch core",
@@ -9989,15 +10142,16 @@
         "binary": "retroarch/cores/mednafen_pcfx_libretro_libnx.nro"
       }
     },
+
     "mednafen_supafaust": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_supafaust_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_supafaust_libretro_libnx.nro.zip",
-      "size": 8655218,
-      "sha256": "d0345d796162dfd9160dc0e2b8772f6a9202f31fad4414a080961e021f63a7e5",
-      "updated": "2026-12-09T09:01:58Z",
+      "size": 8663510,
+      "sha256": "31c10ae2140765ecf19de6ee66a27460ea1a46d61e79ca3a987ba3d6419c1d2a",
+      "updated": "2026-12-10T09:05:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "SNES / Super Famicom emulator · RetroArch core",
@@ -10047,15 +10201,16 @@
         "binary": "retroarch/cores/mednafen_supafaust_libretro_libnx.nro"
       }
     },
+
     "mednafen_supergrafx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_supergrafx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_supergrafx_libretro_libnx.nro.zip",
-      "size": 8368598,
-      "sha256": "a26b17c8d2183eb79abf2c6974957b2a8768eb31ce48abc9f2b8aced1d67bf77",
-      "updated": "2026-12-09T09:03:14Z",
+      "size": 8376758,
+      "sha256": "6a63d8e3523d2c6f69081eb7ae4466ca422c5089f43cbdb9762a03964305c6b8",
+      "updated": "2026-12-10T09:06:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PC Engine / SuperGrafx emulator · RetroArch core",
@@ -10105,15 +10260,16 @@
         "binary": "retroarch/cores/mednafen_supergrafx_libretro_libnx.nro"
       }
     },
+
     "mednafen_vb": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_vb_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_vb_libretro_libnx.nro.zip",
-      "size": 8162772,
-      "sha256": "3f27b5c1ddbac788a94698ab0c13f4e6836897e6da1200fe3d5d92f8cd469d00",
-      "updated": "2026-12-09T09:08:06Z",
+      "size": 8169790,
+      "sha256": "0f52e730ffdf49d632e79b756dda76996dd9dd3a1abaede22c70c2b46ae4eb94",
+      "updated": "2026-12-10T09:11:50Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Nintendo Virtual Boy emulator · RetroArch core",
@@ -10163,15 +10319,16 @@
         "binary": "retroarch/cores/mednafen_vb_libretro_libnx.nro"
       }
     },
+
     "mednafen_wswan": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mednafen_wswan_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mednafen_wswan_libretro_libnx.nro.zip",
-      "size": 8218573,
-      "sha256": "e8cb5b8d58d2bea92335a272899d09afd16d1e501f26dda46b6ea6bf33d8f4e7",
-      "updated": "2026-12-09T09:11:10Z",
+      "size": 8222347,
+      "sha256": "4345e0391bb585bc950a4b55a7a6de6b60d71fa2be15a28697243faaddb6cf8b",
+      "updated": "2026-12-10T09:16:32Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "WonderSwan / WonderSwan Color emulator · RetroArch core",
@@ -10221,15 +10378,16 @@
         "binary": "retroarch/cores/mednafen_wswan_libretro_libnx.nro"
       }
     },
+
     "melonds": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^melonds_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/melonds_libretro_libnx.nro.zip",
-      "size": 8682106,
-      "sha256": "8c97b122d0b156eaea5b421a277fc80a19f69ba05c18c555a15d0cd25a4070a0",
-      "updated": "2026-12-09T09:12:52Z",
+      "size": 8686208,
+      "sha256": "1ba816c50dce0af38c4ef3a264fb02428797dcf19b5d554e80c8de1b1124f9d9",
+      "updated": "2026-12-10T09:17:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Nintendo DS emulator · RetroArch core",
@@ -10279,15 +10437,16 @@
         "binary": "retroarch/cores/melonds_libretro_libnx.nro"
       }
     },
+
     "mesen": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesen_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen_libretro_libnx.nro.zip",
-      "size": 9194864,
-      "sha256": "17a62fb9246eef446de0809488a4ba64898d3f088e0f965f3c073f82ae3aa508",
-      "updated": "2026-12-09T09:03:02Z",
+      "size": 9209525,
+      "sha256": "dc67b1b4cf37b3a0987fca68390ed1b2ff3da437ca303544fb612538fa3a6e09",
+      "updated": "2026-12-10T09:17:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NES / Famicom emulator · RetroArch core",
@@ -10337,15 +10496,16 @@
         "binary": "retroarch/cores/mesen_libretro_libnx.nro"
       }
     },
+
     "mesen-s": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesen\\-s_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen-s_libretro_libnx.nro.zip",
-      "size": 8974095,
-      "sha256": "61389114c3b582a5b08aa55314c9a389b7ead23847f0e0dab0588b3cd61a16d9",
-      "updated": "2026-12-09T08:59:54Z",
+      "size": 8984434,
+      "sha256": "15de00a71cf175231643216ef480a8a8036c69688b68896ab731ae44b84abdbd",
+      "updated": "2026-12-10T09:08:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "SNES / Super Famicom / Game Boy / Game Boy Color emulator · RetroArch core",
@@ -10395,15 +10555,16 @@
         "binary": "retroarch/cores/mesen-s_libretro_libnx.nro"
       }
     },
+
     "mesen2": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mesen2_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mesen2_libretro_libnx.nro.zip",
-      "size": 11577449,
-      "sha256": "f3435f2b98df81c6d5369610399d3343c34690329f9ff0fdf917d231760b4fac",
-      "updated": "2026-12-09T06:02:42Z",
+      "size": 11593292,
+      "sha256": "b66eded31dd226e40915dc2dc8c5338c3da65dda5c809dab99119c6e40d96b1b",
+      "updated": "2026-12-10T05:56:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Multi-system emulator · RetroArch core",
@@ -10453,6 +10614,7 @@
         "binary": "retroarch/cores/mesen2_libretro_libnx.nro"
       }
     },
+
     "mesens": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -10511,15 +10673,16 @@
         "binary": "retroarch/cores/mesens_libretro_libnx.nro"
       }
     },
+
     "mgba": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mgba_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mgba_libretro_libnx.nro.zip",
-      "size": 8505129,
-      "sha256": "03146f9418bdb15dd00e569de181c79490b8710014785c3d2eb0f92570b4fd6f",
-      "updated": "2026-12-09T07:50:46Z",
+      "size": 8510423,
+      "sha256": "7c1f37caa0c42e4d0e065f2ea5389f963d2009b499b38ef8663a6e7c4aac3a78",
+      "updated": "2026-12-10T07:49:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game Boy Advance / Game Boy / Game Boy Color emulator · RetroArch core",
@@ -10569,15 +10732,16 @@
         "binary": "retroarch/cores/mgba_libretro_libnx.nro"
       }
     },
+
     "minivmac": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^minivmac_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/minivmac_libretro_libnx.nro.zip",
-      "size": 8275411,
-      "sha256": "2e0f3a4ccb1a8bb1ce3d9d1fe904bb6e95a3d8bc07371c5251ee9d4f76e5048c",
-      "updated": "2026-12-09T08:09:28Z",
+      "size": 8289231,
+      "sha256": "815e60f6485a58c0943892054522465694bf4ad87610f25a3e045b1992f0ffa5",
+      "updated": "2026-12-10T08:09:34Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Apple Macintosh II emulator · RetroArch core",
@@ -10627,15 +10791,16 @@
         "binary": "retroarch/cores/minivmac_libretro_libnx.nro"
       }
     },
+
     "mojozork": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mojozork_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mojozork_libretro_libnx.nro.zip",
-      "size": 8125731,
-      "sha256": "8e79e06377ccd2c03ff3fa71ebc193a6e1c3ba22925c75a1f484cef6533cdf7f",
-      "updated": "2026-12-09T06:44:16Z",
+      "size": 8133643,
+      "sha256": "8604ecfc889207af3902d0f84a29da049105b806499667d146081f429240fc16",
+      "updated": "2026-12-10T06:40:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Infocom Z-Machine runtime · RetroArch core",
@@ -10685,15 +10850,16 @@
         "binary": "retroarch/cores/mojozork_libretro_libnx.nro"
       }
     },
+
     "mrboom": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mrboom_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mrboom_libretro_libnx.nro.zip",
-      "size": 11520249,
-      "sha256": "e28522b617dc7de23f1faa7134cd7bd22a0108ba4b1a91d9cb94ac9c629d3b07",
-      "updated": "2026-12-09T08:41:10Z",
+      "size": 11529351,
+      "sha256": "61aa628e91169ac203c976eb329fde1df706712414e06c608412128e3397aad3",
+      "updated": "2026-12-10T08:39:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Mr.Boom game · RetroArch core",
@@ -10743,15 +10909,16 @@
         "binary": "retroarch/cores/mrboom_libretro_libnx.nro"
       }
     },
+
     "mu": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mu_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mu_libretro_libnx.nro.zip",
-      "size": 8218514,
-      "sha256": "73fa8e9e7b786c1d342c7b2bbb0149f371208507d7dd7233481c0dc3cecc450b",
-      "updated": "2026-12-09T07:30:26Z",
+      "size": 8230990,
+      "sha256": "90f215e9b592f33b805ebffdb8e3e27828c12b62b54c8bb1886cc85ba8591deb",
+      "updated": "2026-12-10T07:41:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Palm OS (Palm m515) emulator · RetroArch core",
@@ -10801,15 +10968,16 @@
         "binary": "retroarch/cores/mu_libretro_libnx.nro"
       }
     },
+
     "mupen64plus_next": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^mupen64plus_next_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/mupen64plus_next_libretro_libnx.nro.zip",
-      "size": 10041368,
-      "sha256": "f9b2eb802efb8b31425454aa0d30130761097d9a2a97ecf3c4aaf2a1a9648761",
-      "updated": "2026-12-09T09:27:24Z",
+      "size": 10049980,
+      "sha256": "2ab3d52341bb690e585ef54d6f2100935be2fafef5ad1aab8dbc6521b48769f7",
+      "updated": "2026-12-10T09:33:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Nintendo 64 emulator · RetroArch core",
@@ -10859,15 +11027,16 @@
         "binary": "retroarch/cores/mupen64plus_next_libretro_libnx.nro"
       }
     },
+
     "neocd": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^neocd_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/neocd_libretro_libnx.nro.zip",
-      "size": 8537786,
-      "sha256": "22a51c8449f76af8369ea9036a55a44de4b3b021f43fdc017e0591b45f382769",
-      "updated": "2026-12-09T08:58:58Z",
+      "size": 8546736,
+      "sha256": "cc4cabee906fbfc7dd4b5bb1d9f877b4efac567daa0687e4ba51d1df7338581b",
+      "updated": "2026-12-10T09:04:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Neo Geo CD emulator · RetroArch core",
@@ -10917,15 +11086,16 @@
         "binary": "retroarch/cores/neocd_libretro_libnx.nro"
       }
     },
+
     "nestopia": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^nestopia_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nestopia_libretro_libnx.nro.zip",
-      "size": 8873869,
-      "sha256": "33b61c91fa74f1da5f8136b64bd7f9cbf828db666012713db141098b64a66394",
-      "updated": "2026-12-09T18:58:12Z",
+      "size": 8878006,
+      "sha256": "b4df9b7c6a63572f87b9bf6863d98f70a42d33868f069e7dc2229d173b8e9542",
+      "updated": "2026-12-10T08:47:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NES / Famicom emulator · RetroArch core",
@@ -10975,15 +11145,16 @@
         "binary": "retroarch/cores/nestopia_libretro_libnx.nro"
       }
     },
+
     "np2kai": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^np2kai_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/np2kai_libretro_libnx.nro.zip",
-      "size": 8681927,
-      "sha256": "211e5c3c6348b47666bec16cea3f98293c67f6f476bc475bf3ff83c48b87e1b7",
-      "updated": "2026-12-09T07:51:24Z",
+      "size": 8691168,
+      "sha256": "492d576a567f45f5a1ce51f0f977f6aa4eb63a8e0d19cdf254118d45f8b0f856",
+      "updated": "2026-12-10T07:52:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NEC PC-98 emulator · RetroArch core",
@@ -11033,15 +11204,16 @@
         "binary": "retroarch/cores/np2kai_libretro_libnx.nro"
       }
     },
+
     "numero": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^numero_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/numero_libretro_libnx.nro.zip",
-      "size": 8561894,
-      "sha256": "c37afd5ae169cc11e8bbfb1a1631c01186db88b82dc47613d08308c4bb694bdc",
-      "updated": "2026-12-09T06:47:04Z",
+      "size": 8570591,
+      "sha256": "52b619d2a36b9a3292a6818ec255cfb565b90a3d76d49492e1c75181e4446bb3",
+      "updated": "2026-12-10T06:42:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "TI-83 emulator · RetroArch core",
@@ -11091,15 +11263,16 @@
         "binary": "retroarch/cores/numero_libretro_libnx.nro"
       }
     },
+
     "nxengine": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^nxengine_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/nxengine_libretro_libnx.nro.zip",
-      "size": 8265527,
-      "sha256": "c14f4f846bd834ecc358c3ae33c3ac27390eb6ec0e9a51a5777a430ff4256bdb",
-      "updated": "2026-12-09T08:53:24Z",
+      "size": 8277245,
+      "sha256": "1a65f0d9636f6a98dd23a9feabf8d7e4aa72f4ff5f3350624049c00faba3d16d",
+      "updated": "2026-12-10T08:51:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Cave Story runtime · RetroArch core",
@@ -11149,15 +11322,16 @@
         "binary": "retroarch/cores/nxengine_libretro_libnx.nro"
       }
     },
+
     "o2em": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^o2em_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/o2em_libretro_libnx.nro.zip",
-      "size": 8183662,
-      "sha256": "76329949e4f166d525cf4f146e598a40a4fd8f5800b475fdb850ba3495a0269d",
-      "updated": "2026-12-09T08:51:10Z",
+      "size": 8194876,
+      "sha256": "a7729fcf54367ff220bf0ec8056cb4a051a5b770c507a140634dba6343801ba3",
+      "updated": "2026-12-10T08:52:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Magnavox Odyssey2 / Philips Videopac emulator · RetroArch core",
@@ -11207,15 +11381,16 @@
         "binary": "retroarch/cores/o2em_libretro_libnx.nro"
       }
     },
+
     "opera": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^opera_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/opera_libretro_libnx.nro.zip",
-      "size": 8195470,
-      "sha256": "18d9c8989595296e1de830669009b6ca42b60582bb1f34b7d708b4ebf15d562c",
-      "updated": "2026-12-09T08:23:36Z",
+      "size": 8202209,
+      "sha256": "9c88fd9d4b64d87ec83203954730d649bb2ab3cc784cf9f4c6387d873b90a39f",
+      "updated": "2026-12-10T08:28:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "3DO emulator · RetroArch core",
@@ -11265,15 +11440,16 @@
         "binary": "retroarch/cores/opera_libretro_libnx.nro"
       }
     },
+
     "parallel_dc": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^parallel_dc_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/parallel_dc_libretro_libnx.nro.zip",
-      "size": 9589065,
-      "sha256": "5e0b11ac20a4114cc3c7f1e2920a193ff6c1f9454e288ed100a5dccc3b278ec2",
-      "updated": "2026-12-09T23:05:28Z",
+      "size": 9610021,
+      "sha256": "4bb1925bfb0780ee16909c89fbec7388ae85b65914752331853b1f8e72b46a33",
+      "updated": "2026-12-10T13:43:30Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Dreamcast / NAOMI / NAOMI 2 / Atomiswave emulator · RetroArch core",
@@ -11323,15 +11499,16 @@
         "binary": "retroarch/cores/parallel_dc_libretro_libnx.nro"
       }
     },
+
     "pcsx_rearmed": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pcsx_rearmed_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pcsx_rearmed_libretro_libnx.nro.zip",
-      "size": 8647200,
-      "sha256": "83b81148343c1b1785c40cf608923cb75f6089c88336e6cfa6d80e6373b75cf1",
-      "updated": "2026-12-09T07:24:08Z",
+      "size": 8657973,
+      "sha256": "d6739ca4045e02c57a62936331cf38faa80567ff42d627a64f0d783d72ef8db4",
+      "updated": "2026-12-10T07:26:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PlayStation (PS1) emulator · RetroArch core",
@@ -11381,15 +11558,16 @@
         "binary": "retroarch/cores/pcsx_rearmed_libretro_libnx.nro"
       }
     },
+
     "pd777": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pd777_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pd777_libretro_libnx.nro.zip",
-      "size": 8124785,
-      "sha256": "d8dba614cb7e636bca5c7dccdc0663ffc5d659d9ab1b55bcdd22aeb829fbe7d8",
-      "updated": "2026-12-09T06:17:24Z",
+      "size": 8132394,
+      "sha256": "1fa1f7beb0390dc9503a27bfffbfb355de17aa3b470ad7b18b2f52c49468a04c",
+      "updated": "2026-12-10T06:03:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Epoch Cassette Vision emulator · RetroArch core",
@@ -11439,15 +11617,16 @@
         "binary": "retroarch/cores/pd777_libretro_libnx.nro"
       }
     },
+
     "Picodrive": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^picodrive_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/picodrive_libretro_libnx.nro.zip",
-      "size": 8699192,
-      "sha256": "915c757611853d2a6f1ddb7bbc5706caa9e34a9368be281f61534f7d3527d7fe",
-      "updated": "2026-12-09T06:55:48Z",
+      "size": 8711452,
+      "sha256": "c65905d1ea137b939b47d60832b67392a0a2dc3ad8fdd88ce338d60badd416d0",
+      "updated": "2026-12-10T06:44:58Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/picodrive.png",
       "category": "retroarch_core",
       "description": {
@@ -11498,15 +11677,16 @@
         "binary": "retroarch/cores/picodrive_libretro_libnx.nro"
       }
     },
+
     "pocketcdg": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pocketcdg_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pocketcdg_libretro_libnx.nro.zip",
-      "size": 8157874,
-      "sha256": "5a5326d224235cda7c64e106f52f443fba8050ebc36789b6d1f632689beee21e",
-      "updated": "2026-12-09T08:51:24Z",
+      "size": 8162494,
+      "sha256": "f02557b9299eeb5c664a3d116d5fa9499f5108846bd0ad0b8bb2c7071baecb1f",
+      "updated": "2026-12-10T08:53:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "CD+G media player · RetroArch core",
@@ -11556,15 +11736,16 @@
         "binary": "retroarch/cores/pocketcdg_libretro_libnx.nro"
       }
     },
+
     "pokemini": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^pokemini_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/pokemini_libretro_libnx.nro.zip",
-      "size": 8172785,
-      "sha256": "70ec5d3df7ed29240182946feee97e7aec42be008dcac6d8f642cad6731c5a6b",
-      "updated": "2026-12-09T08:45:32Z",
+      "size": 8180248,
+      "sha256": "5e69e73a6b70de19c96269eda6d784fba07ef169adacdaecb61d0b46668af356",
+      "updated": "2026-12-10T08:45:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Pokémon Mini emulator · RetroArch core",
@@ -11614,15 +11795,16 @@
         "binary": "retroarch/cores/pokemini_libretro_libnx.nro"
       }
     },
+
     "potator": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^potator_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/potator_libretro_libnx.nro.zip",
-      "size": 8115235,
-      "sha256": "9d463e674a89138af8b4896ff3a4773630518c811f53b83606ecb2977ac526e2",
-      "updated": "2026-12-09T07:09:02Z",
+      "size": 8122447,
+      "sha256": "1727cee15b961ce29bb133c6d4f85b8a251ef8d83e237085eaec8228314c4740",
+      "updated": "2026-12-10T07:07:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Watara Supervision emulator · RetroArch core",
@@ -11672,15 +11854,16 @@
         "binary": "retroarch/cores/potator_libretro_libnx.nro"
       }
     },
+
     "ppsspp": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^ppsspp_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/ppsspp_libretro_libnx.nro.zip",
-      "size": 13622241,
-      "sha256": "0412f8e68102d4821bfa16def1a9c6ddd835630c6684b5595389c194ed181e8c",
-      "updated": "2026-12-09T14:37:12Z",
+      "size": 13634099,
+      "sha256": "1bb9ef75175726632ee4336ebe7cb7649b0dcb0b7a6cca6ff385fad7e0fa8eed",
+      "updated": "2026-12-10T22:31:56Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PlayStation Portable (PSP) emulator · RetroArch core",
@@ -11730,15 +11913,16 @@
         "binary": "retroarch/cores/ppsspp_libretro_libnx.nro"
       }
     },
+
     "prboom": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^prboom_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/prboom_libretro_libnx.nro.zip",
-      "size": 9021432,
-      "sha256": "46adda0b826afe2e462ae07bca331b96505ca2ca3aafb5d0136b8f6d7b1f962b",
-      "updated": "2026-12-09T06:09:44Z",
+      "size": 9024784,
+      "sha256": "2fbe691f8086e3d8918c642271891a01c872d003cb7bc9c50c6dfe15d4f48b86",
+      "updated": "2026-12-10T06:00:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Doom / Doom II runtime · RetroArch core",
@@ -11788,15 +11972,16 @@
         "binary": "retroarch/cores/prboom_libretro_libnx.nro"
       }
     },
+
     "prosystem": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^prosystem_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/prosystem_libretro_libnx.nro.zip",
-      "size": 8133762,
-      "sha256": "d23cf62ffaccf384d1183135c53c306c27f80297ff27832537b0bfdc3d81ed5b",
-      "updated": "2026-12-09T08:52:32Z",
+      "size": 8139881,
+      "sha256": "6b85f6b523cceead9a0345643d2af5b23f8f6991a22e78b1a8c3dd760e8935c8",
+      "updated": "2026-12-10T08:58:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 7800 emulator · RetroArch core",
@@ -11846,15 +12031,16 @@
         "binary": "retroarch/cores/prosystem_libretro_libnx.nro"
       }
     },
+
     "puae": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^puae_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/puae_libretro_libnx.nro.zip",
-      "size": 14302946,
-      "sha256": "1059cdf29b21da11269e724302786dc7b4df411d9e09c4baddca7ba3e746fc74",
-      "updated": "2026-12-09T07:10:02Z",
+      "size": 14317833,
+      "sha256": "8abc1fe54aa2a00679149e12b8db830bc8b933ecac87e654f0eb06065b52f1f5",
+      "updated": "2026-12-10T07:03:16Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore Amiga emulator · RetroArch core",
@@ -11904,15 +12090,16 @@
         "binary": "retroarch/cores/puae_libretro_libnx.nro"
       }
     },
+
     "puae2021": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^puae2021_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/puae2021_libretro_libnx.nro.zip",
-      "size": 11484089,
-      "sha256": "9fc98a49ba2a3dd3123d4a4f3532052cac088dafea6dcd02226d1518901eda18",
-      "updated": "2026-12-09T06:55:52Z",
+      "size": 11492352,
+      "sha256": "d4d707cef55e8dd68f114c729bddde55b12e814a0cb0bc4f77ebe18a17d79196",
+      "updated": "2026-12-10T06:47:34Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore Amiga emulator · RetroArch core",
@@ -11962,15 +12149,16 @@
         "binary": "retroarch/cores/puae2021_libretro_libnx.nro"
       }
     },
+
     "px68k": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^px68k_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/px68k_libretro_libnx.nro.zip",
-      "size": 8631384,
-      "sha256": "5d98a66a69d66ae0cf3d00dc5aa11b405fb77c0b0f6d1ea0e4b8013448fbd742",
-      "updated": "2026-12-09T21:27:58Z",
+      "size": 8636759,
+      "sha256": "037929270d226657299fdbcba738e8ed2e4623c79c7e9e7cd630c141e4c76619",
+      "updated": "2026-12-10T06:39:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Sharp X68000 emulator · RetroArch core",
@@ -12020,15 +12208,16 @@
         "binary": "retroarch/cores/px68k_libretro_libnx.nro"
       }
     },
+
     "quasi88": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^quasi88_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/quasi88_libretro_libnx.nro.zip",
-      "size": 8551564,
-      "sha256": "95838cb62c32bf731a24afb165d4fd9a9d58e907ae8b39ccc396c9f8b6163405",
-      "updated": "2026-12-09T08:05:32Z",
+      "size": 8560053,
+      "sha256": "e026424e30816458f91fc06df1566ce71980305c96ae7a643376b6388dd92f12",
+      "updated": "2026-12-10T08:06:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NEC PC-8801 emulator · RetroArch core",
@@ -12078,15 +12267,16 @@
         "binary": "retroarch/cores/quasi88_libretro_libnx.nro"
       }
     },
+
     "quicknes": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^quicknes_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/quicknes_libretro_libnx.nro.zip",
-      "size": 8250837,
-      "sha256": "334338e15575535f9f48aa234f781534e5ea8b120c9c48024f88817e401ec01d",
-      "updated": "2026-12-09T09:01:38Z",
+      "size": 8262029,
+      "sha256": "cdf71576f30954d498017a6a1cdc2f143e2029448dcd58a71c7305bdcc0662e9",
+      "updated": "2026-12-10T09:04:56Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "NES / Famicom emulator · RetroArch core",
@@ -12136,15 +12326,16 @@
         "binary": "retroarch/cores/quicknes_libretro_libnx.nro"
       }
     },
+
     "race": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^race_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/race_libretro_libnx.nro.zip",
-      "size": 8164973,
-      "sha256": "f468aa7a256fc47ed521fd2301b6f3180e31e86036ada0bdec16ba13701bb827",
-      "updated": "2026-12-09T09:08:28Z",
+      "size": 8171128,
+      "sha256": "e46db08ddffc28e84e804c048dc6cd4a211a1778438a909afddcf7ba6a249580",
+      "updated": "2026-12-10T09:13:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Neo Geo Pocket / Color emulator · RetroArch core",
@@ -12194,15 +12385,16 @@
         "binary": "retroarch/cores/race_libretro_libnx.nro"
       }
     },
+
     "reminiscence": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^reminiscence_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/reminiscence_libretro_libnx.nro.zip",
-      "size": 8310129,
-      "sha256": "b462f6c63da7c07bc84331461bac5be0af54d690e3037b68b3945e1b990d73a2",
-      "updated": "2026-12-09T08:45:20Z",
+      "size": 8317844,
+      "sha256": "cf38e972ebd0d3e83c6b46401c9e3c6a0b5cd5f66775d5c04832185d848d2a96",
+      "updated": "2026-12-10T08:42:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Flashback runtime · RetroArch core",
@@ -12252,15 +12444,16 @@
         "binary": "retroarch/cores/reminiscence_libretro_libnx.nro"
       }
     },
+
     "retro8": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^retro8_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/retro8_libretro_libnx.nro.zip",
-      "size": 8372679,
-      "sha256": "e1687bc813b21cfab5a0bf9eb02f10bb6e27b5212ed69a84f9d99a60d16a93fc",
-      "updated": "2026-12-09T07:27:42Z",
+      "size": 8375287,
+      "sha256": "391e1dc842bb20bac49456cec568593ffb506c64d9188a4193673a0449dc44a6",
+      "updated": "2026-12-10T07:30:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "PICO-8 runtime · RetroArch core",
@@ -12310,15 +12503,16 @@
         "binary": "retroarch/cores/retro8_libretro_libnx.nro"
       }
     },
+
     "sameboy": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^sameboy_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/sameboy_libretro_libnx.nro.zip",
-      "size": 8194487,
-      "sha256": "44e5ab1a7304e3e7642d7885375570266ffb8b5be4044d94df67bc25974dd491",
-      "updated": "2026-12-09T06:15:42Z",
+      "size": 8204893,
+      "sha256": "5f07ab5723b7f791cad3a1e6150f129f66cdc5818e4aa54bc2deba808e1ddebb",
+      "updated": "2026-12-10T06:04:24Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game Boy / Game Boy Color emulator · RetroArch core",
@@ -12368,15 +12562,16 @@
         "binary": "retroarch/cores/sameboy_libretro_libnx.nro"
       }
     },
+
     "sameduck": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^sameduck_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/sameduck_libretro_libnx.nro.zip",
-      "size": 8128840,
-      "sha256": "0e6961ddedc76ac80fbeca277bcaefb2c417dc52bda1a4d226607d41cab0d150",
-      "updated": "2026-12-09T06:33:52Z",
+      "size": 8141659,
+      "sha256": "c276533766c13c36df522c48d9537242cdc98476383987d3ce46fb9d5b1e7996",
+      "updated": "2026-12-10T06:26:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Mega Duck / Cougar Boy emulator · RetroArch core",
@@ -12426,15 +12621,16 @@
         "binary": "retroarch/cores/sameduck_libretro_libnx.nro"
       }
     },
+
     "scummvm": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^scummvm_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/scummvm_libretro_libnx.nro.zip",
-      "size": 62861776,
-      "sha256": "b5f3681d997d7b39cc53fa78cdac20928624e5162e20a9094b3b41668ac57645",
-      "updated": "2026-12-09T16:26:06Z",
+      "size": 62869023,
+      "sha256": "a35f2960f0720e327d30d6b3618e5623f125a622f098cb288fd18b070a7459ff",
+      "updated": "2026-12-10T11:08:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "ScummVM runtime · RetroArch core",
@@ -12484,15 +12680,16 @@
         "binary": "retroarch/cores/scummvm_libretro_libnx.nro"
       }
     },
+
     "smsplus": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^smsplus_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/smsplus_libretro_libnx.nro.zip",
-      "size": 8186758,
-      "sha256": "7580251644710141975a11440cbfa1778bd23067696c6d8c0dfa328d6f34fee9",
-      "updated": "2026-12-09T08:34:22Z",
+      "size": 8192092,
+      "sha256": "e7c0c4c9f9e46ece230395357f38608fb0c20c35a0bfdf77919192c8471a7503",
+      "updated": "2026-12-10T08:35:14Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Master System / Game Gear emulator · RetroArch core",
@@ -12542,15 +12739,16 @@
         "binary": "retroarch/cores/smsplus_libretro_libnx.nro"
       }
     },
+
     "snes9x": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^snes9x_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x_libretro_libnx.nro.zip",
-      "size": 9116110,
-      "sha256": "b5a629d35b51cdca86128815b9921fa621a73d89a0923eda71072210f0882ee7",
-      "updated": "2026-12-09T06:54:54Z",
+      "size": 9120394,
+      "sha256": "ec5905350c520c496eb4021a2ba236ee86853cc5eb128ec5e72d9100f919b0a5",
+      "updated": "2026-12-10T06:49:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "SNES / Super Famicom emulator · RetroArch core",
@@ -12600,15 +12798,16 @@
         "binary": "retroarch/cores/snes9x_libretro_libnx.nro"
       }
     },
+
     "Snes9x 2010": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^snes9x2010_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/snes9x2010_libretro_libnx.nro.zip",
-      "size": 8798213,
-      "sha256": "83b8aca27bb644a53e9c208dcd66e6275bf146c0bf34c8633aced3069a1eade8",
-      "updated": "2026-12-09T09:31:10Z",
+      "size": 8803972,
+      "sha256": "f427611308771d7bfb5361af0cb1446ea7ece451117ebdd0932538183fa58d28",
+      "updated": "2026-12-10T09:42:26Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/Snes9x%202010.png",
       "category": "retroarch_core",
       "description": {
@@ -12659,6 +12858,7 @@
         "binary": "retroarch/cores/snes9x2010_libretro_libnx.nro"
       }
     },
+
     "squirreljme": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -12717,15 +12917,16 @@
         "binary": "retroarch/cores/squirreljme_libretro_libnx.nro"
       }
     },
+
     "stella": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^stella_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella_libretro_libnx.nro.zip",
-      "size": 9558513,
-      "sha256": "11164572a45174d2b0a6a0d3db3bd04a89597960df5505269c3316b9664aad4d",
-      "updated": "2026-12-09T06:14:44Z",
+      "size": 9566008,
+      "sha256": "67a0e3a4faeeac5adf6c76df58ae3221004dec5a1527b932da7a1d59db7d25f8",
+      "updated": "2026-12-10T06:03:42Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 2600 emulator · RetroArch core",
@@ -12775,15 +12976,16 @@
         "binary": "retroarch/cores/stella_libretro_libnx.nro"
       }
     },
+
     "stella2014": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^stella2014_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2014_libretro_libnx.nro.zip",
-      "size": 8568628,
-      "sha256": "42eb66f58e013e04afee0e40eb67472f8c56611c07c17a637d39d1576c55f053",
-      "updated": "2026-12-09T08:58:02Z",
+      "size": 8574911,
+      "sha256": "9ce3a6e39175b86a90f23bdb43b64b5a88df2e21eeb19786695478611bf68b7a",
+      "updated": "2026-12-10T09:00:46Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 2600 emulator · RetroArch core",
@@ -12833,15 +13035,16 @@
         "binary": "retroarch/cores/stella2014_libretro_libnx.nro"
       }
     },
+
     "stella2023": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^stella2023_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/stella2023_libretro_libnx.nro.zip",
-      "size": 9123545,
-      "sha256": "7f4fc0f5b8d25a4c281101fb0ef418c9ee3594d4cbed4a3f5eaae038cab54e54",
-      "updated": "2026-12-09T06:37:36Z",
+      "size": 9128596,
+      "sha256": "7a0ac786a971cf998f45ecce784887a294ad19df41434732f81adae54cd13f7e",
+      "updated": "2026-12-10T06:27:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 2600 emulator · RetroArch core",
@@ -12891,15 +13094,16 @@
         "binary": "retroarch/cores/stella2023_libretro_libnx.nro"
       }
     },
+
     "superbroswar": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^superbroswar_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/superbroswar_libretro_libnx.nro.zip",
-      "size": 9143357,
-      "sha256": "2a9b746b7eb1a1b921979c7241865201ccc21dcf5e30fadbfcfc53f7ff385203",
-      "updated": "2026-12-09T06:52:32Z",
+      "size": 9152551,
+      "sha256": "d7a64b237bafc9745edc2585ded435edb18f902cac5cd0b57456008f111d8f07",
+      "updated": "2026-12-10T06:47:22Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Super Mario War game · RetroArch core",
@@ -12949,15 +13153,16 @@
         "binary": "retroarch/cores/superbroswar_libretro_libnx.nro"
       }
     },
+
     "tamalibretro": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tamalibretro_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tamalibretro_libretro_libnx.nro.zip",
-      "size": 8122585,
-      "sha256": "525f3fc98c6cb07a1aef69a576d0476b476bd989c470ae9365788487e2cbe46e",
-      "updated": "2026-12-09T06:21:38Z",
+      "size": 8133642,
+      "sha256": "ce163de10a6996008bdfa5c0571479c45d3a57a17bc193d1304483a0b92cd8b6",
+      "updated": "2026-12-10T06:13:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Tamagotchi P1 emulator · RetroArch core",
@@ -13007,15 +13212,16 @@
         "binary": "retroarch/cores/tamalibretro_libretro_libnx.nro"
       }
     },
+
     "tgbdual": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tgbdual_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tgbdual_libretro_libnx.nro.zip",
-      "size": 8130846,
-      "sha256": "e30ecd7030adaca3511c239817ec39526b352b2f61c9b2fd031738d2bd897659",
-      "updated": "2026-12-09T08:59:34Z",
+      "size": 8145146,
+      "sha256": "6a5bf0c51b689eb7c0c379b2a8d6d0a98ab8d78e7f1f572fddeeb31c639db5a1",
+      "updated": "2026-12-10T09:03:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game Boy / Game Boy Color emulator · RetroArch core",
@@ -13065,15 +13271,16 @@
         "binary": "retroarch/cores/tgbdual_libretro_libnx.nro"
       }
     },
+
     "theodore": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^theodore_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/theodore_libretro_libnx.nro.zip",
-      "size": 8945887,
-      "sha256": "f3a4040af4be2d38dd8c0425b5d52e6c920de3db456292024a2d45ad42c2d206",
-      "updated": "2026-12-09T07:14:36Z",
+      "size": 8952178,
+      "sha256": "d7f25853384681c2e43c1301963d96fc541ee99ca91e00f38bdb2b428f15f9c8",
+      "updated": "2026-12-10T07:14:54Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Thomson MO / TO emulator · RetroArch core",
@@ -13123,15 +13330,16 @@
         "binary": "retroarch/cores/theodore_libretro_libnx.nro"
       }
     },
+
     "tia": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tia_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tia_libretro_libnx.nro.zip",
-      "size": 8124702,
-      "sha256": "69339ca6e9ac7db1616a8eb3ed7fca379669ff7e6e7b6953ef5e69a6c4cf44a8",
-      "updated": "2026-12-09T06:05:22Z",
+      "size": 8131760,
+      "sha256": "d1a3eabd56b4e726596d52aa44854b15458be1dfd401188ca9a4bf5675a3686a",
+      "updated": "2026-12-10T05:55:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Atari 2600 emulator · RetroArch core",
@@ -13181,15 +13389,16 @@
         "binary": "retroarch/cores/tia_libretro_libnx.nro"
       }
     },
+
     "tic80": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tic80_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tic80_libretro_libnx.nro.zip",
-      "size": 8189665,
-      "sha256": "24ee4d9b5bc77b68cae89009fbcc7833f56e13cac2878517052f8b4aada8a3c2",
-      "updated": "2026-12-09T07:44:58Z",
+      "size": 8194686,
+      "sha256": "86436ede43b7ec126acb836c702b100609447d42937cc1e4eee915368adff00f",
+      "updated": "2026-12-10T07:47:36Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "TIC-80 runtime · RetroArch core",
@@ -13239,15 +13448,16 @@
         "binary": "retroarch/cores/tic80_libretro_libnx.nro"
       }
     },
+
     "tyrquake": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^tyrquake_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/tyrquake_libretro_libnx.nro.zip",
-      "size": 8524576,
-      "sha256": "db7f5795cdee2dc0cf05b033e8b2eef94c655c9210138cd03ee9bf46c8b0ce66",
-      "updated": "2026-12-09T06:53:18Z",
+      "size": 8530669,
+      "sha256": "a89d8cddbb6f571c7944010eef0bb47b5981e8c35eec55ab43f6b92d263d3272",
+      "updated": "2026-12-10T06:47:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Quake runtime · RetroArch core",
@@ -13297,6 +13507,7 @@
         "binary": "retroarch/cores/tyrquake_libretro_libnx.nro"
       }
     },
+
     "uw8": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -13355,15 +13566,16 @@
         "binary": "retroarch/cores/uw8_libretro_libnx.nro"
       }
     },
+
     "uzem": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^uzem_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/uzem_libretro_libnx.nro.zip",
-      "size": 8118649,
-      "sha256": "9476f88510003594b4e8613cd89ed347edf3ba1dec3963328581b262cd8d4536",
-      "updated": "2026-12-09T08:02:18Z",
+      "size": 8123028,
+      "sha256": "df204cc5029c9279d9af3ced5cfa0d6748d260ff74d6c0c61df697c2dde8385e",
+      "updated": "2026-12-10T08:02:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Uzebox emulator · RetroArch core",
@@ -13413,15 +13625,16 @@
         "binary": "retroarch/cores/uzem_libretro_libnx.nro"
       }
     },
+
     "vaporspec": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vaporspec_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vaporspec_libretro_libnx.nro.zip",
-      "size": 8099975,
-      "sha256": "4023c88249dfeecb4a9e4f4a1cbfb039cbd8fb25a3474442d860fff27668379f",
-      "updated": "2026-12-09T06:54:08Z",
+      "size": 8104603,
+      "sha256": "093ad3cd56f94db1e3fdf90025ec40914b2a8bd1f1c8a2f0a6fbbdf7997b1aeb",
+      "updated": "2026-12-10T06:48:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Vapor Spec runtime · RetroArch core",
@@ -13471,15 +13684,16 @@
         "binary": "retroarch/cores/vaporspec_libretro_libnx.nro"
       }
     },
+
     "VBA-NEXT": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vba_next_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vba_next_libretro_libnx.nro.zip",
-      "size": 8218086,
-      "sha256": "df6cbf7ff0de37a3bc6999b03f12dfc46c30a8ccd452fe55c5485023bb91fcb2",
-      "updated": "2026-12-09T09:07:26Z",
+      "size": 8223925,
+      "sha256": "d379b01bf95806f1faa6895035e3719a6ab85d26a7cdfe18a3bc0056369683a4",
+      "updated": "2026-12-10T09:11:08Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/vba-next.png",
       "category": "retroarch_core",
       "description": {
@@ -13530,15 +13744,16 @@
         "binary": "retroarch/cores/vba_next_libretro_libnx.nro"
       }
     },
+
     "vbam": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vbam_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vbam_libretro_libnx.nro.zip",
-      "size": 8355287,
-      "sha256": "a517ac8e3a52a59f3ac7107a28d3e0460ff4bb31d7f234ecac527f3714135a27",
-      "updated": "2026-12-09T06:18:40Z",
+      "size": 8363912,
+      "sha256": "84315a4dc83e606714b88f2932bcff9b8f05ba143be71500523350ae0205e16f",
+      "updated": "2026-12-10T06:06:02Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Game Boy Advance / Game Boy / Game Boy Color emulator · RetroArch core",
@@ -13588,15 +13803,16 @@
         "binary": "retroarch/cores/vbam_libretro_libnx.nro"
       }
     },
+
     "vecx": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vecx_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vecx_libretro_libnx.nro.zip",
-      "size": 8130914,
-      "sha256": "f49e1b29f53642af42d961da15200656a70a7c2397fc362d2d23b4464275536c",
-      "updated": "2026-12-09T08:49:48Z",
+      "size": 8136254,
+      "sha256": "81a150f37a168d929d6b7c76147a2618bcdd949dc79a0d9dae5c89827e98e0dd",
+      "updated": "2026-12-10T08:49:38Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Vectrex emulator · RetroArch core",
@@ -13646,15 +13862,16 @@
         "binary": "retroarch/cores/vecx_libretro_libnx.nro"
       }
     },
+
     "vice_x128": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_x128_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x128_libretro_libnx.nro.zip",
-      "size": 9561264,
-      "sha256": "496c86c28e1162299c7ada84f7cf7fffc01b42c6d167dc6eeccab28062dc4c90",
-      "updated": "2026-12-09T09:14:18Z",
+      "size": 9572344,
+      "sha256": "4a47c93eb6a8ebe3a105227796eaa39d3171122d6e536b93188b50bb56b23498",
+      "updated": "2026-12-10T09:17:26Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore 128 emulator · RetroArch core",
@@ -13704,15 +13921,16 @@
         "binary": "retroarch/cores/vice_x128_libretro_libnx.nro"
       }
     },
+
     "vice_x64": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_x64_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x64_libretro_libnx.nro.zip",
-      "size": 9449752,
-      "sha256": "e3118e43fd34db1b2fb85a58e9866b5fe9ed0c1c0988ddd25176ecb74df019cc",
-      "updated": "2026-12-09T09:16:12Z",
+      "size": 9460545,
+      "sha256": "5489d3b3e49608d522d3dfac7c6e2e826cca17b166d5651bd18cda5cd4b78a9a",
+      "updated": "2026-12-10T09:11:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore 64 emulator · RetroArch core",
@@ -13762,15 +13980,16 @@
         "binary": "retroarch/cores/vice_x64_libretro_libnx.nro"
       }
     },
+
     "vice_x64sc": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_x64sc_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_x64sc_libretro_libnx.nro.zip",
-      "size": 9436810,
-      "sha256": "2b8a6a7852159cab36aee61cc46c2d4b87bfed9de977a6772042eefc34b755cc",
-      "updated": "2026-12-09T09:17:44Z",
+      "size": 9443601,
+      "sha256": "53840f8710f64df0848d1e0384d76c8e7b0f1e326b6eda410b7661e63602b32c",
+      "updated": "2026-12-10T09:13:58Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore 64 emulator · RetroArch core",
@@ -13820,6 +14039,7 @@
         "binary": "retroarch/cores/vice_x64sc_libretro_libnx.nro"
       }
     },
+
     "vice_xcbm2": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -13878,6 +14098,7 @@
         "binary": "retroarch/cores/vice_xcbm2_libretro_libnx.nro"
       }
     },
+
     "vice_xcbm5x0": {
       "auto_update": true,
       "author": "Libretro contributors",
@@ -13936,15 +14157,16 @@
         "binary": "retroarch/cores/vice_xcbm5x0_libretro_libnx.nro"
       }
     },
+
     "vice_xpet": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xpet_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xpet_libretro_libnx.nro.zip",
-      "size": 9153536,
-      "sha256": "f6b6c7971a8c3856cb7bd91142167fef2c7fb0b1067cb2faf5a9d40cf376845c",
-      "updated": "2026-12-09T09:20:10Z",
+      "size": 9161614,
+      "sha256": "a8fa53446721470e43d0a71ee94ea34642bb67046bd49281c0f2bd4752610369",
+      "updated": "2026-12-10T09:20:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore PET emulator · RetroArch core",
@@ -13994,15 +14216,16 @@
         "binary": "retroarch/cores/vice_xpet_libretro_libnx.nro"
       }
     },
+
     "vice_xplus4": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xplus4_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xplus4_libretro_libnx.nro.zip",
-      "size": 9217046,
-      "sha256": "7e3dfefd014ec94a12e5d57825ed901bcecfd6e232f81987bc969807d1a8b59a",
-      "updated": "2026-12-09T09:22:20Z",
+      "size": 9227428,
+      "sha256": "ea8db01160846e8add5ca9b86cd4aef31745eda7079ed896089da5e0cac3ad0f",
+      "updated": "2026-12-10T09:22:20Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore Plus/4 emulator · RetroArch core",
@@ -14052,15 +14275,16 @@
         "binary": "retroarch/cores/vice_xplus4_libretro_libnx.nro"
       }
     },
+
     "vice_xscpu64": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xscpu64_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xscpu64_libretro_libnx.nro.zip",
-      "size": 9465935,
-      "sha256": "ddda1eb8504fac8965ae88e506990a5c1c69180e5a010b7118e40651cff7ad98",
-      "updated": "2026-12-09T09:28:08Z",
+      "size": 9479312,
+      "sha256": "5594ca86fad359d2519ada9de4729195b8d57263d359acc38b57be7b252f35a0",
+      "updated": "2026-12-10T09:24:18Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore 64 / SuperCPU emulator · RetroArch core",
@@ -14110,15 +14334,16 @@
         "binary": "retroarch/cores/vice_xscpu64_libretro_libnx.nro"
       }
     },
+
     "vice_xvic": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vice_xvic_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vice_xvic_libretro_libnx.nro.zip",
-      "size": 9212630,
-      "sha256": "42cdef78fc31eb9de7148bb823d339f636cb5bc1a6e9ad0f4fc576f94e7a31fc",
-      "updated": "2026-12-09T09:30:32Z",
+      "size": 9218923,
+      "sha256": "24b71dcc68980ba97d6a0cd7976bb541599d2ff2bf1ff8336d910fd07f16f56e",
+      "updated": "2026-12-10T09:00:12Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Commodore VIC-20 emulator · RetroArch core",
@@ -14168,15 +14393,16 @@
         "binary": "retroarch/cores/vice_xvic_libretro_libnx.nro"
       }
     },
+
     "vircon32": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vircon32_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vircon32_libretro_libnx.nro.zip",
-      "size": 8741027,
-      "sha256": "6dd8a055afa3441789b25f8107b1b52e420299dd81abde7395bb6157ff52cb39",
-      "updated": "2026-12-09T06:33:16Z",
+      "size": 8749639,
+      "sha256": "775ec08bc6ef53389306831937d782c00b115a02f5801baf847d195af8771d58",
+      "updated": "2026-12-10T06:25:06Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Vircon32 runtime · RetroArch core",
@@ -14226,15 +14452,16 @@
         "binary": "retroarch/cores/vircon32_libretro_libnx.nro"
       }
     },
+
     "Virtual Jaguar": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^virtualjaguar_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/virtualjaguar_libretro_libnx.nro.zip",
-      "size": 8876574,
-      "sha256": "2ebc810da680fce6179ba751034b5e3f0556a32977fc3a0aeb91716efde0afa4",
-      "updated": "2026-12-09T09:05:08Z",
+      "size": 8880437,
+      "sha256": "d3514001b77873325ef605871c2171e3dc0d3597c05c8eac5fd07b9c76881397",
+      "updated": "2026-12-10T09:06:42Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/RetroArch%20Cores/jaguar.png",
       "category": "retroarch_core",
       "description": {
@@ -14285,15 +14512,16 @@
         "binary": "retroarch/cores/virtualjaguar_libretro_libnx.nro"
       }
     },
+
     "vitaquake2": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2_libretro_libnx.nro.zip",
-      "size": 8816027,
-      "sha256": "6ca28345881eb59e57c99822ebf18c229a7165a204476039c9c95288e22cc80e",
-      "updated": "2026-12-09T07:04:50Z",
+      "size": 8824869,
+      "sha256": "9fbd0c6b2900dfb84b52a9b3614f9e3e0a26aac0b7c8ba106ca2850af33ffeff",
+      "updated": "2026-12-10T07:02:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Quake II runtime · RetroArch core",
@@ -14343,15 +14571,16 @@
         "binary": "retroarch/cores/vitaquake2_libretro_libnx.nro"
       }
     },
+
     "vitaquake2-rogue": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2\\-rogue_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-rogue_libretro_libnx.nro.zip",
-      "size": 8920386,
-      "sha256": "6b10fcd26a58017705e06a71e8738779eb373896eede3f81d928a6f680bd817f",
-      "updated": "2026-12-09T07:11:28Z",
+      "size": 8930507,
+      "sha256": "00b7a113b3f835035f3a602f0610da1c3c533e5027f4dedf49ae63c7f1baa294",
+      "updated": "2026-12-10T07:10:48Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Quake II: Ground Zero runtime · RetroArch core",
@@ -14401,15 +14630,16 @@
         "binary": "retroarch/cores/vitaquake2-rogue_libretro_libnx.nro"
       }
     },
+
     "vitaquake2-xatrix": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2\\-xatrix_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-xatrix_libretro_libnx.nro.zip",
-      "size": 8847422,
-      "sha256": "12c71c970fee6258c91ab872d0262675606dbc89f772e7177d5b35bf36460432",
-      "updated": "2026-12-09T07:17:58Z",
+      "size": 8851892,
+      "sha256": "d1dafb90d68bbe09d11beaafa62852997e8bbab56ddc01f35ac10f8978a070e5",
+      "updated": "2026-12-10T07:20:10Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Quake II: The Reckoning runtime · RetroArch core",
@@ -14459,15 +14689,16 @@
         "binary": "retroarch/cores/vitaquake2-xatrix_libretro_libnx.nro"
       }
     },
+
     "vitaquake2-zaero": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake2\\-zaero_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake2-zaero_libretro_libnx.nro.zip",
-      "size": 8848524,
-      "sha256": "0f377bd6e2d956f3594b1f3b9b45fcd63d8e116369e4cdfb6c18f18b742515e0",
-      "updated": "2026-12-09T07:24:36Z",
+      "size": 8861627,
+      "sha256": "3cd50d25df68d4bc745c0aa38455f11ff8a8c76f82fbd552daed8d0766bbd213",
+      "updated": "2026-12-10T07:32:48Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Quake II: Zaero runtime · RetroArch core",
@@ -14517,15 +14748,16 @@
         "binary": "retroarch/cores/vitaquake2-zaero_libretro_libnx.nro"
       }
     },
+
     "vitaquake3": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^vitaquake3_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/vitaquake3_libretro_libnx.nro.zip",
-      "size": 8878488,
-      "sha256": "79d624f27b824933ab98edf45d32ad92329883ca7a4bb7c64805fd14e6f6eed2",
-      "updated": "2026-12-09T08:01:30Z",
+      "size": 8882814,
+      "sha256": "32b33835799c0cb7c9d8a038d0b5a1b916c2cab00b1d0ccbeeb246f4797e38d2",
+      "updated": "2026-12-10T08:03:08Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Quake III Arena runtime · RetroArch core",
@@ -14575,15 +14807,16 @@
         "binary": "retroarch/cores/vitaquake3_libretro_libnx.nro"
       }
     },
+
     "wasm4": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^wasm4_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/wasm4_libretro_libnx.nro.zip",
-      "size": 8140938,
-      "sha256": "0604198b18731bc66e49f62d1681ee291fd1969173fc6626c9f9665218339eb9",
-      "updated": "2026-12-09T06:53:52Z",
+      "size": 8151598,
+      "sha256": "f287ec665f19b4cd8eba3edd3c535d4bbd337bdd34d2f15cb6c1aa2220da703e",
+      "updated": "2026-12-10T06:48:52Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "WASM-4 runtime · RetroArch core",
@@ -14633,15 +14866,16 @@
         "binary": "retroarch/cores/wasm4_libretro_libnx.nro"
       }
     },
+
     "x1": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^x1_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/x1_libretro_libnx.nro.zip",
-      "size": 8189960,
-      "sha256": "ae6f8b3d82d656778f4ba48bcb232f290b61b1114189a6dd53da856c1a4cc796",
-      "updated": "2026-12-09T07:51:36Z",
+      "size": 8197285,
+      "sha256": "420ec1e0616f75002604dcf13ce0dec6b4903f09a5e9be437eb2fcad96f2066c",
+      "updated": "2026-12-10T07:50:28Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Sharp X1 emulator · RetroArch core",
@@ -14691,15 +14925,16 @@
         "binary": "retroarch/cores/x1_libretro_libnx.nro"
       }
     },
+
     "xrick": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^xrick_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/xrick_libretro_libnx.nro.zip",
-      "size": 8193640,
-      "sha256": "a636c85e6141e40312548bbcd3f81ea9ae03c630b37672ee8555025c80067959",
-      "updated": "2026-12-09T08:43:34Z",
+      "size": 8205392,
+      "sha256": "b3a9d4eaade78ea8e74c596beaf3bf097dc8f3ef7ca5596e612e7c4be7e6a1ab",
+      "updated": "2026-12-10T08:42:44Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Rick Dangerous runtime · RetroArch core",
@@ -14749,15 +14984,16 @@
         "binary": "retroarch/cores/xrick_libretro_libnx.nro"
       }
     },
+
     "yabause": {
       "auto_update": true,
       "author": "Libretro contributors",
       "asset_pattern": "^yabause_libretro_libnx\\.nro\\.zip$",
-      "version": "2026-12-09",
+      "version": "2026-12-10",
       "download": "https://buildbot.libretro.com/nightly/nintendo/switch/libnx/latest/yabause_libretro_libnx.nro.zip",
-      "size": 8492221,
-      "sha256": "7d2f12b2d28873a55d08257ec8ad08a5602b9acfb6340e89cb84bc0b803be5d0",
-      "updated": "2026-12-09T07:24:58Z",
+      "size": 8501505,
+      "sha256": "3020de7a76d3eea896e55fb48e48f37d25621c57706c5ef40e04292324f6dd28",
+      "updated": "2026-12-10T07:29:04Z",
       "category": "retroarch_core",
       "description": {
         "en-US": "Sega Saturn emulator · RetroArch core",
