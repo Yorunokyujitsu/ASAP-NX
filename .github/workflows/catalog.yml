@@ -33,26 +33,18 @@ jobs:
             sudo apt-get install -y libarchive13t64
           fi
 
-      - name: Update SphereDock catalog
-        env:
-          GH_TOKEN: ${{ github.token }}
-          CATALOG_SCHEDULE: ${{ github.event.schedule }}
+      - name: Prepare catalog updater
         shell: bash
         run: |
           set -euo pipefail
-          python3 - <<'PY'
+          cat > "$RUNNER_TEMP/spheredock-catalog.py" <<'PY'
           import json
           import os
           import re
           from pathlib import Path
           from urllib.parse import urlparse, unquote, quote
           from urllib.request import Request, urlopen
-
-          path = Path('spheredock_catalog.json')
-          catalog = json.loads(path.read_text(encoding='utf-8'))
-          if not isinstance(catalog, dict) or not catalog:
-              raise ValueError('Component catalog must be a non-empty object')
-
+          import sys
 
           def fetch_github_json(repo, suffix=''):
               request = Request(
@@ -219,50 +211,42 @@ jobs:
                       return firmware_catalog(repo, pattern, releases)
               raise ValueError('Firmware pagination limit reached; refusing incomplete catalog')
 
-          core_groups = {'ASAP', 'L4T', 'Firmware', 'CFW'}
-          store_groups = {'Emulators', 'RetroArch Cores', 'Tools', 'Games', 'Advanced', 'Miscellaneous', 'Concept', 'Legacy', 'Uncategorized', 'Themes', 'Demos'}
-          if not {'ASAP', 'L4T', 'Firmware'} <= set(catalog) or set(catalog) - core_groups - store_groups:
-              raise ValueError('Unexpected catalog groups')
-          cfw = catalog.setdefault('CFW', {})
-          if not isinstance(cfw, dict):
-              raise ValueError('CFW must be an object')
-          if 'hekate' not in cfw or not ('Atmosphere' in cfw or 'atmosphere' in cfw):
-              raise ValueError('CFW entries must be configured in the catalog before updating')
-          components = []
-          for group, entries in catalog.items():
-              if not isinstance(entries, dict):
-                  raise ValueError(f'{group}: expected a component object')
-              if group in store_groups:
-                  continue  # General metadata is refreshed separately from installable components.
-              for key, component in entries.items():
-                  components.append((group, key, component))
+
+          def release_history(repo, fetch_page):
+              releases, seen_releases, seen_assets = [], set(), set()
+              total = 0
+              for page in range(1, 101):
+                  batch = fetch_page(repo, page)
+                  if not isinstance(batch, list) or len(batch) > 100:
+                      raise ValueError('Invalid release page')
+                  for release in batch:
+                      if not isinstance(release, dict) or type(release.get('id')) is not int or release['id'] in seen_releases:
+                          raise ValueError('Invalid or duplicate release; refusing incomplete count')
+                      seen_releases.add(release['id'])
+                      if release.get('draft') is True:
+                          continue
+                      assets = release.get('assets')
+                      if not isinstance(assets, list):
+                          raise ValueError('Invalid release assets')
+                      for asset in assets:
+                          if not isinstance(asset, dict):
+                              raise ValueError('Invalid asset')
+                          if asset.get('state') != 'uploaded':
+                              continue
+                          identity, count = asset.get('id'), asset.get('download_count')
+                          if type(identity) is not int or type(count) is not int or count < 0:
+                              raise ValueError('Invalid asset download count')
+                          if identity in seen_assets:
+                              raise ValueError('Duplicate asset; refusing incomplete count')
+                          seen_assets.add(identity)
+                          total += count
+                      releases.append(release)
+                  if len(batch) < 100:
+                      return releases, total
+              raise ValueError('Release pagination limit reached; refusing incomplete count')
 
           def fetch_total_download_count(repo):
-              total = 0
-              seen_releases = set()
-              seen_assets = set()
-              for page in range(1, 101):
-                  releases = fetch_release_json(repo, f'?per_page=100&page={page}')
-                  if not isinstance(releases, list) or len(releases) > 100:
-                      raise ValueError('Invalid release page')
-                  for release in releases:
-                      identity = release['id']
-                      if identity in seen_releases:
-                          raise ValueError('Duplicate release across pages; retry later')
-                      seen_releases.add(identity)
-                      if release['draft']:
-                          continue
-                      for asset in release['assets']:
-                          if asset.get('state') != 'uploaded' or asset['id'] in seen_assets:
-                              continue
-                          count = asset['download_count']
-                          if type(count) is not int or count < 0:
-                              raise ValueError('Invalid asset download count')
-                          seen_assets.add(asset['id'])
-                          total += count
-                  if len(releases) < 100:
-                      return total
-              raise ValueError('Release pagination limit reached; refusing incomplete count')
+              return release_history(repo, lambda r, page: fetch_release_json(r, f'?per_page=100&page={page}'))[1]
 
 
           def release_asset_metadata(asset, repo, tag):
@@ -270,7 +254,8 @@ jobs:
               url = asset['browser_download_url']
               parsed = urlparse(url)
               if (parsed.scheme != 'https' or parsed.netloc != 'github.com' or parsed.query or parsed.fragment
-                      or unquote(parsed.path) != f'/{repo}/releases/download/{tag}/{name}'):
+                      or '/'.join(unquote(parsed.path).split('/')[1:3]).casefold() != repo.casefold()
+                      or unquote(parsed.path).split('/')[3:] != ['releases', 'download', tag, name]):
                   raise ValueError(f'Invalid asset URL: {name}')
               if type(asset['size']) is not int or asset['size'] <= 0:
                   raise ValueError(f'Invalid asset size: {name}')
@@ -412,59 +397,8 @@ jobs:
               )
 
 
-          changed = False
-          succeeded = 0
-          failures = []
-          for group, key, component in components:
-              if not isinstance(component, dict) or type(component.get('auto_update')) is not bool:
-                  raise ValueError(f'{key}: auto_update must be true or false')
-              if not component['auto_update']:
-                  print(f'{key}: manual entry, skipped')
-                  continue
-
-              try:
-                  fields = update_component(key, component)
-                  if group in ('ASAP', 'CFW'):
-                      try:
-                          fields['download_count'] = fetch_total_download_count(component['repository'])
-                      except Exception as error:
-                          print(f'::warning::{key}: download count unchanged: {type(error).__name__}: {error}')
-              except Exception as error:
-                  message = f'{key}: {type(error).__name__}: {error}'
-                  failures.append(message)
-                  print(f'::warning::{message}')
-                  continue
-
-              succeeded += 1
-              if any(component.get(k) != v for k, v in fields.items()):
-                  component.update(fields)
-                  changed = True
-
-          # This is branch content, not an additional ASAP app or a release.
-          # Update it independently of the FPSLocker release lookup.
-          fpslocker = catalog['ASAP'].get('FPSLocker')
-          if isinstance(fpslocker, dict) and fpslocker.get('auto_update') is True:
-              try:
-                  warehouse = fetch_warehouse_metadata()
-                  if fpslocker.get('warehouse') != warehouse:
-                      fpslocker['warehouse'] = warehouse
-                      changed = True
-                  succeeded += 1
-                  print(f'FPSLocker-Warehouse: {warehouse["branch"]} @ {warehouse["commit"]}')
-              except Exception as error:
-                  print(f'::warning::FPSLocker-Warehouse metadata unchanged: {type(error).__name__}: {error}')
-
-          if failures:
-              print(f'{len(failures)} component(s) failed; existing entries preserved.')
-              if not succeeded:
-                  raise RuntimeError('All automatic component updates failed')
-
-
-          # General-store release metadata is independent of installation approval.
-          # Keep approved assets pinned; promote only verified standalone NRO candidates.
           class GeneralMetadataPause(Exception):
               pass
-
 
           def general_version_key(value):
               if not isinstance(value, str):
@@ -478,439 +412,8 @@ jobs:
                   return '.'.join(map(str, parts))
               return value
 
-
-          def general_release_for_version(component, releases):
-              version = component.get('version')
-              if not isinstance(version, str) or not version.strip():
-                  return None
-              live = [r for r in releases if not r.get('draft') and isinstance(r.get('tag_name'), str)]
-              pinned = component.get('download')
-              if isinstance(pinned, str) and pinned:
-                  hits = [r for r in live if any(a.get('browser_download_url') == pinned for a in r.get('assets', []))]
-                  if len(hits) == 1:
-                      return hits[0]
-              exact = [r for r in live if r['tag_name'].strip().casefold() == version.strip().casefold()]
-              if len(exact) == 1:
-                  return exact[0]
-              if len(exact) > 1:
-                  return None
-              key = general_version_key(version)
-              matched = [r for r in live if key and general_version_key(r['tag_name']) == key]
-              if matched:
-                  return matched[0] if len(matched) == 1 else None
-              # Some projects label releases by a human-readable name rather
-              # than the tag (e.g. PR builds). Require an unambiguous match.
-              named = [r for r in live if key and general_version_key(r.get('name')) == key]
-              return named[0] if len(named) == 1 else None
-
-
           def switch2_asset(name):
               return bool(re.search(r'(?i)(?:nx[-_ ]?2|switch[-_ ]?2|ounce)', name))
-
-
-          def direct_install_fields(component, name):
-              # Core destinations are curated separately; never apply homebrew defaults.
-              if component.get('category') == 'retroarch_core':
-                  return {}
-              # Only direct binary assets use the default directory rules.
-              if not isinstance(name, str) or not name or '/' in name or '\\' in name or name in ('.', '..'):
-                  return {}
-              stem, suffix = os.path.splitext(name)
-              if not stem or stem in ('.', '..'):
-                  return {}
-              if suffix.lower() == '.nro':
-                  # PPSSPP variants intentionally share the community ZIP's binary path.
-                  # All other standalone NROs use the root of switch/.
-                  directory = ('switch/PPSSPP' if str(component.get('repository', '')).casefold() == 'nagaa95/ppsspp-nx'
-                               else 'switch')
-              elif suffix.lower() == '.ovl':
-                  directory = 'switch/.overlays'
-              else:
-                  return {}
-              existing = component.get('install', {})
-              if not isinstance(existing, dict):
-                  return {}
-              install = dict(existing)
-              install['extract_dir'] = directory
-              install['binary'] = directory + '/' + name
-              return {'install': install}
-
-
-          def general_asset_record(component, release):
-              pattern = component.get('asset_pattern')
-              if not isinstance(pattern, str) or not pattern:
-                  return None
-              try:
-                  matches = [a for a in release.get('assets', [])
-                             if a.get('state') == 'uploaded' and isinstance(a.get('name'), str)
-                             and not switch2_asset(a['name']) and re.fullmatch(pattern, a['name'])]
-              except re.error:
-                  return None
-              # DuckStation publishes older builds under the same release tag.
-              # Select the highest build number, then date, never an older pin.
-              if component.get('repository', '').casefold() == 'shooterspps/duckstation':
-                  def duck_rank(asset):
-                      m = re.fullmatch(r'duckstation_switch_prerelease_(\d+)-[0-9a-fA-F]{7,40}-(\d{6})\.zip', asset['name'])
-                      return (int(m[1]), int(m[2])) if m else (-1, -1)
-                  if matches:
-                      highest = max(map(duck_rank, matches))
-                      matches = [a for a in matches if duck_rank(a) == highest and highest[0] >= 0]
-                  if len(matches) != 1:
-                      return None
-              pinned_url = component.get('download')
-              if isinstance(pinned_url, str) and pinned_url:
-                  pinned_matches = [a for a in matches
-                                    if isinstance(a.get('browser_download_url'), str)
-                                    and unquote(a['browser_download_url']) == unquote(pinned_url)]
-                  if len(pinned_matches) == 1:
-                      matches = pinned_matches
-              if len(matches) != 1:
-                  return None
-              asset = matches[0]
-              name = asset['name']
-              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._+ -]{0,159}', name):
-                  return None
-              tag = release['tag_name']
-              if not isinstance(tag, str) or not tag or any(c in tag for c in '/\\?#%') or tag in ('.', '..'):
-                  return None
-              url = asset.get('browser_download_url', '')
-              parsed = urlparse(url)
-              expected = '/' + component['repository'] + '/releases/download/' + tag + '/' + name
-              if (parsed.scheme != 'https' or parsed.netloc != 'github.com' or
-                      unquote(parsed.path).casefold() != expected.casefold() or parsed.query or parsed.fragment):
-                  return None
-              if type(asset.get('size')) is not int or not 0 < asset['size'] <= 768*1024*1024:
-                  return None
-              digest = asset.get('digest')
-              digest = digest[7:].lower() if isinstance(digest, str) and re.fullmatch(r'sha256:[0-9a-fA-F]{64}', digest) else None
-              # Match the exact repository spelling used by the client parser.
-              canonical = 'https://github.com/' + component['repository'] + '/releases/download/' + tag + '/' + quote(name, safe='+')
-              return name, tag, canonical, asset['size'], digest
-
-
-          def pinned_version_equal(tag, version):
-              strip = lambda value: re.sub(r'^[vV](?=\d)', '', value) if isinstance(value, str) else ''
-              return bool(strip(tag)) and strip(tag) == strip(version)
-
-
-          def validate_nro_header(header, size):
-              if len(header) < 128 or size < 128 or header[16:20] != b'NRO0':
-                  return False
-              u32 = lambda offset: int.from_bytes(header[offset:offset+4], 'little')
-              image = u32(24)
-              if not 128 <= image <= size or u32(36) < 128:
-                  return False
-              return all(u32(pos) <= image and u32(pos+4) <= image-u32(pos) for pos in (32,40,48))
-
-
-          def download_legacy_nro_hash(url, size, fetch=None):
-              # No GitHub authorization header is sent to release-asset/CDN hosts.
-              import hashlib
-              import time
-              from urllib.request import build_opener, HTTPRedirectHandler
-              allowed = {'github.com','release-assets.githubusercontent.com','objects.githubusercontent.com','github-releases.githubusercontent.com'}
-              def safe_link(value):
-                  parsed = urlparse(value)
-                  return parsed.scheme == 'https' and parsed.netloc in allowed
-              class AssetRedirect(HTTPRedirectHandler):
-                  def redirect_request(self, req, fp, code, msg, headers, newurl):
-                      if not safe_link(newurl):
-                          raise ValueError('Untrusted asset redirect')
-                      return super().redirect_request(req, fp, code, msg, headers, newurl)
-              if not safe_link(url) or type(size) is not int or not 128 <= size <= 512*1024*1024:
-                  raise ValueError('Invalid executable download size or URL')
-              if fetch is None:
-                  opener = build_opener(AssetRedirect())
-                  fetch = lambda request: opener.open(request, timeout=30)
-              deadline = time.monotonic() + 120
-              with fetch(Request(url, headers={'User-Agent':'SphereDock-Catalog','Accept-Encoding':'identity'})) as response:
-                  if not safe_link(response.geturl()):
-                      raise ValueError('Untrusted asset response')
-                  header = response.read(128)
-                  if not validate_nro_header(header, size):
-                      raise ValueError('Invalid NRO header')
-                  digest = hashlib.sha256(header)
-                  count = len(header)
-                  while True:
-                      if time.monotonic() > deadline:
-                          raise TimeoutError('Asset verification time limit')
-                      block = response.read(1024*1024)
-                      if not block:
-                          break
-                      count += len(block)
-                      if count > size:
-                          raise ValueError('Asset exceeds API size')
-                      digest.update(block)
-                  if count != size:
-                      raise ValueError('Incomplete asset')
-                  return digest.hexdigest()
-
-
-          def legacy_upstream_zip_policy(component, files):
-              repo = component.get('repository', '').casefold()
-              if repo == 'furybaguette/amiiswap':
-                  source, primary, base = 'switch/', 'switch/amiiswap/amiiswap.nro', ''
-              elif repo == 'lantus/chocolate-doom-nx':
-                  source, primary, base = 'doom/', 'doom/doom.nro', 'switch'
-              else:
-                  raise ValueError('Unexpected upstream ZIP')
-              matches = [p for p, info in files.items() if (p.casefold() == primary or (repo == 'furybaguette/amiiswap' and p.casefold().startswith(source) and p.rsplit('/',1)[-1].casefold() == 'amiiswap.nro')) and external_nro_valid(info)]
-              if len(matches) != 1:
-                  raise ValueError('Expected primary NRO in requested directory')
-              for path, info in files.items():
-                  if not path.casefold().startswith(source): continue
-                  target = (base + '/' if base else '') + path
-                  low = target.casefold()
-                  if low.startswith(('switch/appstore/','switch/spheredock/','switch/.overlays/')) or low == 'switch/spheredock.nro':
-                      raise ValueError('Protected output path')
-                  if low.endswith(('.nro','.ovl')) and (switch2_asset(path.rsplit('/',1)[-1]) or not external_nro_valid(info)):
-                      raise ValueError('Invalid executable')
-              policy = {'archive':{'include':[(base + '/' if base else '') + source]}, 'uninstall_allowed':True,
-                        'binary':(base + '/' if base else '') + matches[0]}
-              if base: policy['extract_dir'] = base
-              return policy
-
-
-          def verify_legacy_upstream_zip(component, url, size, expected_digest, fetch=None):
-              import hashlib, tempfile, time
-              from urllib.request import build_opener, HTTPRedirectHandler
-              allowed = {'github.com','release-assets.githubusercontent.com','objects.githubusercontent.com','github-releases.githubusercontent.com'}
-              def safe(value):
-                  p = urlparse(value)
-                  return p.scheme == 'https' and p.netloc in allowed
-              class AssetRedirect(HTTPRedirectHandler):
-                  def redirect_request(self, req, fp, code, msg, headers, newurl):
-                      if not safe(newurl): raise ValueError('Untrusted upstream redirect')
-                      return super().redirect_request(req, fp, code, msg, headers, newurl)
-              if not safe(url) or not 128 <= size <= 64*1024**2:
-                  raise ValueError('Invalid ZIP URL or size')
-              if fetch is None:
-                  opener = build_opener(AssetRedirect())
-                  fetch = lambda req: opener.open(req, timeout=30)
-              digest = hashlib.sha256(); count = 0; deadline = time.monotonic()+120
-              with tempfile.TemporaryDirectory() as tmp:
-                  package = Path(tmp)/'release.zip'
-                  with fetch(Request(url, headers={'User-Agent':'ASAP-NX-Catalog','Accept-Encoding':'identity'})) as response, package.open('wb') as f:
-                      if not safe(response.geturl()): raise ValueError('Unexpected response host')
-                      while True:
-                          if time.monotonic()>deadline: raise TimeoutError('ZIP verification budget')
-                          block=response.read(1024*1024)
-                          if not block: break
-                          count+=len(block)
-                          if count>size: raise ValueError('ZIP exceeds release asset size')
-                          digest.update(block); f.write(block)
-                  if count!=size: raise ValueError('Incomplete release asset')
-                  actual=digest.hexdigest()
-                  if expected_digest and actual!=expected_digest: raise ValueError('SHA256 mismatch')
-                  policy=legacy_upstream_zip_policy(component,external_archive_files(package))
-              return actual,policy
-
-
-          def general_metadata_fields(component, releases, total):
-              fields = {'download_count': total} if releases else {}
-              release = general_release_for_version(component, releases)
-              if release is None:
-                  if component.get('install_ready') is True:
-                      fields.update(install_ready=False, status='release_asset_changed_needs_review')
-                  return fields, 'no unique matching release for catalog version'
-              published = release.get('published_at')
-              if isinstance(published, str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z', published):
-                  try:
-                      datetime.fromisoformat(published.replace('Z', '+00:00'))
-                      fields['updated'] = published
-                  except ValueError:
-                      pass
-              record = general_asset_record(component, release)
-              ready = component.get('install_ready') is True
-              if record is None:
-                  # A missing/unmatched asset on a complete successfully retrieved release
-                  # is not a new release candidate. Never silently repoint curated installs.
-                  if ready:
-                      fields.update(install_ready=False, status='release_asset_changed_needs_review')
-                  return fields, 'no unique safe asset for pinned release'
-              name, tag, url, size, digest = record
-              old_url, old_sha = component.get('download'), component.get('sha256')
-              def same_url(a, b):
-                  return isinstance(a,str) and unquote(a) == unquote(b)
-              pinned = same_url(old_url, url)
-              if ready:
-                  if (not pinned or not pinned_version_equal(tag, component.get('version')) or
-                          (digest and old_sha != digest and not (component.get('category') == 'misc' and not old_sha)) or (component.get('size') and component['size'] != size)):
-                      fields.update(install_ready=False, status='release_asset_changed_needs_review')
-                      return fields, 'pinned asset changed; manual review required'
-                  fields['size'] = size
-                  if component.get('category') == 'misc' and not old_sha and digest and not is_switchstrobe_release(component):
-                      fields['sha256'] = digest
-                  return fields, 'pinned release verified; installed policy unchanged'
-              # Never replace an existing pin automatically, even when a tag is reused.
-              if old_url and not pinned:
-                  return fields, 'different asset URL; keeping existing pin'
-              if component.get('status') == 'release_asset_changed_needs_review':
-                  return fields, 'manual review required'
-              if pinned and old_sha and digest and old_sha != digest:
-                  fields['status'] = 'release_asset_changed_needs_review'
-                  return fields, 'publisher digest changed; manual review required'
-              fields.update(download=url, size=size)
-              if digest:
-                  fields['sha256'] = digest
-              if (component.get('category') == 'legacy' and component.get('status') == 'pending_release_validation'
-                      and component.get('repository','').casefold() in ('furybaguette/amiiswap','lantus/chocolate-doom-nx')
-                      and name.lower().endswith('.zip') and pinned and pinned_version_equal(tag,component.get('version'))):
-                  try:
-                      verified_sha,policy=verify_legacy_upstream_zip(component,url,size,digest or old_sha)
-                      fields.update(sha256=verified_sha, install=policy, install_ready=True, status=None, candidate=None)
-                  except Exception as error:
-                      print(f'::warning::Legacy upstream ZIP verification failed: {type(error).__name__}: {error}')
-                  return fields, 'upstream ZIP verification'
-              # Restrict automatic readiness promotion to explicit single-binary candidates.
-              # ZIP/7z, external stores and RetroArch cores always retain manual approval gates.
-              eligible = (component.get('category') != 'retroarch_core'
-                          and component.get('status') in ('pending_binary_validation','pending_release_validation')
-                          and name.lower().endswith('.nro') and pinned_version_equal(tag, component.get('version')))
-              if eligible:
-                  install = direct_install_fields(component, name)
-                  if install and not install['install'].get('archive'):
-                      fields.update(install)
-                      if digest and component.get('category') != 'legacy':
-                          fields.update(install_ready=True, status='publisher_hash_verified', candidate=None)
-                      elif component.get('category') == 'legacy' or os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch':
-                          try:
-                              verified_sha = download_legacy_nro_hash(url, size)
-                              if (digest and verified_sha != digest) or (old_sha and verified_sha != old_sha):
-                                  fields.update(install_ready=False,status='release_asset_changed_needs_review')
-                              else:
-                                  fields.update(sha256=verified_sha, install_ready=True, status='raw_binary_verified',candidate=None)
-                          except Exception as error:
-                              print(f'::warning::Legacy binary verification failed: {type(error).__name__}; remains disabled')
-              return fields, 'matched release; install approval separately checked'
-
-
-          def general_release_history(repo, fetch_page):
-              releases, seen_releases, seen_assets = [], set(), set()
-              total = 0
-              for page in range(1, 101):
-                  batch = fetch_page(repo, page)
-                  if not isinstance(batch, list) or len(batch) > 100:
-                      raise ValueError('Invalid release page')
-                  for release in batch:
-                      if not isinstance(release, dict) or type(release.get('id')) is not int or release['id'] in seen_releases:
-                          raise ValueError('Invalid or duplicate release; refusing incomplete count')
-                      seen_releases.add(release['id'])
-                      if release.get('draft') is True:
-                          continue
-                      assets = release.get('assets')
-                      if not isinstance(assets, list):
-                          raise ValueError('Invalid release assets')
-                      for asset in assets:
-                          if not isinstance(asset, dict):
-                              raise ValueError('Invalid asset')
-                          if asset.get('state') != 'uploaded':
-                              continue
-                          identity, count = asset.get('id'), asset.get('download_count')
-                          if type(identity) is not int or type(count) is not int or count < 0:
-                              raise ValueError('Invalid asset download count')
-                          if identity in seen_assets:
-                              raise ValueError('Duplicate asset; refusing incomplete count')
-                          seen_assets.add(identity)
-                          total += count
-                      releases.append(release)
-                  if len(batch) < 100:
-                      return releases, total
-              raise ValueError('Release pagination limit reached; refusing incomplete count')
-
-
-          def refresh_external_download_counts(catalog):
-              url = 'https://switch.cdn.fortheusers.org/repo.json'
-              try:
-                  with urlopen(Request(url, headers={'User-Agent': 'ASAP-NX-Catalog', 'Accept-Encoding': 'identity'}), timeout=45) as response:
-                      if response.geturl() != url:
-                          raise ValueError('Unexpected HB App Store redirect')
-                      data = response.read(32 * 1024**2 + 1)
-                  if len(data) > 32 * 1024**2:
-                      raise ValueError('HB App Store catalog too large')
-                  packages = json.loads(data)['packages']
-                  if not isinstance(packages, list):
-                      raise ValueError('Invalid HB App Store packages')
-                  changed = False
-                  sources = [('Emulators','RetroArch','RetroNX'), ('Emulators','scummVM','scummvm')]
-                  sources += [('Legacy', key, pin[0]) for key, pin in LEGACY_PINS.items()]
-                  sources += [('Miscellaneous', key, unquote(urlparse(entry.get('download', '')).path.rsplit('/', 1)[-1]).removesuffix('.zip'))
-                              for key, entry in catalog.get('Miscellaneous', {}).items()
-                              if isinstance(entry, dict) and entry.get('download', '').startswith('https://switch.cdn.fortheusers.org/zips/')]
-                  for group, key, package_id in sources:
-                      component = catalog.get(group, {}).get(key)
-                      if not isinstance(component, dict):
-                          continue
-                      matches = [p for p in packages if isinstance(p, dict) and p.get('name') == package_id]
-                      if len(matches) != 1:
-                          print(f'::warning::{key}: HB App Store package not uniquely identified; count retained')
-                          continue
-                      total = matches[0].get('app_dls')
-                      if type(total) is not int or total <= 0:
-                          print(f'::warning::{key}: invalid or zero HB App Store count; existing value retained')
-                          continue
-                      print(f'{group}/{key}: HB App Store downloads={total}')
-                      if component.get('download_count') != total:
-                          component['download_count'] = total
-                          changed = True
-                  return changed
-              except Exception as error:
-                  print(f'::warning::External download counts unchanged: {type(error).__name__}: {error}')
-                  return False
-
-
-          def refresh_general_metadata(catalog, fetch_page):
-              grouped = {}
-              missing = 0
-              for group, entries in catalog.items():
-                  if group not in store_groups:
-                      continue
-                  for key, component in entries.items():
-                      if not isinstance(component, dict):
-                          continue
-                      if group == 'Legacy' and component.get('status') == 'upstream_binary_unavailable':
-                          continue
-                      download = component.get('download', '')
-                      external = isinstance(download, str) and download.startswith('https://') and urlparse(download).hostname != 'github.com'
-                      if external:
-                          # External packages retain their actual download URL, hash and version.
-                          # External counts are refreshed separately; never overwrite them with GitHub totals.
-                          continue
-                      else:
-                          repo = component.get('repository')
-                      if not isinstance(repo, str) or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
-                          missing += 1
-                          continue
-                      grouped.setdefault(repo.casefold(), (repo, []))[1].append((group, key, component))
-              changed = False
-              checked = dated = counted = sized = failed = 0
-              for repo, entries in grouped.values():
-                  try:
-                      releases, total = general_release_history(repo, fetch_page)
-                      checked += 1
-                  except GeneralMetadataPause as error:
-                      print(f'::warning::General metadata paused: {error}; existing values retained')
-                      break
-                  except Exception as error:
-                      failed += 1
-                      print(f'::warning::{repo}: general metadata unchanged: {type(error).__name__}: {error}')
-                      continue
-                  for group, key, component in entries:
-                      fields, reason = general_metadata_fields(component, releases, total)
-                      dated += 'updated' in fields
-                      counted += 'download_count' in fields
-                      sized += 'size' in fields
-                      if any(component.get(k) != v for k, v in fields.items()):
-                          for field, value in fields.items():
-                              if value is None:
-                                  component.pop(field, None)
-                              else:
-                                  component[field] = value
-                          changed = True
-                      print(f'{group}/{key}: {reason}; downloads={fields.get("download_count", "unknown")}')
-              print(f'General metadata: {checked}/{len(grouped)} repositories checked; {dated} dates, {counted} download totals, {sized} asset sizes, {failed} repository failures, {missing} without GitHub repository')
-              return changed
-
 
           def external_archive_files(path, seven=False, binary_digests=None, client_zip=False):
               import stat, struct, zipfile, hashlib, ctypes as C, ctypes.util
@@ -918,8 +421,7 @@ jobs:
               seen = set()
               total = 0
               count = 0
-              # Only the full RetroArch Nightly 7z gets the larger allowance;
-              # keep this in sync with SphereDock's direct 7z extraction caps.
+              # Archive limits match the existing 7z and ZIP inspection limits.
               max_count = 32768 if seven else 4096
               max_total = (16384 if seven else 1536)*1024**2
               def member(name, size, kind):
@@ -1008,9 +510,8 @@ jobs:
                       if member_hash is not None: binary_digests[name]=member_hash.hexdigest()
               finally:
                   free(a)
-              print(f'RetroArch 7z: {count} members, {total} unpacked bytes')
+              print(f'7z: {count} members, {total} unpacked bytes')
               return files
-
 
           def external_nro_valid(info):
               import struct
@@ -1020,79 +521,368 @@ jobs:
               image=u(24)
               return 128<=image<=size and u(36)>=128 and all(u(p)<=image and u(p+4)<=image-u(p) for p in (32,40,48))
 
+          def safe_install_path(path, directory=False):
+              if not isinstance(path, str):
+                  return False
+              if directory and path.endswith('/'):
+                  path = path[:-1]
+              low = path.casefold()
+              return (bool(path) and len(path.encode('utf-8')) < 768 and
+                      not any(c in path for c in ':\\') and
+                      not any(ord(c) < 32 or ord(c) == 127 for c in path) and
+                      not any(p in ('', '.', '..') for p in path.split('/')) and
+                      low != 'switch/spheredock.nro' and
+                      not any(low == p or low.startswith(p + '/') for p in
+                              ('switch/spheredock', 'config/spheredock')))
 
-          def external_install_policy(key, files):
-              # Match the actual archive rather than assuming an executable filename.
-              names=list(files)
-              aliases={'gdkGBA':{'gdkgba'},'khedgb':{'khedgb'},'neopop-SDL':{'neopop','neopopsdl'},'scummVM':{'scummvm'},'RetroArch':{'retroarch','retroarchswitch'}}
-              def stem(p): return re.sub('[^a-z0-9]','',p.rsplit('/',1)[-1][:-4].lower())
-              choices=[p for p in names if p.lower().endswith('.nro') and stem(p) in aliases[key] and external_nro_valid(files[p])]
-              base=''
-              if key=='RetroArch':
-                  choices=[p for p in choices if p.lower().startswith('switch/')]
-                  if len(choices)!=1: raise ValueError('Expected exactly one RetroArch frontend under switch/')
-                  binary=choices[0]
-                  include=['retroarch/',binary]
-                  if binary.count('/')>1: include.append(binary.rsplit('/',1)[0]+'/')
-              elif key=='neopop-SDL':
-                  # HB App Store's published binary is the nested emulator, not
-                  # the optional forwarder with a similar name in the same ZIP.
-                  primary='switch/neopop-SDL/neopop/neopop.nro'
-                  expected=[p for p in names if p.casefold()==primary.casefold()]
-                  if expected:
-                      if len(expected)!=1 or not external_nro_valid(files[expected[0]]):
-                          raise ValueError('Invalid published NeoPop primary NRO: '+repr(expected))
-                      binary=expected[0]
-                      include=['switch/neopop-SDL/']
+          def archive_rules(install):
+              base = install.get('extract_dir', '')
+              if not isinstance(base, str):
+                  raise ValueError('Invalid extraction directory')
+              base = base.rstrip('/')
+              if base and not safe_install_path(base):
+                  raise ValueError('Invalid extraction directory')
+              rules = install.get('archive', {})
+              if not isinstance(rules, dict) or set(rules) - {'include', 'exclude', 'rename'}:
+                  raise ValueError('Unsupported archive options')
+              for field in ('include', 'exclude'):
+                  values = rules.get(field, [])
+                  if not isinstance(values, list) or len(values) > 128 or not all(safe_install_path(p, True) for p in values):
+                      raise ValueError('Invalid archive ' + field)
+              renames = rules.get('rename', [])
+              if not isinstance(renames, list) or len(renames) > 128:
+                  raise ValueError('Invalid archive rename')
+              seen = set()
+              for rule in renames:
+                  if not isinstance(rule, dict):
+                      raise ValueError('Invalid rename rule')
+                  a, b = rule.get('from'), rule.get('to')
+                  if (not safe_install_path(a, True) or not safe_install_path(b, True) or
+                          a.endswith('/') != b.endswith('/') or a.casefold() in seen):
+                      raise ValueError('Invalid or duplicate rename rule')
+                  seen.add(a.casefold())
+              return base, rules
+
+          def archive_target(name, base, rules):
+              # The current client applies include/exclude/rename to the SD-relative
+              # path AFTER prepending extract_dir (not to the raw ZIP member).
+              target = f'{base}/{name}' if base else name
+              low = target.casefold()
+              def matches(pattern):
+                  p = pattern.casefold()
+                  return low == p or (p.endswith('/') and low.startswith(p))
+              if ((rules.get('include') and not any(matches(p) for p in rules['include'])) or
+                      any(matches(p) for p in rules.get('exclude', []))):
+                  return None
+              renames = [r for r in rules.get('rename', []) if matches(r['from'])]
+              if renames:
+                  best = max(renames, key=lambda r: (not r['from'].endswith('/'), len(r['from'])))
+                  target = best['to'] + target[len(best['from']):]
+              return target
+
+          # General apps: category-independent metadata, immutable install policy.
+          import hashlib
+          import tempfile
+          import time
+          from urllib.error import HTTPError
+          from urllib.request import build_opener, HTTPRedirectHandler
+          from datetime import timezone
+          from email.utils import parsedate_to_datetime
+
+          SPECIAL_GROUPS = {'CFW', 'ASAP', 'L4T', 'Firmware', 'RetroArch Cores'}
+          SHA = re.compile(r'[0-9a-fA-F]{64}')
+          CDN = 'https://switch.cdn.fortheusers.org/'
+
+
+          def apply_fields(entry, fields):
+              if all(entry.get(k) == v for k, v in fields.items()):
+                  return False
+              entry.update(fields)
+              return True
+
+
+          def verify_install(component, files):
+              install = component.get('install', {})
+              base, rules = archive_rules(install)
+              targets = {}
+              for name, info in files.items():
+                  target = archive_target(name, base, rules)
+                  if target is None:
+                      continue
+                  low = target.casefold()
+                  if not safe_install_path(target) or low in targets:
+                      raise ValueError('Unsafe or duplicate destination: ' + target)
+                  if low.endswith(('.nro', '.ovl')) and (switch2_asset(name) or switch2_asset(target) or not external_nro_valid(info)):
+                      raise ValueError('Invalid executable: ' + target)
+                  if low.endswith('/exefs.nsp') and info[1][:4] != b'PFS0':
+                      raise ValueError('Invalid system module: ' + target)
+                  targets[low] = info
+              if not targets:
+                  raise ValueError('No selected files; include/exclude apply after extract_dir')
+              for target in targets:
+                  if any('/'.join(target.split('/')[:i]) in targets for i in range(1, len(target.split('/')))):
+                      raise ValueError('File/directory destination collision: ' + target)
+              binary = install.get('binary')
+              if binary and (binary.casefold() not in targets or not targets[binary.casefold()][0]):
+                  raise ValueError('Configured binary not selected: ' + binary)
+              return targets
+
+
+          def download_verify(component, url, size=None, digest=None, md5=None, deadline=None, nightly=False):
+              parsed = urlparse(url)
+              name = unquote(parsed.path.rsplit('/', 1)[-1])
+              ext = Path(name).suffix.lower()
+              if parsed.scheme != 'https' or parsed.username or parsed.password or parsed.port or parsed.query or parsed.fragment:
+                  raise ValueError('Invalid asset URL')
+              if ext not in ('.nro', '.ovl', '.zip', '.7z') or not safe_install_path(name) or '/' in name or switch2_asset(name):
+                  raise ValueError('Unsupported asset: ' + name)
+              allowed = {parsed.hostname}
+              if parsed.hostname == 'github.com':
+                  allowed.update(('release-assets.githubusercontent.com', 'objects.githubusercontent.com', 'github-releases.githubusercontent.com'))
+              def trusted(value):
+                  p = urlparse(value)
+                  return p.scheme == 'https' and p.hostname in allowed and not p.username and not p.password and not p.port
+              class Redirect(HTTPRedirectHandler):
+                  def redirect_request(self, req, fp, code, msg, headers, newurl):
+                      if not trusted(newurl):
+                          raise ValueError('Unexpected asset redirect')
+                      return super().redirect_request(req, fp, code, msg, headers, newurl)
+              deadline = min(deadline or float('inf'), time.monotonic() + (600 if nightly else 180))
+              hashes = hashlib.sha256(), hashlib.md5()
+              count = 0
+              with tempfile.TemporaryDirectory() as tmp:
+                  package = Path(tmp) / ('asset' + ext)
+                  request = Request(url, headers={'User-Agent': 'ASAP-NX-Catalog', 'Accept-Encoding': 'identity'})
+                  with build_opener(Redirect()).open(request, timeout=30) as response, package.open('wb') as output:
+                      if not trusted(response.geturl()):
+                          raise ValueError('Unexpected asset response')
+                      length = response.headers.get('Content-Length')
+                      modified = response.headers.get('Last-Modified')
+                      if length and not 0 < int(length) <= 768*1024**2:
+                          raise ValueError('Invalid asset length')
+                      while True:
+                          if time.monotonic() > deadline:
+                              raise TimeoutError('Asset download budget')
+                          block = response.read(1024*1024)
+                          if not block:
+                              break
+                          count += len(block)
+                          if count > 768*1024**2:
+                              raise ValueError('Asset too large')
+                          output.write(block)
+                          for h in hashes:
+                              h.update(block)
+                  sha = hashes[0].hexdigest()
+                  if not count or (length and count != int(length)) or (size and count != size):
+                      raise ValueError('Asset size mismatch')
+                  if (digest and sha != digest.lower()) or (md5 and hashes[1].hexdigest() != md5.lower()):
+                      raise ValueError('Asset hash mismatch')
+                  binary_digests = {} if nightly else None
+                  if ext in ('.zip', '.7z'):
+                      files = external_archive_files(package, seven=ext == '.7z', binary_digests=binary_digests, client_zip=True)
                   else:
-                      # Recognize older root-relative releases without accepting
-                      # unrelated NROs or arbitrary output locations.
-                      layouts={
-                          'neopop-sdl/neopop/neopop.nro':'switch',
-                          'neopop/neopop.nro':'switch/neopop-SDL',
-                          'neopop.nro':'switch/neopop-SDL/neopop',
-                          'switch/neopop/neopop.nro':'',
-                          'switch/neopop-sdl/neopop.nro':'',
-                          'switch/neopop.nro':'',
-                      }
-                      matches=[p for p in choices if p.casefold() in layouts]
-                      if len(matches)!=1:
-                          found=[(p,external_nro_valid(files[p])) for p in names if p.lower().endswith('.nro')]
-                          raise ValueError('NeoPop primary NRO not uniquely identified: '+repr(found))
-                      raw=matches[0]; base=layouts[raw.casefold()]
-                      binary=(base+'/' if base else '')+raw
-                      include=['switch/neopop-SDL/'] if binary.casefold().startswith('switch/neopop-sdl/') else ([binary.rsplit('/',1)[0]+'/'] if binary.count('/')>1 else [binary])
-              elif key=='scummVM':
-                  if len(choices)!=1: raise ValueError('Expected exactly one ScummVM NRO')
-                  raw=choices[0]
-                  if raw.lower()=='switch/scummvm/scummvm.nro': pass
-                  elif raw.lower()=='scummvm/scummvm.nro': base='switch'
-                  elif raw.lower()=='scummvm.nro': base='switch/scummvm'
-                  else: raise ValueError('Unrecognized ScummVM layout: '+raw)
-                  binary=(base+'/' if base else '')+raw
-                  include=[binary.rsplit('/',1)[0]+'/']
+                      with package.open('rb') as stream:
+                          header = stream.read(128)
+                      if not external_nro_valid((count, header)):
+                          raise ValueError('Invalid NRO/OVL header')
+                      files = {name: (count, header)}
+                  targets = verify_install(component, files)
+                  if not nightly and component.get('install_ready') is True and any(
+                          p.startswith(('switch/appstore/', 'switch/.overlays/ovlmenu.')) for p in targets):
+                      raise ValueError('Protected application destination')
+              fields = dict(size=count, sha256=sha)
+              if nightly:
+                  binary = component['install']['binary']
+                  fields['binary_sha256'] = binary_digests[binary]
+              return fields, modified
+
+
+          def general_entries(catalog):
+              for group, entries in catalog.items():
+                  if group not in SPECIAL_GROUPS:
+                      for key, entry in entries.items():
+                          if isinstance(entry, dict) and not is_retroarch_nightly(entry):
+                              yield group, key, entry
+
+
+          def is_retroarch_nightly(entry):
+              return entry.get('download', '').startswith('https://buildbot.libretro.com/nightly/nintendo/switch/libnx/') and bool(re.search(r'/\d{4}-\d{2}-\d{2}_RetroArch\.7z$', entry['download']))
+
+
+          def same_url(a, b):
+              if not isinstance(a, str) or not isinstance(b, str):
+                  return False
+              left, right = urlparse(a), urlparse(b)
+              if left.hostname == right.hostname == 'github.com':
+                  def key(p):
+                      parts = unquote(p.path).split('/')
+                      return p.scheme, p.netloc.lower(), '/'.join(parts[1:3]).casefold(), parts[3:], p.query, p.fragment
+                  return key(left) == key(right)
+              return unquote(a) == unquote(b)
+
+
+          def update_general_release(entry, releases, total, deadline):
+              changed = apply_fields(entry, {'download_count': total})
+              old_url = entry.get('download', '')
+              auto = entry.get('auto_update') is True
+              pinned = [(r, a) for r in releases for a in r.get('assets', [])
+                        if a.get('state') == 'uploaded' and same_url(a.get('browser_download_url'), old_url)]
+              if auto:
+                  scope = entry.get('release_scope', 'latest')
+                  if scope not in ('latest', 'all', 'prerelease'):
+                      raise ValueError('Unsupported general release scope: ' + str(scope))
+                  pattern = re.compile(entry['asset_pattern'])
+                  eligible = [r for r in releases if scope == 'all' or bool(r.get('prerelease')) == (scope == 'prerelease')]
+                  matches = []
+                  for r in eligible:
+                      assets = [a for a in r.get('assets', []) if a.get('state') == 'uploaded' and pattern.fullmatch(a['name']) and not switch2_asset(a['name'])]
+                      if assets:
+                          matches = [(r, a) for a in assets]
+                          break
               else:
-                  choices=[p for p in choices if p.lower().startswith('switch/')]
-                  if len(choices)!=1: raise ValueError('Expected exactly one app NRO under switch/')
-                  binary=choices[0]; include=['switch/']
-              policy={'archive':{'include':include},'uninstall_allowed':True,'binary':binary}
-              if key=='RetroArch': policy['archive']['exclude']=['retroarch/cores','retroarch/cores/']
-              if base: policy['extract_dir']=base
-              # Same inclusion semantics as SphereDock. Check every selected executable.
-              selected=[]
-              for raw,info in files.items():
-                  target=(base+'/' if base else '')+raw
-                  lower=target.casefold()
-                  if not any(lower.startswith(i.casefold()) if i.endswith('/') else lower==i.casefold() for i in include): continue
-                  if any(lower.startswith(i.casefold()) if i.endswith('/') else lower==i.casefold() for i in policy['archive'].get('exclude', [])): continue
-                  if (lower.startswith(('switch/appstore/','switch/spheredock/','switch/.overlays/ovlmenu.')) or lower=='switch/spheredock.nro'):
-                      raise ValueError('Protected target: '+target)
-                  if lower.endswith(('.nro','.ovl')):
-                      if re.search(r'nx[-_ ]?2|switch[-_ ]?2|ounce',raw.rsplit('/',1)[-1],re.I) or not external_nro_valid(info):
-                          raise ValueError('Invalid executable: '+raw)
-                  selected.append(target)
-              if binary not in selected: raise ValueError('Primary executable not selected')
-              return policy
+                  matches = pinned
+              if len(matches) != 1:
+                  print('::warning::No unique matching asset; existing release retained')
+                  if not auto and not pinned and entry.get('install_ready') is True:
+                      changed |= apply_fields(entry, dict(install_ready=False, status='release_asset_changed_needs_review'))
+                  return changed
+              release, asset = matches[0]
+              metadata = release_asset_metadata(asset, entry['repository'], release['tag_name'])
+              new_url, size = metadata['download'], metadata['size']
+              same = same_url(old_url, new_url)
+              published = release.get('published_at')
+              old_sha = entry.get('sha256', '')
+              publisher = metadata.get('sha256')
+              if same and ((entry.get('size') and entry['size'] != size) or (publisher and old_sha and publisher != old_sha.lower())):
+                  print('::warning::Pinned asset content changed; manual review required')
+                  return changed | apply_fields(entry, dict(install_ready=False, status='release_asset_changed_needs_review'))
+              if entry.get('status') == 'release_asset_changed_needs_review':
+                  return changed
+              if not same and (not auto or entry.get('install_ready') is not True):
+                  return changed
+              if not same or not SHA.fullmatch(str(old_sha)) or not entry.get('size'):
+                  # Validate once when provisioning metadata or changing a release. Never regenerate install.
+                  verified, _ = download_verify(entry, new_url, size, publisher or (old_sha if same else None), deadline=deadline)
+                  metadata.update(verified)
+              if not same:
+                  metadata['version'] = re.sub(r'^[vV](?=\d)', '', release['tag_name'])
+              else:
+                  metadata.pop('download', None)  # Preserve the exact curated URL spelling.
+              if published:
+                  metadata['updated'] = published
+              return changed | apply_fields(entry, metadata)
+
+
+          def external_packages():
+              with urlopen(Request(CDN + 'repo.json', headers={'User-Agent': 'ASAP-NX-Catalog'}), timeout=45) as response:
+                  if response.geturl() != CDN + 'repo.json':
+                      raise ValueError('Unexpected catalog redirect')
+                  data = response.read(32*1024**2 + 1)
+              if len(data) > 32*1024**2:
+                  raise ValueError('External catalog too large')
+              packages = json.loads(data)['packages']
+              by_name = {}
+              for item in packages:
+                  key = item['name'].casefold()
+                  if key in by_name:
+                      by_name[key] = None
+                  else:
+                      by_name[key] = item
+              return by_name
+
+
+          def external_metadata(entry, packages, deadline):
+              url = entry.get('download', '')
+              parsed = urlparse(url)
+              filename = unquote(parsed.path.rsplit('/', 1)[-1])
+              package_id = filename.removesuffix('.zip') if url.startswith(CDN + 'zips/') else (
+                  'scummvm' if parsed.hostname == 'downloads.scummvm.org' else None)
+              package = packages.get(package_id.casefold()) if package_id else None
+              changed = False
+              if package and type(package.get('app_dls')) is int and package['app_dls'] > 0:
+                  changed = apply_fields(entry, {'download_count': package['app_dls']})
+              if entry.get('status') == 'release_asset_changed_needs_review':
+                  return changed
+              if not SHA.fullmatch(str(entry.get('sha256', ''))) or not entry.get('size'):
+                  # The CDN's hash is only authoritative for the matching package version.
+                  md5 = None
+                  if url.startswith(CDN + 'zips/'):
+                      if not package or general_version_key(package.get('version')) != general_version_key(entry.get('version')):
+                          raise ValueError('CDN package version not confirmed')
+                      md5 = package.get('md5')
+                      if not re.fullmatch(r'[0-9a-fA-F]{32}', str(md5)):
+                          raise ValueError('CDN package hash missing')
+                  fields, _ = download_verify(entry, url, entry.get('size'), entry.get('sha256'), md5, deadline)
+                  changed |= apply_fields(entry, fields)
+              return changed
+
+
+          def refresh_general(catalog):
+              deadline = time.monotonic() + 900
+              requests = 0
+              grouped = {}
+              external = []
+              for group, key, entry in general_entries(catalog):
+                  if urlparse(entry.get('download', '')).hostname != 'github.com':
+                      external.append((group, key, entry))
+                      continue
+                  repo = entry.get('repository', '')
+                  if re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo):
+                      grouped.setdefault(repo.casefold(), (repo, []))[1].append((group, key, entry))
+              def page(repo, number):
+                  nonlocal requests
+                  if requests >= 500 or time.monotonic() >= deadline:
+                      raise GeneralMetadataPause('General request/time budget reached')
+                  requests += 1
+                  request = Request(f'https://api.github.com/repos/{repo}/releases?per_page=100&page={number}', headers={
+                      'Authorization': 'Bearer ' + os.environ['GH_TOKEN'], 'Accept': 'application/vnd.github+json',
+                      'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'ASAP-NX-Catalog'})
+                  try:
+                      with urlopen(request, timeout=20) as response:
+                          if int(response.headers.get('X-RateLimit-Remaining', '1000')) < 100:
+                              raise GeneralMetadataPause('GitHub API reserve reached')
+                          return json.load(response)
+                  except HTTPError as error:
+                      if error.code in (403, 429):
+                          raise GeneralMetadataPause(f'GitHub rate limit ({error.code})') from error
+                      raise
+              changed = False
+              try:
+                  packages = external_packages()
+              except Exception as error:
+                  print(f'::warning::External counts retained: {error}')
+                  packages = {}
+              # RetroArch's download count uses its published HB App Store package ID.
+              retro = catalog.get('Emulators', {}).get('RetroArch', {})
+              retro_count = (packages.get('retronx') or {}).get('app_dls')
+              if retro and type(retro_count) is int and retro_count > 0:
+                  changed |= apply_fields(retro, {'download_count': retro_count})
+              for group, key, entry in external:
+                  if time.monotonic() >= deadline:
+                      break
+                  before = dict(entry)
+                  try:
+                      changed |= external_metadata(entry, packages, deadline)
+                  except Exception as error:
+                      print(f'::warning::{group}/{key}: {error}')
+                  changed |= before != entry
+              for repo, entries in grouped.values():
+                  try:
+                      releases, total = release_history(repo, page)
+                  except GeneralMetadataPause as error:
+                      print(f'::warning::{error}; remaining entries retained')
+                      break
+                  except Exception as error:
+                      print(f'::warning::{repo}: {error}')
+                      continue
+                  for group, key, entry in entries:
+                      before = dict(entry)
+                      try:
+                          changed |= update_general_release(entry, releases, total, deadline)
+                      except Exception as error:
+                          print(f'::warning::{group}/{key}: {error}')
+                      changed |= before != entry
+              return changed
 
 
           def validate_external_package(key, component, url, version=None):
@@ -1100,7 +890,7 @@ jobs:
               from datetime import timezone
               from email.utils import parsedate_to_datetime
               parsed=urlparse(url)
-              host={'RetroArch':'buildbot.libretro.com','scummVM':'downloads.scummvm.org','gdkGBA':'switch.cdn.fortheusers.org','khedgb':'switch.cdn.fortheusers.org','neopop-SDL':'switch.cdn.fortheusers.org'}[key]
+              host='buildbot.libretro.com'
               if parsed.scheme!='https' or parsed.netloc!=host or parsed.query or parsed.fragment:
                   raise ValueError('Unexpected external source')
               digest=hashlib.sha256(); size=0; deadline=time.monotonic()+600
@@ -1124,7 +914,7 @@ jobs:
                   if previous and previous.lower()!=sha: raise ValueError('Published SHA256 mismatch')
                   binary_digests={}
                   policy=external_install_policy(key,external_archive_files(package,key=='RetroArch',binary_digests))
-              fields=dict(download=url,size=size,sha256=sha,install_ready=True,install=policy)
+              fields=dict(download=url,size=size,sha256=sha,install_ready=True)
               if key=='RetroArch':
                   fields['binary_sha256']=binary_digests[policy['binary']]
               if version: fields['version']=version
@@ -1133,97 +923,9 @@ jobs:
               print(f'{key}: verified {size} bytes, SHA256 {sha}, {policy["binary"]}')
               return True
 
-
-          LEGACY_PINS = {'NXBlood': ('NXBlood', 'a790932a72aff96538db19e951f899f6', '0.9.6', 'switch/NXBlood/nblood.nro')}
-          LEGACY_CDN = 'https://switch.cdn.fortheusers.org/zips/'
-
-
-          def legacy_archive_policy(key, files):
-              _, _, _, published = LEGACY_PINS[key]
-              primary=[p for p in files if p.casefold()==published.casefold()]
-              if len(primary)!=1 or not external_nro_valid(files[primary[0]]):
-                  raise ValueError('Missing or invalid published NRO: '+published)
-              binary=primary[0]
-              directory=binary.rsplit('/',1)[0]+'/'
-              include=[]
-              for raw, info in files.items():
-                  lower=raw.casefold()
-                  if not (lower.startswith(directory.casefold()) or (key=='NXBlood' and lower.startswith('nblood/'))):
-                      continue
-                  if lower.startswith(('switch/appstore/','switch/spheredock/','switch/.overlays/')) or lower=='switch/spheredock.nro':
-                      raise ValueError('Protected target: '+raw)
-                  if lower.endswith(('.nro','.ovl')) and (switch2_asset(raw.rsplit('/',1)[-1]) or not external_nro_valid(info)):
-                      raise ValueError('Invalid executable: '+raw)
-                  include.append(raw)
-              if binary not in include: raise ValueError('Primary NRO not selected')
-              # Keep the verified package's directory structure, even for
-              # archives with more than 128 files (the client policy limit).
-              prefixes=[directory]
-              if key=='NXBlood' and any(p.casefold().startswith('nblood/') for p in include): prefixes.append('nblood/')
-              return {'archive':{'include':prefixes},'uninstall_allowed':True,'binary':binary}
-
-
-          def validate_legacy_archive(key, component, fetch=None):
-              import hashlib, tempfile, time
-              package, md5, version, _ = LEGACY_PINS[key]
-              url=LEGACY_CDN+package+'.zip'
-              if component.get('download')!=url or component.get('version','').removeprefix('v')!=version.removeprefix('v'):
-                  raise ValueError('Historical package identity changed')
-              sha=hashlib.sha256(); old=hashlib.md5(); size=0; deadline=time.monotonic()+120
-              with tempfile.TemporaryDirectory() as tmp:
-                  archive=Path(tmp)/'package.zip'
-                  request=Request(url,headers={'User-Agent':'ASAP-NX-Catalog','Accept-Encoding':'identity'})
-                  with (fetch(request) if fetch else urlopen(request,timeout=30)) as response, archive.open('wb') as f:
-                      if response.geturl()!=url: raise ValueError('Unexpected archived package redirect')
-                      while True:
-                          if time.monotonic()>deadline: raise TimeoutError('Legacy download budget')
-                          b=response.read(1024*1024)
-                          if not b: break
-                          size+=len(b)
-                          if size>64*1024**2: raise ValueError('Legacy archive exceeds size limit')
-                          sha.update(b); old.update(b); f.write(b)
-                  if old.hexdigest()!=md5: raise ValueError('Original repo.json MD5 mismatch')
-                  digest=sha.hexdigest()
-                  if component.get('sha256') and component['sha256']!=digest: raise ValueError('Pinned SHA256 mismatch')
-                  policy=legacy_archive_policy(key,external_archive_files(archive))
-              component.update(size=size,sha256=digest,install_ready=True,install=policy)
-              component.pop('status',None)
-              print(f'Legacy/{key}: verified {size} bytes, SHA256 {digest}, {policy["binary"]}')
-              return True
-
-
-          def refresh_legacy_archives(catalog):
-              changed=False
-              for key in LEGACY_PINS:
-                  component=catalog.get('Legacy',{}).get(key)
-                  if not isinstance(component,dict): continue
-                  if component.get('install_ready') is True and re.fullmatch(r'[0-9a-fA-F]{64}', str(component.get('sha256',''))): continue
-                  try:
-                      changed=validate_legacy_archive(key,component) or changed
-                  except Exception as error:
-                      print(f'::warning::Legacy/{key}: retained unverified: {type(error).__name__}: {error}')
-              return changed
-
-
-
-          def refresh_external_emulators(catalog):
-              changed=False
-              for key in ('scummVM','gdkGBA','khedgb','neopop-SDL'):
-                  component=catalog.get('Emulators',{}).get(key)
-                  if not isinstance(component,dict) or component.get('install_ready') is True: continue
-                  try:
-                      if validate_external_package(key,component,component['download']): changed=True
-                  except Exception as error:
-                      print(f'::warning::{key}: unchanged: {type(error).__name__}: {error}')
-              return changed
-
-
           def refresh_retroarch_nightly(catalog):
-              import hashlib
-              import time
-              from datetime import date, datetime, timezone
+              from datetime import date
               from html.parser import HTMLParser
-              from email.utils import parsedate_to_datetime
               from urllib.parse import urljoin
 
               base = 'https://buildbot.libretro.com/nightly/nintendo/switch/libnx/'
@@ -1279,11 +981,17 @@ jobs:
                       and type(component.get('size')) is int and component['size'] > 0):
                       print('RetroArch Nightly: unchanged ' + version)
                       return False
-                  return validate_external_package('RetroArch', component, url, version)
+                  fields, modified = download_verify(component, url,
+                      component.get('size') if component.get('download') == url else None,
+                      component.get('sha256') if component.get('download') == url else None,
+                      nightly=True)
+                  fields.update(download=url, version=version, install_ready=True)
+                  if modified:
+                      fields['updated'] = parsedate_to_datetime(modified).astimezone(timezone.utc).isoformat().replace('+00:00', 'Z')
+                  return apply_fields(component, fields)
               except Exception as error:
                   print(f'::warning::RetroArch Nightly unchanged: {type(error).__name__}: {error}')
                   return False
-
 
           def refresh_libretro_cores(catalog):
               import hashlib, io, time, zipfile, stat
@@ -1363,299 +1071,189 @@ jobs:
               return changed
 
 
-
-          def misc_approved_archive_policy(component, files):
-              # The user selected the destination; discover only the executable within it.
-              # Archive include paths are SD-relative, after the extract_dir prefix.
-              import copy
-              install = copy.deepcopy(component['install'])
-              base = install.get('extract_dir', '')
-              if base not in ('', 'switch'):
-                  raise ValueError('Unexpected miscellaneous extraction directory')
-              rules = install.get('archive', {})
-              include = rules.get('include', [])
-              if rules.get('rename') or rules.get('exclude') or rules.get('preserve'):
-                  raise ValueError('Unexpected miscellaneous archive rules')
-              selected = {}
-              for raw, info in files.items():
-                  target = (base + '/' if base else '') + raw
-                  low = target.casefold()
-                  if include and not any(low.startswith(p.casefold()) if p.endswith('/') else low == p.casefold() for p in include):
-                      continue
-                  if not low.startswith(('switch/', 'config/')) or low.startswith(('switch/appstore/', 'switch/spheredock/', 'config/spheredock/', 'switch/.overlays/ovlmenu.')) or low == 'switch/spheredock.nro':
-                      raise ValueError('Protected or unsupported target: ' + target)
-                  if low in selected:
-                      raise ValueError('Duplicate target: ' + target)
-                  selected[low] = (target, info)
-              binaries = []
-              for low, (target, info) in selected.items():
-                  if low.endswith(('.nro', '.ovl')):
-                      if switch2_asset(target.rsplit('/', 1)[-1]) or not external_nro_valid(info):
-                          raise ValueError('Invalid executable: ' + target)
-                      if low.startswith('switch/'):
-                          binaries.append(target)
-              expected = install.get('binary', '').casefold()
-              matches = [path for path in binaries if path.casefold() == expected]
-              if not matches:
-                  # An upstream ZIP can use a different executable layout from its
-                  # repackaged CDN version. Never change the user-approved directory.
-                  suffix = '.ovl' if expected.endswith('.ovl') else '.nro'
-                  matches = [path for path in binaries if path.lower().endswith(suffix)]
-                  if len(matches) != 1:
-                      raise ValueError('Primary executable not uniquely identified: ' + repr(matches))
-              install['binary'] = matches[0]
-              return install
-
-
-          def is_switchstrobe_release(component):
-              return (component.get('repository') == 'WompaStompa/SwitchStrobe'
-                      and component.get('version') == '0.2.1'
-                      and component.get('download') == 'https://github.com/WompaStompa/SwitchStrobe/releases/download/v0.2.1/SwitchStrobe.zip')
-
-
-          def switchstrobe_archive_policy(component, files):
-              # Use the original release layout, not the repackaged HB App Store path.
-              import copy
-              install = copy.deepcopy(component['install'])
-              if install.get('extract_dir') != 'switch':
-                  raise ValueError('SwitchStrobe must extract into switch/')
-              def packaging_metadata(name):
-                  parts = name.casefold().split('/')
-                  return ('__macosx' in parts or parts[-1] in ('.ds_store', 'thumbs.db', 'desktop.ini')
-                          or parts[-1].startswith('._'))
-              # Only skip OS-generated archive metadata; retain every application file.
-              selected = {name: info for name, info in files.items() if not packaging_metadata(name)}
-              ignored = sorted(set(files) - set(selected))
-              print('SwitchStrobe ZIP members: ' + repr(list(files)))
-              if ignored:
-                  print('SwitchStrobe packaging metadata excluded: ' + repr(ignored))
-              matches = [name for name in selected if name.rsplit('/', 1)[-1].casefold() == 'switchstrobe.nro']
-              if len(matches) != 1:
-                  raise ValueError('SwitchStrobe.nro not uniquely found: ' + repr(matches))
-              for name, info in selected.items():
-                  target = 'switch/' + name
-                  low = target.casefold()
-                  if low.startswith(('switch/appstore/', 'switch/spheredock/', 'switch/.overlays/ovlmenu.')) or low == 'switch/spheredock.nro':
-                      raise ValueError('Protected target: ' + target)
-                  if low.endswith(('.nro', '.ovl')) and (switch2_asset(name.rsplit('/',1)[-1]) or not external_nro_valid(info)):
-                      raise ValueError('Invalid executable: ' + name)
-              if ignored:
-                  if len(selected) > 128:
-                      raise ValueError('SwitchStrobe archive include limit')
-                  install['archive'] = {'include': ['switch/' + name for name in selected]}
-              else:
-                  install.pop('archive', None)
-              install['binary'] = 'switch/' + matches[0]
-              return install
-
-
-          SWITCHSTROBE_CDN = 'https://switch.cdn.fortheusers.org/zips/switchstrobe.zip'
-          SWITCHSTROBE_CDN_MD5 = '622b29d274f97085cdef4e5742e33090'
-
-          def switchstrobe_cdn_candidate(component):
-              import copy
-              candidate = copy.deepcopy(component)
-              candidate['download'] = SWITCHSTROBE_CDN
-              candidate['asset_pattern'] = '^switchstrobe\\.zip$'
-              candidate.pop('size', None)
-              candidate.pop('sha256', None)
-              # The CDN archive already contains switch/; do not prepend it twice.
-              candidate['install'] = {'uninstall_allowed': True,
-                                      'binary': 'switch/switchstrobe/SwitchStrobe.nro',
-                                      'archive': {'include': ['switch/']}}
-              return candidate
-
-
-          def verify_misc_approved_asset(component, fetch=None, expected_md5=None):
-              import hashlib, tempfile, time
-              from urllib.request import build_opener, HTTPRedirectHandler
-              url = component['download']
-              parsed = urlparse(url)
-              github = parsed.netloc == 'github.com'
-              cdn = parsed.netloc == 'switch.cdn.fortheusers.org'
-              if parsed.scheme != 'https' or parsed.query or parsed.fragment or not (github or cdn):
-                  raise ValueError('Unexpected miscellaneous asset URL')
-              filename = unquote(parsed.path.rsplit('/', 1)[-1])
-              if github:
-                  repo = component.get('repository', '')
-                  prefix = '/' + repo + '/releases/download/'
-                  path = unquote(parsed.path)
-                  if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo) or not path.casefold().startswith(prefix.casefold()):
-                      raise ValueError('Unexpected GitHub repository')
-                  parts = path[len(prefix):].split('/')
-                  if len(parts) != 2 or not pinned_version_equal(parts[0], component.get('version')) or parts[1] != filename:
-                      raise ValueError('Unexpected release asset')
-              elif not re.fullmatch(r'/zips/[A-Za-z0-9_.+-]+\.zip', parsed.path):
-                  raise ValueError('Unexpected CDN package path')
-              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._+ -]{0,159}', filename) or switch2_asset(filename):
-                  raise ValueError('Unexpected asset filename')
-              ext = Path(filename).suffix.lower()
-              if ext not in ('.zip', '.nro', '.ovl'):
-                  raise ValueError('Unsupported miscellaneous asset type')
-              allowed = {'github.com', 'release-assets.githubusercontent.com', 'objects.githubusercontent.com', 'github-releases.githubusercontent.com'} if github else {'switch.cdn.fortheusers.org'}
-              def safe(value):
-                  target = urlparse(value)
-                  return target.scheme == 'https' and target.netloc in allowed
-              class Redirect(HTTPRedirectHandler):
-                  def redirect_request(self, req, fp, code, msg, headers, newurl):
-                      if not safe(newurl): raise ValueError('Untrusted miscellaneous asset redirect')
-                      return super().redirect_request(req, fp, code, msg, headers, newurl)
-              if fetch is None:
-                  opener = build_opener(Redirect())
-                  fetch = lambda request: opener.open(request, timeout=30)
-              digest = hashlib.sha256(); old_digest = hashlib.md5() if expected_md5 else None; count = 0; deadline = time.monotonic() + 180
-              with tempfile.TemporaryDirectory() as tmp:
-                  package = Path(tmp) / ('package' + ext)
-                  with fetch(Request(url, headers={'User-Agent':'SphereDock-Catalog','Accept-Encoding':'identity'})) as response, package.open('wb') as output:
-                      if not safe(response.geturl()): raise ValueError('Untrusted miscellaneous asset response')
-                      while True:
-                          if time.monotonic() > deadline: raise TimeoutError('Miscellaneous asset download budget')
-                          data = response.read(1024*1024)
-                          if not data: break
-                          count += len(data)
-                          if count > 512*1024**2: raise ValueError('Miscellaneous asset too large')
-                          output.write(data); digest.update(data)
-                          if old_digest is not None: old_digest.update(data)
-                  if old_digest is not None and old_digest.hexdigest() != expected_md5:
-                      raise ValueError('Archived SwitchStrobe CDN MD5 mismatch')
-                  if not count or (component.get('size') and count != component['size']):
-                      raise ValueError('Asset size mismatch')
-                  sha = digest.hexdigest()
-                  if component.get('sha256') and component['sha256'].lower() != sha:
-                      raise ValueError('Pinned SHA-256 mismatch')
-                  if ext == '.zip':
-                      files = external_archive_files(package, client_zip=(is_switchstrobe_release(component) or url == SWITCHSTROBE_CDN))
-                      install = (switchstrobe_archive_policy(component, files)
-                                 if is_switchstrobe_release(component)
-                                 else misc_approved_archive_policy(component, files))
-                  else:
-                      with package.open('rb') as stream: header = stream.read(128)
-                      if not validate_nro_header(header, count): raise ValueError('Invalid miscellaneous executable')
-                      install = component['install']
-                      expected = ('switch/.overlays/' if ext == '.ovl' else 'switch/') + filename
-                      if install.get('binary') != expected: raise ValueError('Unexpected direct binary destination')
-              return {'size':count, 'sha256':sha, 'install':install}
-
-
-          def refresh_misc_approved_hashes(catalog, only=None):
-              changed = False
-              manual = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
-              for key, component in catalog.get('Miscellaneous', {}).items():
-                  if only is not None and key != only: continue
-                  if not isinstance(component, dict) or component.get('install_ready') is not True or component.get('category') != 'misc': continue
-                  has_hash = bool(re.fullmatch(r'[0-9a-fA-F]{64}', str(component.get('sha256', ''))))
-                  # Manual runs also verify the approved ZIP layout against the actual asset.
-                  if has_hash and not (manual and component.get('download', '').lower().endswith('.zip')): continue
-                  try:
-                      candidate = component
-                      if is_switchstrobe_release(component) and not has_hash:
-                          release = fetch_release_json(component['repository'], '/tags/v0.2.1')
-                          assets = [asset for asset in release.get('assets', []) if asset.get('name') == 'SwitchStrobe.zip' and asset.get('browser_download_url') == component['download']]
-                          if len(assets) != 1 or type(assets[0].get('size')) is not int or assets[0]['size'] <= 0:
-                              raise ValueError('Pinned SwitchStrobe asset not uniquely identified')
-                          candidate = dict(component, size=assets[0]['size'])
-                          print(f'SwitchStrobe pinned ZIP size: {candidate["size"]}; old catalog size: {component.get("size")}')
-                      try:
-                          fields = verify_misc_approved_asset(candidate, expected_md5=(SWITCHSTROBE_CDN_MD5 if candidate.get('download') == SWITCHSTROBE_CDN else None))
-                      except NotImplementedError as error:
-                          if not is_switchstrobe_release(candidate): raise
-                          print(f'SwitchStrobe upstream ZIP incompatible: {error}; checking pinned CDN 0.2.1 package')
-                          fallback = switchstrobe_cdn_candidate(candidate)
-                          fields = verify_misc_approved_asset(fallback, expected_md5=SWITCHSTROBE_CDN_MD5)
-                          if fields['install']['binary'].casefold() != fallback['install']['binary'].casefold():
-                              raise ValueError('Unexpected CDN SwitchStrobe executable path')
-                          fields.update(download=fallback['download'], asset_pattern=fallback['asset_pattern'])
-                      if any(component.get(k) != v for k, v in fields.items()):
-                          component.update(fields); changed = True
-                      print(f'Miscellaneous/{key}: verified {fields["size"]} bytes; {fields["install"]["binary"]}')
-                  except Exception as error:
-                      print(f'::warning::Miscellaneous/{key}: verification failed; existing approval and data retained: {type(error).__name__}: {error}')
-              return changed
-
-          if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or os.environ.get('CATALOG_SCHEDULE') == '7 0,6,12,18 * * *':
-              if refresh_misc_approved_hashes(catalog):
-                  changed = True
-              if refresh_legacy_archives(catalog):
-                  changed = True
-              if refresh_retroarch_nightly(catalog):
-                  changed = True
-              if refresh_external_emulators(catalog):
-                  changed = True
-              if refresh_libretro_cores(catalog):
-                  changed = True
-              from datetime import datetime
-              from urllib.error import HTTPError
-              import time
-
-              general_deadline = time.monotonic() + 900
-              general_requests = 0
-
-              def fetch_general_page(repo, page):
-                  global general_requests
-                  if time.monotonic() >= general_deadline or general_requests >= 500:
-                      raise GeneralMetadataPause('request/time budget reached')
-                  request = Request(
-                      f'https://api.github.com/repos/{repo}/releases?per_page=100&page={page}',
-                      headers={
-                          'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
-                          'Accept': 'application/vnd.github+json',
-                          'X-GitHub-Api-Version': '2022-11-28',
-                          'User-Agent': 'ASAP-NX-Catalog',
-                      },
-                  )
-                  general_requests += 1
-                  try:
-                      with urlopen(request, timeout=20) as response:
-                          remaining = response.headers.get('X-RateLimit-Remaining')
-                          if remaining is not None and int(remaining) < 100:
-                              raise GeneralMetadataPause('GitHub API reserve reached')
-                          return json.load(response)
-                  except HTTPError as error:
-                      if error.code == 429 or (error.code == 403 and (error.headers.get('X-RateLimit-Remaining') == '0' or error.headers.get('Retry-After'))):
-                          raise GeneralMetadataPause(f'GitHub API rate limit ({error.code})') from error
-                      # A 403 can be a secondary rate limit even without a Retry-After.
-                      if error.code == 403:
-                          raise GeneralMetadataPause('GitHub API returned 403') from error
-                      raise
-
-              j2me = catalog.get('Emulators', {}).get('J2ME-NXX')
-              if isinstance(j2me, dict) and j2me.get('author') != 'ToThangGTVT':
-                  j2me['author'] = 'ToThangGTVT'
-                  changed = True
-              if refresh_external_download_counts(catalog):
-                  changed = True
-              if refresh_general_metadata(catalog, fetch_general_page):
-                  changed = True
-          else:
-              # Retry this single unresolved package during ordinary runs, not just the 6-hour refresh.
-              strobe = catalog.get('Miscellaneous', {}).get('SwitchStrobe', {})
-              if is_switchstrobe_release(strobe) and not strobe.get('sha256'):
-                  if refresh_misc_approved_hashes(catalog, only='SwitchStrobe'):
-                      changed = True
-              print('General metadata: skipped (6-hour schedule)')
-
-
           def format_catalog(catalog):
               sections = []
               for group, components in catalog.items():
                   entries = []
-                  for name, component in components.items():
-                      body = json.dumps(component, ensure_ascii=False, indent=2)
-                      body = body.replace('\n', '\n    ')
+                  for name, entry in components.items():
+                      body = json.dumps(entry, ensure_ascii=False, indent=2).replace('\n', '\n    ')
                       entries.append('    ' + json.dumps(name, ensure_ascii=False) + ': ' + body)
-                  sections.append(
-                      '  ' + json.dumps(group, ensure_ascii=False)
-                      + ': {\n' + ',\n\n'.join(entries) + '\n  }'
-                  )
+                  sections.append('  ' + json.dumps(group, ensure_ascii=False) + ': {\n' + ',\n\n'.join(entries) + '\n  }')
               return '{\n' + ',\n\n'.join(sections) + '\n}\n'
 
 
-          data = format_catalog(catalog)
-          if changed:
-              temp = path.with_suffix('.json.tmp')
-              temp.write_text(data, encoding='utf-8')
-              temp.replace(path)
+          def initialize():
+              catalog = json.loads(path.read_text(encoding='utf-8'))
+              if not isinstance(catalog, dict) or not catalog:
+                  raise ValueError('Component catalog must be a non-empty object')
+              if not {'ASAP', 'L4T', 'Firmware'} <= set(catalog):
+                  raise ValueError('Unexpected catalog groups')
+              cfw = catalog.setdefault('CFW', {})
+              if not isinstance(cfw, dict):
+                  raise ValueError('CFW must be an object')
+              if 'hekate' not in cfw or not ('Atmosphere' in cfw or 'atmosphere' in cfw):
+                  raise ValueError('CFW entries must be configured in the catalog before updating')
+              for group, entries in catalog.items():
+                  if not isinstance(entries, dict):
+                      raise ValueError(f'{group}: expected a component object')
+              return dict(catalog=catalog, changed=False, succeeded=0, failures=[])
+
+
+          def refresh_component_group(state, group):
+              catalog = state['catalog']
+              components = [(group, key, component) for key, component in catalog[group].items()]
+              changed = state['changed']
+              succeeded = state['succeeded']
+              failures = state['failures']
+              for group, key, component in components:
+                  if not isinstance(component, dict) or type(component.get('auto_update')) is not bool:
+                      raise ValueError(f'{key}: auto_update must be true or false')
+                  if not component['auto_update']:
+                      print(f'{key}: manual entry, skipped')
+                      continue
+
+                  try:
+                      fields = update_component(key, component)
+                      if group in ('ASAP', 'CFW'):
+                          try:
+                              fields['download_count'] = fetch_total_download_count(component['repository'])
+                          except Exception as error:
+                              print(f'::warning::{key}: download count unchanged: {type(error).__name__}: {error}')
+                  except Exception as error:
+                      message = f'{key}: {type(error).__name__}: {error}'
+                      failures.append(message)
+                      print(f'::warning::{message}')
+                      continue
+
+                  succeeded += 1
+                  if any(component.get(k) != v for k, v in fields.items()):
+                      component.update(fields)
+                      changed = True
+              state.update(changed=changed, succeeded=succeeded)
+
+
+          def refresh_warehouse(state):
+              catalog = state['catalog']
+              changed = state['changed']
+              succeeded = state['succeeded']
+              failures = state['failures']
+              fpslocker = catalog['ASAP'].get('FPSLocker')
+              if isinstance(fpslocker, dict) and fpslocker.get('auto_update') is True:
+                  try:
+                      warehouse = fetch_warehouse_metadata()
+                      if fpslocker.get('warehouse') != warehouse:
+                          fpslocker['warehouse'] = warehouse
+                          changed = True
+                      succeeded += 1
+                      print(f'FPSLocker-Warehouse: {warehouse["branch"]} @ {warehouse["commit"]}')
+                  except Exception as error:
+                      print(f'::warning::FPSLocker-Warehouse metadata unchanged: {type(error).__name__}: {error}')
+
+              if failures:
+                  print(f'{len(failures)} component(s) failed; existing entries preserved.')
+                  if not succeeded:
+                      raise RuntimeError('All automatic component updates failed')
+              state.update(changed=changed, succeeded=succeeded)
+
+
+          def save_state(state):
+              temporary = state_path.with_suffix('.tmp')
+              temporary.write_text(json.dumps(state, ensure_ascii=False), encoding='utf-8')
+              temporary.replace(state_path)
+
+
+          def main(stage):
+              if stage == 'prepare':
+                  save_state(initialize())
+                  return
+
+              state = json.loads(state_path.read_text(encoding='utf-8'))
+              catalog = state['catalog']
+              if stage in ('CFW', 'ASAP', 'L4T', 'Firmware'):
+                  refresh_component_group(state, stage)
+              elif stage == 'warehouse':
+                  refresh_warehouse(state)
+              elif stage == 'retroarch':
+                  state['changed'] |= refresh_retroarch_nightly(catalog)
+              elif stage == 'cores':
+                  state['changed'] |= refresh_libretro_cores(catalog)
+              elif stage == 'general':
+                  state['changed'] |= refresh_general(catalog)
+              elif stage == 'save':
+                  changed = state['changed']
+                  if changed:
+                      data = format_catalog(catalog)
+                      if b'\r\n' in path.read_bytes():
+                          data = data.replace('\n', '\r\n')
+                      encoded = data.encode('utf-8')
+                      if encoded != path.read_bytes():
+                          temp = path.with_suffix('.json.tmp')
+                          temp.write_bytes(encoded)
+                          temp.replace(path)
+                  return
+              else:
+                  raise ValueError(f'Unknown stage: {stage}')
+              save_state(state)
+
+
+          path = Path('spheredock_catalog.json')
+          state_path = Path(__file__).with_name('spheredock-catalog-state.json')
+
+          if __name__ == '__main__':
+              main(sys.argv[1])
           PY
+          python3 "$RUNNER_TEMP/spheredock-catalog.py" prepare
+
+      - name: Update CFW (OS)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" CFW
+
+      - name: Update ASAP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" ASAP
+
+      - name: Update L4T
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" L4T
+
+      - name: Update Firmware
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" Firmware
+
+      - name: Update FPSLocker Warehouse
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" warehouse
+
+      - name: Update RetroArch
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0,6,12,18 * * *'
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" retroarch
+
+      - name: Update RetroArch Cores
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0,6,12,18 * * *'
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" cores
+
+      - name: Update general apps
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0,6,12,18 * * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" general
+
+      - name: Save catalog
+        shell: bash
+        run: python3 "$RUNNER_TEMP/spheredock-catalog.py" save
 
       - name: Validate catalog icons
         shell: bash
@@ -1679,39 +1277,6 @@ jobs:
                       raise ValueError(f'{group}/{name}: incorrect category icon path: {relative}')
                   if not Path(relative).is_file():
                       raise FileNotFoundError(str(relative))
-          PY
-
-      - name: Normalize catalog field order
-        shell: bash
-        run: |
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          path = Path('spheredock_catalog.json')
-          catalog = json.loads(path.read_text(encoding='utf-8'))
-          order = ['auto_update', 'author', 'repository', 'asset_pattern', 'release_scope', 'version', 'download', 'size', 'sha256', 'binary_sha256', 'updated', 'download_count', 'icon_url', 'category', 'license', 'description', 'details', 'localized_assets', 'warehouse', 'payloads', 'versions', 'install_ready', 'candidate', 'status', 'install']
-          for component in catalog.get('CFW', {}).values():
-              if component.get('repository', '').casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere'):
-                  component.pop('release_notes', None)
-          groups = ['CFW', 'ASAP', 'L4T', 'Firmware', 'Emulators', 'RetroArch Cores', 'Tools', 'Games', 'Advanced', 'Legacy', 'Miscellaneous', 'Concept', 'Uncategorized', 'Themes', 'Demos']
-          sections = []
-          for group in groups + [g for g in catalog if g not in groups]:
-              if group not in catalog:
-                  continue
-              entries = []
-              for name, component in catalog[group].items():
-                  if group not in ('CFW', 'ASAP', 'L4T', 'Firmware'):
-                      component.pop('source_url', None)
-                  keys = order[:-1] + [k for k in component if k not in order] + ['install']
-                  ordered = {k: component[k] for k in keys if k in component}
-                  body = json.dumps(ordered, ensure_ascii=False, indent=2).replace('\n', '\n    ')
-                  entries.append('    ' + json.dumps(name, ensure_ascii=False) + ': ' + body)
-              sections.append('  ' + json.dumps(group, ensure_ascii=False) + ': {\n' + ',\n\n'.join(entries) + '\n  }')
-          data = '{\n' + ',\n\n'.join(sections) + '\n}\n'
-          if path.read_text(encoding='utf-8') != data:
-              temp = path.with_suffix('.json.tmp')
-              temp.write_text(data, encoding='utf-8')
-              temp.replace(path)
           PY
 
       - name: Commit catalog changes
