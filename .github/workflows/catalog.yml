@@ -739,6 +739,19 @@ jobs:
                       if assets:
                           matches = [(r, a) for a in assets]
                           break
+                  selection = entry.get('asset_selection', 'unique')
+                  if selection not in ('unique', 'latest_created'):
+                      raise ValueError('Unsupported asset selection: ' + str(selection))
+                  if selection == 'latest_created' and len(matches) > 1:
+                      from datetime import datetime
+                      try:
+                          dated = [(datetime.strptime(a['created_at'], '%Y-%m-%dT%H:%M:%SZ'), r, a)
+                                   for r, a in matches]
+                      except (KeyError, ValueError, TypeError):
+                          print(f'::warning::{label}: Missing or invalid asset creation date; existing release retained')
+                          return changed
+                      newest = max(t for t, _, _ in dated)
+                      matches = [(r, a) for t, r, a in dated if t == newest]
               else:
                   matches = pinned
               if len(matches) != 1:
