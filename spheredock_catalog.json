@@ -15549,6 +15549,7 @@
       "sha256": "4061a6bb6b2954baa71722665aa1a5929bdb7a70185a32ab4ff1e2f35f1a1993",
       "updated": "2018-07-01T16:55:20Z",
       "download_count": 1581,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Brewjs.png",
       "category": "misc",
       "license": "MIT",
       "description": {
@@ -15856,6 +15857,7 @@
       "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
       "updated": "2026-11-19T11:02:50Z",
       "download_count": 33851,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/GMCA.png",
       "category": "misc",
       "license": "Apache v2",
       "description": {
