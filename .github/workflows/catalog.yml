@@ -735,10 +735,12 @@ jobs:
               pinned = same_url(old_url, url)
               if ready:
                   if (not pinned or not pinned_version_equal(tag, component.get('version')) or
-                          (digest and old_sha != digest) or (component.get('size') and component['size'] != size)):
+                          (digest and old_sha != digest and not (component.get('category') == 'misc' and not old_sha)) or (component.get('size') and component['size'] != size)):
                       fields.update(install_ready=False, status='release_asset_changed_needs_review')
                       return fields, 'pinned asset changed; manual review required'
                   fields['size'] = size
+                  if component.get('category') == 'misc' and not old_sha and digest:
+                      fields['sha256'] = digest
                   return fields, 'pinned release verified; installed policy unchanged'
               # Never replace an existing pin automatically, even when a tag is reused.
               if old_url and not pinned:
@@ -832,6 +834,9 @@ jobs:
                   changed = False
                   sources = [('Emulators','RetroArch','RetroNX'), ('Emulators','scummVM','scummvm')]
                   sources += [('Legacy', key, pin[0]) for key, pin in LEGACY_PINS.items()]
+                  sources += [('Miscellaneous', key, unquote(urlparse(entry.get('download', '')).path.rsplit('/', 1)[-1]).removesuffix('.zip'))
+                              for key, entry in catalog.get('Miscellaneous', {}).items()
+                              if isinstance(entry, dict) and entry.get('download', '').startswith('https://switch.cdn.fortheusers.org/zips/')]
                   for group, key, package_id in sources:
                       component = catalog.get(group, {}).get(key)
                       if not isinstance(component, dict):
@@ -844,7 +849,7 @@ jobs:
                       if type(total) is not int or total <= 0:
                           print(f'::warning::{key}: invalid or zero HB App Store count; existing value retained')
                           continue
-                      print(f'Emulators/{key}: HB App Store downloads={total}')
+                      print(f'{group}/{key}: HB App Store downloads={total}')
                       if component.get('download_count') != total:
                           component['download_count'] = total
                           changed = True
@@ -1383,7 +1388,135 @@ jobs:
               return changed
 
 
+
+          def misc_approved_archive_policy(component, files):
+              # The user selected the destination; discover only the executable within it.
+              # Archive include paths are SD-relative, after the extract_dir prefix.
+              import copy
+              install = copy.deepcopy(component['install'])
+              base = install.get('extract_dir', '')
+              if base not in ('', 'switch'):
+                  raise ValueError('Unexpected miscellaneous extraction directory')
+              rules = install.get('archive', {})
+              include = rules.get('include', [])
+              if rules.get('rename') or rules.get('exclude') or rules.get('preserve'):
+                  raise ValueError('Unexpected miscellaneous archive rules')
+              selected = {}
+              for raw, info in files.items():
+                  target = (base + '/' if base else '') + raw
+                  low = target.casefold()
+                  if include and not any(low.startswith(p.casefold()) if p.endswith('/') else low == p.casefold() for p in include):
+                      continue
+                  if not low.startswith(('switch/', 'config/')) or low.startswith(('switch/appstore/', 'switch/spheredock/', 'config/spheredock/', 'switch/.overlays/ovlmenu.')) or low == 'switch/spheredock.nro':
+                      raise ValueError('Protected or unsupported target: ' + target)
+                  if low in selected:
+                      raise ValueError('Duplicate target: ' + target)
+                  selected[low] = (target, info)
+              binaries = []
+              for low, (target, info) in selected.items():
+                  if low.endswith(('.nro', '.ovl')):
+                      if switch2_asset(target.rsplit('/', 1)[-1]) or not external_nro_valid(info):
+                          raise ValueError('Invalid executable: ' + target)
+                      if low.startswith('switch/'):
+                          binaries.append(target)
+              expected = install.get('binary', '').casefold()
+              matches = [path for path in binaries if path.casefold() == expected]
+              if not matches:
+                  # An upstream ZIP can use a different executable layout from its
+                  # repackaged CDN version. Never change the user-approved directory.
+                  suffix = '.ovl' if expected.endswith('.ovl') else '.nro'
+                  matches = [path for path in binaries if path.lower().endswith(suffix)]
+                  if len(matches) != 1:
+                      raise ValueError('Primary executable not uniquely identified: ' + repr(matches))
+              install['binary'] = matches[0]
+              return install
+
+
+          def verify_misc_approved_asset(component, fetch=None):
+              import hashlib, tempfile, time
+              from urllib.request import build_opener, HTTPRedirectHandler
+              url = component['download']
+              parsed = urlparse(url)
+              github = parsed.netloc == 'github.com'
+              cdn = parsed.netloc == 'switch.cdn.fortheusers.org'
+              if parsed.scheme != 'https' or parsed.query or parsed.fragment or not (github or cdn):
+                  raise ValueError('Unexpected miscellaneous asset URL')
+              filename = unquote(parsed.path.rsplit('/', 1)[-1])
+              if github:
+                  repo = component.get('repository', '')
+                  prefix = '/' + repo + '/releases/download/'
+                  path = unquote(parsed.path)
+                  if not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', repo) or not path.casefold().startswith(prefix.casefold()):
+                      raise ValueError('Unexpected GitHub repository')
+                  parts = path[len(prefix):].split('/')
+                  if len(parts) != 2 or not pinned_version_equal(parts[0], component.get('version')) or parts[1] != filename:
+                      raise ValueError('Unexpected release asset')
+              elif not re.fullmatch(r'/zips/[A-Za-z0-9_.+-]+\.zip', parsed.path):
+                  raise ValueError('Unexpected CDN package path')
+              if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._+ -]{0,159}', filename) or switch2_asset(filename):
+                  raise ValueError('Unexpected asset filename')
+              ext = Path(filename).suffix.lower()
+              if ext not in ('.zip', '.nro', '.ovl'):
+                  raise ValueError('Unsupported miscellaneous asset type')
+              allowed = {'github.com', 'release-assets.githubusercontent.com', 'objects.githubusercontent.com', 'github-releases.githubusercontent.com'} if github else {'switch.cdn.fortheusers.org'}
+              def safe(value):
+                  target = urlparse(value)
+                  return target.scheme == 'https' and target.netloc in allowed
+              class Redirect(HTTPRedirectHandler):
+                  def redirect_request(self, req, fp, code, msg, headers, newurl):
+                      if not safe(newurl): raise ValueError('Untrusted miscellaneous asset redirect')
+                      return super().redirect_request(req, fp, code, msg, headers, newurl)
+              if fetch is None:
+                  opener = build_opener(Redirect())
+                  fetch = lambda request: opener.open(request, timeout=30)
+              digest = hashlib.sha256(); count = 0; deadline = time.monotonic() + 180
+              with tempfile.TemporaryDirectory() as tmp:
+                  package = Path(tmp) / ('package' + ext)
+                  with fetch(Request(url, headers={'User-Agent':'SphereDock-Catalog','Accept-Encoding':'identity'})) as response, package.open('wb') as output:
+                      if not safe(response.geturl()): raise ValueError('Untrusted miscellaneous asset response')
+                      while True:
+                          if time.monotonic() > deadline: raise TimeoutError('Miscellaneous asset download budget')
+                          data = response.read(1024*1024)
+                          if not data: break
+                          count += len(data)
+                          if count > 512*1024**2: raise ValueError('Miscellaneous asset too large')
+                          output.write(data); digest.update(data)
+                  if not count or (component.get('size') and count != component['size']):
+                      raise ValueError('Asset size mismatch')
+                  sha = digest.hexdigest()
+                  if component.get('sha256') and component['sha256'].lower() != sha:
+                      raise ValueError('Pinned SHA-256 mismatch')
+                  if ext == '.zip':
+                      install = misc_approved_archive_policy(component, external_archive_files(package))
+                  else:
+                      with package.open('rb') as stream: header = stream.read(128)
+                      if not validate_nro_header(header, count): raise ValueError('Invalid miscellaneous executable')
+                      install = component['install']
+                      expected = ('switch/.overlays/' if ext == '.ovl' else 'switch/') + filename
+                      if install.get('binary') != expected: raise ValueError('Unexpected direct binary destination')
+              return {'size':count, 'sha256':sha, 'install':install}
+
+
+          def refresh_misc_approved_hashes(catalog):
+              changed = False
+              manual = os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch'
+              for key, component in catalog.get('Miscellaneous', {}).items():
+                  if not isinstance(component, dict) or component.get('install_ready') is not True or component.get('category') != 'misc': continue
+                  has_hash = bool(re.fullmatch(r'[0-9a-fA-F]{64}', str(component.get('sha256', ''))))
+                  # Manual runs also verify the approved ZIP layout against the actual asset.
+                  if has_hash and not (manual and component.get('download', '').lower().endswith('.zip')): continue
+                  try:
+                      fields = verify_misc_approved_asset(component)
+                      if any(component.get(k) != v for k, v in fields.items()):
+                          component.update(fields); changed = True
+                      print(f'Miscellaneous/{key}: verified {fields["size"]} bytes; {fields["install"]["binary"]}')
+                  except Exception as error:
+                      print(f'::warning::Miscellaneous/{key}: verification failed; existing approval and data retained: {type(error).__name__}: {error}')
+              return changed
+
           if os.environ.get('GITHUB_EVENT_NAME') == 'workflow_dispatch' or os.environ.get('CATALOG_SCHEDULE') == '7 0,6,12,18 * * *':
+              if refresh_misc_approved_hashes(catalog):
+                  changed = True
               if refresh_legacy_archives(catalog):
                   changed = True
               if refresh_retroarch_nightly(catalog):
