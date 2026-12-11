@@ -1630,7 +1630,7 @@ jobs:
           for component in catalog.get('CFW', {}).values():
               if component.get('repository', '').casefold() in ('ctcaer/hekate', 'atmosphere-nx/atmosphere'):
                   component.pop('release_notes', None)
-          groups = ['CFW', 'ASAP', 'L4T', 'Firmware', 'Emulators', 'RetroArch Cores', 'Tools', 'Games', 'Advanced', 'Miscellaneous', 'Concept', 'Legacy', 'Uncategorized', 'Themes', 'Demos']
+          groups = ['CFW', 'ASAP', 'L4T', 'Firmware', 'Emulators', 'RetroArch Cores', 'Tools', 'Games', 'Advanced', 'Legacy', 'Miscellaneous', 'Concept', 'Uncategorized', 'Themes', 'Demos']
           sections = []
           for group in groups + [g for g in catalog if g not in groups]:
               if group not in catalog:
