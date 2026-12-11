@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8277134,
+      "download_count": 8277168,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -110,11 +110,11 @@
       "author": "Atmosphere-NX",
       "repository": "Atmosphere-NX/Atmosphere",
       "asset_pattern": "^atmosphere-.*\\.zip$",
-      "version": "1.12.2",
-      "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
-      "size": 4772937,
-      "updated": "2026-11-11T00:09:15Z",
-      "download_count": 12441020,
+      "version": "1.12.3",
+      "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
+      "size": 4773353,
+      "updated": "2026-12-11T02:54:15Z",
+      "download_count": 12445802,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -154,9 +154,9 @@
       },
       "payloads": {
         "fusee": {
-          "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/fusee.bin",
-          "size": 112160,
-          "sha256": "e8b8d926d5b9d68719a60c2ed40de7c0d9564417b366bdabe9975c2af9956d65"
+          "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/fusee.bin",
+          "size": 112288,
+          "sha256": "db98505aa13e53f84db5e32f1c5be6fe14172ac2604f2a88102da685cf565f7a"
         }
       },
       "install": {
@@ -547,7 +547,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.1/MissionControl-0.16.1-master-47e5d82e.zip",
       "size": 204940,
       "updated": "2026-11-11T10:50:02Z",
-      "download_count": 802334,
+      "download_count": 802342,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -665,7 +665,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132151,
+      "download_count": 132155,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -823,7 +823,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310194,
+      "download_count": 310196,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -930,7 +930,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34371,
+      "download_count": 34373,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2288,7 +2288,7 @@
       "size": 134824013,
       "sha256": "d2272a2e7b659f21f455909881813c781f7c3ee34e18dec6f472155a798c3e0e",
       "updated": "2026-12-06T18:02:34Z",
-      "download_count": 525,
+      "download_count": 526,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -2466,7 +2466,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21580,
+      "download_count": 21583,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2645,7 +2645,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19782,
+      "download_count": 19783,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2762,7 +2762,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26588,
+      "download_count": 26590,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -3120,7 +3120,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 981013,
+      "download_count": 981027,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3821,7 +3821,7 @@
       "size": 3252598,
       "sha256": "aa358df9261f8a7f160060fbaaf8b39c4b1d0a43cb72b608334f32c4cf8aef42",
       "updated": "2025-11-19T01:59:30Z",
-      "download_count": 4201,
+      "download_count": 4202,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3880,7 +3880,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16656500,
+      "download_count": 16656554,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -4133,7 +4133,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 43967,
+      "download_count": 43968,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4445,7 +4445,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369925,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4504,7 +4504,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369925,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "description": {
@@ -4562,7 +4562,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369925,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "description": {
@@ -4620,7 +4620,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369925,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4679,7 +4679,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 7904,
+      "download_count": 7907,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -4858,7 +4858,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 369925,
+      "download_count": 369926,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4917,7 +4917,7 @@
       "size": 45934357,
       "sha256": "f790c1d81abf21af6d02cb5b350e254784349695688714a21846fff46eac4b33",
       "updated": "2026-08-18T10:18:59Z",
-      "download_count": 6997,
+      "download_count": 6999,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "category": "emu",
       "description": {
@@ -5288,7 +5288,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 209621,
+      "download_count": 209633,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5537,7 +5537,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32621,
+      "download_count": 32627,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
