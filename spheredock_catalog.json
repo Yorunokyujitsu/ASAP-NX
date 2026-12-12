@@ -21656,6 +21656,7 @@
         "reboot_required": true
       },
       "download_count": 1833,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/bitmap-printer.png",
       "size": 20749,
       "sha256": "c6fb6416f04d5af9519e4db8ebfb7f073a3dcb784f15e42fe7c6e99a07780074"
     },
@@ -21768,6 +21769,7 @@
         "binary": "switch/.overlays/fastCFWswitch.ovl"
       },
       "download_count": 28090,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/fastCFWswitch.png",
       "size": 325755
     },
 
@@ -21808,6 +21810,7 @@
         "reboot_required": true
       },
       "download_count": 593,
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/hidmitm.png",
       "size": 156571,
       "sha256": "9fdf736644c24d8c1e26f9c41f4eb3d86ef0ac2b5f3479c3fb7a4f4f28576968"
     },
@@ -21893,6 +21896,7 @@
       "version": "1.5.3",
       "download": "https://github.com/ppkantorski/ovl-sysmodules/releases/download/v1.5.3/ovlSysmodules.ovl",
       "updated": "2026-06-25T08:57:45Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/ovl-sysmodules.png",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -21916,11 +21920,11 @@
 
     "QuickNTP": {
       "auto_update": true,
-      "author": "nedex",
-      "repository": "nedex/QuickNTP",
-      "asset_pattern": "^quickntp\\-1\\.6\\.0\\.zip$",
-      "version": "1.6.0",
-      "download": "https://github.com/nedex/QuickNTP/releases/download/1.6.0/quickntp-1.6.0.zip",
+      "author": "nedex, ppkantorski",
+      "repository": "ppkantorski/QuickNTP",
+      "asset_pattern": "^quickntp\\.ovl$",
+      "version": "1.6.0+r6",
+      "download": "https://github.com/ppkantorski/QuickNTP/releases/download/1.6.0+r6/quickntp.ovl",
       "sha256": "e1ed817553d81b5ab28f8a4df9b2b6c93c6c55d2d4ea74bccc453e404511405e",
       "updated": "2025-11-29T18:21:21Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/QuickNTP.png",
@@ -21952,6 +21956,7 @@
       "version": "2.1.4",
       "download": "https://github.com/masagrator/SaltyNX/releases/download/2.1.4/SaltyNX.zip",
       "updated": "2026-11-03T16:29:39Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/saltynx.png",
       "category": "advanced",
       "license": "n/a",
       "description": {
@@ -21988,6 +21993,7 @@
       "version": "1.1.3",
       "download": "https://github.com/HookedBehemoth/ShareNX-Overlay/releases/download/v1.1.3/ovlShareNX.ovl",
       "updated": "2020-05-29T19:15:54Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/ovlShareNX.png",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -22018,6 +22024,7 @@
       "version": "0.8.0",
       "download": "https://github.com/d3st1nyh4x/snek/releases/download/0.8.0/snek.ovl",
       "updated": "2020-03-31T18:21:00Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/snek.png",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -22047,6 +22054,7 @@
       "version": "1.4.1+r5",
       "download": "https://github.com/ppkantorski/Status-Monitor-Overlay/releases/download/v1.4.1+r5/Status-Monitor-Overlay.ovl",
       "updated": "2026-11-08T17:18:29Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/statusmonitor.png",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -22107,6 +22115,7 @@
       "download": "https://github.com/SunResearchInstitute/SwitchPresence-Rewritten/releases/download/v1.8.2/SwitchPresence-Rewritten-Manager.nro",
       "updated": "2020-07-23T22:11:00Z",
       "category": "advanced",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/SwitchPresence-Rewritten-Manager.png",
       "license": "GPLv2",
       "description": {
         "en-US": "Discord rich presence for current games",
@@ -22135,6 +22144,7 @@
       "version": "1.0.5",
       "download": "https://github.com/cathery/sys-ftpd/releases/download/1.0.5/sys-ftpd-1.0.5.zip",
       "updated": "2024-11-06T18:53:57Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-ftpd.png",
       "category": "advanced",
       "license": "GPLv3",
       "description": {
@@ -22211,6 +22221,7 @@
       "version": "1.1",
       "download": "https://github.com/SunResearchInstitute/sys-clk-Overlay/releases/download/v1.1/sys-clk-Overlay.ovl",
       "updated": "2020-03-01T21:47:08Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-clk.png",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
@@ -22276,6 +22287,7 @@
       "version": "1.1",
       "download": "https://github.com/luvvyamy/sys-hidplus/releases/download/1.1/sys-hidplus-1.1.7z",
       "updated": "2021-07-29T23:04:44Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/hidplus.png",
       "category": "advanced",
       "license": "n/a",
       "description": {
@@ -22310,6 +22322,7 @@
       "asset_pattern": "^sys-http\\.zip$",
       "version": "0.1.0",
       "updated": "2020-05-31",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/sys-http.png",
       "category": "advanced",
       "license": "GPLv3",
       "description": {
