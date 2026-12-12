@@ -15194,6 +15194,36 @@
     }
   },
 
+  "Tools": {
+    "Ultrahand-Overlay": {
+      "auto_update": true,
+      "author": "ppkantorski",
+      "repository": "ppkantorski/Ultrahand-Overlay",
+      "asset_pattern": "^sdout\\.zip$",
+      "version": "2.6.5",
+      "download": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/download/v2.6.5/sdout.zip",
+      "updated": "2026-12-06T14:33:20Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Tools/UltrahandOverlay.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Scriptable overlay menu and package runner for Nintendo Switch.",
+        "ko": "닌텐도 스위치용 스크립트 기반 오버레이 메뉴 및 패키지 실행 도구."
+      },
+      "details": {
+        "en-US": "Open the menu during a game with ZL + ZR + D-Pad Down. Launch compatible OVL files and INI-based packages without leaving the game. Packages can automate file operations, downloads and system settings. Customize the menu with themes, wallpapers and sounds; adjust volume, brightness and overlay heap from settings. The complete sdout.zip includes the loader, reloader, menu and resources. It replaces Tesla Menu; reboot after installation. Wallpapers and frosted glass require at least 6 MB of overlay heap.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "ko": "게임 중 ZL + ZR + 방향키 아래를 눌러 메뉴를 호출할 수 있습니다. 게임을 종료하지 않고 호환 OVL 파일과 INI 기반 패키지를 실행하며, 파일 관리·다운로드·시스템 설정 작업을 자동화할 수 있습니다. 테마, 배경화면, 효과음을 변경하고 볼륨, 화면 밝기, 오버레이 힙 크기를 설정할 수 있습니다. 공식 sdout.zip에는 로더, 리로더, 메뉴 및 리소스가 포함됩니다. 기존 Tesla Menu를 대체하므로 설치 후 재부팅하세요. 배경화면과 글래스 효과에는 6 MB 이상의 오버레이 힙이 필요합니다.\n\n[공식 문서](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "",
+        "binary": "switch/.overlays/ovlmenu.ovl"
+      },
+      "sha256": "560ad5eb67069744d035bbd7b3d474fc6b56d2ce4446cc8177f71a9aa22298bc"
+    }
+  },
+
   "Advanced": {
     "bitmap-printer": {
       "auto_update": true,
@@ -15929,62 +15959,6 @@
       },
       "download_count": 913703,
       "size": 3196237
-    },
-
-    "Ultrahand-Overlay": {
-      "auto_update": true,
-      "author": "ppkantorski",
-      "repository": "ppkantorski/Ultrahand-Overlay",
-      "asset_pattern": "^sdout\\.zip$",
-      "version": "2.6.5",
-      "download": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/download/v2.6.5/sdout.zip",
-      "updated": "2026-12-06T14:33:20Z",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Ultrahand-Overlay.png",
-      "category": "advanced",
-      "license": "GPLv2",
-      "description": {
-        "en-US": "Scriptable overlay menu and package runner for Nintendo Switch.",
-        "en-GB": "Scriptable overlay menu and package runner for Nintendo Switch.",
-        "ko": "닌텐도 스위치용 스크립트 기반 오버레이 메뉴 및 패키지 실행 도구.",
-        "ja": "Nintendo Switch向けのスクリプト対応オーバーレイメニューとパッケージ実行ツール。",
-        "de": "Skriptfähiges Overlay-Menü und Paketstarter für Nintendo Switch.",
-        "es-ES": "Menú de overlays programable y ejecutor de paquetes para Nintendo Switch.",
-        "es-419": "Menú de overlays programable y ejecutor de paquetes para Nintendo Switch.",
-        "fr-FR": "Menu d’overlays programmable et lanceur de paquets pour Nintendo Switch.",
-        "fr-CA": "Menu d’overlays programmable et lanceur de paquets pour Nintendo Switch.",
-        "it": "Menu overlay programmabile e avvio di pacchetti per Nintendo Switch.",
-        "nl": "Scriptbaar overlaymenu en pakketstarter voor Nintendo Switch.",
-        "pt-PT": "Menu de overlays programável e executor de pacotes para Nintendo Switch.",
-        "pt-BR": "Menu de overlays programável e executor de pacotes para Nintendo Switch.",
-        "ru": "Программируемое меню оверлеев и запуск пакетов для Nintendo Switch.",
-        "zh-cn": "Nintendo Switch 可编写脚本的叠加层菜单与软件包执行工具。",
-        "zh-tw": "Nintendo Switch 可撰寫指令碼的覆疊介面選單與套件執行工具。"
-      },
-      "details": {
-        "en-US": "Open the menu during a game with ZL + ZR + D-Pad Down. Launch compatible OVL files and INI-based packages without leaving the game. Packages can automate file operations, downloads and system settings. Customize the menu with themes, wallpapers and sounds; adjust volume, brightness and overlay heap from settings. The complete sdout.zip includes the loader, reloader, menu and resources. It replaces Tesla Menu; reboot after installation. Wallpapers and frosted glass require at least 6 MB of overlay heap.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "en-GB": "Open the menu during a game with ZL + ZR + D-Pad Down. Launch compatible OVL files and INI-based packages without leaving the game. Packages can automate file operations, downloads and system settings. Customize the menu with themes, wallpapers and sounds; adjust volume, brightness and overlay heap from settings. The complete sdout.zip includes the loader, reloader, menu and resources. It replaces Tesla Menu; reboot after installation. Wallpapers and frosted glass require at least 6 MB of overlay heap.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "ko": "게임 중 ZL + ZR + 방향키 아래를 눌러 메뉴를 호출할 수 있습니다. 게임을 종료하지 않고 호환 OVL 파일과 INI 기반 패키지를 실행하며, 파일 관리·다운로드·시스템 설정 작업을 자동화할 수 있습니다. 테마, 배경화면, 효과음을 변경하고 볼륨, 화면 밝기, 오버레이 힙 크기를 설정할 수 있습니다. 공식 sdout.zip에는 로더, 리로더, 메뉴 및 리소스가 포함됩니다. 기존 Tesla Menu를 대체하므로 설치 후 재부팅하세요. 배경화면과 글래스 효과에는 6 MB 이상의 오버레이 힙이 필요합니다.\n\n[공식 문서](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "ja": "ゲーム中にZL + ZR + 十字キー下でメニューを開き、対応OVLやINIベースのパッケージを実行できます。ファイル操作、ダウンロード、システム設定を自動化できます。テーマ、壁紙、効果音を変更し、音量、明るさ、ヒープサイズを調整できます。公式sdout.zipにはローダー、リローダー、メニュー、リソースが含まれます。Tesla Menuを置き換えるため、インストール後に再起動してください。壁紙とガラス効果には6 MB以上のヒープが必要です。\n\n[公式ドキュメント](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "de": "Öffne das Menü im Spiel mit ZL + ZR + Steuerkreuz unten. Starte kompatible OVL-Dateien und INI-Pakete, automatisiere Dateien, Downloads und Systemeinstellungen. Passe Designs, Hintergründe, Klänge, Lautstärke, Helligkeit und Overlay-Heap an. Das offizielle sdout.zip enthält Loader, Reloader, Menü und Ressourcen. Es ersetzt Tesla Menu; starte die Konsole danach neu. Hintergrundbilder und Glaseffekte benötigen mindestens 6 MB Heap.\n\n[Offizielle Dokumentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "es-ES": "Abre el menú durante el juego con ZL + ZR + cruceta abajo. Ejecuta archivos OVL compatibles y paquetes INI; automatiza archivos, descargas y ajustes del sistema. Personaliza temas, fondos, sonidos, volumen, brillo y memoria del overlay. El sdout.zip oficial contiene el cargador, recargador, menú y recursos. Sustituye Tesla Menu; reinicia tras instalarlo. Los fondos y el efecto de cristal necesitan al menos 6 MB de heap.\n\n[Documentación oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "es-419": "Abre el menú durante el juego con ZL + ZR + cruceta abajo. Ejecuta archivos OVL compatibles y paquetes INI; automatiza archivos, descargas y ajustes del sistema. Personaliza temas, fondos, sonidos, volumen, brillo y memoria del overlay. El sdout.zip oficial contiene el cargador, recargador, menú y recursos. Sustituye Tesla Menu; reinicia tras instalarlo. Los fondos y el efecto de cristal necesitan al menos 6 MB de heap.\n\n[Documentación oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "fr-FR": "Ouvrez le menu en jeu avec ZL + ZR + croix directionnelle bas. Lancez des fichiers OVL compatibles et des paquets INI, automatisez fichiers, téléchargements et réglages système. Personnalisez thèmes, fonds, sons, volume, luminosité et mémoire heap. Le sdout.zip officiel contient le chargeur, le relanceur, le menu et les ressources. Il remplace Tesla Menu ; redémarrez après installation. Les fonds et l’effet de verre nécessitent au moins 6 Mo de heap.\n\n[Documentation officielle](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "fr-CA": "Ouvrez le menu en jeu avec ZL + ZR + croix directionnelle bas. Lancez des fichiers OVL compatibles et des paquets INI, automatisez fichiers, téléchargements et réglages système. Personnalisez thèmes, fonds, sons, volume, luminosité et mémoire heap. Le sdout.zip officiel contient le chargeur, le relanceur, le menu et les ressources. Il remplace Tesla Menu ; redémarrez après installation. Les fonds et l’effet de verre nécessitent au moins 6 Mo de heap.\n\n[Documentation officielle](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "it": "Apri il menu durante il gioco con ZL + ZR + croce direzionale giù. Avvia OVL compatibili e pacchetti INI; automatizza file, download e impostazioni di sistema. Personalizza temi, sfondi, suoni, volume, luminosità e heap. Lo sdout.zip ufficiale include loader, reloader, menu e risorse. Sostituisce Tesla Menu: riavvia dopo l’installazione. Sfondi ed effetto vetro richiedono almeno 6 MB di heap.\n\n[Documentazione ufficiale](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "nl": "Open het menu tijdens het spelen met ZL + ZR + richtingstoets omlaag. Start compatibele OVL-bestanden en INI-pakketten; automatiseer bestanden, downloads en systeeminstellingen. Pas thema’s, achtergronden, geluiden, volume, helderheid en heap aan. De officiële sdout.zip bevat loader, reloader, menu en hulpbestanden. Het vervangt Tesla Menu; herstart na installatie. Achtergronden en glaseffecten vereisen minstens 6 MB heap.\n\n[Officiële documentatie](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "pt-PT": "Abra o menu durante o jogo com ZL + ZR + direcional para baixo. Execute ficheiros OVL compatíveis e pacotes INI; automatize ficheiros, transferências e definições do sistema. Personalize temas, fundos, sons, volume, brilho e heap. O sdout.zip oficial inclui carregador, recarregador, menu e recursos. Substitui Tesla Menu; reinicie após instalar. Fundos e efeitos de vidro requerem pelo menos 6 MB de heap.\n\n[Documentação oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "pt-BR": "Abra o menu durante o jogo com ZL + ZR + direcional para baixo. Execute arquivos OVL compatíveis e pacotes INI; automatize arquivos, downloads e configurações do sistema. Personalize temas, papéis de parede, sons, volume, brilho e heap. O sdout.zip oficial inclui carregador, recarregador, menu e recursos. Substitui Tesla Menu; reinicie após instalar. Papéis de parede e efeitos de vidro exigem pelo menos 6 MB de heap.\n\n[Documentação oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "ru": "Откройте меню во время игры сочетанием ZL + ZR + вниз на крестовине. Запускайте совместимые OVL и INI-пакеты, автоматизируйте операции с файлами, загрузки и системные настройки. Настраивайте темы, обои, звуки, громкость, яркость и размер кучи. Официальный sdout.zip содержит загрузчик, модуль перезапуска, меню и ресурсы. Он заменяет Tesla Menu; после установки перезагрузите консоль. Для обоев и эффекта стекла требуется не менее 6 МБ кучи.\n\n[Официальная документация](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "zh-cn": "游戏中按 ZL + ZR + 方向键下呼出菜单，运行兼容的 OVL 文件与 INI 软件包，自动执行文件操作、下载和系统设置。可自定义主题、壁纸、音效、音量、亮度及叠加层堆大小。官方 sdout.zip 包含加载器、重载器、菜单和资源。它将替换 Tesla Menu，安装后请重启。壁纸和玻璃效果需要至少 6 MB 的堆空间。\n\n[官方文档](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "zh-tw": "遊戲中按 ZL + ZR + 方向鍵下呼叫選單，執行相容的 OVL 檔案與 INI 套件，自動處理檔案、下載和系統設定。可自訂主題、桌布、音效、音量、亮度及堆積大小。官方 sdout.zip 包含載入器、重新載入器、選單和資源。它會取代 Tesla Menu，安裝後請重新啟動。桌布和玻璃效果需要至少 6 MB 的堆積空間。\n\n[官方文件](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)"
-      },
-      "install_ready": true,
-      "install": {
-        "uninstall_allowed": true,
-        "extract_dir": "",
-        "binary": "switch/.overlays/ovlmenu.ovl"
-      },
-      "sha256": "560ad5eb67069744d035bbd7b3d474fc6b56d2ce4446cc8177f71a9aa22298bc"
     },
 
     "TKMM-NX": {
