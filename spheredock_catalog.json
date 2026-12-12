@@ -15426,6 +15426,36 @@
       "size": 107253
     },
 
+    "MissionControl": {
+      "auto_update": true,
+      "author": "ndeadly",
+      "repository": "ndeadly/MissionControl",
+      "asset_pattern": "^MissionControl-.*\\.zip$",
+      "version": "0.16.2",
+      "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.2/MissionControl-0.16.2-master-ae377e66.zip",
+      "updated": "2026-12-11T10:43:43Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/MissionControl.png",
+      "category": "advanced",
+      "license": "GPLv2",
+      "description": {
+        "en-US": "Bluetooth controller compatibility for Nintendo Switch",
+        "ko": "Nintendo Switch 외부 블루투스 컨트롤러 연결"
+      },
+      "details": {
+        "en-US": "MissionControl is an Atmosphère system module that lets compatible Bluetooth controllers from other consoles connect to Nintendo Switch without an external adapter.\n\n## Features\n\n- Pair compatible controllers through the standard controller menu\n- Support for DualShock 3/4, DualSense, compatible Xbox One controllers, Wii Remote, Wii U Pro Controller and other supported devices\n- Rumble and motion controls on supported models\n- Controller button mapping and stick calibration through the system menus\n\n## Usage\n\nRestart the console after installation, open Controllers > Change Grip/Order and put your controller into pairing mode. DualShock 3 requires an initial USB pairing step.\n\n> [!NOTE]\n> Bluetooth LE-only controllers and USB wired gameplay are not supported. Compatibility depends on the controller model and firmware.\n\n> [!IMPORTANT]\n> Use a compatible Atmosphère and system firmware version. Reboot after installing or updating.\n\n## Configuration\n\nThe original package installs `config/MissionControl/missioncontrol.ini.template`. Copy it to `missioncontrol.ini` to customise settings. Existing active settings are not replaced.\n\n[Official documentation](https://github.com/ndeadly/MissionControl)",
+        "ko": "MissionControl은 다른 게임기의 호환 블루투스 컨트롤러를 별도의 무선 어댑터 없이 Nintendo Switch에 연결할 수 있도록 하는 Atmosphère 시스템 모듈입니다.\n\n## 주요 기능\n\n- 기본 컨트롤러 메뉴를 통한 블루투스 연결\n- DualShock 3/4, DualSense, 호환 Xbox One 컨트롤러, Wii Remote, Wii U Pro Controller 등 지원\n- 지원 모델의 진동 및 모션 컨트롤\n- 시스템 메뉴를 통한 버튼 매핑 및 스틱 보정\n\n## 사용 방법\n\n설치 후 본체를 재부팅하고 컨트롤러 메뉴의 잡는 방법/순서 변경에서 컨트롤러를 페어링 모드로 전환하세요. DualShock 3는 최초 연결 시 USB를 통한 페어링이 필요합니다.\n\n> [!NOTE]\n> Bluetooth LE 전용 컨트롤러와 USB 유선 플레이는 지원하지 않습니다. 컨트롤러 모델 및 펌웨어에 따라 호환성이 다릅니다.\n\n> [!IMPORTANT]\n> 호환되는 Atmosphère 및 시스템 펌웨어를 사용하세요. 설치 또는 업데이트 후 재부팅이 필요합니다.\n\n## 설정\n\n원본 패키지는 `config/MissionControl/missioncontrol.ini.template`을 설치합니다. 설정을 변경하려면 이 파일을 `missioncontrol.ini`로 복사하세요. 기존 활성 설정 파일은 덮어쓰지 않습니다.\n\n[공식 문서](https://github.com/ndeadly/MissionControl)"
+      },
+      "install_ready": true,
+      "install": {
+        "uninstall_allowed": true,
+        "extract_dir": "",
+        "binary": "atmosphere/contents/010000000000bd00/exefs.nsp"
+      },
+      "sha256": "b36fe8478bd498a69915ed293f5f3a008b6ee3397e1f365867e6153a8e8d41a9",
+      "size": 205113,
+      "download_count": 803264
+    },
+
     "nx-ovlloader": {
       "auto_update": true,
       "author": "WerWolv, ppkantorski",
