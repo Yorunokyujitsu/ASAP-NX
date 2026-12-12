@@ -601,59 +601,93 @@ jobs:
               return True
 
 
-          def advanced_target_allowed(component, target):
-              repo = component.get('repository', '').casefold()
-              binary = component.get('install', {}).get('binary', '').casefold()
-              if repo == 'ndeadly/missioncontrol':
-                  return (target.startswith(('atmosphere/contents/010000000000bd00/', 'config/missioncontrol/')) or
-                          (target.endswith('.ips') and target.startswith((
-                              'atmosphere/exefs_patches/bluetooth_patches/',
-                              'atmosphere/exefs_patches/btm_patches/',
-                              'atmosphere/exefs_patches/hid_patches/'))))
-              if target.startswith('switch/appstore/'):
+          def general_clean_path(path):
+              return (safe_install_path(path) and
+                      all(not part.endswith(('.', ' ')) for part in path.split('/')))
+
+          def general_module_path(path):
+              return bool(re.fullmatch(r'atmosphere/contents/[0-9a-f]{16}/.+', path))
+
+          def general_path_grants(install):
+              values = install.get('allowed_paths', ['switch/', 'config/'])
+              if (not isinstance(values, list) or not 1 <= len(values) <= 128 or
+                      not all(isinstance(p, str) and general_clean_path(p.removesuffix('/')) for p in values)):
+                  raise ValueError('Invalid allowed_paths')
+              return [p.lower() for p in values]
+
+          def general_target_allowed(install, path):
+              if not general_clean_path(path):
                   return False
-              if target.startswith('switch/.overlays/ovlmenu.'):
-                  return repo == 'ppkantorski/ultrahand-overlay' and target == 'switch/.overlays/ovlmenu.ovl'
-              if target.startswith(('switch/', 'config/')):
-                  return True
-              if re.fullmatch(r'atmosphere/contents/[0-9a-f]{16}/.+', target):
-                  if repo in ('ppkantorski/ultrahand-overlay', 'ppkantorski/nx-ovlloader'):
-                      return target.startswith(('atmosphere/contents/420000000007e51a/',
-                                                'atmosphere/contents/420000000007e51b/'))
-                  if re.fullmatch(r'atmosphere/contents/[0-9a-f]{16}/exefs\.nsp', binary):
-                      return target.startswith(binary.removesuffix('exefs.nsp'))
-                  if repo == 'xortroll/ulaunch':
-                      return target.startswith('atmosphere/contents/0100000000001000/')
-                  return repo in ('retronx-team/sys-clk', 'o0zz/sys-con', 'exelix11/sysdvr')
-              if repo == 'ppkantorski/ultrahand-overlay' and target.startswith('atmosphere/exefs_patches/audio_mastervolume/') and target.endswith('.ips'):
-                  return True
-              if repo == 'hookedbehemoth/bitmap-printer' and target.startswith('atmosphere/exefs_patches/') and target.endswith('.ips'):
-                  return True
-              if repo == 'masagrator/saltynx' and target.startswith('saltysd/'):
-                  return True
-              if repo == 'xortroll/ulaunch' and target.startswith('ulaunch/'):
-                  return True
-              if repo == 'tkmm-team/tkmm-nx':
-                  return target.startswith('tkmm/') or target == 'bootloader/ini/tkmm.ini'
-              return False
+              p = path.lower()
+              grants = general_path_grants(install)
+              def tree(root):
+                  return p == root or p.startswith(root + '/')
+              def matches(grant):
+                  return p == grant or (grant.endswith('/') and p.startswith(grant))
+              if (any(tree(root) for root in (
+                      'switch/spheredock.nro', 'switch/spheredock', 'config/spheredock', 'switch/appstore', 'switch/appstore.nro',
+                      'nintendo', 'emummc', 'firmware', 'sept', 'retroarch/cores'))):
+                  return False
+              if p.startswith('switch/.overlays/ovlmenu.'):
+                  return p == 'switch/.overlays/ovlmenu.ovl' and p in grants
+              if tree('atmosphere'):
+                  if general_module_path(p):
+                      prefix = '/'.join(p.split('/')[:3]) + '/'
+                      return any(g.startswith(prefix) and matches(g) for g in grants)
+                  return (p.startswith('atmosphere/exefs_patches/') and p.endswith('.ips') and
+                          any(g.startswith('atmosphere/exefs_patches/') and matches(g) for g in grants))
+              if tree('bootloader'):
+                  return bool(re.fullmatch(r'bootloader/ini/[^/]+\.ini', p)) and p in grants
+              return '/' in p and any(matches(g) for g in grants)
+
+          def general_primary_allowed(install, path):
+              if not general_target_allowed(install, path):
+                  return False
+              p = path.lower()
+              return ((p.startswith('switch/') and p.endswith(('.nro', '.ovl'))) or
+                      (general_module_path(p) and p.endswith('/exefs.nsp')) or
+                      (p.startswith('bootloader/ini/') and p.endswith('.ini')))
+
+          def validate_general_install(install):
+              if not isinstance(install, dict) or install.get('uninstall_allowed') is not True:
+                  raise ValueError('Missing general install policy')
+              general_path_grants(install)
+              dirs = install.get('create_dirs', [])
+              if (not isinstance(dirs, list) or len(dirs)>128 or not all(
+                      isinstance(d, str) and general_clean_path(d) and
+                      d.lower().startswith(('switch/', 'config/')) and
+                      general_target_allowed(install, d+'/.directory') for d in dirs)):
+                  raise ValueError('Invalid create_dirs')
+              if 'reboot_required' in install and type(install['reboot_required']) is not bool:
+                  raise ValueError('Invalid reboot_required')
+              if not general_primary_allowed(install, install.get('binary', '')):
+                  raise ValueError('Invalid primary binary')
 
 
-          def verify_install(component, files):
+          def verify_install(component, files, standalone=False):
               install = component.get('install', {})
+              validate_general_install(install)
               base, rules = archive_rules(install)
               targets = {}
               for name, info in files.items():
-                  target = archive_target(name, base, rules)
+                  if standalone:
+                      if len(files) != 1 or rules.get('include') or rules.get('exclude') or rules.get('rename') or install.get('create_dirs'):
+                          raise ValueError('Standalone asset cannot use archive mapping')
+                      target = install['binary']
+                      if Path(name).suffix.lower() != Path(target).suffix.lower():
+                          raise ValueError('Standalone asset extension mismatch')
+                  else:
+                      target = archive_target(name, base, rules)
                   if target is None:
                       continue
                   low = target.casefold()
                   if not safe_install_path(target) or low in targets:
                       raise ValueError('Unsafe or duplicate destination: ' + target)
-                  if component.get('category') == 'advanced' and not advanced_target_allowed(component, low):
-                      raise ValueError('Advanced destination not permitted: ' + target)
+                  if not general_target_allowed(install, target):
+                      raise ValueError('Destination not permitted by install.allowed_paths: ' + target)
                   if low.endswith(('.nro', '.ovl')) and (switch2_asset(name) or switch2_asset(target) or not external_nro_valid(info)):
                       raise ValueError('Invalid executable: ' + target)
-                  if low.endswith('/exefs.nsp') and info[1][:4] != b'PFS0':
+                  if low.endswith('/exefs.nsp') and (info[0] < 16 or info[1][:4] != b'PFS0'):
                       raise ValueError('Invalid system module: ' + target)
                   targets[low] = info
               if not targets:
@@ -661,6 +695,10 @@ jobs:
               for target in targets:
                   if any('/'.join(target.split('/')[:i]) in targets for i in range(1, len(target.split('/')))):
                       raise ValueError('File/directory destination collision: ' + target)
+              for directory in install.get('create_dirs', []):
+                  parts = directory.casefold().split('/')
+                  if any('/'.join(parts[:i]) in targets for i in range(1, len(parts)+1)):
+                      raise ValueError('File/directory destination collision: ' + directory)
               binary = install.get('binary')
               if binary and (binary.casefold() not in targets or not targets[binary.casefold()][0]):
                   raise ValueError('Configured binary not selected: ' + binary)
@@ -725,16 +763,11 @@ jobs:
                       if not external_nro_valid((count, header)):
                           raise ValueError('Invalid NRO/OVL header')
                       files = {name: (count, header)}
-                  targets = verify_install(component, files)
-                  if not nightly and component.get('install_ready') is True and any(
-                          p.startswith('switch/appstore/') or
-                      (p.startswith('switch/.overlays/ovlmenu.') and not (
-                          component.get('category') == 'advanced' and
-                          component.get('repository', '').casefold() == 'ppkantorski/ultrahand-overlay' and
-                          p == 'switch/.overlays/ovlmenu.ovl')) for p in targets):
-                      raise ValueError('Protected application destination')
+                  targets = verify_install(component, files, standalone=ext not in ('.zip', '.7z'))
               fields = dict(size=count, sha256=sha)
               if nightly:
+                  if component['install'].get('create_dirs'):
+                      raise ValueError('Nightly extraction does not support create_dirs')
                   binary = component['install']['binary']
                   fields['binary_sha256'] = binary_digests[binary]
               return fields, modified
@@ -961,44 +994,6 @@ jobs:
                       changed |= before != entry
               return changed
 
-
-          def validate_external_package(key, component, url, version=None):
-              import tempfile, hashlib, time
-              from datetime import timezone
-              from email.utils import parsedate_to_datetime
-              parsed=urlparse(url)
-              host='buildbot.libretro.com'
-              if parsed.scheme!='https' or parsed.netloc!=host or parsed.query or parsed.fragment:
-                  raise ValueError('Unexpected external source')
-              digest=hashlib.sha256(); size=0; deadline=time.monotonic()+600
-              with tempfile.TemporaryDirectory() as tmp:
-                  package=Path(tmp)/('package.7z' if key=='RetroArch' else 'package.zip')
-                  with urlopen(Request(url,headers={'User-Agent':'ASAP-NX-Catalog','Accept-Encoding':'identity'}),timeout=45) as r, package.open('wb') as f:
-                      if r.geturl()!=url: raise ValueError('Unexpected external redirect')
-                      expected=int(r.headers['Content-Length']) if r.headers.get('Content-Length') else None
-                      modified=r.headers.get('Last-Modified')
-                      if expected is not None and not 128<=expected<=768*1024**2: raise ValueError('Invalid external size')
-                      while True:
-                          if time.monotonic()>deadline: raise TimeoutError('External download budget')
-                          b=r.read(1024*1024)
-                          if not b: break
-                          size+=len(b)
-                          if size>768*1024**2: raise ValueError('External size limit')
-                          digest.update(b); f.write(b)
-                  if size<128 or (expected is not None and size!=expected): raise ValueError('Truncated download')
-                  sha=digest.hexdigest()
-                  previous=component.get('sha256') if component.get('download')==url else None
-                  if previous and previous.lower()!=sha: raise ValueError('Published SHA256 mismatch')
-                  binary_digests={}
-                  policy=external_install_policy(key,external_archive_files(package,key=='RetroArch',binary_digests))
-              fields=dict(download=url,size=size,sha256=sha,install_ready=True)
-              if key=='RetroArch':
-                  fields['binary_sha256']=binary_digests[policy['binary']]
-              if version: fields['version']=version
-              if modified: fields['updated']=parsedate_to_datetime(modified).astimezone(timezone.utc).isoformat().replace('+00:00','Z')
-              component.update(fields); component.pop('status',None)
-              print(f'{key}: verified {size} bytes, SHA256 {sha}, {policy["binary"]}')
-              return True
 
           def refresh_retroarch_nightly(catalog):
               from datetime import date
