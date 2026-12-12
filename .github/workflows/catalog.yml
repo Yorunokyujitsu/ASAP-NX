@@ -601,6 +601,37 @@ jobs:
               return True
 
 
+          def advanced_target_allowed(component, target):
+              repo = component.get('repository', '').casefold()
+              binary = component.get('install', {}).get('binary', '').casefold()
+              if target.startswith('switch/appstore/'):
+                  return False
+              if target.startswith('switch/.overlays/ovlmenu.'):
+                  return repo == 'ppkantorski/ultrahand-overlay' and target == 'switch/.overlays/ovlmenu.ovl'
+              if target.startswith(('switch/', 'config/')):
+                  return True
+              if re.fullmatch(r'atmosphere/contents/[0-9a-f]{16}/.+', target):
+                  if repo in ('ppkantorski/ultrahand-overlay', 'ppkantorski/nx-ovlloader'):
+                      return target.startswith(('atmosphere/contents/420000000007e51a/',
+                                                'atmosphere/contents/420000000007e51b/'))
+                  if re.fullmatch(r'atmosphere/contents/[0-9a-f]{16}/exefs\.nsp', binary):
+                      return target.startswith(binary.removesuffix('exefs.nsp'))
+                  if repo == 'xortroll/ulaunch':
+                      return target.startswith('atmosphere/contents/0100000000001000/')
+                  return repo in ('retronx-team/sys-clk', 'o0zz/sys-con', 'exelix11/sysdvr')
+              if repo == 'ppkantorski/ultrahand-overlay' and target.startswith('atmosphere/exefs_patches/audio_mastervolume/') and target.endswith('.ips'):
+                  return True
+              if repo == 'hookedbehemoth/bitmap-printer' and target.startswith('atmosphere/exefs_patches/') and target.endswith('.ips'):
+                  return True
+              if repo == 'masagrator/saltynx' and target.startswith('saltysd/'):
+                  return True
+              if repo == 'xortroll/ulaunch' and target.startswith('ulaunch/'):
+                  return True
+              if repo == 'tkmm-team/tkmm-nx':
+                  return target.startswith('tkmm/') or target == 'bootloader/ini/tkmm.ini'
+              return False
+
+
           def verify_install(component, files):
               install = component.get('install', {})
               base, rules = archive_rules(install)
@@ -612,6 +643,8 @@ jobs:
                   low = target.casefold()
                   if not safe_install_path(target) or low in targets:
                       raise ValueError('Unsafe or duplicate destination: ' + target)
+                  if component.get('category') == 'advanced' and not advanced_target_allowed(component, low):
+                      raise ValueError('Advanced destination not permitted: ' + target)
                   if low.endswith(('.nro', '.ovl')) and (switch2_asset(name) or switch2_asset(target) or not external_nro_valid(info)):
                       raise ValueError('Invalid executable: ' + target)
                   if low.endswith('/exefs.nsp') and info[1][:4] != b'PFS0':
@@ -688,7 +721,11 @@ jobs:
                       files = {name: (count, header)}
                   targets = verify_install(component, files)
                   if not nightly and component.get('install_ready') is True and any(
-                          p.startswith(('switch/appstore/', 'switch/.overlays/ovlmenu.')) for p in targets):
+                          p.startswith('switch/appstore/') or
+                      (p.startswith('switch/.overlays/ovlmenu.') and not (
+                          component.get('category') == 'advanced' and
+                          component.get('repository', '').casefold() == 'ppkantorski/ultrahand-overlay' and
+                          p == 'switch/.overlays/ovlmenu.ovl')) for p in targets):
                       raise ValueError('Protected application destination')
               fields = dict(size=count, sha256=sha)
               if nightly:
