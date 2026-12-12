@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8282475,
+      "download_count": 8279442,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773353,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12455754,
+      "download_count": 12450435,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -245,7 +245,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 9660,
+      "download_count": 9589,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -421,7 +421,7 @@
       "download": "https://github.com/Yorunokyujitsu/FPSLocker/releases/latest/download/FPSLocker.zip",
       "size": 936269,
       "updated": "2026-12-07T04:39:54Z",
-      "download_count": 8,
+      "download_count": 7,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/FPSLocker.png",
       "description": {
         "en-US": "Real-time frame rate limit and display refresh rate control overlay",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.2/MissionControl-0.16.2-master-ae377e66.zip",
       "size": 205113,
       "updated": "2026-12-11T10:43:43Z",
-      "download_count": 803215,
+      "download_count": 802700,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132411,
+      "download_count": 132282,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310746,
+      "download_count": 310432,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -917,7 +917,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34557,
+      "download_count": 34448,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -991,7 +991,7 @@
       "download": "https://github.com/Yorunokyujitsu/Ultrahand-Overlay/releases/latest/download/personal.zip",
       "size": 1019097,
       "updated": "2026-12-07T02:41:28Z",
-      "download_count": 12,
+      "download_count": 11,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Ultrahand-Overlay.png",
       "description": {
         "en-US": "Integrated overlay launcher and script-based system management",
@@ -2275,7 +2275,7 @@
       "size": 134824013,
       "sha256": "d2272a2e7b659f21f455909881813c781f7c3ee34e18dec6f472155a798c3e0e",
       "updated": "2026-12-06T18:02:34Z",
-      "download_count": 557,
+      "download_count": 545,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -2333,7 +2333,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30698,
+      "download_count": 30648,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2453,7 +2453,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21684,
+      "download_count": 21646,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2633,7 +2633,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19868,
+      "download_count": 19838,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2751,7 +2751,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26741,
+      "download_count": 26684,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -2809,7 +2809,7 @@
       "size": 102651377,
       "sha256": "ff203542fcf4901b159344d49e97397cd9ab5310da38a4c8814ffb447f54a4a5",
       "updated": "2026-11-22T21:21:29Z",
-      "download_count": 17036,
+      "download_count": 17003,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/DrasticDS.png",
       "category": "emu",
       "description": {
@@ -2868,7 +2868,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2206,
+      "download_count": 2192,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2930,7 +2930,7 @@
       "size": 7117339,
       "sha256": "c8f37cb857315c1046ad1d22be90dff338f01b4cc24d9ba5cb5163196066183b",
       "updated": "2026-10-30T10:32:45Z",
-      "download_count": 626,
+      "download_count": 621,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -2993,7 +2993,7 @@
       "size": 7990036,
       "sha256": "0ca3e7903be15acd377a8dfa440371bfbd2d106931e398bdc48deedba75b9de1",
       "updated": "2023-03-11T15:09:59Z",
-      "download_count": 37236,
+      "download_count": 37231,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Fake-08.png",
       "category": "emu",
       "license": "MIT",
@@ -3052,7 +3052,7 @@
       "size": 21670204,
       "sha256": "aa1015e1e28f5422e68e63f594858f647a110f664c55c7510fcc3bba3c9679d4",
       "updated": "2026-12-01T23:21:14Z",
-      "download_count": 2206,
+      "download_count": 2202,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/FlashNX.png",
       "category": "emu",
       "license": "MIT",
@@ -3111,7 +3111,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 982439,
+      "download_count": 981938,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3289,7 +3289,7 @@
       "size": 34731491,
       "sha256": "c5ba283208fc7094f4e99b4ccca7291334912522c66d3772a64536250df4e156",
       "updated": "2026-12-06T19:16:38Z",
-      "download_count": 7138,
+      "download_count": 7117,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3813,7 +3813,7 @@
       "size": 3252598,
       "sha256": "aa358df9261f8a7f160060fbaaf8b39c4b1d0a43cb72b608334f32c4cf8aef42",
       "updated": "2025-11-19T01:59:30Z",
-      "download_count": 4215,
+      "download_count": 4209,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/melonDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -3872,7 +3872,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16663457,
+      "download_count": 16660841,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -3941,7 +3941,7 @@
       "size": 12660815,
       "sha256": "67ab2b7b59ca0536e074a419acb92c2c319595d4c5141b7355354a9ba0c8667c",
       "updated": "2026-11-27T13:14:29Z",
-      "download_count": 213,
+      "download_count": 212,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png",
       "category": "emu",
       "description": {
@@ -4125,7 +4125,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 44095,
+      "download_count": 44044,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4183,7 +4183,7 @@
       "size": 38400415,
       "sha256": "f9794a60f920d6f030409b8f4af8fde0c305bf0036d6dc0c467f4f97c5249182",
       "updated": "2026-11-04T21:24:27Z",
-      "download_count": 4027,
+      "download_count": 4016,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Nezumiiruka.png",
       "category": "emu",
       "description": {
@@ -4304,7 +4304,7 @@
       "size": 2714438,
       "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552",
       "updated": "2026-08-09T19:30:22Z",
-      "download_count": 7600,
+      "download_count": 7538,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4437,7 +4437,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370241,
+      "download_count": 370091,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4496,7 +4496,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370241,
+      "download_count": 370091,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "description": {
@@ -4554,7 +4554,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370241,
+      "download_count": 370091,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "description": {
@@ -4612,7 +4612,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370241,
+      "download_count": 370091,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4671,7 +4671,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 8062,
+      "download_count": 8000,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -4729,7 +4729,7 @@
       "size": 42575790,
       "sha256": "78ae639f28e371260f52dccb05dfd820bc81c8086457a251674e0185922c6297",
       "updated": "2026-08-26T05:30:08Z",
-      "download_count": 12102,
+      "download_count": 12080,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "category": "emu",
       "description": {
@@ -4850,7 +4850,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370241,
+      "download_count": 370091,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4909,7 +4909,7 @@
       "size": 45934357,
       "sha256": "f790c1d81abf21af6d02cb5b350e254784349695688714a21846fff46eac4b33",
       "updated": "2026-08-18T10:18:59Z",
-      "download_count": 7024,
+      "download_count": 7014,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Raika-Azahar.png",
       "category": "emu",
       "description": {
@@ -5281,7 +5281,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 210463,
+      "download_count": 210153,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5339,7 +5339,7 @@
       "size": 4203780,
       "sha256": "3498fbfc46b3665d34dde831632235e3b9775dd0096c2fb457bb12633a16e2b1",
       "updated": "2024-03-23T05:59:02Z",
-      "download_count": 24609,
+      "download_count": 24608,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/uae4all2.png",
       "category": "emu",
       "license": "GPLv2",
@@ -5461,7 +5461,7 @@
       "size": 1019360,
       "sha256": "a85d08fb306dd1440697d602e1326b5c2004d95170fb3f97d9bd928ddd4b4d33",
       "updated": "2018-07-14T14:02:01Z",
-      "download_count": 25661,
+      "download_count": 25660,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/VBA_NEXT.png",
       "category": "emu",
       "license": ".",
@@ -5530,7 +5530,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 32880,
+      "download_count": 32795,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -5653,7 +5653,7 @@
       "size": 6071392,
       "sha256": "e1a6177830b9dc42b719611750fae70335288412923c83a5951628ce1b1b2516",
       "updated": "2026-11-16T22:51:02Z",
-      "download_count": 779,
+      "download_count": 776,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/YabaSanshiro-NX.png",
       "category": "emu",
       "description": {
@@ -5715,7 +5715,7 @@
       "size": 48965630,
       "sha256": "ef77e21d2eb61ee08226a453db88817fd59bdddc67691ee31ab0f3ebee2f4e1f",
       "updated": "2026-08-24T18:18:41Z",
-      "download_count": 7488,
+      "download_count": 7483,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -15213,8 +15213,7 @@
         "en-US": "Changes screenshot capture from compressed JPEG images to uncompressed RGB bitmaps.\nIt uses a background system module and firmware-specific patches.\n\n## Features\n\n- Capture button integration\n- Uncompressed BMP output\n- Timestamp-based filenames\n\n> [!WARNING]\n> The included patches must match the system firmware.",
         "ko": "스크린샷을 압축 JPEG 대신 무압축 RGB 비트맵으로 저장합니다.\n백그라운드 시스템 모듈과 펌웨어별 패치를 사용합니다.\n\n## 주요 기능\n\n- 캡처 버튼 연동\n- 무압축 BMP 저장\n- 촬영 시간 기반 파일 이름\n\n> [!WARNING]\n> 포함된 패치는 시스템 펌웨어와 호환되어야 합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
@@ -15244,8 +15243,7 @@
         "en-US": "Plays a custom sound during system startup.\nThe sound is supplied as an MP3 file and can be replaced with a preferred audio clip.\n\n## Features\n\n- Startup sound playback\n- Replaceable MP3 audio\n- Background service operation",
         "ko": "시스템 시작 시 사용자 정의 부팅음을 재생합니다.\nMP3 형식의 사운드를 사용하며 원하는 음원으로 교체할 수 있습니다.\n\n## 주요 기능\n\n- 부팅음 재생\n- MP3 음원 교체\n- 백그라운드 서비스 동작"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
@@ -15291,8 +15289,7 @@
         "en-US": "Provides an overlay for viewing and managing Atmosphère DNS MITM hosts entries.\nEntries can be enabled or disabled individually and the hosts files can be reloaded without restarting the system.\n\n## Features\n\n- Browse hosts files\n- Toggle individual entries\n- Reload DNS MITM configuration\n\n> [!NOTE]\n> Requires a compatible overlay loader.",
         "ko": "Atmosphère DNS MITM의 호스트 항목을 확인하고 관리하는 오버레이입니다.\n개별 항목을 활성화하거나 비활성화하고 시스템 재부팅 없이 호스트 파일을 다시 불러올 수 있습니다.\n\n## 주요 기능\n\n- 호스트 파일 탐색\n- 개별 항목 활성화 및 비활성화\n- DNS MITM 설정 다시 불러오기\n\n> [!NOTE]\n> 호환되는 오버레이 로더가 필요합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
@@ -15322,14 +15319,13 @@
         "en-US": "Offers quick access to configured boot targets through an overlay.\nIt supports rebooting to payloads and compatible hekate boot configurations without navigating the normal shutdown menu.\n\n## Features\n\n- Configurable boot entries\n- Payload selection\n- hekate boot configuration selection\n- Supported USB mass storage boot targets",
         "ko": "오버레이에서 미리 설정한 부팅 대상으로 빠르게 전환할 수 있습니다.\n일반 종료 메뉴를 거치지 않고 페이로드 및 호환되는 hekate 부팅 구성으로 재부팅할 수 있습니다.\n\n## 주요 기능\n\n- 사용자 정의 부팅 항목\n- 페이로드 선택\n- hekate 부팅 구성 선택\n- 지원되는 USB 대용량 저장 장치 부팅 대상"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "switch/.overlays/fastCFWswitch.ovl"
       },
-      "download_count": 28088,
+      "download_count": 28085,
       "size": 325755
     },
 
@@ -15352,8 +15348,7 @@
         "en-US": "A fork of hid-mitm that accepts controller inputs sent from a PC over the network.\nIt is intended for remote play setups and supports multiple virtual controllers.\n\n## Features\n\n- Network-based controller input\n- Multiple virtual controllers\n- Companion PC-side input software\n\n> [!NOTE]\n> Network latency and controller compatibility depend on the environment.",
         "ko": "PC에서 네트워크로 전달하는 컨트롤러 입력을 처리하는 hid-mitm 포크입니다.\n원격 플레이 환경에서 여러 가상 컨트롤러를 사용할 수 있도록 설계되었습니다.\n\n## 주요 기능\n\n- 네트워크 컨트롤러 입력\n- 여러 가상 컨트롤러\n- PC 측 입력 프로그램 연동\n\n> [!NOTE]\n> 입력 지연과 컨트롤러 호환성은 사용 환경에 따라 달라집니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
@@ -15389,8 +15384,7 @@
         "en-US": "Provides an MCP server that exposes controller interaction and screen capture capabilities to a compatible client.\nIt runs as a background service.\n\n## Features\n\n- Controller input integration\n- Screen frame capture\n- MCP client connectivity\n\n> [!WARNING]\n> Only expose the service to trusted clients and networks.",
         "ko": "호환되는 클라이언트에서 컨트롤러 입력 및 화면 캡처 기능을 사용할 수 있도록 MCP 서버를 제공합니다.\n백그라운드 서비스로 실행됩니다.\n\n## 주요 기능\n\n- 컨트롤러 입력 연동\n- 화면 프레임 캡처\n- MCP 클라이언트 연결\n\n> [!WARNING]\n> 신뢰할 수 있는 클라이언트와 네트워크에서만 서비스를 사용하세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
@@ -15402,63 +15396,58 @@
 
     "nx-ovlloader": {
       "auto_update": true,
-      "author": "WerWolv",
-      "repository": "WerWolv/nx-ovlloader",
+      "author": "WerWolv, ppkantorski",
+      "repository": "ppkantorski/nx-ovlloader",
       "asset_pattern": "^nx\\-ovlloader\\.zip$",
-      "version": "1.0.7",
-      "download": "https://github.com/WerWolv/nx-ovlloader/releases/download/v1.0.7/nx-ovlloader.zip",
-      "updated": "2023-05-05T14:37:42Z",
+      "version": "2.0.4",
+      "download": "https://github.com/ppkantorski/nx-ovlloader/releases/download/v2.0.4/nx-ovlloader.zip",
+      "updated": "2026-11-28T06:43:01Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/nx-ovlloader.png",
       "category": "advanced",
-      "license": "n/a",
+      "license": "ISC",
       "description": {
-        "en-US": "Overlay loader service",
-        "ko": "오버레이 로더 서비스"
+        "en-US": "Overlay loader with dynamic heap sizing and reload support.",
+        "ko": "동적 힙 크기 조절 및 재실행을 지원하는 오버레이 로더."
       },
       "details": {
-        "en-US": "Loads Tesla overlays through the background loader service.\nRequires a compatible overlay menu.",
-        "ko": "백그라운드 로더 서비스를 통해 Tesla 오버레이를 실행합니다.\n호환되는 오버레이 메뉴가 필요합니다."
+        "en-US": "Loads the overlay menu and executes OVL files. The package contains nx-ovlloader and nx-ovlreloader. Install a compatible menu, such as Ultrahand-Overlay, and reboot after installation.",
+        "ko": "오버레이 메뉴를 불러오고 OVL 파일을 실행하는 시스템 모듈입니다. nx-ovlloader와 nx-ovlreloader가 함께 포함됩니다. Ultrahand-Overlay 등의 호환 메뉴가 필요하며 설치 후 재부팅하세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "atmosphere/contents/420000000007E51A/exefs.nsp"
       },
-      "download_count": 673733,
-      "size": 19547,
-      "sha256": "d62de815b27975c900a68a6264525d0bcdec0f4e4513f02daf0c4b9cea5329ed"
+      "sha256": "5ec79246281349069d4fae1221d1107acd42f59d4efa65a787a78faa531a8605",
+      "size": 80971
     },
 
-    "ovl-sysmodule": {
+    "ovl-sysmodules": {
       "auto_update": true,
-      "author": "WerWolv",
-      "repository": "WerWolv/ovl-sysmodules",
+      "author": "WerWolv, ppkantorski",
+      "repository": "ppkantorski/ovl-sysmodules",
       "asset_pattern": "^ovlSysmodules\\.ovl$",
-      "version": "1.3.1",
-      "download": "https://github.com/WerWolv/ovl-sysmodules/releases/download/v1.3.1/ovlSysmodules.ovl",
-      "updated": "2023-03-16T21:09:33Z",
+      "version": "1.5.3",
+      "download": "https://github.com/ppkantorski/ovl-sysmodules/releases/download/v1.5.3/ovlSysmodules.ovl",
+      "updated": "2026-06-25T08:57:29Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
-        "en-US": "System module management overlay",
-        "ko": "시스템 모듈 관리 오버레이"
+        "en-US": "Manage background system modules from an overlay.",
+        "ko": "오버레이에서 시스템 모듈을 관리합니다."
       },
       "details": {
-        "en-US": "Enables and disables system modules from the Tesla overlay menu.\nSupports changing automatic startup settings.",
-        "ko": "Tesla 오버레이 메뉴에서 시스템 모듈을 활성화하거나 비활성화합니다.\n자동 시작 설정을 변경할 수 있습니다."
+        "en-US": "The libultrahand-based edition lets you start and stop supported system modules and manage their automatic startup. Requires an installed overlay loader and menu.",
+        "ko": "libultrahand 기반 버전으로 지원되는 시스템 모듈을 실행하거나 종료하고 자동 시작 여부를 관리할 수 있습니다. 오버레이 로더와 메뉴가 필요합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
         "binary": "switch/.overlays/ovlSysmodules.ovl"
       },
-      "download_count": 143877,
-      "size": 393272,
-      "sha256": "77cff027c18ff704f0af9cbd6f3775d6d7dccfe27f55344d55a7acd2ecca1b5a"
+      "sha256": "261a83c56ba48161fa584d1c722ea5b9e2fe7bfd064e2cf751d75d1b5680dde0"
     },
 
     "QuickNTP": {
@@ -15481,14 +15470,13 @@
         "en-US": "Synchronizes the system clock using NTP servers.\nIt is useful when the usual time synchronization service is unavailable.\n\n## Features\n\n- NTP time synchronization\n- Multiple time server options\n- Overlay-based controls\n- Optional configuration file",
         "ko": "NTP 서버를 이용해 시스템 시간을 동기화합니다.\n일반적인 시간 동기화 서비스를 사용할 수 없는 환경에서 유용합니다.\n\n## 주요 기능\n\n- NTP 시간 동기화\n- 여러 시간 서버 지원\n- 오버레이를 통한 조작\n- 선택적 설정 파일"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "switch/.overlays/QuickNTP.ovl"
       },
-      "download_count": 42589,
+      "download_count": 42580,
       "size": 153413
     },
 
@@ -15510,15 +15498,14 @@
         "en-US": "Provides runtime game code patches and plugin loading.\nSupports compatible tools for frame rate, resolution and performance adjustments.",
         "ko": "게임 실행 중 코드 패치와 플러그인 로딩 기능을 제공합니다.\n프레임 속도, 해상도 및 성능 조절을 위한 호환 도구를 지원합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "atmosphere/contents/0000000000534C56/exefs.nsp"
       },
       "sha256": "b96072fc1266febce624db66dce00079106d22ebdcb9bd9876724a5a5edb22aa",
-      "download_count": 310585,
+      "download_count": 310433,
       "size": 257979
     },
 
@@ -15540,8 +15527,7 @@
         "en-US": "Provides an overlay for sharing the most recent screenshot without leaving the current game.\nIt uses configured sharing services and requires a compatible overlay loader.\n\n## Features\n\n- Access the most recent screenshot\n- Share through a configured service\n- In-game overlay operation\n\n> [!NOTE]\n> Check the contents and destination before uploading a screenshot.",
         "ko": "실행 중인 게임을 종료하지 않고 최근 스크린샷을 공유할 수 있는 오버레이입니다.\n설정된 공유 서비스를 사용하며 호환되는 오버레이 로더가 필요합니다.\n\n## 주요 기능\n\n- 최근 스크린샷 접근\n- 설정된 서비스를 통한 공유\n- 게임 실행 중 오버레이 사용\n\n> [!NOTE]\n> 스크린샷을 업로드하기 전에 내용과 전송 대상을 확인하세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
@@ -15571,8 +15557,7 @@
         "en-US": "A compact Snake-style game that runs inside an overlay.\nGuide the snake to collect food and avoid collisions while improving your score.\n\n## Features\n\n- Classic Snake gameplay\n- High scores\n- Save support",
         "ko": "오버레이에서 실행되는 소형 스네이크 게임입니다.\n뱀을 조작해 먹이를 모으고 충돌을 피하며 점수를 높일 수 있습니다.\n\n## 주요 기능\n\n- 고전 스네이크 게임 방식\n- 최고 점수 기록\n- 저장 기능"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
@@ -15585,32 +15570,29 @@
 
     "Status-Monitor-Overlay": {
       "auto_update": true,
-      "author": "masagrator",
-      "repository": "masagrator/Status-Monitor-Overlay",
-      "asset_pattern": "^Status\\-Monitor\\-Overlay\\.zip$",
-      "version": "1.4.1",
-      "download": "https://github.com/masagrator/Status-Monitor-Overlay/releases/download/1.4.1/Status-Monitor-Overlay.zip",
-      "updated": "2026-05-19T09:06:24Z",
+      "author": "masagrator, ppkantorski",
+      "repository": "ppkantorski/Status-Monitor-Overlay",
+      "asset_pattern": "^Status\\-Monitor\\-Overlay\\.ovl$",
+      "version": "1.4.1+r5",
+      "download": "https://github.com/ppkantorski/Status-Monitor-Overlay/releases/download/v1.4.1+r5/Status-Monitor-Overlay.ovl",
+      "updated": "2026-11-08T17:17:56Z",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
-        "en-US": "Hardware performance monitoring overlay",
-        "ko": "하드웨어 성능 모니터링 오버레이"
+        "en-US": "Real-time hardware and game performance monitoring.",
+        "ko": "실시간 하드웨어 및 게임 성능 모니터링."
       },
       "details": {
-        "en-US": "Displays hardware statistics including clock speeds, temperatures, memory usage and battery information.\nCompatible tools provide additional frame rate and resolution measurements.",
-        "ko": "클럭 속도, 온도, 메모리 사용량 및 배터리 정보 등 하드웨어 상태를 표시합니다.\n호환 도구를 통해 프레임 속도와 해상도 정보도 확인할 수 있습니다."
+        "en-US": "Monitor clock speeds, load, temperatures, battery and power in configurable Full, Mini and Micro views. SaltyNX provides FPS and game-resolution data. Install Ultrahand-Overlay first. Optional translations are distributed separately in lang.zip on the official release page.",
+        "ko": "전체, 미니, 마이크로 등 여러 모드에서 클럭, 부하, 온도, 배터리와 전력 정보를 확인합니다. FPS 및 게임 해상도 정보는 SaltyNX를 사용합니다. Ultrahand-Overlay를 먼저 설치하세요. 추가 번역 파일은 공식 릴리즈의 lang.zip에서 별도로 제공됩니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": "",
+        "extract_dir": "switch/.overlays",
         "binary": "switch/.overlays/Status-Monitor-Overlay.ovl"
       },
-      "sha256": "ed785c5d284d1cc6c743fac92d4a99c9ee5565569e1ec7878ec25e91ed1997c0",
-      "download_count": 223204,
-      "size": 210766
+      "sha256": "657f8dc29f7fec19f294a5984b1299992e2b68dd1aeaa378e9dd1fd875cede61"
     },
 
     "Switch Notification LED": {
@@ -15632,11 +15614,10 @@
         "en-US": "Controls the notification LED on connected Joy-Con and compatible Pro Controllers.\nSelect a controller and choose a supported illumination mode.\n\n## Features\n\n- Multiple connected controllers\n- Full brightness\n- Dim brightness\n- Fading illumination",
         "ko": "연결된 Joy-Con 및 호환 Pro 컨트롤러의 알림 LED를 제어합니다.\n컨트롤러를 선택하고 지원되는 조명 모드를 적용할 수 있습니다.\n\n## 주요 기능\n\n- 여러 연결된 컨트롤러 지원\n- 최대 밝기\n- 낮은 밝기\n- 점진적 밝기 변화"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
-        "extract_dir": "switch/",
+        "extract_dir": "switch",
         "binary": "switch/Notification_LED.nro"
       },
       "download_count": 370,
@@ -15662,14 +15643,13 @@
         "en-US": "Displays the currently running game in Discord through a background service and a companion client.\nThe original release distributes the manager NRO and the sysmodule ZIP separately.\nBoth components must be installed and configured for full functionality.\n\n## Features\n\n- Current game presence\n- Console-side manager\n- Companion client integration",
         "ko": "백그라운드 서비스 및 연동 클라이언트를 통해 현재 실행 중인 게임을 Discord에 표시합니다.\n원본 릴리즈는 관리자 NRO와 시스템 모듈 ZIP을 별도로 배포합니다.\n전체 기능을 사용하려면 두 구성 요소를 설치하고 설정해야 합니다.\n\n## 주요 기능\n\n- 현재 게임 상태 표시\n- 콘솔 측 관리자\n- 연동 클라이언트 지원"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "switch",
         "binary": "switch/SwitchPresence-Rewritten-Manager.nro"
       },
-      "download_count": 18648,
+      "download_count": 18647,
       "size": 1109839,
       "sha256": "702ad0c753dee3c54e8a0e8dea179c8cda6c5eed674ad1cce7fa3ae14ff2f319"
     },
@@ -15692,14 +15672,13 @@
         "en-US": "A lightweight FTP server that runs as a background system module.\nIt provides network file access without keeping a foreground application open.\n\n## Features\n\n- Background FTP service\n- SD card file access\n- Configurable service behavior\n\n> [!WARNING]\n> Use only on trusted networks and configure access restrictions where supported.",
         "ko": "백그라운드 시스템 모듈로 실행되는 경량 FTP 서버입니다.\n전면 애플리케이션을 계속 실행하지 않고도 네트워크를 통해 파일에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 FTP 서비스\n- SD 카드 파일 접근\n- 서비스 동작 설정\n\n> [!WARNING]\n> 신뢰할 수 있는 네트워크에서만 사용하고 지원되는 접근 제한을 설정하세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "atmosphere/contents/420000000000000E/exefs.nsp"
       },
-      "download_count": 78327,
+      "download_count": 78322,
       "size": 130642,
       "sha256": "004e157224f105902b0952e9bdcb0872f5e23c1962985a4bc14aa62f1921febc"
     },
@@ -15724,8 +15703,7 @@
         "en-US": "A background system module for setting clock frequencies according to the running application and operating mode.\nThe release includes a manager and an overlay for controlling the module.\n\n## Features\n\n- Per-application clock profiles\n- Handheld and docked profiles\n- CPU, GPU and memory frequency settings\n- Manager and overlay controls\n\n> [!WARNING]\n> Avoid running multiple clock management modules together.",
         "ko": "실행 중인 애플리케이션과 동작 모드에 따라 클럭을 설정하는 백그라운드 시스템 모듈입니다.\n릴리즈에는 모듈 제어를 위한 관리자와 오버레이가 포함됩니다.\n\n## 주요 기능\n\n- 애플리케이션별 클럭 프로필\n- 휴대 및 독 모드 프로필\n- CPU, GPU 및 메모리 클럭 설정\n- 관리자 및 오버레이 조작\n\n> [!WARNING]\n> 여러 클럭 관리 모듈을 동시에 실행하지 마세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
@@ -15736,7 +15714,7 @@
         },
         "binary": "switch/sys-clk-manager.nro"
       },
-      "download_count": 311406,
+      "download_count": 311301,
       "size": 3478437
     },
 
@@ -15758,8 +15736,7 @@
         "en-US": "A standalone overlay for viewing and editing sys-clk clock configurations.\nIt requires a compatible sys-clk module and overlay loader.\n\n> [!WARNING]\n> This older overlay can overlap with the overlay included in newer sys-clk packages.",
         "ko": "sys-clk의 클럭 설정을 확인하고 편집하는 독립 오버레이입니다.\n호환되는 sys-clk 모듈과 오버레이 로더가 필요합니다.\n\n> [!WARNING]\n> 이 구형 오버레이는 최신 sys-clk 패키지에 포함된 오버레이와 중복될 수 있습니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "switch/.overlays",
@@ -15789,15 +15766,14 @@
         "en-US": "Adds support for compatible USB HID and XID controllers.\nSupports controller configuration, button mapping and additional input devices.",
         "ko": "호환 USB HID 및 XID 컨트롤러를 지원합니다.\n컨트롤러 설정, 버튼 매핑 및 추가 입력 장치를 지원합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "switch/sys-con.nro"
       },
       "sha256": "399cee1adcd04e6d18c3c1794ae6c56ff381cc06a049e2c09232f26f6f41298f",
-      "download_count": 34505,
+      "download_count": 34451,
       "size": 302497
     },
 
@@ -15819,14 +15795,13 @@
         "en-US": "Receives controller inputs from a PC over the network.\nIt supports multiple emulated controllers and is designed for remote play setups.\nThe PC-side script is distributed separately from the console archive.\n\n## Features\n\n- Network input\n- Multiple virtual controllers\n- PC companion script",
         "ko": "PC의 컨트롤러 입력을 네트워크로 수신합니다.\n원격 플레이 환경에서 여러 에뮬레이트된 컨트롤러를 지원하도록 설계되었습니다.\nPC 측 스크립트는 콘솔용 압축 파일과 별도로 배포됩니다.\n\n## 주요 기능\n\n- 네트워크 입력\n- 여러 가상 컨트롤러\n- PC 연동 스크립트"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "atmosphere/contents/4200000000001312/exefs.nsp"
       },
-      "download_count": 8833,
+      "download_count": 8829,
       "size": 46992,
       "sha256": "94da67976d63965bc3a1dfcb6b81f6ef01cd4a43a217818a8c16e25101633a85"
     },
@@ -15848,8 +15823,7 @@
         "en-US": "A background system module exposing console and game-state information through HTTP.\nIt is intended for compatible external applications and development integrations.\n\n> [!WARNING]\n> The service is not intended to be exposed to untrusted networks.",
         "ko": "HTTP를 통해 콘솔 및 게임 상태 정보를 제공하는 백그라운드 시스템 모듈입니다.\n호환되는 외부 애플리케이션 및 개발 연동에 사용하도록 설계되었습니다.\n\n> [!WARNING]\n> 신뢰할 수 없는 네트워크에 서비스를 노출하지 마세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "download": "https://switch.cdn.fortheusers.org/zips/sys-http.zip",
       "install": {
         "uninstall_allowed": true,
@@ -15885,14 +15859,13 @@
         "en-US": "Runs in the background and uploads captured screenshots to a configured remote service.\nThe service must be set up before use.\n\n## Features\n\n- Automatic screenshot upload\n- Background operation\n- Remote service integration\n\n> [!NOTE]\n> Verify the remote server and consider screenshot privacy before enabling uploads.",
         "ko": "백그라운드에서 캡처한 스크린샷을 설정된 원격 서비스에 업로드합니다.\n사용하기 전에 서비스를 설정해야 합니다.\n\n## 주요 기능\n\n- 자동 스크린샷 업로드\n- 백그라운드 동작\n- 원격 서비스 연동\n\n> [!NOTE]\n> 업로드를 활성화하기 전에 원격 서버와 스크린샷의 개인정보를 확인하세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "atmosphere/contents/42000062616B6101/exefs.nsp"
       },
-      "download_count": 4676,
+      "download_count": 4675,
       "size": 775615,
       "sha256": "a7b9f39326f79438bcfc42eb5e9ff23b67de2af841b6906c06e086c695285965"
     },
@@ -15918,14 +15891,13 @@
         "en-US": "Plays local audio files in the background and provides playback controls through an overlay.\nIt supports common audio formats and music browsing.\n\n## Features\n\n- Background audio playback\n- MP3, FLAC and WAV support\n- Playlist management\n- Playback and volume controls\n\n> [!NOTE]\n> This version is a prerelease. Pause playback before sleep if required.",
         "ko": "로컬 오디오 파일을 백그라운드에서 재생하고 오버레이로 재생을 제어합니다.\n일반적인 오디오 형식과 음악 탐색을 지원합니다.\n\n## 주요 기능\n\n- 백그라운드 오디오 재생\n- MP3, FLAC 및 WAV 지원\n- 재생 목록 관리\n- 재생 및 음량 제어\n\n> [!NOTE]\n> 이 버전은 프리릴리즈입니다. 필요한 경우 슬립 모드 진입 전에 재생을 일시 정지하세요."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "atmosphere/contents/4200000000000000/exefs.nsp"
       },
-      "download_count": 63883,
+      "download_count": 63868,
       "size": 345471
     },
 
@@ -15949,46 +15921,70 @@
         "en-US": "Streams supported game video and audio to an external client over USB or the network.\nThe full console package includes configuration controls; platform-specific clients are separate downloads.\n\n## Features\n\n- USB streaming\n- Network streaming\n- Video and audio capture\n- Configuration application\n\n> [!NOTE]\n> Game capture compatibility and the required client depend on the setup.",
         "ko": "지원되는 게임의 영상과 오디오를 USB 또는 네트워크로 외부 클라이언트에 전송합니다.\n전체 콘솔용 패키지에는 설정 기능이 포함되며 각 플랫폼의 클라이언트는 별도 다운로드입니다.\n\n## 주요 기능\n\n- USB 스트리밍\n- 네트워크 스트리밍\n- 영상 및 오디오 캡처\n- 설정 애플리케이션\n\n> [!NOTE]\n> 게임 캡처 호환성과 필요한 클라이언트는 사용 환경에 따라 다릅니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "binary": "switch/SysDVR-conf.nro",
         "extract_dir": ""
       },
-      "download_count": 913864,
+      "download_count": 913703,
       "size": 3196237
     },
 
-    "Tesla-Menu": {
+    "Ultrahand-Overlay": {
       "auto_update": true,
-      "author": "WerWolv",
-      "repository": "WerWolv/Tesla-Menu",
-      "asset_pattern": "^ovlmenu\\.zip$",
-      "version": "1.2.3",
-      "download": "https://github.com/WerWolv/Tesla-Menu/releases/download/v1.2.3/ovlmenu.zip",
-      "updated": "2023-05-27T12:55:49Z",
-      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/Tesla-menu.png",
+      "author": "ppkantorski",
+      "repository": "ppkantorski/Ultrahand-Overlay",
+      "asset_pattern": "^sdout\\.zip$",
+      "version": "2.6.5",
+      "download": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/download/v2.6.5/sdout.zip",
+      "updated": "2026-12-06T14:33:20Z",
+      "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Ultrahand-Overlay.png",
       "category": "advanced",
       "license": "GPLv2",
       "description": {
-        "en-US": "Original Tesla overlay menu",
-        "ko": "원본 Tesla 오버레이 메뉴"
+        "en-US": "Scriptable overlay menu and package runner for Nintendo Switch.",
+        "en-GB": "Scriptable overlay menu and package runner for Nintendo Switch.",
+        "ko": "닌텐도 스위치용 스크립트 기반 오버레이 메뉴 및 패키지 실행 도구.",
+        "ja": "Nintendo Switch向けのスクリプト対応オーバーレイメニューとパッケージ実行ツール。",
+        "de": "Skriptfähiges Overlay-Menü und Paketstarter für Nintendo Switch.",
+        "es-ES": "Menú de overlays programable y ejecutor de paquetes para Nintendo Switch.",
+        "es-419": "Menú de overlays programable y ejecutor de paquetes para Nintendo Switch.",
+        "fr-FR": "Menu d’overlays programmable et lanceur de paquets pour Nintendo Switch.",
+        "fr-CA": "Menu d’overlays programmable et lanceur de paquets pour Nintendo Switch.",
+        "it": "Menu overlay programmabile e avvio di pacchetti per Nintendo Switch.",
+        "nl": "Scriptbaar overlaymenu en pakketstarter voor Nintendo Switch.",
+        "pt-PT": "Menu de overlays programável e executor de pacotes para Nintendo Switch.",
+        "pt-BR": "Menu de overlays programável e executor de pacotes para Nintendo Switch.",
+        "ru": "Программируемое меню оверлеев и запуск пакетов для Nintendo Switch.",
+        "zh-cn": "Nintendo Switch 可编写脚本的叠加层菜单与软件包执行工具。",
+        "zh-tw": "Nintendo Switch 可撰寫指令碼的覆疊介面選單與套件執行工具。"
       },
       "details": {
-        "en-US": "The original menu used by nx-ovlloader to browse and launch installed overlays.\nIt occupies the shared ovlmenu.ovl path.\n\n> [!WARNING]\n> Installing this menu over Ultrahand replaces the active overlay menu.",
-        "ko": "nx-ovlloader에서 설치된 오버레이를 탐색하고 실행하는 원본 메뉴입니다.\n공용 ovlmenu.ovl 경로를 사용합니다.\n\n> [!WARNING]\n> Ultrahand 위에 설치하면 현재 사용 중인 오버레이 메뉴가 교체됩니다."
+        "en-US": "Open the menu during a game with ZL + ZR + D-Pad Down. Launch compatible OVL files and INI-based packages without leaving the game. Packages can automate file operations, downloads and system settings. Customize the menu with themes, wallpapers and sounds; adjust volume, brightness and overlay heap from settings. The complete sdout.zip includes the loader, reloader, menu and resources. It replaces Tesla Menu; reboot after installation. Wallpapers and frosted glass require at least 6 MB of overlay heap.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "en-GB": "Open the menu during a game with ZL + ZR + D-Pad Down. Launch compatible OVL files and INI-based packages without leaving the game. Packages can automate file operations, downloads and system settings. Customize the menu with themes, wallpapers and sounds; adjust volume, brightness and overlay heap from settings. The complete sdout.zip includes the loader, reloader, menu and resources. It replaces Tesla Menu; reboot after installation. Wallpapers and frosted glass require at least 6 MB of overlay heap.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "ko": "게임 중 ZL + ZR + 방향키 아래를 눌러 메뉴를 호출할 수 있습니다. 게임을 종료하지 않고 호환 OVL 파일과 INI 기반 패키지를 실행하며, 파일 관리·다운로드·시스템 설정 작업을 자동화할 수 있습니다. 테마, 배경화면, 효과음을 변경하고 볼륨, 화면 밝기, 오버레이 힙 크기를 설정할 수 있습니다. 공식 sdout.zip에는 로더, 리로더, 메뉴 및 리소스가 포함됩니다. 기존 Tesla Menu를 대체하므로 설치 후 재부팅하세요. 배경화면과 글래스 효과에는 6 MB 이상의 오버레이 힙이 필요합니다.\n\n[공식 문서](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "ja": "ゲーム中にZL + ZR + 十字キー下でメニューを開き、対応OVLやINIベースのパッケージを実行できます。ファイル操作、ダウンロード、システム設定を自動化できます。テーマ、壁紙、効果音を変更し、音量、明るさ、ヒープサイズを調整できます。公式sdout.zipにはローダー、リローダー、メニュー、リソースが含まれます。Tesla Menuを置き換えるため、インストール後に再起動してください。壁紙とガラス効果には6 MB以上のヒープが必要です。\n\n[公式ドキュメント](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "de": "Öffne das Menü im Spiel mit ZL + ZR + Steuerkreuz unten. Starte kompatible OVL-Dateien und INI-Pakete, automatisiere Dateien, Downloads und Systemeinstellungen. Passe Designs, Hintergründe, Klänge, Lautstärke, Helligkeit und Overlay-Heap an. Das offizielle sdout.zip enthält Loader, Reloader, Menü und Ressourcen. Es ersetzt Tesla Menu; starte die Konsole danach neu. Hintergrundbilder und Glaseffekte benötigen mindestens 6 MB Heap.\n\n[Offizielle Dokumentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "es-ES": "Abre el menú durante el juego con ZL + ZR + cruceta abajo. Ejecuta archivos OVL compatibles y paquetes INI; automatiza archivos, descargas y ajustes del sistema. Personaliza temas, fondos, sonidos, volumen, brillo y memoria del overlay. El sdout.zip oficial contiene el cargador, recargador, menú y recursos. Sustituye Tesla Menu; reinicia tras instalarlo. Los fondos y el efecto de cristal necesitan al menos 6 MB de heap.\n\n[Documentación oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "es-419": "Abre el menú durante el juego con ZL + ZR + cruceta abajo. Ejecuta archivos OVL compatibles y paquetes INI; automatiza archivos, descargas y ajustes del sistema. Personaliza temas, fondos, sonidos, volumen, brillo y memoria del overlay. El sdout.zip oficial contiene el cargador, recargador, menú y recursos. Sustituye Tesla Menu; reinicia tras instalarlo. Los fondos y el efecto de cristal necesitan al menos 6 MB de heap.\n\n[Documentación oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "fr-FR": "Ouvrez le menu en jeu avec ZL + ZR + croix directionnelle bas. Lancez des fichiers OVL compatibles et des paquets INI, automatisez fichiers, téléchargements et réglages système. Personnalisez thèmes, fonds, sons, volume, luminosité et mémoire heap. Le sdout.zip officiel contient le chargeur, le relanceur, le menu et les ressources. Il remplace Tesla Menu ; redémarrez après installation. Les fonds et l’effet de verre nécessitent au moins 6 Mo de heap.\n\n[Documentation officielle](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "fr-CA": "Ouvrez le menu en jeu avec ZL + ZR + croix directionnelle bas. Lancez des fichiers OVL compatibles et des paquets INI, automatisez fichiers, téléchargements et réglages système. Personnalisez thèmes, fonds, sons, volume, luminosité et mémoire heap. Le sdout.zip officiel contient le chargeur, le relanceur, le menu et les ressources. Il remplace Tesla Menu ; redémarrez après installation. Les fonds et l’effet de verre nécessitent au moins 6 Mo de heap.\n\n[Documentation officielle](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "it": "Apri il menu durante il gioco con ZL + ZR + croce direzionale giù. Avvia OVL compatibili e pacchetti INI; automatizza file, download e impostazioni di sistema. Personalizza temi, sfondi, suoni, volume, luminosità e heap. Lo sdout.zip ufficiale include loader, reloader, menu e risorse. Sostituisce Tesla Menu: riavvia dopo l’installazione. Sfondi ed effetto vetro richiedono almeno 6 MB di heap.\n\n[Documentazione ufficiale](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "nl": "Open het menu tijdens het spelen met ZL + ZR + richtingstoets omlaag. Start compatibele OVL-bestanden en INI-pakketten; automatiseer bestanden, downloads en systeeminstellingen. Pas thema’s, achtergronden, geluiden, volume, helderheid en heap aan. De officiële sdout.zip bevat loader, reloader, menu en hulpbestanden. Het vervangt Tesla Menu; herstart na installatie. Achtergronden en glaseffecten vereisen minstens 6 MB heap.\n\n[Officiële documentatie](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "pt-PT": "Abra o menu durante o jogo com ZL + ZR + direcional para baixo. Execute ficheiros OVL compatíveis e pacotes INI; automatize ficheiros, transferências e definições do sistema. Personalize temas, fundos, sons, volume, brilho e heap. O sdout.zip oficial inclui carregador, recarregador, menu e recursos. Substitui Tesla Menu; reinicie após instalar. Fundos e efeitos de vidro requerem pelo menos 6 MB de heap.\n\n[Documentação oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "pt-BR": "Abra o menu durante o jogo com ZL + ZR + direcional para baixo. Execute arquivos OVL compatíveis e pacotes INI; automatize arquivos, downloads e configurações do sistema. Personalize temas, papéis de parede, sons, volume, brilho e heap. O sdout.zip oficial inclui carregador, recarregador, menu e recursos. Substitui Tesla Menu; reinicie após instalar. Papéis de parede e efeitos de vidro exigem pelo menos 6 MB de heap.\n\n[Documentação oficial](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "ru": "Откройте меню во время игры сочетанием ZL + ZR + вниз на крестовине. Запускайте совместимые OVL и INI-пакеты, автоматизируйте операции с файлами, загрузки и системные настройки. Настраивайте темы, обои, звуки, громкость, яркость и размер кучи. Официальный sdout.zip содержит загрузчик, модуль перезапуска, меню и ресурсы. Он заменяет Tesla Menu; после установки перезагрузите консоль. Для обоев и эффекта стекла требуется не менее 6 МБ кучи.\n\n[Официальная документация](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "zh-cn": "游戏中按 ZL + ZR + 方向键下呼出菜单，运行兼容的 OVL 文件与 INI 软件包，自动执行文件操作、下载和系统设置。可自定义主题、壁纸、音效、音量、亮度及叠加层堆大小。官方 sdout.zip 包含加载器、重载器、菜单和资源。它将替换 Tesla Menu，安装后请重启。壁纸和玻璃效果需要至少 6 MB 的堆空间。\n\n[官方文档](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "zh-tw": "遊戲中按 ZL + ZR + 方向鍵下呼叫選單，執行相容的 OVL 檔案與 INI 套件，自動處理檔案、下載和系統設定。可自訂主題、桌布、音效、音量、亮度及堆積大小。官方 sdout.zip 包含載入器、重新載入器、選單和資源。它會取代 Tesla Menu，安裝後請重新啟動。桌布和玻璃效果需要至少 6 MB 的堆積空間。\n\n[官方文件](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)"
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "switch/.overlays/ovlmenu.ovl"
       },
-      "download_count": 776963,
-      "size": 156762,
-      "sha256": "d0fe6de0d0d9b197361a50c25ef8d1639437ed6276644abebea7e53eb151f769"
+      "sha256": "560ad5eb67069744d035bbd7b3d474fc6b56d2ce4446cc8177f71a9aa22298bc"
     },
 
     "TKMM-NX": {
@@ -16011,14 +16007,13 @@
         "en-US": "A lightweight Linux environment based on Lakka for running TKMM without a separate PC.\nIt boots through hekate and stores its files on the SD card without requiring a dedicated partition.\n\n## Features\n\n- TKMM mod management\n- Separate boot environment\n- SD card-based installation\n\n> [!NOTE]\n> Uses bootloader and tkmm directories, not a normal NRO installation.",
         "ko": "별도의 PC 없이 TKMM을 실행하도록 구성된 Lakka 기반 경량 Linux 환경입니다.\nhekate를 통해 부팅하며 전용 파티션 없이 SD 카드에 파일을 저장합니다.\n\n## 주요 기능\n\n- TKMM 모드 관리\n- 독립 부팅 환경\n- SD 카드 기반 설치\n\n> [!NOTE]\n> 일반 NRO 설치가 아니라 bootloader 및 tkmm 디렉터리를 사용합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
         "binary": "bootloader/ini/TKMM.ini"
       },
-      "download_count": 13707,
+      "download_count": 13698,
       "size": 322355913
     },
 
@@ -16042,14 +16037,13 @@
         "en-US": "Reimplements the HOME menu with a homebrew-oriented interface and customization features.\nIt includes custom system components and a management application.\n\n## Features\n\n- Launch and manage applications\n- Homebrew integration\n- Custom themes and sounds\n- Folder organization\n- User and system controls\n\n> [!WARNING]\n> The replacement system components must match the firmware.",
         "ko": "홈브류 중심 인터페이스 및 사용자 정의 기능을 제공하는 HOME 메뉴 재구현 프로그램입니다.\n사용자 정의 시스템 구성 요소와 관리 애플리케이션을 포함합니다.\n\n## 주요 기능\n\n- 애플리케이션 실행 및 관리\n- 홈브류 연동\n- 사용자 정의 테마 및 사운드\n- 폴더 정리\n- 사용자 및 시스템 관리\n\n> [!WARNING]\n> 교체되는 시스템 구성 요소는 펌웨어와 호환되어야 합니다."
       },
-      "install_ready": false,
-      "status": "pending_advanced_validation",
+      "install_ready": true,
       "install": {
         "uninstall_allowed": true,
         "binary": "switch/uManager.nro",
         "extract_dir": ""
       },
-      "download_count": 48543,
+      "download_count": 48541,
       "size": 11196174
     }
   },
@@ -16230,7 +16224,7 @@
       "size": 291423,
       "sha256": "5a9b03c9dac2b7882989412c78e848286dcf719c185989c090345a26dbd571e5",
       "updated": "2018-11-03T07:06:55Z",
-      "download_count": 4866,
+      "download_count": 4865,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Legacy/switchident-console.png",
       "category": "legacy",
       "license": "GPLv3",
@@ -16263,7 +16257,7 @@
       "size": 24559768,
       "sha256": "fce81c2ad30178b5461ef2c928d96e12a2a71cc1b6920289ffd9471cd7d883ea",
       "updated": "2026-12-10T22:11:24Z",
-      "download_count": 63066,
+      "download_count": 62802,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Akira.png",
       "category": "misc",
       "license": "Affero GPLv3",
@@ -16353,7 +16347,7 @@
       "size": 44311863,
       "sha256": "f6736a7c694de90fb8722f20f7fb82fcfe9bb8b1c0c353b66dfa90740944c792",
       "updated": "2026-09-19T11:46:52Z",
-      "download_count": 147,
+      "download_count": 145,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/BookReader.png",
       "category": "misc",
       "license": "Affero GPLv3",
@@ -16413,7 +16407,7 @@
       "size": 76546123,
       "sha256": "8ce31f5b7dfb617c18a705d0c5fc955b59f60d445b5a76e250a1dd98ccd04b13",
       "updated": "2026-09-15T11:44:46Z",
-      "download_count": 2599,
+      "download_count": 2589,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/Brewser.png",
       "category": "misc",
       "license": "Mozilla PLv2",
@@ -16597,7 +16591,7 @@
       "size": 694473,
       "sha256": "25cc90bf041b35f244863b556b9ac20511568b526c85ebc1966f7eddb57ce709",
       "updated": "2026-04-24T15:37:28Z",
-      "download_count": 284863,
+      "download_count": 284827,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/EdiZonOverlay.png",
       "category": "misc",
       "license": "GPLv2",
@@ -16692,7 +16686,7 @@
       "size": 30812313,
       "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
       "updated": "2026-11-19T11:02:50Z",
-      "download_count": 33959,
+      "download_count": 33922,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/GMCA.png",
       "category": "misc",
       "license": "Apache v2",
@@ -17010,7 +17004,7 @@
       "size": 14052162,
       "sha256": "fdf72399b7d6b7de0caaea9bd8405a7d03af6b57d1d2b83e548ce6f0bf1f7fab",
       "updated": "2026-08-21T08:55:05Z",
-      "download_count": 414,
+      "download_count": 412,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/nxlaserplayer.png",
       "category": "misc",
       "license": "GPLv3",
@@ -17040,7 +17034,7 @@
       "size": 31106728,
       "sha256": "2692572341e8ed9fa32eec12905ece74732897ad08ec4ad582e05d5a0222979a",
       "updated": "2026-10-29T20:50:29Z",
-      "download_count": 2050,
+      "download_count": 2047,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/OpenNOW.png",
       "category": "misc",
       "license": "MIT",
@@ -17130,7 +17124,7 @@
       "size": 32678506,
       "sha256": "45d1ada00b63c1ad2ed8b6b3c4e64eb084420af6c6adf04094d1af3d7a79b9b7",
       "updated": "2026-08-19T01:39:45Z",
-      "download_count": 1872,
+      "download_count": 1871,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/switchnewpipe.png",
       "category": "misc",
       "license": "GPLv3",
@@ -17317,7 +17311,7 @@
       "size": 18815897,
       "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
       "updated": "2026-04-25T07:39:58Z",
-      "download_count": 666195,
+      "download_count": 666070,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wiliwili.png",
       "category": "misc",
       "license": "GPLv3",
