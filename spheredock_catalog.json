@@ -21922,11 +21922,11 @@
       "auto_update": true,
       "author": "nedex, ppkantorski",
       "repository": "ppkantorski/QuickNTP",
-      "asset_pattern": "^quickntp\\.ovl$",
+      "asset_pattern": "^QuickNTP\\.ovl$",
       "version": "1.6.0+r6",
-      "download": "https://github.com/ppkantorski/QuickNTP/releases/download/1.6.0+r6/quickntp.ovl",
-      "sha256": "e1ed817553d81b5ab28f8a4df9b2b6c93c6c55d2d4ea74bccc453e404511405e",
-      "updated": "2025-11-29T18:21:21Z",
+      "download": "https://github.com/ppkantorski/QuickNTP/releases/download/1.6.0%2Br6/QuickNTP.ovl",
+      "sha256": "bac35d042bd1b595795187dc297229c217101905630d18b110ee69ffcd476dbd",
+      "updated": "2026-07-11T20:00:31Z",
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Advanced/QuickNTP.png",
       "category": "advanced",
       "license": "GPLv2",
@@ -21935,8 +21935,8 @@
         "ko": "네트워크 시간 동기화 오버레이"
       },
       "details": {
-        "en-US": "Synchronizes the system clock using NTP servers.\nIt is useful when the usual time synchronization service is unavailable.\n\n## Features\n\n- NTP time synchronization\n- Multiple time server options\n- Overlay-based controls\n- Optional configuration file\n\n## Usage\n\nConnect the console to a network with access to an NTP server.\nOpen QuickNTP from a compatible overlay menu and request synchronization.\nIf synchronization fails, check the network connection and selected server before trying again.\n\n> [!NOTE]\n> NTP corrects the system clock, not the selected time zone.\n> Review the console's time zone separately if the displayed local time is incorrect.",
-        "ko": "NTP 서버를 이용해 시스템 시간을 동기화합니다.\n일반적인 시간 동기화 서비스를 사용할 수 없는 환경에서 유용합니다.\n\n## 주요 기능\n\n- NTP 시간 동기화\n- 여러 시간 서버 지원\n- 오버레이를 통한 조작\n- 선택적 설정 파일\n\n## 사용 방법\n\nNTP 서버에 접속할 수 있는 네트워크에 본체를 연결합니다.\n호환 오버레이 메뉴에서 QuickNTP를 실행하고 시간 동기화를 진행합니다.\n동기화에 실패하면 네트워크 연결과 선택한 시간 서버를 확인하세요.\n\n> [!NOTE]\n> NTP는 시스템 시각을 보정하는 기능이며 시간대 설정을 변경하는 기능은 아닙니다.\n> 표시되는 현지 시간이 올바르지 않으면 본체의 시간대 설정도 확인하세요."
+        "en-US": "QuickNTP is a network time synchronization overlay for Nintendo Switch rebuilt with libultrahand.\nIt synchronizes the system clock using NTP servers without relying on Nintendo's time synchronization servers.\n\n> [!IMPORTANT]\n> Enable Synchronize Clock via Internet in the console's system settings.\n\n## Features\n\n- NTP time synchronization\n- Customizable NTP server list\n- Display the time offset from the selected server\n- Synchronize the internal network clock with the user-set time\n- Ultrahand-Overlay integration\n- 4 MB overlay heap support\n\n## Configuration\n\nCustom NTP servers can be configured in one of the following files.\n\n- sdmc:/config/quickntp.ini\n- sdmc:/config/quickntp/config.ini\n- sdmc:/switch/.overlays/quickntp.ini\n\n> [!NOTE]\n> If no valid configuration file is found, only the default NTP Pool Main server is available.\n\n## Usage\n\nConnect the console to the Internet and open QuickNTP through Ultrahand-Overlay.\nSelect an NTP server and synchronize the system clock.\n\n> [!TIP]\n> If the local time is incorrect after synchronization, check the console's time zone settings.",
+        "ko": "QuickNTP는 libultrahand 기반으로 재구성된 Nintendo Switch용 네트워크 시간 동기화 오버레이입니다.\nNintendo의 시간 동기화 서버에 의존하지 않고 NTP 서버를 이용해 시스템 시간을 동기화할 수 있습니다.\n\n> [!IMPORTANT]\n> 본체 설정에서 인터넷으로 시간 맞추기 옵션을 활성화해야 합니다.\n\n## 주요 기능\n\n- NTP 시간 동기화\n- 사용자 정의 NTP 서버 목록\n- 선택한 서버와의 시간 오차 표시\n- 사용자가 설정한 시간으로 내부 네트워크 시계 동기화\n- Ultrahand-Overlay 지원\n- 4 MB 오버레이 힙 지원\n\n## 환경 설정\n\n다음 경로 중 하나에 설정 파일을 생성하여 사용자 정의 NTP 서버를 등록할 수 있습니다.\n\n- sdmc:/config/quickntp.ini\n- sdmc:/config/quickntp/config.ini\n- sdmc:/switch/.overlays/quickntp.ini\n\n> [!NOTE]\n> 유효한 설정 파일이 없으면 기본 NTP Pool Main 서버만 표시됩니다.\n\n## 사용 방법\n\n본체를 인터넷에 연결한 후 Ultrahand-Overlay에서 QuickNTP를 실행합니다.\n원하는 NTP 서버를 선택하고 시스템 시간을 동기화합니다.\n\n> [!TIP]\n> 시간 동기화 이후에도 현지 시간이 올바르지 않으면 본체의 시간대 설정을 확인하세요."
       },
       "install_ready": true,
       "install": {
@@ -21944,8 +21944,8 @@
         "extract_dir": "",
         "binary": "switch/.overlays/QuickNTP.ovl"
       },
-      "download_count": 5107,
-      "size": 153413
+      "download_count": 0,
+      "size": 0
     },
 
     "SaltyNX": {
