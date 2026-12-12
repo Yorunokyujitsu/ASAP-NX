@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip",
       "size": 895989,
       "updated": "2026-11-11T17:43:29Z",
-      "download_count": 8282987,
+      "download_count": 8282952,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773353,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12456607,
+      "download_count": 12456536,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.2/MissionControl-0.16.2-master-ae377e66.zip",
       "size": 205113,
       "updated": "2026-12-11T10:43:43Z",
-      "download_count": 803291,
+      "download_count": 803281,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 132429,
+      "download_count": 132426,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 310812,
+      "download_count": 310807,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -917,7 +917,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 34569,
+      "download_count": 34567,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -2275,7 +2275,7 @@
       "size": 134824013,
       "sha256": "d2272a2e7b659f21f455909881813c781f7c3ee34e18dec6f472155a798c3e0e",
       "updated": "2026-12-06T18:02:34Z",
-      "download_count": 574,
+      "download_count": 573,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ARMSX2.png",
       "category": "emu",
       "description": {
@@ -2333,7 +2333,7 @@
       "size": 64978068,
       "sha256": "183ebb2f5d4d17903e9f2e3d4d566d0921bfd568eee0567d21ead1e0f1241ad2",
       "updated": "2026-09-24T10:59:45Z",
-      "download_count": 30751,
+      "download_count": 30749,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Autorun.png",
       "category": "emu",
       "description": {
@@ -2453,7 +2453,7 @@
       "size": 134706274,
       "sha256": "ba8ea4fa199f74cadf21c5e8f07c8afc071dafde5c0e6f88dcb739a74b8a43e8",
       "updated": "2026-11-24T15:27:29Z",
-      "download_count": 21761,
+      "download_count": 21760,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Cemu.png",
       "category": "emu",
       "description": {
@@ -2633,7 +2633,7 @@
       "size": 36948012,
       "sha256": "ef32eac7b358076c174effa76ba2c9bb482619660340b015c976fe2725efa883",
       "updated": "2026-08-14T21:02:37Z",
-      "download_count": 19921,
+      "download_count": 19920,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dekopon.png",
       "category": "emu",
       "description": {
@@ -2751,7 +2751,7 @@
       "size": 89662124,
       "sha256": "58c7f02ab227e904607caa1e123e5a70a54a98aa9e55feaa9458b72a24b83e1b",
       "updated": "2026-11-24T14:02:01Z",
-      "download_count": 26844,
+      "download_count": 26843,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dolphin.png",
       "category": "emu",
       "description": {
@@ -2868,7 +2868,7 @@
       "size": 10768536,
       "sha256": "02fa5a7b4a5868837c188b9dc23bc0532dde2abe73f1981022536aba21a66f6b",
       "updated": "2025-11-22T12:31:26Z",
-      "download_count": 2221,
+      "download_count": 2220,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Duckstation.png",
       "category": "emu",
       "description": {
@@ -3111,7 +3111,7 @@
       "size": 31907635,
       "sha256": "898bf81c24cdbcc1c95b3d7eccca059004c9887feb8628cb9f36444048b12678",
       "updated": "2026-08-19T11:47:09Z",
-      "download_count": 983164,
+      "download_count": 983151,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Dreamcast.png",
       "category": "emu",
       "description": {
@@ -3872,7 +3872,7 @@
       "size": 2211306,
       "sha256": "ef7a7f5cea6d6639c8a12ebb282d915e444bf844b658ff5a4dd72886c8cfa016",
       "updated": "2025-03-09T03:59:39Z",
-      "download_count": 16667345,
+      "download_count": 16667292,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/mGBA.png",
       "category": "emu",
       "license": "MPL-2.0",
@@ -3941,7 +3941,7 @@
       "size": 12660815,
       "sha256": "67ab2b7b59ca0536e074a419acb92c2c319595d4c5141b7355354a9ba0c8667c",
       "updated": "2026-11-27T13:14:29Z",
-      "download_count": 214,
+      "download_count": 213,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/MKXP-Z-NX.png",
       "category": "emu",
       "description": {
@@ -4125,7 +4125,7 @@
       "size": 104552571,
       "sha256": "f1d9cdd8483dea9b91c70d0962b230a74d225edde5ca31985272c74afe3c94f2",
       "updated": "2026-11-02T22:32:50Z",
-      "download_count": 44206,
+      "download_count": 44203,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NetherSX2.png",
       "category": "emu",
       "description": {
@@ -4304,7 +4304,7 @@
       "size": 2714438,
       "sha256": "2ed4910677da3a81979631537baff61f7ddba100608ee5eaa757709f53dbc552",
       "updated": "2026-08-09T19:30:22Z",
-      "download_count": 7695,
+      "download_count": 7694,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/NooDS.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4437,7 +4437,7 @@
       "size": 72115697,
       "sha256": "3304fa650f37c140611d9836a67da2cc75e62e62bb8316424f19d312e9f00e68",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370393,
+      "download_count": 370391,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pfbneo.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4496,7 +4496,7 @@
       "size": 31144928,
       "sha256": "1b0f2f894b22d29dff33506beb6edf4caaa56f4d3676672ce98a24e035f5c07a",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370393,
+      "download_count": 370391,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgba.png",
       "category": "emu",
       "description": {
@@ -4554,7 +4554,7 @@
       "size": 32539784,
       "sha256": "a9ee19989b8925e25ad94eea762ccde48f9b2e6275226ca360788746b6187eac",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370393,
+      "download_count": 370391,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pgen.png",
       "category": "emu",
       "description": {
@@ -4612,7 +4612,7 @@
       "size": 32694687,
       "sha256": "6f640a7d3c740229247fadf81b2700b951ad76c24ca940b77eceb5f3f9cdbe9f",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370393,
+      "download_count": 370391,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/pNES.png",
       "category": "emu",
       "license": "GPLv3",
@@ -4671,7 +4671,7 @@
       "size": 70752582,
       "sha256": "da04fe6db3ea29376dfc4526d441f8b0c12607b34c6bb8da0f3868b54d8eded1",
       "updated": "2026-12-07T01:33:03Z",
-      "download_count": 8142,
+      "download_count": 8141,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/PPSSPP-NX.png",
       "category": "emu",
       "description": {
@@ -4729,7 +4729,7 @@
       "size": 42575790,
       "sha256": "78ae639f28e371260f52dccb05dfd820bc81c8086457a251674e0185922c6297",
       "updated": "2026-08-26T05:30:08Z",
-      "download_count": 12119,
+      "download_count": 12118,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/ppsspp.png",
       "category": "emu",
       "description": {
@@ -4850,7 +4850,7 @@
       "size": 32052730,
       "sha256": "3343eb76f45498961cb53968451c35b20fb0ec7962060723dcad485cff6633e4",
       "updated": "2026-08-18T20:06:55Z",
-      "download_count": 370393,
+      "download_count": 370391,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/psnes.png",
       "category": "emu",
       "license": "GPLv3",
@@ -5286,7 +5286,7 @@
       "size": 42803022,
       "sha256": "51098a3c1ebac80c2826884613e3dae422eea9f2acd63b355f48d23bc6264ffb",
       "updated": "2026-11-16T17:21:53Z",
-      "download_count": 210905,
+      "download_count": 210893,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Tico.png",
       "category": "emu",
       "description": {
@@ -5535,7 +5535,7 @@
       "size": 89100960,
       "sha256": "110a314df945786e9b76f2fad0fbde7922df793263dcf53020828fef9e83e9c5",
       "updated": "2026-12-09T01:14:05Z",
-      "download_count": 33020,
+      "download_count": 33019,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Emulators/Vita3K.png",
       "category": "emu",
       "description": {
@@ -15216,8 +15216,8 @@
         "ko": "닌텐도 스위치용 스크립트 기반 오버레이 메뉴 및 패키지 실행 도구."
       },
       "details": {
-        "en-US": "An overlay menu and script-driven package executor for Nintendo Switch, developed by ppkantorski.\nLaunch compatible overlays and run automation packages without leaving the current game.\nIt replaces the original Tesla Menu and provides an integrated environment for managing overlays and packages.\n\n## Overlay management\n\n- Launch installed OVL files\n- Organize overlays and packages\n- Configure launch shortcuts and supported per-overlay preferences\n- Adjust overlay memory settings\n\n## Package automation\n\n- Execute INI-based packages\n- Automate supported file operations, downloads and configuration changes\n- Present package actions as interactive menus\n- Manage community packages stored under `switch/.packages/`\n\n## Appearance and system settings\n\n- Custom themes, wallpapers and sound effects\n- Overlay layout and appearance options\n- Supported volume and brightness controls\n- Configurable overlay heap size\n\n## Usage\n\nPress ZL + ZR + D-Pad Down in a game to open the menu, unless the shortcut has been changed.\nSelect an overlay or package to open it, then return to the current game when finished.\nRead the package's purpose and commands before executing it.\n\n> [!IMPORTANT]\n> The official sdout.zip contains the menu, loader, reloader and supporting resources.\n> It replaces the existing Tesla Menu and shares the overlay loader with other compatible overlays.\n> Reboot after installation or updating.\n\n> [!NOTE]\n> Wallpapers and frosted glass require sufficient overlay memory; use at least 6 MB for these features.\n> More complex effects may require additional memory.\n\n> [!CAUTION]\n> Packages can modify files and system settings.\n> Use trusted packages and review commands that overwrite or delete files.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
-        "ko": "ppkantorski가 개발한 Nintendo Switch용 오버레이 메뉴 및 스크립트 기반 패키지 실행 도구입니다.\n게임을 종료하지 않고 호환 오버레이를 실행하거나 자동화 패키지를 사용할 수 있습니다.\n기존 Tesla Menu를 대체하며 오버레이와 패키지를 통합하여 관리할 수 있는 환경을 제공합니다.\n\n## 오버레이 관리\n\n- 설치된 OVL 파일 실행\n- 오버레이 및 패키지 정리\n- 실행 단축키 및 지원되는 오버레이별 환경 설정\n- 오버레이 메모리 설정\n\n## 패키지 자동화\n\n- INI 기반 패키지 실행\n- 지원되는 파일 작업, 다운로드 및 설정 변경 자동화\n- 대화형 메뉴를 통한 패키지 명령 실행\n- `switch/.packages/`에 저장된 커뮤니티 패키지 관리\n\n## 화면 및 시스템 설정\n\n- 사용자 정의 테마, 배경화면 및 효과음\n- 오버레이 배치 및 화면 표시 설정\n- 지원되는 볼륨 및 화면 밝기 조절\n- 오버레이 힙 크기 설정\n\n## 사용 방법\n\n호출 단축키를 변경하지 않았다면 게임 중 ZL + ZR + 방향키 아래를 눌러 메뉴를 호출합니다.\n원하는 오버레이 또는 패키지를 실행한 후 작업이 끝나면 기존 게임으로 돌아갈 수 있습니다.\n패키지를 실행하기 전에 해당 패키지의 기능과 명령을 확인하세요.\n\n> [!IMPORTANT]\n> 공식 sdout.zip에는 메뉴, 로더, 리로더 및 관련 리소스가 포함됩니다.\n> 기존 Tesla Menu를 대체하며 다른 호환 오버레이와 로더를 공유합니다.\n> 설치 또는 업데이트 후 본체를 재부팅하세요.\n\n> [!NOTE]\n> 배경화면과 글래스 효과에는 충분한 오버레이 메모리가 필요하므로 6 MB 이상의 힙을 사용하세요.\n> 복잡한 효과에는 추가 메모리가 필요할 수 있습니다.\n\n> [!CAUTION]\n> 패키지는 파일 및 시스템 설정을 변경할 수 있습니다.\n> 신뢰할 수 있는 패키지만 사용하고 파일을 덮어쓰거나 삭제하는 명령을 확인하세요.\n\n[공식 문서](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)"
+        "en-US": "An overlay menu and script-driven package executor for Nintendo Switch, developed by ppkantorski.\nLaunch compatible overlays and run automation packages without leaving the current game.\nIt replaces the original Tesla Menu and provides an integrated environment for managing overlays and packages.\n\n> [!CAUTION]\n> Packages can modify files and system settings.\n> Use trusted packages and review commands that overwrite or delete files.\n\n> [!IMPORTANT]\n> The official sdout.zip contains the menu, loader, reloader and supporting resources.\n> It replaces the existing Tesla Menu and shares the overlay loader with other compatible overlays.\n> Reboot after installation or updating.\n\n## Overlay management\n\n- Launch installed OVL files\n- Organize overlays and packages\n- Configure launch shortcuts and supported per-overlay preferences\n- Adjust overlay memory settings\n\n## Package automation\n\n- Execute INI-based packages\n- Automate supported file operations, downloads and configuration changes\n- Present package actions as interactive menus\n- Manage community packages stored under `switch/.packages/`\n\n## Appearance and system settings\n\n- Custom themes, wallpapers and sound effects\n- Overlay layout and appearance options\n- Supported volume and brightness controls\n- Configurable overlay heap size\n\n> [!NOTE]\n> Wallpapers and frosted glass require sufficient overlay memory; use at least 6 MB for these features.\n> More complex effects may require additional memory.\n\n## Usage\n\nPress ZL + ZR + D-Pad Down in a game to open the menu, unless the shortcut has been changed.\nSelect an overlay or package to open it, then return to the current game when finished.\nRead the package's purpose and commands before executing it.\n\n[Official documentation](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)",
+        "ko": "ppkantorski가 개발한 Nintendo Switch용 오버레이 메뉴 및 스크립트 기반 패키지 실행 도구입니다.\n게임을 종료하지 않고 호환 오버레이를 실행하거나 자동화 패키지를 사용할 수 있습니다.\n기존 Tesla Menu를 대체하며 오버레이와 패키지를 통합하여 관리할 수 있는 환경을 제공합니다.\n\n> [!CAUTION]\n> 패키지는 파일 및 시스템 설정을 변경할 수 있습니다.\n> 신뢰할 수 있는 패키지만 사용하고 파일을 덮어쓰거나 삭제하는 명령을 확인하세요.\n\n> [!IMPORTANT]\n> 공식 sdout.zip에는 메뉴, 로더, 리로더 및 관련 리소스가 포함됩니다.\n> 기존 Tesla Menu를 대체하며 다른 호환 오버레이와 로더를 공유합니다.\n> 설치 또는 업데이트 후 본체를 재부팅하세요.\n\n## 오버레이 관리\n\n- 설치된 OVL 파일 실행\n- 오버레이 및 패키지 정리\n- 실행 단축키 및 지원되는 오버레이별 환경 설정\n- 오버레이 메모리 설정\n\n## 패키지 자동화\n\n- INI 기반 패키지 실행\n- 지원되는 파일 작업, 다운로드 및 설정 변경 자동화\n- 대화형 메뉴를 통한 패키지 명령 실행\n- `switch/.packages/`에 저장된 커뮤니티 패키지 관리\n\n## 화면 및 시스템 설정\n\n- 사용자 정의 테마, 배경화면 및 효과음\n- 오버레이 배치 및 화면 표시 설정\n- 지원되는 볼륨 및 화면 밝기 조절\n- 오버레이 힙 크기 설정\n\n> [!NOTE]\n> 배경화면과 글래스 효과에는 충분한 오버레이 메모리가 필요하므로 6 MB 이상의 힙을 사용하세요.\n> 복잡한 효과에는 추가 메모리가 필요할 수 있습니다.\n\n## 사용 방법\n\n호출 단축키를 변경하지 않았다면 게임 중 ZL + ZR + 방향키 아래를 눌러 메뉴를 호출합니다.\n원하는 오버레이 또는 패키지를 실행한 후 작업이 끝나면 기존 게임으로 돌아갈 수 있습니다.\n패키지를 실행하기 전에 해당 패키지의 기능과 명령을 확인하세요.\n\n[공식 문서](https://github.com/ppkantorski/Ultrahand-Overlay/wiki)"
       },
       "install_ready": true,
       "install": {
@@ -15235,7 +15235,7 @@
         "reboot_required": true
       },
       "sha256": "560ad5eb67069744d035bbd7b3d474fc6b56d2ce4446cc8177f71a9aa22298bc",
-      "download_count": 590620,
+      "download_count": 590613,
       "size": 1010222
     },
 
@@ -15255,8 +15255,8 @@
         "ko": "Nintendo Switch 외부 블루투스 컨트롤러 연결"
       },
       "details": {
-        "en-US": "An Atmosphère system module that allows compatible Bluetooth controllers from other consoles to connect to Nintendo Switch without an additional wireless adapter.\nIt integrates with the standard controller menus instead of requiring a separate pairing application.\n\n## Supported controllers\n\n- Sony DualShock 3, DualShock 4 and DualSense\n- Compatible Xbox One Bluetooth controllers\n- Nintendo Wii Remote and Wii U Pro Controller\n- Other third-party controllers listed in the official compatibility documentation\n\n## Features\n\n- Native controller pairing through the system interface\n- Supported vibration and motion controls\n- Button mapping and stick calibration through the system menus, where supported\n\n## Pairing\n\nRestart the console after installation.\nOpen Controllers > Change Grip/Order and put the controller into pairing mode.\nWait for the console to recognize the controller.\nDualShock 3 requires an initial USB pairing step.\n\n## Configuration\n\nThe original package provides `config/MissionControl/missioncontrol.ini.template`.\nCopy it to `missioncontrol.ini` in the same directory to customize settings.\nThe template does not replace an existing active configuration file.\n\n> [!NOTE]\n> Bluetooth LE-only controllers and USB wired gameplay are not supported.\n> Compatibility and features depend on the controller model and firmware.\n> Refer to the project's controller list for supported models and pairing procedures.\n\n> [!IMPORTANT]\n> Use a compatible Atmosphère and system firmware version.\n> Reboot after installation or updating.\n> For supported USB controllers, consider sys-con instead.\n\n[Official documentation](https://github.com/ndeadly/MissionControl)",
-        "ko": "다른 게임기의 호환 블루투스 컨트롤러를 별도의 무선 어댑터 없이 Nintendo Switch에 연결할 수 있도록 지원하는 Atmosphère 시스템 모듈입니다.\n별도의 페어링 앱을 실행하지 않고 본체의 기본 컨트롤러 메뉴에서 연결할 수 있습니다.\n\n## 지원 컨트롤러\n\n- Sony DualShock 3, DualShock 4 및 DualSense\n- 블루투스를 지원하는 호환 Xbox One 컨트롤러\n- Nintendo Wii Remote 및 Wii U Pro Controller\n- 공식 호환 목록에 포함된 기타 서드파티 컨트롤러\n\n## 주요 기능\n\n- 기본 시스템 메뉴를 통한 컨트롤러 페어링\n- 지원 모델의 진동 및 모션 컨트롤\n- 지원되는 시스템 메뉴를 통한 버튼 매핑 및 스틱 보정\n\n## 페어링 방법\n\n설치 후 본체를 재부팅합니다.\n컨트롤러 메뉴의 잡는 방법/순서 변경 화면에서 컨트롤러를 페어링 모드로 전환합니다.\n본체가 컨트롤러를 인식할 때까지 기다립니다.\nDualShock 3는 최초 연결 시 USB를 통한 페어링이 필요합니다.\n\n## 설정\n\n원본 패키지는 `config/MissionControl/missioncontrol.ini.template` 파일을 제공합니다.\n설정을 변경하려면 같은 디렉터리에 `missioncontrol.ini`로 복사하세요.\n템플릿 파일은 기존 활성 설정 파일을 덮어쓰지 않습니다.\n\n> [!NOTE]\n> Bluetooth LE 전용 컨트롤러와 USB 유선 플레이는 지원하지 않습니다.\n> 호환성과 지원 기능은 컨트롤러 모델 및 펌웨어에 따라 달라집니다.\n> 지원 모델과 모델별 페어링 방법은 공식 호환 목록을 확인하세요.\n\n> [!IMPORTANT]\n> 호환되는 Atmosphère 및 시스템 펌웨어를 사용하세요.\n> 설치 또는 업데이트 후 재부팅이 필요합니다.\n> 지원되는 USB 유선 컨트롤러를 사용하려면 sys-con을 이용할 수 있습니다.\n\n[공식 문서](https://github.com/ndeadly/MissionControl)"
+        "en-US": "An Atmosphère system module that allows compatible Bluetooth controllers from other consoles to connect to Nintendo Switch without an additional wireless adapter.\nIt integrates with the standard controller menus instead of requiring a separate pairing application.\n\n> [!IMPORTANT]\n> Use a compatible Atmosphère and system firmware version.\n> Reboot after installation or updating.\n> For supported USB controllers, consider sys-con instead.\n\n## Supported controllers\n\n- Sony DualShock 3, DualShock 4 and DualSense\n- Compatible Xbox One Bluetooth controllers\n- Nintendo Wii Remote and Wii U Pro Controller\n- Other third-party controllers listed in the official compatibility documentation\n\n> [!NOTE]\n> Bluetooth LE-only controllers and USB wired gameplay are not supported.\n> Compatibility and features depend on the controller model and firmware.\n> Refer to the project's controller list for supported models and pairing procedures.\n\n## Features\n\n- Native controller pairing through the system interface\n- Supported vibration and motion controls\n- Button mapping and stick calibration through the system menus, where supported\n\n## Pairing\n\nRestart the console after installation.\nOpen Controllers > Change Grip/Order and put the controller into pairing mode.\nWait for the console to recognize the controller.\nDualShock 3 requires an initial USB pairing step.\n\n## Configuration\n\nThe original package provides `config/MissionControl/missioncontrol.ini.template`.\nCopy it to `missioncontrol.ini` in the same directory to customize settings.\nThe template does not replace an existing active configuration file.\n\n[Official documentation](https://github.com/ndeadly/MissionControl)",
+        "ko": "다른 게임기의 호환 블루투스 컨트롤러를 별도의 무선 어댑터 없이 Nintendo Switch에 연결할 수 있도록 지원하는 Atmosphère 시스템 모듈입니다.\n별도의 페어링 앱을 실행하지 않고 본체의 기본 컨트롤러 메뉴에서 연결할 수 있습니다.\n\n> [!IMPORTANT]\n> 호환되는 Atmosphère 및 시스템 펌웨어를 사용하세요.\n> 설치 또는 업데이트 후 재부팅이 필요합니다.\n> 지원되는 USB 유선 컨트롤러를 사용하려면 sys-con을 이용할 수 있습니다.\n\n## 지원 컨트롤러\n\n- Sony DualShock 3, DualShock 4 및 DualSense\n- 블루투스를 지원하는 호환 Xbox One 컨트롤러\n- Nintendo Wii Remote 및 Wii U Pro Controller\n- 공식 호환 목록에 포함된 기타 서드파티 컨트롤러\n\n> [!NOTE]\n> Bluetooth LE 전용 컨트롤러와 USB 유선 플레이는 지원하지 않습니다.\n> 호환성과 지원 기능은 컨트롤러 모델 및 펌웨어에 따라 달라집니다.\n> 지원 모델과 모델별 페어링 방법은 공식 호환 목록을 확인하세요.\n\n## 주요 기능\n\n- 기본 시스템 메뉴를 통한 컨트롤러 페어링\n- 지원 모델의 진동 및 모션 컨트롤\n- 지원되는 시스템 메뉴를 통한 버튼 매핑 및 스틱 보정\n\n## 페어링 방법\n\n설치 후 본체를 재부팅합니다.\n컨트롤러 메뉴의 잡는 방법/순서 변경 화면에서 컨트롤러를 페어링 모드로 전환합니다.\n본체가 컨트롤러를 인식할 때까지 기다립니다.\nDualShock 3는 최초 연결 시 USB를 통한 페어링이 필요합니다.\n\n## 설정\n\n원본 패키지는 `config/MissionControl/missioncontrol.ini.template` 파일을 제공합니다.\n설정을 변경하려면 같은 디렉터리에 `missioncontrol.ini`로 복사하세요.\n템플릿 파일은 기존 활성 설정 파일을 덮어쓰지 않습니다.\n\n[공식 문서](https://github.com/ndeadly/MissionControl)"
       },
       "install_ready": true,
       "install": {
@@ -15277,7 +15277,7 @@
       },
       "sha256": "b36fe8478bd498a69915ed293f5f3a008b6ee3397e1f365867e6153a8e8d41a9",
       "size": 205113,
-      "download_count": 803291
+      "download_count": 803281
     }
   },
 
@@ -15297,8 +15297,8 @@
         "ko": "무압축 비트맵 스크린샷 시스템 모듈"
       },
       "details": {
-        "en-US": "Changes screenshot capture from compressed JPEG images to uncompressed RGB bitmaps.\nIt uses a background system module and firmware-specific patches.\n\n## Features\n\n- Capture button integration\n- Uncompressed BMP output\n- Timestamp-based filenames\n\n> [!WARNING]\n> The included patches must match the system firmware.\n\n## Capture and storage\n\nUse the console's normal capture button to take a screenshot.\nBMP preserves the captured pixels without JPEG compression artifacts, but uses more SD card space.\nRestart the console after installing the module and check that screenshots are saved correctly.",
-        "ko": "스크린샷을 압축 JPEG 대신 무압축 RGB 비트맵으로 저장합니다.\n백그라운드 시스템 모듈과 펌웨어별 패치를 사용합니다.\n\n## 주요 기능\n\n- 캡처 버튼 연동\n- 무압축 BMP 저장\n- 촬영 시간 기반 파일 이름\n\n> [!WARNING]\n> 포함된 패치는 시스템 펌웨어와 호환되어야 합니다.\n\n## 캡처 및 저장\n\n본체의 기본 캡처 버튼으로 스크린샷을 촬영합니다.\nBMP는 JPEG 압축으로 인한 화질 저하를 방지하지만 SD 카드의 저장 공간을 더 많이 사용합니다.\n모듈 설치 후 재부팅하여 스크린샷이 정상적으로 저장되는지 확인하세요."
+        "en-US": "Changes screenshot capture from compressed JPEG images to uncompressed RGB bitmaps.\nIt uses a background system module and firmware-specific patches.\n\n> [!WARNING]\n> The included patches must match the system firmware.\n\n## Features\n\n- Capture button integration\n- Uncompressed BMP output\n- Timestamp-based filenames\n\n## Capture and storage\n\nUse the console's normal capture button to take a screenshot.\nBMP preserves the captured pixels without JPEG compression artifacts, but uses more SD card space.\nRestart the console after installing the module and check that screenshots are saved correctly.",
+        "ko": "스크린샷을 압축 JPEG 대신 무압축 RGB 비트맵으로 저장합니다.\n백그라운드 시스템 모듈과 펌웨어별 패치를 사용합니다.\n\n> [!WARNING]\n> 포함된 패치는 시스템 펌웨어와 호환되어야 합니다.\n\n## 주요 기능\n\n- 캡처 버튼 연동\n- 무압축 BMP 저장\n- 촬영 시간 기반 파일 이름\n\n## 캡처 및 저장\n\n본체의 기본 캡처 버튼으로 스크린샷을 촬영합니다.\nBMP는 JPEG 압축으로 인한 화질 저하를 방지하지만 SD 카드의 저장 공간을 더 많이 사용합니다.\n모듈 설치 후 재부팅하여 스크린샷이 정상적으로 저장되는지 확인하세요."
       },
       "install_ready": true,
       "install": {
@@ -15386,8 +15386,8 @@
         "ko": "DNS MITM 호스트 관리 오버레이"
       },
       "details": {
-        "en-US": "Provides an overlay for viewing and managing Atmosphère DNS MITM hosts entries.\nEntries can be enabled or disabled individually and the hosts files can be reloaded without restarting the system.\n\n## Features\n\n- Browse hosts files\n- Toggle individual entries\n- Reload DNS MITM configuration\n\n> [!NOTE]\n> Requires a compatible overlay loader.\n\n## Usage\n\nOpen the overlay menu and select DNS-MITM Manager.\nReview the active hosts file and toggle the desired entries before reloading the DNS MITM configuration.\n\n> [!CAUTION]\n> Changing hosts entries may affect access to online services.\n> Check which domains are affected before disabling an existing blocking rule.",
-        "ko": "Atmosphère DNS MITM의 호스트 항목을 확인하고 관리하는 오버레이입니다.\n개별 항목을 활성화하거나 비활성화하고 시스템 재부팅 없이 호스트 파일을 다시 불러올 수 있습니다.\n\n## 주요 기능\n\n- 호스트 파일 탐색\n- 개별 항목 활성화 및 비활성화\n- DNS MITM 설정 다시 불러오기\n\n> [!NOTE]\n> 호환되는 오버레이 로더가 필요합니다.\n\n## 사용 방법\n\n오버레이 메뉴에서 DNS-MITM Manager를 실행합니다.\n사용 중인 호스트 파일과 항목을 확인한 후 원하는 항목을 변경하고 DNS MITM 설정을 다시 불러오세요.\n\n> [!CAUTION]\n> 호스트 항목을 변경하면 온라인 서비스 접속에 영향을 줄 수 있습니다.\n> 기존 차단 규칙을 해제하기 전에 영향을 받는 도메인을 확인하세요."
+        "en-US": "Provides an overlay for viewing and managing Atmosphère DNS MITM hosts entries.\nEntries can be enabled or disabled individually and the hosts files can be reloaded without restarting the system.\n\n> [!CAUTION]\n> Changing hosts entries may affect access to online services.\n> Check which domains are affected before disabling an existing blocking rule.\n\n## Features\n\n- Browse hosts files\n- Toggle individual entries\n- Reload DNS MITM configuration\n\n## Usage\n\n> [!NOTE]\n> Requires a compatible overlay loader.\n\nOpen the overlay menu and select DNS-MITM Manager.\nReview the active hosts file and toggle the desired entries before reloading the DNS MITM configuration.",
+        "ko": "Atmosphère DNS MITM의 호스트 항목을 확인하고 관리하는 오버레이입니다.\n개별 항목을 활성화하거나 비활성화하고 시스템 재부팅 없이 호스트 파일을 다시 불러올 수 있습니다.\n\n> [!CAUTION]\n> 호스트 항목을 변경하면 온라인 서비스 접속에 영향을 줄 수 있습니다.\n> 기존 차단 규칙을 해제하기 전에 영향을 받는 도메인을 확인하세요.\n\n## 주요 기능\n\n- 호스트 파일 탐색\n- 개별 항목 활성화 및 비활성화\n- DNS MITM 설정 다시 불러오기\n\n## 사용 방법\n\n> [!NOTE]\n> 호환되는 오버레이 로더가 필요합니다.\n\n오버레이 메뉴에서 DNS-MITM Manager를 실행합니다.\n사용 중인 호스트 파일과 항목을 확인한 후 원하는 항목을 변경하고 DNS MITM 설정을 다시 불러오세요."
       },
       "install_ready": true,
       "install": {
@@ -15416,8 +15416,8 @@
         "ko": "페이로드 및 부팅 구성 전환 오버레이"
       },
       "details": {
-        "en-US": "Offers quick access to configured boot targets through an overlay.\nIt supports rebooting to payloads and compatible hekate boot configurations without navigating the normal shutdown menu.\n\n## Features\n\n- Configurable boot entries\n- Payload selection\n- hekate boot configuration selection\n- Supported USB mass storage boot targets\n\n## Usage\n\nConfigure the desired payload or hekate boot entry using the project's configuration format.\nOpen the overlay menu, select fastCFWswitch and choose the configured boot target.\nSupported targets depend on the console and bootloader configuration.\n\n> [!CAUTION]\n> Save your game and finish any file transfers before rebooting.\n> Verify that the selected payload or boot configuration is valid.",
-        "ko": "오버레이에서 미리 설정한 부팅 대상으로 빠르게 전환할 수 있습니다.\n일반 종료 메뉴를 거치지 않고 페이로드 및 호환되는 hekate 부팅 구성으로 재부팅할 수 있습니다.\n\n## 주요 기능\n\n- 사용자 정의 부팅 항목\n- 페이로드 선택\n- hekate 부팅 구성 선택\n- 지원되는 USB 대용량 저장 장치 부팅 대상\n\n## 사용 방법\n\n프로젝트의 설정 파일 형식에 맞춰 실행할 페이로드 또는 hekate 부팅 항목을 등록합니다.\n오버레이 메뉴에서 fastCFWswitch를 실행하고 등록된 부팅 대상을 선택합니다.\n지원되는 부팅 대상은 기기와 부트로더 구성에 따라 달라집니다.\n\n> [!CAUTION]\n> 재부팅하기 전에 게임을 저장하고 파일 전송을 완료하세요.\n> 선택한 페이로드와 부팅 구성이 올바른지 확인하세요."
+        "en-US": "Offers quick access to configured boot targets through an overlay.\nIt supports rebooting to payloads and compatible hekate boot configurations without navigating the normal shutdown menu.\n\n> [!CAUTION]\n> Save your game and finish any file transfers before rebooting.\n> Verify that the selected payload or boot configuration is valid.\n\n## Features\n\n- Configurable boot entries\n- Payload selection\n- hekate boot configuration selection\n- Supported USB mass storage boot targets\n\n## Usage\n\nConfigure the desired payload or hekate boot entry using the project's configuration format.\nOpen the overlay menu, select fastCFWswitch and choose the configured boot target.\nSupported targets depend on the console and bootloader configuration.",
+        "ko": "오버레이에서 미리 설정한 부팅 대상으로 빠르게 전환할 수 있습니다.\n일반 종료 메뉴를 거치지 않고 페이로드 및 호환되는 hekate 부팅 구성으로 재부팅할 수 있습니다.\n\n> [!CAUTION]\n> 재부팅하기 전에 게임을 저장하고 파일 전송을 완료하세요.\n> 선택한 페이로드와 부팅 구성이 올바른지 확인하세요.\n\n## 주요 기능\n\n- 사용자 정의 부팅 항목\n- 페이로드 선택\n- hekate 부팅 구성 선택\n- 지원되는 USB 대용량 저장 장치 부팅 대상\n\n## 사용 방법\n\n프로젝트의 설정 파일 형식에 맞춰 실행할 페이로드 또는 hekate 부팅 항목을 등록합니다.\n오버레이 메뉴에서 fastCFWswitch를 실행하고 등록된 부팅 대상을 선택합니다.\n지원되는 부팅 대상은 기기와 부트로더 구성에 따라 달라집니다."
       },
       "install_ready": true,
       "install": {
@@ -15445,8 +15445,8 @@
         "ko": "네트워크 컨트롤러 입력 시스템 모듈"
       },
       "details": {
-        "en-US": "A fork of hid-mitm that accepts controller inputs sent from a PC over the network.\nIt is intended for remote play setups and supports multiple virtual controllers.\n\n## Features\n\n- Network-based controller input\n- Multiple virtual controllers\n- Companion PC-side input software\n\n> [!NOTE]\n> Network latency and controller compatibility depend on the environment.\n\n## Setup\n\nRestart the console to load the system module.\nRun the matching PC-side input program and connect it to the console over the network.\nThe catalog installs the console module, not the PC script.\n\n> [!CAUTION]\n> This release is an alpha build.\n> Use a trusted local network and avoid running conflicting input modules together.",
-        "ko": "PC에서 네트워크로 전달하는 컨트롤러 입력을 처리하는 hid-mitm 포크입니다.\n원격 플레이 환경에서 여러 가상 컨트롤러를 사용할 수 있도록 설계되었습니다.\n\n## 주요 기능\n\n- 네트워크 컨트롤러 입력\n- 여러 가상 컨트롤러\n- PC 측 입력 프로그램 연동\n\n> [!NOTE]\n> 입력 지연과 컨트롤러 호환성은 사용 환경에 따라 달라집니다.\n\n## 사용 방법\n\n시스템 모듈을 불러오려면 본체를 재부팅합니다.\n호환되는 PC 측 입력 프로그램을 실행하고 네트워크를 통해 본체에 연결합니다.\n카탈로그에서는 콘솔용 모듈을 설치하며 PC 측 스크립트는 포함하지 않습니다.\n\n> [!CAUTION]\n> 이 릴리즈는 알파 버전입니다.\n> 신뢰할 수 있는 로컬 네트워크를 사용하고 입력 처리가 충돌하는 모듈을 함께 실행하지 마세요."
+        "en-US": "A fork of hid-mitm that accepts controller inputs sent from a PC over the network.\nIt is intended for remote play setups and supports multiple virtual controllers.\n\n> [!CAUTION]\n> This release is an alpha build.\n> Use a trusted local network and avoid running conflicting input modules together.\n\n## Features\n\n- Network-based controller input\n- Multiple virtual controllers\n- Companion PC-side input software\n\n## Setup\n\nRestart the console to load the system module.\nRun the matching PC-side input program and connect it to the console over the network.\nThe catalog installs the console module, not the PC script.\n\n> [!NOTE]\n> Network latency and controller compatibility depend on the environment.",
+        "ko": "PC에서 네트워크로 전달하는 컨트롤러 입력을 처리하는 hid-mitm 포크입니다.\n원격 플레이 환경에서 여러 가상 컨트롤러를 사용할 수 있도록 설계되었습니다.\n\n> [!CAUTION]\n> 이 릴리즈는 알파 버전입니다.\n> 신뢰할 수 있는 로컬 네트워크를 사용하고 입력 처리가 충돌하는 모듈을 함께 실행하지 마세요.\n\n## 주요 기능\n\n- 네트워크 컨트롤러 입력\n- 여러 가상 컨트롤러\n- PC 측 입력 프로그램 연동\n\n## 사용 방법\n\n시스템 모듈을 불러오려면 본체를 재부팅합니다.\n호환되는 PC 측 입력 프로그램을 실행하고 네트워크를 통해 본체에 연결합니다.\n카탈로그에서는 콘솔용 모듈을 설치하며 PC 측 스크립트는 포함하지 않습니다.\n\n> [!NOTE]\n> 입력 지연과 컨트롤러 호환성은 사용 환경에 따라 달라집니다."
       },
       "install_ready": true,
       "install": {
@@ -15487,8 +15487,8 @@
         "ko": "콘솔 상호작용용 Model Context Protocol 서버"
       },
       "details": {
-        "en-US": "Provides an MCP server that exposes controller interaction and screen capture capabilities to a compatible client.\nIt runs as a background service.\n\n## Features\n\n- Controller input integration\n- Screen frame capture\n- MCP client connectivity\n\n> [!WARNING]\n> Only expose the service to trusted clients and networks.\n\n## Integration\n\nThis is a console-side service rather than a standalone chat application.\nA separate compatible MCP client is needed to send input requests and receive captured frames.\nAfter installation, reboot the console and configure the client according to the project documentation.\n\n> [!IMPORTANT]\n> Review the actions available to the connected client before granting access.",
-        "ko": "호환되는 클라이언트에서 컨트롤러 입력 및 화면 캡처 기능을 사용할 수 있도록 MCP 서버를 제공합니다.\n백그라운드 서비스로 실행됩니다.\n\n## 주요 기능\n\n- 컨트롤러 입력 연동\n- 화면 프레임 캡처\n- MCP 클라이언트 연결\n\n> [!WARNING]\n> 신뢰할 수 있는 클라이언트와 네트워크에서만 서비스를 사용하세요.\n\n## 외부 프로그램 연동\n\n독립적인 채팅 앱이 아니라 콘솔에서 동작하는 연동용 서비스입니다.\n입력 요청을 보내고 캡처 화면을 수신하려면 별도의 호환 MCP 클라이언트가 필요합니다.\n설치 후 본체를 재부팅하고 프로젝트 문서에 따라 클라이언트를 설정하세요.\n\n> [!IMPORTANT]\n> 접근을 허용하기 전에 연결된 클라이언트가 실행할 수 있는 동작을 확인하세요."
+        "en-US": "Provides an MCP server that exposes controller interaction and screen capture capabilities to a compatible client.\nIt runs as a background service.\n\n> [!WARNING]\n> Only expose the service to trusted clients and networks.\n\n> [!IMPORTANT]\n> Review the actions available to the connected client before granting access.\n\n## Features\n\n- Controller input integration\n- Screen frame capture\n- MCP client connectivity\n\n## Integration\n\nThis is a console-side service rather than a standalone chat application.\nA separate compatible MCP client is needed to send input requests and receive captured frames.\nAfter installation, reboot the console and configure the client according to the project documentation.",
+        "ko": "호환되는 클라이언트에서 컨트롤러 입력 및 화면 캡처 기능을 사용할 수 있도록 MCP 서버를 제공합니다.\n백그라운드 서비스로 실행됩니다.\n\n> [!WARNING]\n> 신뢰할 수 있는 클라이언트와 네트워크에서만 서비스를 사용하세요.\n\n> [!IMPORTANT]\n> 접근을 허용하기 전에 연결된 클라이언트가 실행할 수 있는 동작을 확인하세요.\n\n## 주요 기능\n\n- 컨트롤러 입력 연동\n- 화면 프레임 캡처\n- MCP 클라이언트 연결\n\n## 외부 프로그램 연동\n\n독립적인 채팅 앱이 아니라 콘솔에서 동작하는 연동용 서비스입니다.\n입력 요청을 보내고 캡처 화면을 수신하려면 별도의 호환 MCP 클라이언트가 필요합니다.\n설치 후 본체를 재부팅하고 프로젝트 문서에 따라 클라이언트를 설정하세요."
       },
       "install_ready": true,
       "install": {
@@ -15522,8 +15522,8 @@
         "ko": "동적 힙 크기 조절 및 재실행을 지원하는 오버레이 로더."
       },
       "details": {
-        "en-US": "The background system module that runs Nintendo Switch overlays.\nThis is ppkantorski's version of the original overlay loader, with dynamic memory allocation and an accompanying reloader module.\n\n## Features\n\n- Loads the overlay menu and compatible OVL executables\n- Configurable overlay heap size\n- Reloads overlays to apply supported heap changes without rebooting\n- nx-ovlreloader included in the official package\n\n## Usage\n\nInstall a compatible menu such as Ultrahand-Overlay and reboot the console after installation.\nOpen the menu using its configured button combination.\nAdjust the overlay heap in the menu's system settings when an overlay needs more memory.\n\n> [!IMPORTANT]\n> The complete Ultrahand-Overlay package already includes the loader and reloader.\n> Do not install conflicting loader versions together.\n> A larger overlay heap consumes more system memory.",
-        "ko": "Nintendo Switch의 오버레이 실행을 담당하는 백그라운드 시스템 모듈입니다.\n기존 오버레이 로더를 기반으로 ppkantorski가 동적 메모리 할당과 리로더 기능을 추가한 버전입니다.\n\n## 주요 기능\n\n- 오버레이 메뉴 및 호환 OVL 실행 파일 로딩\n- 오버레이 힙 크기 설정\n- 지원되는 힙 크기 변경 시 재부팅 없이 오버레이 재실행\n- 공식 패키지에 nx-ovlreloader 포함\n\n## 사용 방법\n\nUltrahand-Overlay 등의 호환 메뉴를 설치한 후 본체를 재부팅합니다.\n메뉴에 설정된 버튼 조합으로 오버레이를 호출합니다.\n오버레이에 더 많은 메모리가 필요한 경우 메뉴의 시스템 설정에서 오버레이 힙 크기를 변경하세요.\n\n> [!IMPORTANT]\n> Ultrahand-Overlay 전체 설치 패키지에는 로더와 리로더가 이미 포함되어 있습니다.\n> 서로 충돌하는 로더 버전을 함께 설치하지 마세요.\n> 오버레이 힙 크기가 커질수록 시스템 메모리 사용량이 증가합니다."
+        "en-US": "The background system module that runs Nintendo Switch overlays.\nThis is ppkantorski's version of the original overlay loader, with dynamic memory allocation and an accompanying reloader module.\n\n> [!IMPORTANT]\n> The complete Ultrahand-Overlay package already includes the loader and reloader.\n> Do not install conflicting loader versions together.\n> A larger overlay heap consumes more system memory.\n\n## Features\n\n- Loads the overlay menu and compatible OVL executables\n- Configurable overlay heap size\n- Reloads overlays to apply supported heap changes without rebooting\n- nx-ovlreloader included in the official package\n\n## Usage\n\nInstall a compatible menu such as Ultrahand-Overlay and reboot the console after installation.\nOpen the menu using its configured button combination.\nAdjust the overlay heap in the menu's system settings when an overlay needs more memory.",
+        "ko": "Nintendo Switch의 오버레이 실행을 담당하는 백그라운드 시스템 모듈입니다.\n기존 오버레이 로더를 기반으로 ppkantorski가 동적 메모리 할당과 리로더 기능을 추가한 버전입니다.\n\n> [!IMPORTANT]\n> Ultrahand-Overlay 전체 설치 패키지에는 로더와 리로더가 이미 포함되어 있습니다.\n> 서로 충돌하는 로더 버전을 함께 설치하지 마세요.\n> 오버레이 힙 크기가 커질수록 시스템 메모리 사용량이 증가합니다.\n\n## 주요 기능\n\n- 오버레이 메뉴 및 호환 OVL 실행 파일 로딩\n- 오버레이 힙 크기 설정\n- 지원되는 힙 크기 변경 시 재부팅 없이 오버레이 재실행\n- 공식 패키지에 nx-ovlreloader 포함\n\n## 사용 방법\n\nUltrahand-Overlay 등의 호환 메뉴를 설치한 후 본체를 재부팅합니다.\n메뉴에 설정된 버튼 조합으로 오버레이를 호출합니다.\n오버레이에 더 많은 메모리가 필요한 경우 메뉴의 시스템 설정에서 오버레이 힙 크기를 변경하세요."
       },
       "install_ready": true,
       "install": {
@@ -15540,7 +15540,7 @@
       },
       "sha256": "5ec79246281349069d4fae1221d1107acd42f59d4efa65a787a78faa531a8605",
       "size": 80971,
-      "download_count": 132429
+      "download_count": 132426
     },
 
     "ovl-sysmodules": {
@@ -15558,8 +15558,8 @@
         "ko": "오버레이에서 시스템 모듈을 관리합니다."
       },
       "details": {
-        "en-US": "Manage compatible background system modules directly from an overlay.\nThis is the libultrahand-based edition maintained by ppkantorski.\n\n## Features\n\n- Start or stop modules that support runtime switching\n- Enable or disable automatic startup\n- Separate dynamic and static module lists\n- Display module versions and title IDs\n- View available system RAM\n\n## Controls\n\n- A: start or stop a dynamic module\n- Y: change automatic startup\n- Minus: switch between module names and title IDs\n- Left / Right: switch module lists\n\n> [!NOTE]\n> A compatible overlay loader and menu are required.\n> The module list depends on the installed modules' toolbox metadata.\n> Static modules generally require a reboot to apply changes.\n\n> [!CAUTION]\n> Do not stop a module while an application is relying on its services.",
-        "ko": "오버레이에서 호환되는 백그라운드 시스템 모듈을 관리하는 도구입니다.\nppkantorski가 관리하는 libultrahand 기반 버전입니다.\n\n## 주요 기능\n\n- 실행 중 전환을 지원하는 시스템 모듈 시작 및 종료\n- 부팅 시 자동 시작 활성화 및 비활성화\n- 동적 및 정적 시스템 모듈 목록 구분\n- 시스템 모듈 버전 및 타이틀 ID 표시\n- 사용 가능한 시스템 메모리 확인\n\n## 조작 방법\n\n- A: 동적 시스템 모듈 시작 또는 종료\n- Y: 자동 시작 설정 변경\n- 마이너스 버튼: 모듈 이름 및 타이틀 ID 표시 전환\n- 방향키 좌우: 모듈 목록 전환\n\n> [!NOTE]\n> 호환되는 오버레이 로더와 메뉴가 필요합니다.\n> 목록에 표시되는 항목은 설치된 모듈의 toolbox 메타데이터에 따라 달라집니다.\n> 정적 시스템 모듈의 설정을 적용하려면 일반적으로 재부팅해야 합니다.\n\n> [!CAUTION]\n> 애플리케이션이 해당 시스템 모듈의 서비스를 이용하고 있을 때는 모듈을 종료하지 마세요."
+        "en-US": "Manage compatible background system modules directly from an overlay.\nThis is the libultrahand-based edition maintained by ppkantorski.\n\n> [!CAUTION]\n> Do not stop a module while an application is relying on its services.\n\n## Features\n\n- Start or stop modules that support runtime switching\n- Enable or disable automatic startup\n- Separate dynamic and static module lists\n- Display module versions and title IDs\n- View available system RAM\n\n## Controls\n\n- A: start or stop a dynamic module\n- Y: change automatic startup\n- Minus: switch between module names and title IDs\n- Left / Right: switch module lists\n\n> [!NOTE]\n> A compatible overlay loader and menu are required.\n> The module list depends on the installed modules' toolbox metadata.\n> Static modules generally require a reboot to apply changes.",
+        "ko": "오버레이에서 호환되는 백그라운드 시스템 모듈을 관리하는 도구입니다.\nppkantorski가 관리하는 libultrahand 기반 버전입니다.\n\n> [!CAUTION]\n> 애플리케이션이 해당 시스템 모듈의 서비스를 이용하고 있을 때는 모듈을 종료하지 마세요.\n\n## 주요 기능\n\n- 실행 중 전환을 지원하는 시스템 모듈 시작 및 종료\n- 부팅 시 자동 시작 활성화 및 비활성화\n- 동적 및 정적 시스템 모듈 목록 구분\n- 시스템 모듈 버전 및 타이틀 ID 표시\n- 사용 가능한 시스템 메모리 확인\n\n## 조작 방법\n\n- A: 동적 시스템 모듈 시작 또는 종료\n- Y: 자동 시작 설정 변경\n- 마이너스 버튼: 모듈 이름 및 타이틀 ID 표시 전환\n- 방향키 좌우: 모듈 목록 전환\n\n> [!NOTE]\n> 호환되는 오버레이 로더와 메뉴가 필요합니다.\n> 목록에 표시되는 항목은 설치된 모듈의 toolbox 메타데이터에 따라 달라집니다.\n> 정적 시스템 모듈의 설정을 적용하려면 일반적으로 재부팅해야 합니다."
       },
       "install_ready": true,
       "install": {
@@ -15568,7 +15568,7 @@
         "binary": "switch/.overlays/ovlSysmodules.ovl"
       },
       "sha256": "261a83c56ba48161fa584d1c722ea5b9e2fe7bfd064e2cf751d75d1b5680dde0",
-      "download_count": 29681,
+      "download_count": 29679,
       "size": 639036
     },
 
@@ -15617,8 +15617,8 @@
         "ko": "게임 런타임 플러그인 및 패치 프레임워크"
       },
       "details": {
-        "en-US": "A runtime code injection and plugin framework for compatible Nintendo Switch games.\nIts core provides performance monitoring through NX-FPS and graphics profile switching through ReverseNX-RT.\nCompatible overlays can use these services to monitor or change game behavior.\n\n## Features\n\n- Runtime game plugins and patches\n- FPS measurement and game performance data\n- FPS limit adjustment through compatible tools such as FPSLocker\n- Handheld and docked graphics profile switching through ReverseNX-RT\n- Game-specific files in the SaltySD directory\n\n## Related overlays\n\n- Status-Monitor-Overlay: display game performance information\n- FPSLocker: adjust frame-rate targets in supported games\n- ReverseNX-RT: switch supported graphics profiles during gameplay\n\n> [!IMPORTANT]\n> These overlays are separate applications and are not installed by the SaltyNX catalog entry.\n> Restart the console after installing or updating the module.\n> Compatibility and available adjustments depend on each game and its version.\n\n> [!CAUTION]\n> Changing game runtime behavior may cause crashes or graphical issues.\n> Restore the original settings if a game becomes unstable.",
-        "ko": "호환되는 Nintendo Switch 게임의 실행 중 코드 삽입 및 플러그인 처리를 지원하는 프레임워크입니다.\n기본 코어는 NX-FPS를 통한 성능 정보 수집과 ReverseNX-RT를 통한 그래픽 프로필 전환 기능을 제공합니다.\n호환 오버레이에서 이러한 서비스를 이용해 게임 상태를 확인하거나 변경할 수 있습니다.\n\n## 주요 기능\n\n- 게임 실행 중 플러그인 및 패치 적용\n- FPS 측정 및 게임 성능 정보 제공\n- FPSLocker 등의 호환 도구를 통한 프레임 제한 조절\n- ReverseNX-RT를 통한 휴대 및 독 모드 그래픽 프로필 전환\n- SaltySD 디렉터리를 통한 게임별 파일 관리\n\n## 연동 오버레이\n\n- Status-Monitor-Overlay: 게임 성능 정보 표시\n- FPSLocker: 지원 게임의 목표 프레임 속도 조절\n- ReverseNX-RT: 게임 실행 중 지원 그래픽 프로필 전환\n\n> [!IMPORTANT]\n> 위 오버레이는 별도의 앱이며 SaltyNX 항목에 포함되지 않습니다.\n> 시스템 모듈을 설치하거나 업데이트한 후 재부팅하세요.\n> 호환성과 조절 가능한 항목은 게임 및 게임 버전에 따라 다릅니다.\n\n> [!CAUTION]\n> 게임 실행 중 동작을 변경하면 충돌이나 그래픽 문제가 발생할 수 있습니다.\n> 게임이 불안정해지면 기존 설정으로 복원하세요."
+        "en-US": "A runtime code injection and plugin framework for compatible Nintendo Switch games.\nIts core provides performance monitoring through NX-FPS and graphics profile switching through ReverseNX-RT.\nCompatible overlays can use these services to monitor or change game behavior.\n\n> [!CAUTION]\n> Changing game runtime behavior may cause crashes or graphical issues.\n> Restore the original settings if a game becomes unstable.\n\n> [!IMPORTANT]\n> These overlays are separate applications and are not installed by the SaltyNX catalog entry.\n> Restart the console after installing or updating the module.\n> Compatibility and available adjustments depend on each game and its version.\n\n## Features\n\n- Runtime game plugins and patches\n- FPS measurement and game performance data\n- FPS limit adjustment through compatible tools such as FPSLocker\n- Handheld and docked graphics profile switching through ReverseNX-RT\n- Game-specific files in the SaltySD directory\n\n## Related overlays\n\n- Status-Monitor-Overlay: display game performance information\n- FPSLocker: adjust frame-rate targets in supported games\n- ReverseNX-RT: switch supported graphics profiles during gameplay",
+        "ko": "호환되는 Nintendo Switch 게임의 실행 중 코드 삽입 및 플러그인 처리를 지원하는 프레임워크입니다.\n기본 코어는 NX-FPS를 통한 성능 정보 수집과 ReverseNX-RT를 통한 그래픽 프로필 전환 기능을 제공합니다.\n호환 오버레이에서 이러한 서비스를 이용해 게임 상태를 확인하거나 변경할 수 있습니다.\n\n> [!CAUTION]\n> 게임 실행 중 동작을 변경하면 충돌이나 그래픽 문제가 발생할 수 있습니다.\n> 게임이 불안정해지면 기존 설정으로 복원하세요.\n\n> [!IMPORTANT]\n> 위 오버레이는 별도의 앱이며 SaltyNX 항목에 포함되지 않습니다.\n> 시스템 모듈을 설치하거나 업데이트한 후 재부팅하세요.\n> 호환성과 조절 가능한 항목은 게임 및 게임 버전에 따라 다릅니다.\n\n## 주요 기능\n\n- 게임 실행 중 플러그인 및 패치 적용\n- FPS 측정 및 게임 성능 정보 제공\n- FPSLocker 등의 호환 도구를 통한 프레임 제한 조절\n- ReverseNX-RT를 통한 휴대 및 독 모드 그래픽 프로필 전환\n- SaltySD 디렉터리를 통한 게임별 파일 관리\n\n## 연동 오버레이\n\n- Status-Monitor-Overlay: 게임 성능 정보 표시\n- FPSLocker: 지원 게임의 목표 프레임 속도 조절\n- ReverseNX-RT: 게임 실행 중 지원 그래픽 프로필 전환"
       },
       "install_ready": true,
       "install": {
@@ -15634,7 +15634,7 @@
         "reboot_required": true
       },
       "sha256": "b96072fc1266febce624db66dce00079106d22ebdcb9bd9876724a5a5edb22aa",
-      "download_count": 310812,
+      "download_count": 310807,
       "size": 257979
     },
 
@@ -15653,8 +15653,8 @@
         "ko": "스크린샷 공유 오버레이"
       },
       "details": {
-        "en-US": "Provides an overlay for sharing the most recent screenshot without leaving the current game.\nIt uses configured sharing services and requires a compatible overlay loader.\n\n## Features\n\n- Access the most recent screenshot\n- Share through a configured service\n- In-game overlay operation\n\n> [!NOTE]\n> Check the contents and destination before uploading a screenshot.\n\n## Usage\n\nCapture the desired screen using the console's capture button.\nOpen the sharing overlay and check the configured upload service before sending the image.\nAn internet connection and a working service configuration are required for remote sharing.\n\n> [!CAUTION]\n> Uploaded images may remain available on the remote service after the local screenshot is deleted.",
-        "ko": "실행 중인 게임을 종료하지 않고 최근 스크린샷을 공유할 수 있는 오버레이입니다.\n설정된 공유 서비스를 사용하며 호환되는 오버레이 로더가 필요합니다.\n\n## 주요 기능\n\n- 최근 스크린샷 접근\n- 설정된 서비스를 통한 공유\n- 게임 실행 중 오버레이 사용\n\n> [!NOTE]\n> 스크린샷을 업로드하기 전에 내용과 전송 대상을 확인하세요.\n\n## 사용 방법\n\n본체의 캡처 버튼으로 공유할 화면을 촬영합니다.\n공유 오버레이를 실행하고 설정된 업로드 서비스를 확인한 후 이미지를 전송합니다.\n외부 서비스로 공유하려면 인터넷 연결 및 정상적인 서비스 설정이 필요합니다.\n\n> [!CAUTION]\n> SD 카드에서 스크린샷을 삭제하더라도 원격 서비스에 업로드된 이미지는 남아 있을 수 있습니다."
+        "en-US": "Provides an overlay for sharing the most recent screenshot without leaving the current game.\nIt uses configured sharing services and requires a compatible overlay loader.\n\n> [!CAUTION]\n> Uploaded images may remain available on the remote service after the local screenshot is deleted.\n\n## Features\n\n- Access the most recent screenshot\n- Share through a configured service\n- In-game overlay operation\n\n## Usage\n\n> [!NOTE]\n> Check the contents and destination before uploading a screenshot.\n\nCapture the desired screen using the console's capture button.\nOpen the sharing overlay and check the configured upload service before sending the image.\nAn internet connection and a working service configuration are required for remote sharing.",
+        "ko": "실행 중인 게임을 종료하지 않고 최근 스크린샷을 공유할 수 있는 오버레이입니다.\n설정된 공유 서비스를 사용하며 호환되는 오버레이 로더가 필요합니다.\n\n> [!CAUTION]\n> SD 카드에서 스크린샷을 삭제하더라도 원격 서비스에 업로드된 이미지는 남아 있을 수 있습니다.\n\n## 주요 기능\n\n- 최근 스크린샷 접근\n- 설정된 서비스를 통한 공유\n- 게임 실행 중 오버레이 사용\n\n## 사용 방법\n\n> [!NOTE]\n> 스크린샷을 업로드하기 전에 내용과 전송 대상을 확인하세요.\n\n본체의 캡처 버튼으로 공유할 화면을 촬영합니다.\n공유 오버레이를 실행하고 설정된 업로드 서비스를 확인한 후 이미지를 전송합니다.\n외부 서비스로 공유하려면 인터넷 연결 및 정상적인 서비스 설정이 필요합니다."
       },
       "install_ready": true,
       "install": {
@@ -15712,8 +15712,8 @@
         "ko": "실시간 하드웨어 및 게임 성능 모니터링."
       },
       "details": {
-        "en-US": "A real-time hardware and game performance monitoring overlay for Nintendo Switch.\nThis is ppkantorski's edition based on libultrahand.\nIt displays system metrics without leaving the current game.\n\n## Monitoring\n\n- CPU, GPU and memory frequencies and utilization\n- Hardware temperature and fan information\n- Battery level, charging and power information\n- Frame rate and game rendering resolutions with SaltyNX\n\n## Display modes\n\n- Full: detailed hardware and system information\n- Mini and Micro: compact customizable performance indicators\n- FPS Counter: numerical frame-rate display\n- FPS Graph: frame-rate changes over time\n- Game Resolutions: supported game rendering resolution data\n\n## Appearance and settings\n\nSelect a mode to display its metrics, or press Y to configure it.\nAdjust visible items, layout, colors and refresh behavior through the available settings.\nVisual effects and wallpapers depend on the allocated overlay heap.\n\n> [!IMPORTANT]\n> Install Ultrahand-Overlay or a compatible overlay environment first.\n> SaltyNX is required for game FPS and resolution data.\n> A compatible clock module is needed for some extended clock and memory measurements.\n\n> [!NOTE]\n> This catalog installs the OVL executable only.\n> Additional translations are available separately as lang.zip from the official releases.\n> Settings are stored under `config/status-monitor/`.",
-        "ko": "Nintendo Switch의 하드웨어 상태와 게임 성능을 실시간으로 확인하는 오버레이입니다.\nppkantorski의 libultrahand 기반 버전으로 게임을 종료하지 않고 시스템 정보를 확인할 수 있습니다.\n\n## 모니터링 항목\n\n- CPU, GPU 및 메모리 클럭과 사용량\n- 하드웨어 온도 및 팬 정보\n- 배터리 잔량, 충전 및 전력 정보\n- SaltyNX 연동을 통한 FPS와 게임 렌더링 해상도\n\n## 표시 모드\n\n- 전체: 상세 하드웨어 및 시스템 정보\n- 미니 및 마이크로: 사용자 정의 가능한 소형 성능 표시\n- FPS 카운터: 현재 프레임 속도 수치 표시\n- FPS 그래프: 시간에 따른 프레임 속도 변화 표시\n- 게임 해상도: 지원 게임의 렌더링 해상도 정보\n\n## 화면 및 설정\n\n원하는 모드를 선택하여 정보를 표시하거나 Y 버튼으로 해당 모드의 설정을 변경합니다.\n표시 항목, 배치, 색상, 갱신 방식 등을 지원되는 설정에서 조절할 수 있습니다.\n화면 효과 및 배경화면 사용 여부는 할당된 오버레이 힙 크기에 따라 달라집니다.\n\n> [!IMPORTANT]\n> Ultrahand-Overlay 또는 호환되는 오버레이 환경을 먼저 설치하세요.\n> 게임 FPS 및 해상도 정보를 표시하려면 SaltyNX가 필요합니다.\n> 일부 확장 클럭 및 메모리 정보는 호환 클럭 관리 모듈이 필요합니다.\n\n> [!NOTE]\n> 이 카탈로그에서는 OVL 실행 파일만 설치합니다.\n> 추가 번역 파일은 공식 릴리즈의 lang.zip에서 별도로 제공됩니다.\n> 설정은 `config/status-monitor/`에 저장됩니다."
+        "en-US": "A real-time hardware and game performance monitoring overlay for Nintendo Switch.\nThis is ppkantorski's edition based on libultrahand.\nIt displays system metrics without leaving the current game.\n\n> [!IMPORTANT]\n> Install Ultrahand-Overlay or a compatible overlay environment first.\n> SaltyNX is required for game FPS and resolution data.\n> A compatible clock module is needed for some extended clock and memory measurements.\n\n## Monitoring\n\n- CPU, GPU and memory frequencies and utilization\n- Hardware temperature and fan information\n- Battery level, charging and power information\n- Frame rate and game rendering resolutions with SaltyNX\n\n## Display modes\n\n- Full: detailed hardware and system information\n- Mini and Micro: compact customizable performance indicators\n- FPS Counter: numerical frame-rate display\n- FPS Graph: frame-rate changes over time\n- Game Resolutions: supported game rendering resolution data\n\n## Appearance and settings\n\nSelect a mode to display its metrics, or press Y to configure it.\nAdjust visible items, layout, colors and refresh behavior through the available settings.\nVisual effects and wallpapers depend on the allocated overlay heap.\n\n> [!NOTE]\n> This catalog installs the OVL executable only.\n> Additional translations are available separately as lang.zip from the official releases.\n> Settings are stored under `config/status-monitor/`.",
+        "ko": "Nintendo Switch의 하드웨어 상태와 게임 성능을 실시간으로 확인하는 오버레이입니다.\nppkantorski의 libultrahand 기반 버전으로 게임을 종료하지 않고 시스템 정보를 확인할 수 있습니다.\n\n> [!IMPORTANT]\n> Ultrahand-Overlay 또는 호환되는 오버레이 환경을 먼저 설치하세요.\n> 게임 FPS 및 해상도 정보를 표시하려면 SaltyNX가 필요합니다.\n> 일부 확장 클럭 및 메모리 정보는 호환 클럭 관리 모듈이 필요합니다.\n\n## 모니터링 항목\n\n- CPU, GPU 및 메모리 클럭과 사용량\n- 하드웨어 온도 및 팬 정보\n- 배터리 잔량, 충전 및 전력 정보\n- SaltyNX 연동을 통한 FPS와 게임 렌더링 해상도\n\n## 표시 모드\n\n- 전체: 상세 하드웨어 및 시스템 정보\n- 미니 및 마이크로: 사용자 정의 가능한 소형 성능 표시\n- FPS 카운터: 현재 프레임 속도 수치 표시\n- FPS 그래프: 시간에 따른 프레임 속도 변화 표시\n- 게임 해상도: 지원 게임의 렌더링 해상도 정보\n\n## 화면 및 설정\n\n원하는 모드를 선택하여 정보를 표시하거나 Y 버튼으로 해당 모드의 설정을 변경합니다.\n표시 항목, 배치, 색상, 갱신 방식 등을 지원되는 설정에서 조절할 수 있습니다.\n화면 효과 및 배경화면 사용 여부는 할당된 오버레이 힙 크기에 따라 달라집니다.\n\n> [!NOTE]\n> 이 카탈로그에서는 OVL 실행 파일만 설치합니다.\n> 추가 번역 파일은 공식 릴리즈의 lang.zip에서 별도로 제공됩니다.\n> 설정은 `config/status-monitor/`에 저장됩니다."
       },
       "install_ready": true,
       "install": {
@@ -15722,7 +15722,7 @@
         "binary": "switch/.overlays/Status-Monitor-Overlay.ovl"
       },
       "sha256": "657f8dc29f7fec19f294a5984b1299992e2b68dd1aeaa378e9dd1fd875cede61",
-      "download_count": 39532,
+      "download_count": 39529,
       "size": 1253436
     },
 
@@ -15742,8 +15742,8 @@
         "ko": "컨트롤러 알림 LED 제어"
       },
       "details": {
-        "en-US": "Controls the notification LED on connected Joy-Con and compatible Pro Controllers.\nSelect a controller and choose a supported illumination mode.\n\n## Features\n\n- Multiple connected controllers\n- Full brightness\n- Dim brightness\n- Fading illumination\n\n## Usage\n\nLaunch the homebrew application and select a connected controller with a supported notification LED.\nChoose the desired brightness or fading mode.\n\n> [!NOTE]\n> This controls the notification light around the HOME button, not the player indicator LEDs.\n> The available behavior depends on the connected controller.",
-        "ko": "연결된 Joy-Con 및 호환 Pro 컨트롤러의 알림 LED를 제어합니다.\n컨트롤러를 선택하고 지원되는 조명 모드를 적용할 수 있습니다.\n\n## 주요 기능\n\n- 여러 연결된 컨트롤러 지원\n- 최대 밝기\n- 낮은 밝기\n- 점진적 밝기 변화\n\n## 사용 방법\n\n홈브류를 실행하고 알림 LED를 지원하는 연결된 컨트롤러를 선택합니다.\n원하는 밝기 또는 밝기 변화 모드를 적용합니다.\n\n> [!NOTE]\n> 플레이어 번호 표시등이 아니라 HOME 버튼 주변의 알림 조명을 제어합니다.\n> 지원되는 동작은 연결된 컨트롤러에 따라 달라집니다."
+        "en-US": "Controls the notification LED on connected Joy-Con and compatible Pro Controllers.\nSelect a controller and choose a supported illumination mode.\n\n## Features\n\n- Multiple connected controllers\n- Full brightness\n- Dim brightness\n- Fading illumination\n\n> [!NOTE]\n> This controls the notification light around the HOME button, not the player indicator LEDs.\n> The available behavior depends on the connected controller.\n\n## Usage\n\nLaunch the homebrew application and select a connected controller with a supported notification LED.\nChoose the desired brightness or fading mode.",
+        "ko": "연결된 Joy-Con 및 호환 Pro 컨트롤러의 알림 LED를 제어합니다.\n컨트롤러를 선택하고 지원되는 조명 모드를 적용할 수 있습니다.\n\n## 주요 기능\n\n- 여러 연결된 컨트롤러 지원\n- 최대 밝기\n- 낮은 밝기\n- 점진적 밝기 변화\n\n> [!NOTE]\n> 플레이어 번호 표시등이 아니라 HOME 버튼 주변의 알림 조명을 제어합니다.\n> 지원되는 동작은 연결된 컨트롤러에 따라 달라집니다.\n\n## 사용 방법\n\n홈브류를 실행하고 알림 LED를 지원하는 연결된 컨트롤러를 선택합니다.\n원하는 밝기 또는 밝기 변화 모드를 적용합니다."
       },
       "install_ready": true,
       "install": {
@@ -15771,8 +15771,8 @@
         "ko": "현재 실행 게임의 Discord 리치 프레즌스 연동"
       },
       "details": {
-        "en-US": "Displays the currently running game in Discord through a background service and a companion client.\nThe original release distributes the manager NRO and the sysmodule ZIP separately.\nBoth components must be installed and configured for full functionality.\n\n## Features\n\n- Current game presence\n- Console-side manager\n- Companion client integration\n\n## Components and setup\n\n- Manager: console-side homebrew for managing the service\n- Sysmodule: background component distributed separately\n- Companion client: forwards game presence to Discord\n\n> [!IMPORTANT]\n> The current catalog asset installs only the manager NRO.\n> Obtain the matching system module and companion client from the project before attempting to use Discord presence.\n> Check the privacy settings of the linked Discord account.",
-        "ko": "백그라운드 서비스 및 연동 클라이언트를 통해 현재 실행 중인 게임을 Discord에 표시합니다.\n원본 릴리즈는 관리자 NRO와 시스템 모듈 ZIP을 별도로 배포합니다.\n전체 기능을 사용하려면 두 구성 요소를 설치하고 설정해야 합니다.\n\n## 주요 기능\n\n- 현재 게임 상태 표시\n- 콘솔 측 관리자\n- 연동 클라이언트 지원\n\n## 구성 요소 및 설정\n\n- Manager: 서비스 관리를 위한 콘솔용 홈브류\n- 시스템 모듈: 별도로 배포되는 백그라운드 구성 요소\n- 연동 클라이언트: 게임 상태를 Discord에 전달하는 프로그램\n\n> [!IMPORTANT]\n> 현재 카탈로그에서는 관리자 NRO만 설치합니다.\n> Discord 상태 표시를 사용하려면 프로젝트에서 호환 시스템 모듈과 연동 클라이언트를 별도로 준비하세요.\n> 연결하는 Discord 계정의 개인정보 공개 설정도 확인하세요."
+        "en-US": "Displays the currently running game in Discord through a background service and a companion client.\nThe original release distributes the manager NRO and the sysmodule ZIP separately.\nBoth components must be installed and configured for full functionality.\n\n> [!IMPORTANT]\n> The current catalog asset installs only the manager NRO.\n> Obtain the matching system module and companion client from the project before attempting to use Discord presence.\n> Check the privacy settings of the linked Discord account.\n\n## Features\n\n- Current game presence\n- Console-side manager\n- Companion client integration\n\n## Components and setup\n\n- Manager: console-side homebrew for managing the service\n- Sysmodule: background component distributed separately\n- Companion client: forwards game presence to Discord",
+        "ko": "백그라운드 서비스 및 연동 클라이언트를 통해 현재 실행 중인 게임을 Discord에 표시합니다.\n원본 릴리즈는 관리자 NRO와 시스템 모듈 ZIP을 별도로 배포합니다.\n전체 기능을 사용하려면 두 구성 요소를 설치하고 설정해야 합니다.\n\n> [!IMPORTANT]\n> 현재 카탈로그에서는 관리자 NRO만 설치합니다.\n> Discord 상태 표시를 사용하려면 프로젝트에서 호환 시스템 모듈과 연동 클라이언트를 별도로 준비하세요.\n> 연결하는 Discord 계정의 개인정보 공개 설정도 확인하세요.\n\n## 주요 기능\n\n- 현재 게임 상태 표시\n- 콘솔 측 관리자\n- 연동 클라이언트 지원\n\n## 구성 요소 및 설정\n\n- Manager: 서비스 관리를 위한 콘솔용 홈브류\n- 시스템 모듈: 별도로 배포되는 백그라운드 구성 요소\n- 연동 클라이언트: 게임 상태를 Discord에 전달하는 프로그램"
       },
       "install_ready": true,
       "install": {
@@ -15800,8 +15800,8 @@
         "ko": "경량 백그라운드 FTP 서버"
       },
       "details": {
-        "en-US": "A lightweight FTP server that runs as a background system module.\nIt provides network file access without keeping a foreground application open.\n\n## Features\n\n- Background FTP service\n- SD card file access\n- Configurable service behavior\n\n> [!WARNING]\n> Use only on trusted networks and configure access restrictions where supported.\n\n## File transfer\n\nRestart the console after installing the module.\nUse the console's local IP address and the configured FTP port in a compatible FTP client.\nBrowse and transfer SD card files without leaving the current application.\n\n> [!CAUTION]\n> Ordinary FTP does not encrypt credentials or file contents.\n> Do not expose the FTP service to the internet or overwrite files being used by a running application.",
-        "ko": "백그라운드 시스템 모듈로 실행되는 경량 FTP 서버입니다.\n전면 애플리케이션을 계속 실행하지 않고도 네트워크를 통해 파일에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 FTP 서비스\n- SD 카드 파일 접근\n- 서비스 동작 설정\n\n> [!WARNING]\n> 신뢰할 수 있는 네트워크에서만 사용하고 지원되는 접근 제한을 설정하세요.\n\n## 파일 전송\n\n모듈을 설치한 후 본체를 재부팅합니다.\n호환 FTP 클라이언트에서 본체의 로컬 IP 주소와 설정된 FTP 포트를 사용해 연결합니다.\n현재 애플리케이션을 종료하지 않고 SD 카드 파일을 탐색하고 전송할 수 있습니다.\n\n> [!CAUTION]\n> 일반 FTP는 인증 정보와 전송 내용을 암호화하지 않습니다.\n> FTP 서비스를 인터넷에 공개하거나 실행 중인 애플리케이션이 사용하는 파일을 덮어쓰지 마세요."
+        "en-US": "A lightweight FTP server that runs as a background system module.\nIt provides network file access without keeping a foreground application open.\n\n> [!WARNING]\n> Use only on trusted networks and configure access restrictions where supported.\n\n> [!CAUTION]\n> Ordinary FTP does not encrypt credentials or file contents.\n> Do not expose the FTP service to the internet or overwrite files being used by a running application.\n\n## Features\n\n- Background FTP service\n- SD card file access\n- Configurable service behavior\n\n## File transfer\n\nRestart the console after installing the module.\nUse the console's local IP address and the configured FTP port in a compatible FTP client.\nBrowse and transfer SD card files without leaving the current application.",
+        "ko": "백그라운드 시스템 모듈로 실행되는 경량 FTP 서버입니다.\n전면 애플리케이션을 계속 실행하지 않고도 네트워크를 통해 파일에 접근할 수 있습니다.\n\n> [!WARNING]\n> 신뢰할 수 있는 네트워크에서만 사용하고 지원되는 접근 제한을 설정하세요.\n\n> [!CAUTION]\n> 일반 FTP는 인증 정보와 전송 내용을 암호화하지 않습니다.\n> FTP 서비스를 인터넷에 공개하거나 실행 중인 애플리케이션이 사용하는 파일을 덮어쓰지 마세요.\n\n## 주요 기능\n\n- 백그라운드 FTP 서비스\n- SD 카드 파일 접근\n- 서비스 동작 설정\n\n## 파일 전송\n\n모듈을 설치한 후 본체를 재부팅합니다.\n호환 FTP 클라이언트에서 본체의 로컬 IP 주소와 설정된 FTP 포트를 사용해 연결합니다.\n현재 애플리케이션을 종료하지 않고 SD 카드 파일을 탐색하고 전송할 수 있습니다."
       },
       "install_ready": true,
       "install": {
@@ -15837,8 +15837,8 @@
         "ko": "애플리케이션별 CPU, GPU 및 메모리 클럭 관리"
       },
       "details": {
-        "en-US": "A background system module for setting clock frequencies according to the running application and operating mode.\nThe release includes a manager and an overlay for controlling the module.\n\n## Features\n\n- Per-application clock profiles\n- Handheld and docked profiles\n- CPU, GPU and memory frequency settings\n- Manager and overlay controls\n\n> [!WARNING]\n> Avoid running multiple clock management modules together.\n\n## Profile management\n\nRestart after installation and open sys-clk Manager or the included overlay.\nSelect an application and configure supported frequencies for its operating modes.\nUse different profiles to balance performance, power consumption and temperature.\n\n> [!CAUTION]\n> Higher frequencies can increase power consumption and heat.\n> Reduce the settings if instability occurs, and check compatibility before installing other clock-control modules.",
-        "ko": "실행 중인 애플리케이션과 동작 모드에 따라 클럭을 설정하는 백그라운드 시스템 모듈입니다.\n릴리즈에는 모듈 제어를 위한 관리자와 오버레이가 포함됩니다.\n\n## 주요 기능\n\n- 애플리케이션별 클럭 프로필\n- 휴대 및 독 모드 프로필\n- CPU, GPU 및 메모리 클럭 설정\n- 관리자 및 오버레이 조작\n\n> [!WARNING]\n> 여러 클럭 관리 모듈을 동시에 실행하지 마세요.\n\n## 프로필 관리\n\n설치 후 재부팅하고 sys-clk Manager 또는 포함된 오버레이를 실행합니다.\n애플리케이션을 선택하고 각 동작 모드에서 지원되는 클럭을 설정합니다.\n프로필을 나누어 성능, 소비 전력 및 온도의 균형을 조절할 수 있습니다.\n\n> [!CAUTION]\n> 높은 클럭은 소비 전력과 발열을 증가시킬 수 있습니다.\n> 시스템이 불안정해지면 설정을 낮추고 다른 클럭 관리 모듈을 설치하기 전에 호환성을 확인하세요."
+        "en-US": "A background system module for setting clock frequencies according to the running application and operating mode.\nThe release includes a manager and an overlay for controlling the module.\n\n> [!WARNING]\n> Avoid running multiple clock management modules together.\n\n> [!CAUTION]\n> Higher frequencies can increase power consumption and heat.\n> Reduce the settings if instability occurs, and check compatibility before installing other clock-control modules.\n\n## Features\n\n- Per-application clock profiles\n- Handheld and docked profiles\n- CPU, GPU and memory frequency settings\n- Manager and overlay controls\n\n## Profile management\n\nRestart after installation and open sys-clk Manager or the included overlay.\nSelect an application and configure supported frequencies for its operating modes.\nUse different profiles to balance performance, power consumption and temperature.",
+        "ko": "실행 중인 애플리케이션과 동작 모드에 따라 클럭을 설정하는 백그라운드 시스템 모듈입니다.\n릴리즈에는 모듈 제어를 위한 관리자와 오버레이가 포함됩니다.\n\n> [!WARNING]\n> 여러 클럭 관리 모듈을 동시에 실행하지 마세요.\n\n> [!CAUTION]\n> 높은 클럭은 소비 전력과 발열을 증가시킬 수 있습니다.\n> 시스템이 불안정해지면 설정을 낮추고 다른 클럭 관리 모듈을 설치하기 전에 호환성을 확인하세요.\n\n## 주요 기능\n\n- 애플리케이션별 클럭 프로필\n- 휴대 및 독 모드 프로필\n- CPU, GPU 및 메모리 클럭 설정\n- 관리자 및 오버레이 조작\n\n## 프로필 관리\n\n설치 후 재부팅하고 sys-clk Manager 또는 포함된 오버레이를 실행합니다.\n애플리케이션을 선택하고 각 동작 모드에서 지원되는 클럭을 설정합니다.\n프로필을 나누어 성능, 소비 전력 및 온도의 균형을 조절할 수 있습니다."
       },
       "install_ready": true,
       "install": {
@@ -15857,7 +15857,7 @@
         ],
         "reboot_required": true
       },
-      "download_count": 311545,
+      "download_count": 311541,
       "size": 3478437
     },
 
@@ -15876,8 +15876,8 @@
         "ko": "sys-clk용 독립 설정 오버레이"
       },
       "details": {
-        "en-US": "A standalone overlay for viewing and modifying configurations of a compatible sys-clk system module.\nIt provides access to clock settings while another application is running.\n\n## Features\n\n- View the current clock profile\n- Edit supported CPU, GPU and memory frequency settings\n- Manage clock settings without opening the separate manager homebrew\n\n## Requirements\n\nA compatible sys-clk module and overlay loader must already be installed.\nThis package installs the overlay only and does not provide the clock-control service itself.\n\n> [!WARNING]\n> This older overlay may duplicate the overlay included in newer sys-clk packages.\n> Use the overlay supplied with your sys-clk release if the standalone version is incompatible.\n> Avoid unsafe frequencies and conflicting clock-control modules.",
-        "ko": "호환되는 sys-clk 시스템 모듈의 설정을 확인하고 변경하는 독립 오버레이입니다.\n다른 애플리케이션이 실행 중인 상태에서도 클럭 설정에 접근할 수 있습니다.\n\n## 주요 기능\n\n- 현재 클럭 프로필 확인\n- 지원되는 CPU, GPU 및 메모리 클럭 설정 편집\n- 별도의 관리자 홈브류를 실행하지 않고 클럭 설정 관리\n\n## 필요 구성 요소\n\n호환되는 sys-clk 모듈과 오버레이 로더가 먼저 설치되어 있어야 합니다.\n이 패키지는 오버레이만 설치하며 클럭을 제어하는 시스템 모듈 자체는 제공하지 않습니다.\n\n> [!WARNING]\n> 이 구형 오버레이는 최신 sys-clk 패키지의 기본 오버레이와 기능이 중복될 수 있습니다.\n> 독립 오버레이가 호환되지 않으면 현재 sys-clk 릴리즈에 포함된 오버레이를 사용하세요.\n> 불안정한 클럭 설정 및 충돌하는 클럭 관리 모듈의 동시 사용을 피하세요."
+        "en-US": "A standalone overlay for viewing and modifying configurations of a compatible sys-clk system module.\nIt provides access to clock settings while another application is running.\n\n> [!WARNING]\n> This older overlay may duplicate the overlay included in newer sys-clk packages.\n> Use the overlay supplied with your sys-clk release if the standalone version is incompatible.\n> Avoid unsafe frequencies and conflicting clock-control modules.\n\n## Features\n\n- View the current clock profile\n- Edit supported CPU, GPU and memory frequency settings\n- Manage clock settings without opening the separate manager homebrew\n\n## Requirements\n\nA compatible sys-clk module and overlay loader must already be installed.\nThis package installs the overlay only and does not provide the clock-control service itself.",
+        "ko": "호환되는 sys-clk 시스템 모듈의 설정을 확인하고 변경하는 독립 오버레이입니다.\n다른 애플리케이션이 실행 중인 상태에서도 클럭 설정에 접근할 수 있습니다.\n\n> [!WARNING]\n> 이 구형 오버레이는 최신 sys-clk 패키지의 기본 오버레이와 기능이 중복될 수 있습니다.\n> 독립 오버레이가 호환되지 않으면 현재 sys-clk 릴리즈에 포함된 오버레이를 사용하세요.\n> 불안정한 클럭 설정 및 충돌하는 클럭 관리 모듈의 동시 사용을 피하세요.\n\n## 주요 기능\n\n- 현재 클럭 프로필 확인\n- 지원되는 CPU, GPU 및 메모리 클럭 설정 편집\n- 별도의 관리자 홈브류를 실행하지 않고 클럭 설정 관리\n\n## 필요 구성 요소\n\n호환되는 sys-clk 모듈과 오버레이 로더가 먼저 설치되어 있어야 합니다.\n이 패키지는 오버레이만 설치하며 클럭을 제어하는 시스템 모듈 자체는 제공하지 않습니다."
       },
       "install_ready": true,
       "install": {
@@ -15922,7 +15922,7 @@
         "reboot_required": true
       },
       "sha256": "399cee1adcd04e6d18c3c1794ae6c56ff381cc06a049e2c09232f26f6f41298f",
-      "download_count": 34569,
+      "download_count": 34567,
       "size": 302497
     },
 
@@ -16017,8 +16017,8 @@
         "ko": "자동 스크린샷 업로드 시스템 모듈"
       },
       "details": {
-        "en-US": "Runs in the background and uploads captured screenshots to a configured remote service.\nThe service must be set up before use.\n\n## Features\n\n- Automatic screenshot upload\n- Background operation\n- Remote service integration\n\n> [!NOTE]\n> Verify the remote server and consider screenshot privacy before enabling uploads.\n\n## Setup\n\nConfigure the destination server and any required service credentials before enabling uploads.\nRestart the console to load the system module and confirm that the intended server receives the captured images.\n\n> [!CAUTION]\n> Automatic uploads can send private information visible in screenshots.\n> Disable the service when automatic sharing is not needed.",
-        "ko": "백그라운드에서 캡처한 스크린샷을 설정된 원격 서비스에 업로드합니다.\n사용하기 전에 서비스를 설정해야 합니다.\n\n## 주요 기능\n\n- 자동 스크린샷 업로드\n- 백그라운드 동작\n- 원격 서비스 연동\n\n> [!NOTE]\n> 업로드를 활성화하기 전에 원격 서버와 스크린샷의 개인정보를 확인하세요.\n\n## 설정 및 사용\n\n업로드 기능을 활성화하기 전에 전송 대상 서버와 서비스에 필요한 인증 정보를 설정합니다.\n본체를 재부팅하여 모듈을 불러온 후 지정한 서버에 캡처 이미지가 정상적으로 전송되는지 확인하세요.\n\n> [!CAUTION]\n> 자동 업로드 기능은 스크린샷에 포함된 개인정보도 전송할 수 있습니다.\n> 자동 공유가 필요하지 않을 때는 서비스를 비활성화하세요."
+        "en-US": "Runs in the background and uploads captured screenshots to a configured remote service.\nThe service must be set up before use.\n\n> [!CAUTION]\n> Automatic uploads can send private information visible in screenshots.\n> Disable the service when automatic sharing is not needed.\n\n## Features\n\n- Automatic screenshot upload\n- Background operation\n- Remote service integration\n\n## Setup\n\n> [!NOTE]\n> Verify the remote server and consider screenshot privacy before enabling uploads.\n\nConfigure the destination server and any required service credentials before enabling uploads.\nRestart the console to load the system module and confirm that the intended server receives the captured images.",
+        "ko": "백그라운드에서 캡처한 스크린샷을 설정된 원격 서비스에 업로드합니다.\n사용하기 전에 서비스를 설정해야 합니다.\n\n> [!CAUTION]\n> 자동 업로드 기능은 스크린샷에 포함된 개인정보도 전송할 수 있습니다.\n> 자동 공유가 필요하지 않을 때는 서비스를 비활성화하세요.\n\n## 주요 기능\n\n- 자동 스크린샷 업로드\n- 백그라운드 동작\n- 원격 서비스 연동\n\n## 설정 및 사용\n\n> [!NOTE]\n> 업로드를 활성화하기 전에 원격 서버와 스크린샷의 개인정보를 확인하세요.\n\n업로드 기능을 활성화하기 전에 전송 대상 서버와 서비스에 필요한 인증 정보를 설정합니다.\n본체를 재부팅하여 모듈을 불러온 후 지정한 서버에 캡처 이미지가 정상적으로 전송되는지 확인하세요."
       },
       "install_ready": true,
       "install": {
@@ -16055,8 +16055,8 @@
         "ko": "오버레이 제어 백그라운드 음악 플레이어"
       },
       "details": {
-        "en-US": "Plays local audio files in the background and provides playback controls through an overlay.\nIt supports common audio formats and music browsing.\n\n## Features\n\n- Background audio playback\n- MP3, FLAC and WAV support\n- Playlist management\n- Playback and volume controls\n\n> [!NOTE]\n> This version is a prerelease.\n> Pause playback before sleep if required.\n\n## Usage\n\nRestart the console after installing the system module.\nOpen the music overlay, browse audio files on the SD card and select the desired tracks.\nControl playback and volume while another application is running.\n\n> [!CAUTION]\n> Background audio uses system resources and may be affected by other running modules.",
-        "ko": "로컬 오디오 파일을 백그라운드에서 재생하고 오버레이로 재생을 제어합니다.\n일반적인 오디오 형식과 음악 탐색을 지원합니다.\n\n## 주요 기능\n\n- 백그라운드 오디오 재생\n- MP3, FLAC 및 WAV 지원\n- 재생 목록 관리\n- 재생 및 음량 제어\n\n> [!NOTE]\n> 이 버전은 프리릴리즈입니다.\n> 필요한 경우 슬립 모드 진입 전에 재생을 일시 정지하세요.\n\n## 사용 방법\n\n시스템 모듈 설치 후 본체를 재부팅합니다.\n음악 오버레이에서 SD 카드의 오디오 파일을 탐색하고 재생할 곡을 선택합니다.\n다른 애플리케이션을 실행하는 동안에도 오버레이에서 재생 상태와 음량을 조절할 수 있습니다.\n\n> [!CAUTION]\n> 백그라운드 오디오 재생은 시스템 자원을 사용하며 다른 모듈의 영향을 받을 수 있습니다."
+        "en-US": "Plays local audio files in the background and provides playback controls through an overlay.\nIt supports common audio formats and music browsing.\n\n> [!CAUTION]\n> Background audio uses system resources and may be affected by other running modules.\n\n## Features\n\n- Background audio playback\n- MP3, FLAC and WAV support\n- Playlist management\n- Playback and volume controls\n\n## Usage\n\n> [!NOTE]\n> This version is a prerelease.\n> Pause playback before sleep if required.\n\nRestart the console after installing the system module.\nOpen the music overlay, browse audio files on the SD card and select the desired tracks.\nControl playback and volume while another application is running.",
+        "ko": "로컬 오디오 파일을 백그라운드에서 재생하고 오버레이로 재생을 제어합니다.\n일반적인 오디오 형식과 음악 탐색을 지원합니다.\n\n> [!CAUTION]\n> 백그라운드 오디오 재생은 시스템 자원을 사용하며 다른 모듈의 영향을 받을 수 있습니다.\n\n## 주요 기능\n\n- 백그라운드 오디오 재생\n- MP3, FLAC 및 WAV 지원\n- 재생 목록 관리\n- 재생 및 음량 제어\n\n## 사용 방법\n\n> [!NOTE]\n> 이 버전은 프리릴리즈입니다.\n> 필요한 경우 슬립 모드 진입 전에 재생을 일시 정지하세요.\n\n시스템 모듈 설치 후 본체를 재부팅합니다.\n음악 오버레이에서 SD 카드의 오디오 파일을 탐색하고 재생할 곡을 선택합니다.\n다른 애플리케이션을 실행하는 동안에도 오버레이에서 재생 상태와 음량을 조절할 수 있습니다."
       },
       "install_ready": true,
       "install": {
@@ -16091,8 +16091,8 @@
         "ko": "USB 및 네트워크 게임 영상 스트리밍 시스템 모듈"
       },
       "details": {
-        "en-US": "Streams supported game video and audio to an external client over USB or the network.\nThe full console package includes configuration controls; platform-specific clients are separate downloads.\n\n## Features\n\n- USB streaming\n- Network streaming\n- Video and audio capture\n- Configuration application\n\n> [!NOTE]\n> Game capture compatibility and the required client depend on the setup.\n\n## Streaming and setup\n\n- Video capture up to the console's native 720p/30 FPS capture format\n- H.264 video and game audio transfer\n- Wired USB or network connection to the compatible client\n\nRestart the console and open SysDVR's configuration homebrew to select a streaming mode.\nInstall the separate SysDVR client for your receiving device, then connect using the selected mode.\n\n> [!IMPORTANT]\n> SysDVR relies on the console's game-capture functionality.\n> Not every game supports capture, and higher-resolution capture is not provided by this module.",
-        "ko": "지원되는 게임의 영상과 오디오를 USB 또는 네트워크로 외부 클라이언트에 전송합니다.\n전체 콘솔용 패키지에는 설정 기능이 포함되며 각 플랫폼의 클라이언트는 별도 다운로드입니다.\n\n## 주요 기능\n\n- USB 스트리밍\n- 네트워크 스트리밍\n- 영상 및 오디오 캡처\n- 설정 애플리케이션\n\n> [!NOTE]\n> 게임 캡처 호환성과 필요한 클라이언트는 사용 환경에 따라 다릅니다.\n\n## 스트리밍 및 설정\n\n- 본체의 기본 캡처 형식인 720p/30 FPS 영상 전송\n- H.264 영상 및 게임 오디오 전송\n- 호환 클라이언트와 USB 또는 네트워크 연결\n\n설치 후 본체를 재부팅하고 SysDVR 설정 홈브류에서 스트리밍 모드를 선택합니다.\n수신 기기에 별도의 SysDVR 클라이언트를 설치한 후 선택한 방식으로 연결합니다.\n\n> [!IMPORTANT]\n> SysDVR은 본체의 게임 캡처 기능을 이용합니다.\n> 모든 게임이 캡처를 지원하는 것은 아니며 이 모듈로 더 높은 해상도의 캡처를 제공하지 않습니다."
+        "en-US": "Streams supported game video and audio to an external client over USB or the network.\nThe full console package includes configuration controls; platform-specific clients are separate downloads.\n\n> [!IMPORTANT]\n> SysDVR relies on the console's game-capture functionality.\n> Not every game supports capture, and higher-resolution capture is not provided by this module.\n\n## Features\n\n- USB streaming\n- Network streaming\n- Video and audio capture\n- Configuration application\n\n## Streaming and setup\n\n- Video capture up to the console's native 720p/30 FPS capture format\n- H.264 video and game audio transfer\n- Wired USB or network connection to the compatible client\n\n> [!NOTE]\n> Game capture compatibility and the required client depend on the setup.\n\nRestart the console and open SysDVR's configuration homebrew to select a streaming mode.\nInstall the separate SysDVR client for your receiving device, then connect using the selected mode.",
+        "ko": "지원되는 게임의 영상과 오디오를 USB 또는 네트워크로 외부 클라이언트에 전송합니다.\n전체 콘솔용 패키지에는 설정 기능이 포함되며 각 플랫폼의 클라이언트는 별도 다운로드입니다.\n\n> [!IMPORTANT]\n> SysDVR은 본체의 게임 캡처 기능을 이용합니다.\n> 모든 게임이 캡처를 지원하는 것은 아니며 이 모듈로 더 높은 해상도의 캡처를 제공하지 않습니다.\n\n## 주요 기능\n\n- USB 스트리밍\n- 네트워크 스트리밍\n- 영상 및 오디오 캡처\n- 설정 애플리케이션\n\n## 스트리밍 및 설정\n\n- 본체의 기본 캡처 형식인 720p/30 FPS 영상 전송\n- H.264 영상 및 게임 오디오 전송\n- 호환 클라이언트와 USB 또는 네트워크 연결\n\n> [!NOTE]\n> 게임 캡처 호환성과 필요한 클라이언트는 사용 환경에 따라 다릅니다.\n\n설치 후 본체를 재부팅하고 SysDVR 설정 홈브류에서 스트리밍 모드를 선택합니다.\n수신 기기에 별도의 SysDVR 클라이언트를 설치한 후 선택한 방식으로 연결합니다."
       },
       "install_ready": true,
       "install": {
@@ -16106,7 +16106,7 @@
         ],
         "reboot_required": true
       },
-      "download_count": 914028,
+      "download_count": 914022,
       "size": 3196237
     },
 
@@ -16127,8 +16127,8 @@
         "ko": "Linux 기반 Tears of the Kingdom 모드 관리자"
       },
       "details": {
-        "en-US": "A lightweight Linux environment based on Lakka for running TKMM without a separate PC.\nIt boots through hekate and stores its files on the SD card without requiring a dedicated partition.\n\n## Features\n\n- TKMM mod management\n- Separate boot environment\n- SD card-based installation\n\n> [!NOTE]\n> Uses bootloader and tkmm directories, not a normal NRO installation.\n\n## Boot and mod management\n\nAfter installation, select the TKMM boot entry in hekate.\nUse the separate Linux environment to organize supported Tears of the Kingdom mods.\nExit that environment and boot your usual Switch configuration to return to Horizon OS.\n\n> [!CAUTION]\n> Check available SD card space and preserve backups of existing mods and configuration files before changing the mod setup.",
-        "ko": "별도의 PC 없이 TKMM을 실행하도록 구성된 Lakka 기반 경량 Linux 환경입니다.\nhekate를 통해 부팅하며 전용 파티션 없이 SD 카드에 파일을 저장합니다.\n\n## 주요 기능\n\n- TKMM 모드 관리\n- 독립 부팅 환경\n- SD 카드 기반 설치\n\n> [!NOTE]\n> 일반 NRO 설치가 아니라 bootloader 및 tkmm 디렉터리를 사용합니다.\n\n## 부팅 및 모드 관리\n\n설치 후 hekate에서 TKMM 부팅 항목을 선택합니다.\n별도의 Linux 환경에서 지원되는 Tears of the Kingdom 모드를 정리하고 관리합니다.\nHorizon OS로 돌아가려면 해당 환경을 종료하고 기존 스위치 부팅 구성을 선택하세요.\n\n> [!CAUTION]\n> 모드 구성을 변경하기 전에 SD 카드의 여유 공간을 확인하고 기존 모드 및 설정 파일을 백업하세요."
+        "en-US": "A lightweight Linux environment based on Lakka for running TKMM without a separate PC.\nIt boots through hekate and stores its files on the SD card without requiring a dedicated partition.\n\n> [!CAUTION]\n> Check available SD card space and preserve backups of existing mods and configuration files before changing the mod setup.\n\n## Features\n\n- TKMM mod management\n- Separate boot environment\n- SD card-based installation\n\n## Boot and mod management\n\n> [!NOTE]\n> Uses bootloader and tkmm directories, not a normal NRO installation.\n\nAfter installation, select the TKMM boot entry in hekate.\nUse the separate Linux environment to organize supported Tears of the Kingdom mods.\nExit that environment and boot your usual Switch configuration to return to Horizon OS.",
+        "ko": "별도의 PC 없이 TKMM을 실행하도록 구성된 Lakka 기반 경량 Linux 환경입니다.\nhekate를 통해 부팅하며 전용 파티션 없이 SD 카드에 파일을 저장합니다.\n\n> [!CAUTION]\n> 모드 구성을 변경하기 전에 SD 카드의 여유 공간을 확인하고 기존 모드 및 설정 파일을 백업하세요.\n\n## 주요 기능\n\n- TKMM 모드 관리\n- 독립 부팅 환경\n- SD 카드 기반 설치\n\n## 부팅 및 모드 관리\n\n> [!NOTE]\n> 일반 NRO 설치가 아니라 bootloader 및 tkmm 디렉터리를 사용합니다.\n\n설치 후 hekate에서 TKMM 부팅 항목을 선택합니다.\n별도의 Linux 환경에서 지원되는 Tears of the Kingdom 모드를 정리하고 관리합니다.\nHorizon OS로 돌아가려면 해당 환경을 종료하고 기존 스위치 부팅 구성을 선택하세요."
       },
       "install_ready": true,
       "install": {
@@ -16164,8 +16164,8 @@
         "ko": "오픈 소스 HOME 메뉴 대체 프로그램"
       },
       "details": {
-        "en-US": "Reimplements the HOME menu with a homebrew-oriented interface and customization features.\nIt includes custom system components and a management application.\n\n## Features\n\n- Launch and manage applications\n- Homebrew integration\n- Custom themes and sounds\n- Folder organization\n- User and system controls\n\n> [!WARNING]\n> The replacement system components must match the firmware.\n\n## Configuration and recovery\n\nRestart the console after installing the replacement HOME components.\nUse the provided management application to configure the environment and review the available customization options.\n\n> [!IMPORTANT]\n> This replaces the standard HOME interface rather than simply adding a new launcher application.\n> Keep a backup of your configuration and review the project's recovery instructions before updating the system firmware.",
-        "ko": "홈브류 중심 인터페이스 및 사용자 정의 기능을 제공하는 HOME 메뉴 재구현 프로그램입니다.\n사용자 정의 시스템 구성 요소와 관리 애플리케이션을 포함합니다.\n\n## 주요 기능\n\n- 애플리케이션 실행 및 관리\n- 홈브류 연동\n- 사용자 정의 테마 및 사운드\n- 폴더 정리\n- 사용자 및 시스템 관리\n\n> [!WARNING]\n> 교체되는 시스템 구성 요소는 펌웨어와 호환되어야 합니다.\n\n## 환경 설정 및 복구\n\nHOME 메뉴 대체 구성 요소를 설치한 후 본체를 재부팅합니다.\n제공되는 관리 애플리케이션에서 환경을 설정하고 지원되는 사용자 정의 옵션을 확인합니다.\n\n> [!IMPORTANT]\n> 단순히 새로운 런처 앱을 추가하는 것이 아니라 기본 HOME 인터페이스를 대체합니다.\n> 시스템 펌웨어를 업데이트하기 전에 설정을 백업하고 프로젝트의 복구 안내를 확인하세요."
+        "en-US": "Reimplements the HOME menu with a homebrew-oriented interface and customization features.\nIt includes custom system components and a management application.\n\n> [!WARNING]\n> The replacement system components must match the firmware.\n\n> [!IMPORTANT]\n> This replaces the standard HOME interface rather than simply adding a new launcher application.\n> Keep a backup of your configuration and review the project's recovery instructions before updating the system firmware.\n\n## Features\n\n- Launch and manage applications\n- Homebrew integration\n- Custom themes and sounds\n- Folder organization\n- User and system controls\n\n## Configuration and recovery\n\nRestart the console after installing the replacement HOME components.\nUse the provided management application to configure the environment and review the available customization options.",
+        "ko": "홈브류 중심 인터페이스 및 사용자 정의 기능을 제공하는 HOME 메뉴 재구현 프로그램입니다.\n사용자 정의 시스템 구성 요소와 관리 애플리케이션을 포함합니다.\n\n> [!WARNING]\n> 교체되는 시스템 구성 요소는 펌웨어와 호환되어야 합니다.\n\n> [!IMPORTANT]\n> 단순히 새로운 런처 앱을 추가하는 것이 아니라 기본 HOME 인터페이스를 대체합니다.\n> 시스템 펌웨어를 업데이트하기 전에 설정을 백업하고 프로젝트의 복구 안내를 확인하세요.\n\n## 주요 기능\n\n- 애플리케이션 실행 및 관리\n- 홈브류 연동\n- 사용자 정의 테마 및 사운드\n- 폴더 정리\n- 사용자 및 시스템 관리\n\n## 환경 설정 및 복구\n\nHOME 메뉴 대체 구성 요소를 설치한 후 본체를 재부팅합니다.\n제공되는 관리 애플리케이션에서 환경을 설정하고 지원되는 사용자 정의 옵션을 확인합니다."
       },
       "install_ready": true,
       "install": {
@@ -16828,7 +16828,7 @@
       "size": 30812313,
       "sha256": "4e928bedca363b31d8a38a37b6501e24807b30a5876999fc64005714cffefbb5",
       "updated": "2026-11-19T11:02:50Z",
-      "download_count": 34005,
+      "download_count": 34004,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/GMCA.png",
       "category": "misc",
       "license": "Apache v2",
@@ -17453,7 +17453,7 @@
       "size": 18815897,
       "sha256": "70e5165e3d2224641aed330c8a3a0094203d0e3551aca34e09b27b072827b087",
       "updated": "2026-04-25T07:39:58Z",
-      "download_count": 666534,
+      "download_count": 666533,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/Miscellaneous/wiliwili.png",
       "category": "misc",
       "license": "GPLv3",
