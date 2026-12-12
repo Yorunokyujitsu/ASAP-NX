@@ -604,6 +604,12 @@ jobs:
           def advanced_target_allowed(component, target):
               repo = component.get('repository', '').casefold()
               binary = component.get('install', {}).get('binary', '').casefold()
+              if repo == 'ndeadly/missioncontrol':
+                  return (target.startswith(('atmosphere/contents/010000000000bd00/', 'config/missioncontrol/')) or
+                          (target.endswith('.ips') and target.startswith((
+                              'atmosphere/exefs_patches/bluetooth_patches/',
+                              'atmosphere/exefs_patches/btm_patches/',
+                              'atmosphere/exefs_patches/hid_patches/'))))
               if target.startswith('switch/appstore/'):
                   return False
               if target.startswith('switch/.overlays/ovlmenu.'):
