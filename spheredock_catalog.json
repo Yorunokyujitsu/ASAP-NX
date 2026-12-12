@@ -5020,7 +5020,12 @@
           ]
         },
         "uninstall_allowed": true,
-        "binary": "switch/retroarch_switch.nro"
+        "binary": "switch/retroarch_switch.nro",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "retroarch/"
+        ]
       }
     },
 
@@ -15218,7 +15223,16 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "switch/.overlays/ovlmenu.ovl"
+        "binary": "switch/.overlays/ovlmenu.ovl",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "switch/.overlays/ovlmenu.ovl",
+          "atmosphere/contents/420000000007E51A/",
+          "atmosphere/contents/420000000007E51B/",
+          "atmosphere/exefs_patches/audio_mastervolume/"
+        ],
+        "reboot_required": true
       },
       "sha256": "560ad5eb67069744d035bbd7b3d474fc6b56d2ce4446cc8177f71a9aa22298bc",
       "download_count": 590551,
@@ -15249,7 +15263,14 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/4200000000000811/exefs.nsp"
+        "binary": "atmosphere/contents/4200000000000811/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/exefs_patches/",
+          "atmosphere/contents/4200000000000811/"
+        ],
+        "reboot_required": true
       },
       "download_count": 1833,
       "size": 20749,
@@ -15295,7 +15316,13 @@
             }
           ]
         },
-        "binary": "atmosphere/contents/00FF0000000002AA/exefs.nsp"
+        "binary": "atmosphere/contents/00FF0000000002AA/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/00FF0000000002AA/"
+        ],
+        "reboot_required": true
       },
       "download_count": 3998,
       "size": 368915,
@@ -15389,7 +15416,13 @@
             "input_pc.py"
           ]
         },
-        "binary": "atmosphere/contents/0100000000000FAF/exefs.nsp"
+        "binary": "atmosphere/contents/0100000000000FAF/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/0100000000000FAF/"
+        ],
+        "reboot_required": true
       },
       "download_count": 593,
       "size": 156571,
@@ -15420,7 +15453,13 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/010000000000B1C0/exefs.nsp"
+        "binary": "atmosphere/contents/010000000000B1C0/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/010000000000B1C0/"
+        ],
+        "reboot_required": true
       },
       "download_count": 40,
       "size": 107253
@@ -15449,7 +15488,18 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/010000000000bd00/exefs.nsp"
+        "binary": "atmosphere/contents/010000000000bd00/exefs.nsp",
+        "create_dirs": [
+          "config/MissionControl/controllers"
+        ],
+        "allowed_paths": [
+          "atmosphere/contents/010000000000bd00/",
+          "config/MissionControl/",
+          "atmosphere/exefs_patches/bluetooth_patches/",
+          "atmosphere/exefs_patches/btm_patches/",
+          "atmosphere/exefs_patches/hid_patches/"
+        ],
+        "reboot_required": true
       },
       "sha256": "b36fe8478bd498a69915ed293f5f3a008b6ee3397e1f365867e6153a8e8d41a9",
       "size": 205113,
@@ -15479,7 +15529,14 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/420000000007E51A/exefs.nsp"
+        "binary": "atmosphere/contents/420000000007E51A/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/420000000007E51A/",
+          "atmosphere/contents/420000000007E51B/"
+        ],
+        "reboot_required": true
       },
       "sha256": "5ec79246281349069d4fae1221d1107acd42f59d4efa65a787a78faa531a8605",
       "size": 80971,
@@ -15567,7 +15624,14 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/0000000000534C56/exefs.nsp"
+        "binary": "atmosphere/contents/0000000000534C56/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "SaltySD/",
+          "atmosphere/contents/0000000000534C56/"
+        ],
+        "reboot_required": true
       },
       "sha256": "b96072fc1266febce624db66dce00079106d22ebdcb9bd9876724a5a5edb22aa",
       "download_count": 310788,
@@ -15743,7 +15807,13 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/420000000000000E/exefs.nsp"
+        "binary": "atmosphere/contents/420000000000000E/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/420000000000000E/"
+        ],
+        "reboot_required": true
       },
       "download_count": 78338,
       "size": 130642,
@@ -15779,7 +15849,13 @@
             "README.md"
           ]
         },
-        "binary": "switch/sys-clk-manager.nro"
+        "binary": "switch/sys-clk-manager.nro",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/00FF0000636C6BFF/"
+        ],
+        "reboot_required": true
       },
       "download_count": 311536,
       "size": 3478437
@@ -15837,7 +15913,13 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "switch/sys-con.nro"
+        "binary": "switch/sys-con.nro",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/690000000000000D/"
+        ],
+        "reboot_required": true
       },
       "sha256": "399cee1adcd04e6d18c3c1794ae6c56ff381cc06a049e2c09232f26f6f41298f",
       "download_count": 34563,
@@ -15866,7 +15948,13 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/4200000000001312/exefs.nsp"
+        "binary": "atmosphere/contents/4200000000001312/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/4200000000001312/"
+        ],
+        "reboot_required": true
       },
       "download_count": 8835,
       "size": 46992,
@@ -15900,7 +15988,13 @@
             "atmosphere/"
           ]
         },
-        "binary": "atmosphere/contents/4100000000000324/exefs.nsp"
+        "binary": "atmosphere/contents/4100000000000324/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/4100000000000324/"
+        ],
+        "reboot_required": true
       },
       "download_count": 3399,
       "size": 394070,
@@ -15930,7 +16024,13 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/42000062616B6101/exefs.nsp"
+        "binary": "atmosphere/contents/42000062616B6101/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/42000062616B6101/"
+        ],
+        "reboot_required": true
       },
       "download_count": 4676,
       "size": 775615,
@@ -15962,7 +16062,13 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "atmosphere/contents/4200000000000000/exefs.nsp"
+        "binary": "atmosphere/contents/4200000000000000/exefs.nsp",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/4200000000000000/"
+        ],
+        "reboot_required": true
       },
       "download_count": 63892,
       "size": 345471
@@ -15992,7 +16098,13 @@
       "install": {
         "uninstall_allowed": true,
         "binary": "switch/SysDVR-conf.nro",
-        "extract_dir": ""
+        "extract_dir": "",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/00FF0000A53BB665/"
+        ],
+        "reboot_required": true
       },
       "download_count": 913994,
       "size": 3196237
@@ -16022,7 +16134,14 @@
       "install": {
         "uninstall_allowed": true,
         "extract_dir": "",
-        "binary": "bootloader/ini/TKMM.ini"
+        "binary": "bootloader/ini/TKMM.ini",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "tkmm/",
+          "bootloader/ini/TKMM.ini"
+        ],
+        "reboot_required": true
       },
       "download_count": 13719,
       "size": 322356174
@@ -16052,7 +16171,14 @@
       "install": {
         "uninstall_allowed": true,
         "binary": "switch/uManager.nro",
-        "extract_dir": ""
+        "extract_dir": "",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "atmosphere/contents/0100000000001000/",
+          "uLaunch/"
+        ],
+        "reboot_required": true
       },
       "download_count": 48546,
       "size": 11196174
@@ -16190,7 +16316,12 @@
           ]
         },
         "uninstall_allowed": true,
-        "binary": "switch/NXBlood/nblood.nro"
+        "binary": "switch/NXBlood/nblood.nro",
+        "allowed_paths": [
+          "switch/",
+          "config/",
+          "nblood/"
+        ]
       }
     },
 
