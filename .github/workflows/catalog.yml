@@ -1,0 +1,106 @@
+name: ASAP Catalog
+
+on:
+  schedule:
+    - cron: '27,47 * * * *'
+    - cron: '7 1-5,7-11,13-17,19-23 * * *'
+    - cron: '7 0,6,12,18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: asap-spheredock-catalog
+  cancel-in-progress: false
+
+jobs:
+  Update-Catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Checkout catalog branch
+        uses: actions/checkout@v6
+        with:
+          ref: catalog
+
+      - name: Ensure 7z validation library
+        run: |
+          if ! python3 -c 'import ctypes, ctypes.util; ctypes.CDLL(ctypes.util.find_library("archive") or "libarchive.so.13")'; then
+            sudo apt-get update
+            sudo apt-get install -y libarchive13t64
+          fi
+
+      - name: Prepare catalog updater
+        run: |
+          set -euo pipefail
+          # This helper must exist in the checked-out catalog branch.
+          cp tools/catalog.py "$RUNNER_TEMP/catalog.py"
+          python3 "$RUNNER_TEMP/catalog.py" prepare
+
+      - name: Update CFW (OS)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" CFW
+
+      - name: Update ASAP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" ASAP
+
+      - name: Update L4T
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" L4T
+
+      - name: Update Firmware
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" Firmware
+
+      - name: Update FPSLocker Warehouse
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" warehouse
+
+      - name: Update shared HBL
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" hbl
+
+      - name: Update RetroArch
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0,6,12,18 * * *'
+        run: python3 "$RUNNER_TEMP/catalog.py" retroarch
+
+      - name: Update RetroArch Cores
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0,6,12,18 * * *'
+        run: python3 "$RUNNER_TEMP/catalog.py" cores
+
+      - name: Update general apps
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '7 0,6,12,18 * * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 "$RUNNER_TEMP/catalog.py" general
+
+      - name: Save catalog
+        run: python3 "$RUNNER_TEMP/catalog.py" save
+
+      - name: Validate catalog icons
+        run: python3 "$RUNNER_TEMP/catalog.py" validate-icons
+
+      - name: Commit catalog changes
+        run: |
+          set -euo pipefail
+          git add -- spheredock_catalog.json
+          if git diff --cached --quiet; then
+            echo 'No catalog changes to commit. Check update logs for any warnings.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update SphereDock catalog'
+          git push origin HEAD:refs/heads/catalog
