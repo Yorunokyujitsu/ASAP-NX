@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.6/hekate_ctcaer_6.5.6_Nyx_1.9.5.zip",
       "size": 896231,
       "updated": "2026-12-13T16:37:21Z",
-      "download_count": 8310022,
+      "download_count": 8310037,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-5a18bc2f0%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773348,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12465283,
+      "download_count": 12465308,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 80971,
       "updated": "2026-11-28T06:43:29Z",
-      "download_count": 133570,
+      "download_count": 133571,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 257979,
       "updated": "2026-11-03T16:29:39Z",
-      "download_count": 313205,
+      "download_count": 313208,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -972,7 +972,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.1.3/sys-con-2.1.3.zip",
       "size": 302497,
       "updated": "2026-12-05T08:35:11Z",
-      "download_count": 35345,
+      "download_count": 35346,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
