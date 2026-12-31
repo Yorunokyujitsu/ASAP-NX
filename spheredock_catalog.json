@@ -9,7 +9,7 @@
       "download": "https://github.com/CTCaer/hekate/releases/download/v6.5.6/hekate_ctcaer_6.5.6_Nyx_1.9.5.zip",
       "size": 896231,
       "updated": "2026-12-13T16:37:21Z",
-      "download_count": 8407667,
+      "download_count": 8408397,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/hekate.png",
       "description": {
         "en-US": "Nintendo Switch bootloader and graphical management interface",
@@ -114,7 +114,7 @@
       "download": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-5a18bc2f0%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip",
       "size": 4773348,
       "updated": "2026-12-11T02:54:15Z",
-      "download_count": 12571838,
+      "download_count": 12572897,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/CFW/atmosphere.png",
       "description": {
         "en-US": "Custom firmware for Nintendo Switch",
@@ -245,7 +245,7 @@
       "download": "https://github.com/Yorunokyujitsu/DBIPatcher/releases/download/921/dbi_en.zip",
       "size": 7837557,
       "updated": "2026-10-24T09:09:15Z",
-      "download_count": 12875,
+      "download_count": 12887,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/DBI.png",
       "description": {
         "en-US": "Content installation and comprehensive data management tool",
@@ -315,7 +315,7 @@
       "download": "https://github.com/Yorunokyujitsu/EdiZon-Overlay/releases/latest/download/EdiZon-Overlay.zip",
       "size": 565989,
       "updated": "2026-12-07T04:15:45Z",
-      "download_count": 12,
+      "download_count": 13,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/EdiZon-Overlay.png",
       "description": {
         "en-US": "Real-time game cheat management overlay",
@@ -367,7 +367,7 @@
       "download": "https://github.com/Yorunokyujitsu/emuiibo/releases/latest/download/emuiibo.zip",
       "size": 821068,
       "updated": "2026-12-07T09:15:05Z",
-      "download_count": 13,
+      "download_count": 14,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/emuiibo.png",
       "description": {
         "en-US": "Virtual amiibo emulation and management",
@@ -421,7 +421,7 @@
       "download": "https://github.com/Yorunokyujitsu/FPSLocker/releases/latest/download/FPSLocker.zip",
       "size": 936269,
       "updated": "2026-12-07T04:39:54Z",
-      "download_count": 8,
+      "download_count": 9,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/FPSLocker.png",
       "description": {
         "en-US": "Real-time frame rate limit and display refresh rate control overlay",
@@ -480,7 +480,7 @@
       "download": "https://github.com/Yorunokyujitsu/Horizon-OC/releases/latest/download/horizon-oc.zip",
       "size": 7957576,
       "updated": "2026-10-16T07:18:17Z",
-      "download_count": 6,
+      "download_count": 7,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Horizon-OC.png",
       "description": {
         "en-US": "Advanced overclocking and system performance control tool",
@@ -534,7 +534,7 @@
       "download": "https://github.com/ndeadly/MissionControl/releases/download/v0.16.2/MissionControl-0.16.2-master-ae377e66.zip",
       "size": 205113,
       "updated": "2026-12-11T10:43:43Z",
-      "download_count": 818023,
+      "download_count": 818171,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/MissionControl.png",
       "description": {
         "en-US": "External Bluetooth controller connectivity and expanded compatibility",
@@ -599,7 +599,7 @@
       "download": "https://github.com/Yorunokyujitsu/NX-FanControl/releases/latest/download/NX-FanControl.zip",
       "size": 625812,
       "updated": "2026-12-07T05:02:57Z",
-      "download_count": 11,
+      "download_count": 12,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/NX-FanControl.png",
       "description": {
         "en-US": "Custom fan speed and cooling control",
@@ -652,7 +652,7 @@
       "download": "https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip",
       "size": 81368,
       "updated": "2026-12-29T10:12:08Z",
-      "download_count": 139242,
+      "download_count": 139327,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/nx-ovlloader.png",
       "description": {
         "en-US": "Overlay execution and dynamic memory management system module",
@@ -705,7 +705,7 @@
       "download": "https://github.com/Yorunokyujitsu/ovl-sysmodules/releases/latest/download/ovl-sysmodules.zip",
       "size": 536177,
       "updated": "2026-12-07T04:54:28Z",
-      "download_count": 12,
+      "download_count": 13,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/ovl-sysmodules.png",
       "description": {
         "en-US": "Real-time system module management and memory monitoring",
@@ -757,7 +757,7 @@
       "download": "https://github.com/Yorunokyujitsu/ReverseNX-RT/releases/latest/download/ReverseNX-RT.zip",
       "size": 537216,
       "updated": "2026-12-08T08:13:05Z",
-      "download_count": 1,
+      "download_count": 2,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/ReverseNX-RT.png",
       "description": {
         "en-US": "Real-time handheld and docked graphics mode switching",
@@ -810,7 +810,7 @@
       "download": "https://github.com/masagrator/SaltyNX/releases/latest/download/SaltyNX.zip",
       "size": 258558,
       "updated": "2026-12-18T04:18:22Z",
-      "download_count": 328533,
+      "download_count": 328868,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/SaltyNX.png",
       "description": {
         "en-US": "Game code injection and real-time performance control system module",
@@ -863,7 +863,7 @@
       "download": "https://github.com/Yorunokyujitsu/Status-Monitor-Overlay/releases/latest/download/Status-Monitor-Overlay.zip",
       "size": 998334,
       "updated": "2026-12-07T14:59:19Z",
-      "download_count": 4,
+      "download_count": 5,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Status-Monitor-Overlay.png",
       "description": {
         "en-US": "Real-time system status and game performance monitoring",
@@ -916,7 +916,7 @@
       "download": "https://github.com/ppkantorski/sys-haze/releases/latest/download/sys-haze-nx.zip",
       "size": 98932,
       "updated": "2026-12-13T15:40:53Z",
-      "download_count": 429,
+      "download_count": 435,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-haze.png",
       "license": "GPLv2",
       "description": {
@@ -972,7 +972,7 @@
       "download": "https://github.com/o0Zz/sys-con/releases/download/2.2.0/sys-con-2.2.0.zip",
       "size": 310017,
       "updated": "2026-12-28T19:31:14Z",
-      "download_count": 40183,
+      "download_count": 40219,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/sys-con.png",
       "description": {
         "en-US": "External USB controller support",
@@ -1046,7 +1046,7 @@
       "download": "https://github.com/Yorunokyujitsu/Ultrahand-Overlay/releases/latest/download/personal.zip",
       "size": 1019097,
       "updated": "2026-12-07T02:41:28Z",
-      "download_count": 14,
+      "download_count": 15,
       "icon_url": "https://raw.githubusercontent.com/Yorunokyujitsu/ASAP-NX/catalog/icons/ASAP/Ultrahand-Overlay.png",
       "description": {
         "en-US": "Integrated overlay launcher and script-based system management",
